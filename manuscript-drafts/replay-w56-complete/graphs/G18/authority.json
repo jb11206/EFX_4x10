@@ -1,0 +1,22 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Square\u2013triangle root",
+  "id": "G18",
+  "mathematical_archive_sha256": "b9dcac7119dac9370581aa877cc8bafbcdc23aa2638fc9e9d66bfb75c27c9c7d",
+  "members_scanned_recursively": 145,
+  "original_upstream_archive_sha256": "88674a84c6308db6191f6501e263e7011c9d9535646bf6fb383b09c17e38651a",
+  "parts": [
+    {
+      "bytes": 738435,
+      "file": "part-000",
+      "sha256": "b9dcac7119dac9370581aa877cc8bafbcdc23aa2638fc9e9d66bfb75c27c9c7d"
+    }
+  ],
+  "physical_key": "01 02 15 25 34 35 45",
+  "stdout_sha256": "dc6541dc4dd274e13536519ab656e711c5c2f4e1715e2c5006ae62e714b0b40a"
+}

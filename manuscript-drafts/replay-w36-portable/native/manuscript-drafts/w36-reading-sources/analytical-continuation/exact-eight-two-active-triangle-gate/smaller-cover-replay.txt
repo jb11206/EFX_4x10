@@ -1,0 +1,15 @@
+(1, 0, True) 24
+(2, 0, False) 10
+(2, 0, True) 25
+(2, 1, False) 25
+(2, 1, True) 203
+(2, 2, False) 5
+(2, 2, True) 128
+(3, 0, False) 4
+(3, 1, False) 152
+(3, 1, True) 10
+(3, 2, False) 100
+(3, 2, True) 128
+(4, 1, False) 5
+(4, 2, False) 10
+PASS 13ecfce86d8974383d6e541182818beb7cdb282290437241732645f0d540f67f

@@ -1,0 +1,107 @@
+{
+  "counts": {
+    "actual funded pair absent": 2310,
+    "all": 8820,
+    "complete append": 2145,
+    "free hub has no W-spoke": 195,
+    "marked old": 390,
+    "pure old triple cold": 3780
+  },
+  "exact_union": 14,
+  "graph": "01; all seven 0 spokes; six 1 spokes, absent 1+8",
+  "nominee": "actual W paying disjoint opposite spokes",
+  "number_unconditional_sources": 7,
+  "possible_claimant_addresses": 24,
+  "proof": {
+    "additive_bodies": 0,
+    "additive_deletions": 0,
+    "additive_words": 0,
+    "integer_cancellations": 2329,
+    "menu_deletions": 23913,
+    "menu_words": 1216,
+    "menus": 7
+  },
+  "sector": "all actual exterior tripods cold; actual W deficient width two",
+  "source_table": [
+    {
+      "id": 0,
+      "multiplicity": 30,
+      "old": [
+        130,
+        5,
+        120,
+        512
+      ],
+      "spare": 256
+    },
+    {
+      "id": 1,
+      "multiplicity": 30,
+      "old": [
+        258,
+        5,
+        120,
+        512
+      ],
+      "spare": 128
+    },
+    {
+      "id": 2,
+      "multiplicity": 120,
+      "old": [
+        66,
+        5,
+        312,
+        512
+      ],
+      "spare": 128
+    },
+    {
+      "id": 3,
+      "multiplicity": 30,
+      "old": [
+        129,
+        6,
+        120,
+        512
+      ],
+      "spare": 256
+    },
+    {
+      "id": 4,
+      "multiplicity": 30,
+      "old": [
+        257,
+        6,
+        120,
+        512
+      ],
+      "spare": 128
+    },
+    {
+      "id": 5,
+      "multiplicity": 120,
+      "old": [
+        65,
+        6,
+        312,
+        512
+      ],
+      "spare": 128
+    },
+    {
+      "id": 6,
+      "multiplicity": 30,
+      "old": [
+        66,
+        257,
+        60,
+        512
+      ],
+      "spare": 128
+    }
+  ],
+  "whole_cold_disjoint_width_two": true,
+  "whole_worksheet": false,
+  "worksheet": 113
+}

@@ -1,0 +1,74 @@
+{
+  "arithmetic_role": "Independent corroboration only: the four original complete physical maps and their literal one-good head checks are written.",
+  "four_historical_raw_sha256": "8d9b18b4f5a302a570da465e57d6ae88ec063d1fc36b5f433364ceb3d0fc1102",
+  "four_maps_mathematical_span": [
+    657,
+    3684
+  ],
+  "four_maps_note": "From \u201cActual inlet\u201d through all F1\u2013F4 arguments, followed by the authentic first summary sentence; the other thirteen keys and old URL do not belong to this four-card proof.",
+  "four_maps_old_sha256": "bceaa42a2c14bed18946ab5e0483324c18bec1f8627147a45fe6af9c27183397",
+  "four_maps_staged_sha256": "465c8d7d0ece22b403b43a705d49358106beecfa2ce696b626cf6364506bbf32",
+  "inlet_mathematical_span": [
+    330,
+    12072
+  ],
+  "inlet_note": "Sections 1\u20137 unchanged, with historical introduction and chronology of \u00a78 excluded.",
+  "inlet_old_git": "4e1729dab1ea178a0b92c4c40f259314de4682f2",
+  "inlet_old_sha256": "f6a50f13c05b5ab11631aa489fa46714c91b093a6a87904aceb98cbf1f6193a8",
+  "inlet_staged_sha256": "83037133a165f4a325fe47368ca5c9686f16a993f025e59826a56f78006ae161",
+  "native_input_sha256": {
+    "fork-0034-0-certificate.json.gz": "94f77046c47224964c17b2237b19874759d09e680d8fbf685add310ecbbfd862",
+    "fork-0034-1-certificate.json.gz": "81b9470189a3d27111bcaab0d28e5436b1bf77dd0ec313fd33e4146465d89216",
+    "fork-0034-2-certificate.json.gz": "fda3a7f73e8d7b5892c97973771998949886c9bfe2a777cb0d4c48ef6f29b4e5",
+    "fork-0034-3-certificate.json.gz": "04313fbd9dcc4e9d2f423ffd585e1fd10f84885798afa6e60a31a82dda9a2878",
+    "fork-physical.py": "ffcd26e7f790009f455e5b85412837470a869a19ed3e620ca8de743c10048a78",
+    "fork-replay.py": "aa589c0174c85a1add65a856f9e2b7a25bb3b5b329ebd6373b52a877a7242fbc"
+  },
+  "observed_native_lines": [
+    "8576089c39e9f21b6cf7d320f52966829eada6eca4b1a94af0c97d1db4d825b8",
+    "822e6b12fdab80627124dcddd3b92562e302e3cbd9f642e2cd7caa7e141e8e6e",
+    "818411c522f0ef302774d97e904af30e65d9a30e9849ca7116240613e184c419",
+    "7491027c4467344efad39502981a137229264d0673309afa856fdfaf4c3a4626"
+  ],
+  "original_source_to_complete_boards": [
+    [
+      "bd",
+      "uvx",
+      "acy",
+      "e",
+      "bdv",
+      "eux",
+      "acy"
+    ],
+    [
+      "ad",
+      "cuv",
+      "bxy",
+      "e",
+      "acd",
+      "euv",
+      "bxy"
+    ],
+    [
+      "acx",
+      "de",
+      "buv",
+      "y",
+      "acx",
+      "dey",
+      "buv"
+    ],
+    [
+      "bvx",
+      "de",
+      "acu",
+      "y",
+      "bvx",
+      "dey",
+      "acu"
+    ]
+  ],
+  "physical_graph": "fork: W funds ab and bc; A funds de; C,D pairless",
+  "supporting_original_tar_sha256": "e773c26adbffe5aa2948ba135ee3fe592418de4c0564dba69df7bc29c4ac1a68",
+  "whole_W6": false
+}

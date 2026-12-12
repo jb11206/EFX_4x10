@@ -1,0 +1,9 @@
+# Original Pro 109: full two-hot-tripod branch if either actual share book has size three
+
+Retain the original K2,7 two-hot-tripod 4-active source, with W full u and S full v and their genuinely dedicated outside sponsors. If either actual shared mate set has cardinality three, choose labels so that S has the actual shared v set B of size three. This just names the two actual rows before appointing W; no two independent genuine sources are matched. The unchanged actual W appointment has its exact continuing u+a bank, actual deficient X and one free good.
+
+If v lies in X, the previous genuine source dispatch forces the other continuer to be S on a pure V containing B. At width three necessarily V=B, so apply the full short top-three endpoint (B is S's only hot tripod and hence top). At width four use PRO109-DUAL-TRIPOD-FOUR-WIDE-THREE-SHARES, including its true old-head and missing-share-five comparisons.
+
+If v is outside X, then X is pure and contains B by the original double-omission five tests. The old width-four v-containing room is closed by the pure append; old width three is closed in PRO109-DUAL-TRIPOD-V-OUTSIDE-X-THREE-SHARES. In old width two the actual other room is S:v+t (its leaf is unshared), and X is pure of size four. **Here S(v+t)>=S(B) is an actual old literal comparison, not a further price hypothesis.** Indeed X contains B and exactly one other physical good; deleting that actual good exposes B to S. This gives the precise cap for the already checked exact-pair terminal in the same v-outside-X three-shares proof. The exact case therefore closes as well.
+
+This excludes the entire original max-share branch. In the only remaining genuinely four-active two-hot-tripod scope, both actual share sets have sizes one or two and are incomparable, and the two outsiders are dedicated to opposite hubs. No Lean, numerical tape or Actions.

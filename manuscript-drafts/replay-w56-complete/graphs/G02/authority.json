@@ -1,0 +1,44 @@
+{
+  "command_stages": [
+    [
+      "python3",
+      "-I",
+      "-B",
+      "replay.py"
+    ]
+  ],
+  "graph_name": "Adjacent centres, one common leaf, private sides (3,1)",
+  "id": "G02",
+  "mathematical_archive_sha256": "42704a12c507c20ffad8c80b40bd458f7069cc459b1ea2f90e62e1e0cb737c9f",
+  "members_scanned_recursively": 84,
+  "original_upstream_archive_sha256": "de760721a83530224e7d387bb4f66c3d14a8a9380c69f1e1d50832afe3d21c6f",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "6d64529e3206232f44598314653471f2007535818bc1ab7f315e823857a2d6e6"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-001",
+      "sha256": "2bdaf640066796bf5b26357124a319cafdaa373f6b9fa9b92539b4ddfb5c6b3c"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-002",
+      "sha256": "01bebbb38cbfcade117dfcf77f5d7fe20891e1ee6a35cebacf646d8c219d5eab"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-003",
+      "sha256": "2559d7525c20036453ec65ac3bc61d3a158797ed8e9503467844d70511476935"
+    },
+    {
+      "bytes": 213124,
+      "file": "part-004",
+      "sha256": "485dadd5419d7a9328a6581ec92672e6a7c2d33da5ca9a25a4a147672579ff78"
+    }
+  ],
+  "physical_key": "01 02 03 04 05 12 16",
+  "stdout_sha256": "53f3490510f86f2699cdf5f82d64d67ebcd8cdc17aee170f70cfa5ff11707b94"
+}

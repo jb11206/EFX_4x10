@@ -1,0 +1,137 @@
+{
+  "constructors": {
+    "prices/eighteen-triangle-exact/check.py": "eec0115509599382a6bc60aff05ac5f6b121fb94d5d2edbcc8d307fdcd5c1f56",
+    "prices/fifteen-mixed-near-triangle-opposite-exact/boards.py": "d653fb8f5c79ffbf6314ec70fed4d947eeaacd238b08a98b272394c9b0d51bb7",
+    "prices/fifteen-mixed-near-triangle-opposite-exact/signs.py": "36fe5c2dc699cd093e4b98586d4309e7e2e8ae2ddf2c8bf72ec9143d19b7c96f",
+    "prices/fourteen-nonk5-mixed-opposite-exact/boards.py": "e18ea6c37a1f5788004f0672e7e4a6d717ff0c389c72b96c0948ec11d5bb348c",
+    "prices/fourteen-nonk5-mixed-opposite-exact/signs.py": "36fe5c2dc699cd093e4b98586d4309e7e2e8ae2ddf2c8bf72ec9143d19b7c96f",
+    "prices/k5-four-leaves-strong-g-exact/boards.py": "6c43b2dfaa92a1af0551aa0d54e20fa98ad49a8d026057ad2230de262e78e7ef",
+    "prices/k5-four-leaves-strong-g-exact/signs.py": "e5ffe61915960dba060ff5b615be88c601977402605047913569f47e2a0ff51d",
+    "prices/k5-one-external-single-x-hot-exact/boards.py": "5a35760aa96a8dbb61775b7a1c5bc570a5c248a40e42f498c6c8c378b1a227e4",
+    "prices/k5-one-external-single-x-hot-exact/signs.py": "263f74695645c67a88d2679c2150e6646042947c2cfa33194e2f4c91c9ae2a24",
+    "prices/k5-one-external-single-z-cold-exact/boards.py": "6d7061fce90e8809267a8786cba16d612a55e427ef970b80a4624e08813b3ee7",
+    "prices/k5-one-external-single-z-cold-exact/signs.py": "2c8f680189563a41f8176a397c0d9896629b9447044da1f5d19fa9b27e5be9a1",
+    "prices/k5-one-external-two-native-rows-veto-exact/boards.py": "bf637ae2d156fc37f5c87016920f3f099dcc0d5a6605d6496b3da990b5df256a",
+    "prices/k5-one-external-two-native-rows-veto-exact/signs.py": "b243132a83434d24187fcea84a488b53834173e5863cbf46788aaf27a7b3aaf3",
+    "prices/one-external-four-hole-rival-exact/boards.py": "b097a24e1c332f7263a55e489d41ccfc5ea1fe9b9679ace4d8c2931f4c308633",
+    "prices/one-external-four-hole-rival-exact/signs.py": "15e68b35940403b79a8bf483eab0fe4bbc4edadc0c30e8ef33625627d80a0e5d",
+    "prices/seventeen-mixed-near-triangle-exact/check.py": "96d190d9841d546333cf41bba3255556f476ed772dc950a951405d1b5c27c775",
+    "prices/sixteen-mixed-near-triangle-opposite-exact/boards.py": "28a2d6805b7af1f50b34d8e2e6042acab908c9486f7d9caaeecfb71e16f3f54b",
+    "prices/sixteen-mixed-near-triangle-opposite-exact/signs.py": "51f3bd1ee181c6040b4c2dcc50709bfd4985d94a4e517697900b773f230fec46"
+  },
+  "hand_archives": {
+    "replay-original-no-k4-hand/original-clique-hand.tar.xz": "aac62f1094aa9db0e1cefa6cc19e097501b3176bbdb46ec11e5a43b1900cce97",
+    "replay-upper-no-cover/upper-no-cover.tar.xz": "429010494717763d030d105380e0ad41d838c0f6870f5fb0bc7d7fb2cc735fda",
+    "replay-w115-complete/fourteen-no-cover.tar.xz": "5ed2b0b9940dd3a1500ba06a142733811d9ecfb7cac56f2c0da59bf1b41e6730",
+    "replay-w121/fifteen-no-cover.tar.xz": "2921f2f50f66e094da5fc43816a6ff4362e4c510c020b964bd2c2dd41c56d7ac",
+    "replay-w128/sixteen-no-cover.tar.xz": "852e28ba42edc921dbbc54c0fcfa87e0a2bca5822d1cd2622dd98c4aadbf474f",
+    "replay-w46-w57/w46-w57-reader.tar.xz": "e1f69430b1ca7ed9767dc1d26ddee33b76e6dba4db1795bd52c2868b40f070eb",
+    "replay-w67-w75/w67-w75-reader.tar.xz": "c123dd767007f6f39c01339659ca0c60d4dca2933de64a985a8a990bdc7a9775"
+  },
+  "historical_inner_price_sha256": {
+    "fifteen-mixed-near-triangle-opposite-exact": "55e8a432a7d7c5fb5fc2fd1b8196ec8ba6b85cf1fd021586a8f8e00ff86f855a",
+    "fourteen-nonk5-mixed-opposite-exact": "e50cda86afc6cf3f47be6095f928eaf59332ec35b469f7d98d466ae0ed546367",
+    "k5-four-leaves-strong-g-exact": "d8227932c497beddfe664a0a05d60dd834cb5839080aa4f5f3a70d1756226841",
+    "k5-one-external-single-x-hot-exact": "f72b733fb9cdb6d0ec5b35dde54b5ae12eb91c7b030422b343de3338f388cfcf",
+    "k5-one-external-single-z-cold-exact": "4b73717fcd6929982e984647c412f9f24c10003f42dde70c363f9775ae9eee50",
+    "k5-one-external-two-native-rows-veto-exact": "54ad556e44ac2f21bf02a2e01ba27e39b7c84de6cddc8d801e10a2ab893d4d84",
+    "one-external-four-hole-rival-exact": "ae17590ae2237142a6e182079d6f843681f55195f321ad652fb114e8a8d93280",
+    "sixteen-mixed-near-triangle-opposite-exact": "c9534929b1a03600c52332439b4afc8a5455dcaac839e0eebfdc1a27da92edd9"
+  },
+  "historical_transport_sha256": {
+    "14": "c228621e0fb67dc74e952c9f57d0ef097e8982156e3103fa97b3ddc0939f15cd",
+    "15": "054656be06399277ea7ba65d8484f56d030a4d8a74be1342f4037eb102f0b5dd",
+    "16": "925e39e9fda2e05df8aa1e6faa1e7d265745a1b80c19c7e9fe69a1d2acd67b72",
+    "17": "380bb497f4ec7eaca69db6d07386c4bf2b4603c54fe8d8fdc0ceb280800c2384",
+    "18": "7a0549af7a8865f65b2babe56d05eac449451e2dd989d379bb08c3415658c54e"
+  },
+  "other_inputs": {
+    "replay-w3-complete/W3.tar.xz": "fa8f4e30186ddd54c5d838b27aa2d4a98376971f94913807cf268a658c30ce01",
+    "replay-w40-complete/hand/ORIGINAL-STOCK-GUARD.md": "fd4c3f054be5f008c33b9c424dca63a47cfbad790bb7b93dbad062b855cc5b63"
+  },
+  "price_inputs": {
+    "eighteen-triangle-exact": [
+      18,
+      "c56619702c83d752a96cbd619b6c6ccd101e9fde2bba189da6a1d4f1ed86e900",
+      7,
+      3
+    ],
+    "fifteen-mixed-near-triangle-opposite-exact": [
+      15,
+      "5aa76483527d5c8608234f3d405b541431c4f6ebb70b2a0dec60e60b7187d7ec",
+      7,
+      415
+    ],
+    "fourteen-nonk5-mixed-opposite-exact": [
+      14,
+      "352a5d46d31f42f9289a48426a9318f8924a75f6e4b49cd503b1e1822de1f05e",
+      7,
+      929
+    ],
+    "k5-four-leaves-strong-g-exact": [
+      14,
+      "4b5b4586e29fe5e22dca15e2cd1ae44cab2a9adff8b5a018bd548753d301b2e4",
+      290,
+      284
+    ],
+    "k5-one-external-single-x-hot-exact": [
+      14,
+      "29e5290f7c7519001b34e2ebe84396db950c2de16a820f7b4a5252e501bf8b77",
+      7,
+      2060
+    ],
+    "k5-one-external-single-z-cold-exact": [
+      14,
+      "56285a82585121f9bb863ab5fdc223729d1ace67210ba916dd8571b8bf01ede6",
+      7,
+      1774
+    ],
+    "k5-one-external-two-native-rows-veto-exact": [
+      14,
+      "f552462231efd78a74143bfc58f299eeb881cc47ff7f60c9a9d3c482bc39f313",
+      141,
+      135
+    ],
+    "one-external-four-hole-rival-exact": [
+      14,
+      "dda0fa16dd663c9142ad28bf790502294d200f19762c64bf26e1299b9de2ab16",
+      22,
+      16
+    ],
+    "seventeen-mixed-near-triangle-exact": [
+      17,
+      "634aeba00e8416a3def73a9af2007ba909b438ffd3a176cd7d6a49d4fd5d4cdb",
+      23,
+      19
+    ],
+    "sixteen-mixed-near-triangle-opposite-exact": [
+      16,
+      "b7b6574cac2ab2c83bb57bdbcf366d7774b425c62bfcf78b28642256ae170313",
+      111,
+      105
+    ]
+  },
+  "source_chapters": {
+    "mathematics/W046.md": "640e007dee2f5ac4a7199d54b1dc6378590e99df0ddf2a7a8b878d99d4f0cbc5",
+    "mathematics/apex/two-apex.md": "095afcbe13350d31a5aa5d633ba98a09ac7aea65779a18f63d2aa95d3fb1163b",
+    "mathematics/fifteen-no-cover/old-sources.md": "34c2e940592a4b1e9ed94a8b957ec4c0ca8f6926cecb6fb3d6ea5ace845a6836",
+    "mathematics/fifteen-no-cover/verify_physical.py": "21d8c4a035a007f21c0cad6b49171d52fe16fc0a3bfe3aff265bfe9c81b89e36",
+    "mathematics/fourteen-no-cover/constructors.json": "efe0f3ea1d59131d16d0f333be384844132f3c4eddf68d7311dc93dd34de3aae",
+    "mathematics/fourteen-no-cover/fourteen-nonk5-mixed-opposite-reduction.md": "1313e3de3bd68a6dc363ceae7eb0f336414c68927b122ed4baa8cccdde7c6029",
+    "mathematics/fourteen-no-cover/k5-four-leaves-nonmixed-two-types.md": "83eaf870dbf0af237c4ff3415f8e73074ef1abc1c71dbcb28383766291af89cb",
+    "mathematics/fourteen-no-cover/k5-one-external-isolated-triangle-bridge.md": "5c13031c9a88aaf7bd59b236de3ee56dd80b854928380fcc880198f7a1bd8df5",
+    "mathematics/fourteen-no-cover/k5-one-external-two-native-rows-reduction.md": "bf3d6a2ab4251947b27941655c6022304bdf31556ef4aaddabc56fa9c2d82c4b",
+    "mathematics/fourteen-no-cover/one-external-four-hole-rival-reduction.md": "b1940713f4d0925bda17f72b7cadb0786629d2af3239120a95f5a35f9752ef18",
+    "mathematics/fourteen-no-cover/one-external-k5-hot-x-reduction.md": "2978d9d7f3217f885c5813ecc6f8e646f37dbf4fd4b94a71eb4d2584532129d1",
+    "mathematics/fourteen-no-cover/one-external-k5-single-row-cold-tail-inlet.md": "8949324f49a36a4c72d5b516f222d6b2a642391c3fa8a1385262fbd671b50bd0",
+    "mathematics/fourteen-no-cover/verify_physical.py": "f49a635546869a03e4e614ab6df6eeacca2f11cbb36962bdc8d78ce22b1297a9",
+    "mathematics/original-clique/theorem.md": "2692beae21c0c1074086645c75eb014e2dcd31306e81cca61bfdd4c1c9e8b48f",
+    "mathematics/sixteen-no-cover/old-sources.md": "73e742fa79554dd394f517554ec26cb4cf0559aaabdde8d821ae2f17e2e00f37",
+    "mathematics/sixteen-no-cover/verify_physical.py": "c8359056320b193baa9bf964b2714a951525a88330d47518c71bad56290924ab",
+    "mathematics/upper-no-cover/18-old-source.md": "c349ad2ef05fe6bfcbd27ae17b9615763c6116f22c67a843c583ccb6cfe6b68f",
+    "mathematics/upper-no-cover/18-opponents.md": "c452ed690a2b09bce0fbbded56eecf15fc279035c417509b8e8e88a65d97458f",
+    "mathematics/upper-no-cover/18-signs.md": "396c1cfa6e240f0ae369c79bf572f7ed62e22c69a278e615dc1252a231b7fdab",
+    "mathematics/upper-no-cover/mixed-structure.md": "ffd5dbef79711690163233a87a5123cd1ff849af7644cbe453be9ce5ffc43cde",
+    "mathematics/upper-no-cover/verify_physical.py": "6e4b062540f350dca1c6e3e3db468b800619415c6bcd25219f6a70054329f658"
+  }
+}

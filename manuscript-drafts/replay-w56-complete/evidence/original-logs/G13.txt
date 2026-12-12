@@ -1,0 +1,331 @@
+./ACTUAL-ATLAS.md: OK
+./MARKED-MOSAIC.md: OK
+./README.md: OK
+./board-kernel/abstract.py: OK
+./board-kernel/boards.py: OK
+./board-kernel/eta_discounted_stock_base.py: OK
+./board-kernel/kernel.py: OK
+./board-kernel/seven_actual.py: OK
+./direct-manifest.json: OK
+./direct/0.z: OK
+./direct/1.z: OK
+./direct/10.z: OK
+./direct/100.z: OK
+./direct/101.z: OK
+./direct/102.z: OK
+./direct/103.z: OK
+./direct/104.z: OK
+./direct/105.z: OK
+./direct/106.z: OK
+./direct/107.z: OK
+./direct/108.z: OK
+./direct/109.z: OK
+./direct/11.z: OK
+./direct/110.z: OK
+./direct/111.z: OK
+./direct/112.z: OK
+./direct/113.z: OK
+./direct/114.z: OK
+./direct/115.z: OK
+./direct/116.z: OK
+./direct/117.z: OK
+./direct/118.z: OK
+./direct/119.z: OK
+./direct/12.z: OK
+./direct/120.z: OK
+./direct/121.z: OK
+./direct/122.z: OK
+./direct/123.z: OK
+./direct/124.z: OK
+./direct/125.z: OK
+./direct/126.z: OK
+./direct/127.z: OK
+./direct/13.z: OK
+./direct/14.z: OK
+./direct/15.z: OK
+./direct/16.z: OK
+./direct/17.z: OK
+./direct/18.z: OK
+./direct/19.z: OK
+./direct/2.z: OK
+./direct/20.z: OK
+./direct/21.z: OK
+./direct/22.z: OK
+./direct/23.z: OK
+./direct/24.z: OK
+./direct/25.z: OK
+./direct/26.z: OK
+./direct/27.z: OK
+./direct/28.z: OK
+./direct/29.z: OK
+./direct/3.z: OK
+./direct/30.z: OK
+./direct/31.z: OK
+./direct/32.z: OK
+./direct/33.z: OK
+./direct/34.z: OK
+./direct/35.z: OK
+./direct/36.z: OK
+./direct/37.z: OK
+./direct/38.z: OK
+./direct/39.z: OK
+./direct/4.z: OK
+./direct/40.z: OK
+./direct/41.z: OK
+./direct/42.z: OK
+./direct/43.z: OK
+./direct/44.z: OK
+./direct/45.z: OK
+./direct/46.z: OK
+./direct/47.z: OK
+./direct/48.z: OK
+./direct/49.z: OK
+./direct/5.z: OK
+./direct/50.z: OK
+./direct/51.z: OK
+./direct/52.z: OK
+./direct/53.z: OK
+./direct/54.z: OK
+./direct/55.z: OK
+./direct/56.z: OK
+./direct/57.z: OK
+./direct/58.z: OK
+./direct/59.z: OK
+./direct/6.z: OK
+./direct/60.z: OK
+./direct/61.z: OK
+./direct/62.z: OK
+./direct/63.z: OK
+./direct/64.z: OK
+./direct/65.z: OK
+./direct/66.z: OK
+./direct/67.z: OK
+./direct/68.z: OK
+./direct/69.z: OK
+./direct/7.z: OK
+./direct/70.z: OK
+./direct/71.z: OK
+./direct/72.z: OK
+./direct/73.z: OK
+./direct/74.z: OK
+./direct/75.z: OK
+./direct/76.z: OK
+./direct/77.z: OK
+./direct/78.z: OK
+./direct/79.z: OK
+./direct/8.z: OK
+./direct/80.z: OK
+./direct/81.z: OK
+./direct/82.z: OK
+./direct/83.z: OK
+./direct/84.z: OK
+./direct/85.z: OK
+./direct/86.z: OK
+./direct/87.z: OK
+./direct/88.z: OK
+./direct/89.z: OK
+./direct/9.z: OK
+./direct/90.z: OK
+./direct/91.z: OK
+./direct/92.z: OK
+./direct/93.z: OK
+./direct/94.z: OK
+./direct/95.z: OK
+./direct/96.z: OK
+./direct/97.z: OK
+./direct/98.z: OK
+./direct/99.z: OK
+./direct_check.py: OK
+./group-manifest.json: OK
+./groups/0.json: OK
+./groups/1.json: OK
+./groups/10.json: OK
+./groups/100.json: OK
+./groups/101.json: OK
+./groups/102.json: OK
+./groups/103.json: OK
+./groups/104.json: OK
+./groups/105.json: OK
+./groups/106.json: OK
+./groups/107.json: OK
+./groups/108.json: OK
+./groups/109.json: OK
+./groups/11.json: OK
+./groups/110.json: OK
+./groups/111.json: OK
+./groups/112.json: OK
+./groups/113.json: OK
+./groups/114.json: OK
+./groups/115.json: OK
+./groups/116.json: OK
+./groups/117.json: OK
+./groups/118.json: OK
+./groups/119.json: OK
+./groups/12.json: OK
+./groups/120.json: OK
+./groups/121.json: OK
+./groups/122.json: OK
+./groups/123.json: OK
+./groups/124.json: OK
+./groups/125.json: OK
+./groups/126.json: OK
+./groups/127.json: OK
+./groups/128.json: OK
+./groups/129.json: OK
+./groups/13.json: OK
+./groups/130.json: OK
+./groups/131.json: OK
+./groups/132.json: OK
+./groups/133.json: OK
+./groups/134.json: OK
+./groups/135.json: OK
+./groups/136.json: OK
+./groups/137.json: OK
+./groups/138.json: OK
+./groups/139.json: OK
+./groups/14.json: OK
+./groups/140.json: OK
+./groups/141.json: OK
+./groups/142.json: OK
+./groups/143.json: OK
+./groups/144.json: OK
+./groups/145.json: OK
+./groups/15.json: OK
+./groups/16.json: OK
+./groups/17.json: OK
+./groups/18.json: OK
+./groups/19.json: OK
+./groups/2.json: OK
+./groups/20.json: OK
+./groups/21.json: OK
+./groups/22.json: OK
+./groups/23.json: OK
+./groups/24.json: OK
+./groups/25.json: OK
+./groups/26.json: OK
+./groups/27.json: OK
+./groups/28.json: OK
+./groups/29.json: OK
+./groups/3.json: OK
+./groups/30.json: OK
+./groups/31.json: OK
+./groups/32.json: OK
+./groups/33.json: OK
+./groups/34.json: OK
+./groups/35.json: OK
+./groups/36.json: OK
+./groups/37.json: OK
+./groups/38.json: OK
+./groups/39.json: OK
+./groups/4.json: OK
+./groups/40.json: OK
+./groups/41.json: OK
+./groups/42.json: OK
+./groups/43.json: OK
+./groups/44.json: OK
+./groups/45.json: OK
+./groups/46.json: OK
+./groups/47.json: OK
+./groups/48.json: OK
+./groups/49.json: OK
+./groups/5.json: OK
+./groups/50.json: OK
+./groups/51.json: OK
+./groups/52.json: OK
+./groups/53.json: OK
+./groups/54.json: OK
+./groups/55.json: OK
+./groups/56.json: OK
+./groups/57.json: OK
+./groups/58.json: OK
+./groups/59.json: OK
+./groups/6.json: OK
+./groups/60.json: OK
+./groups/61.json: OK
+./groups/62.json: OK
+./groups/63.json: OK
+./groups/64.json: OK
+./groups/65.json: OK
+./groups/66.json: OK
+./groups/67.json: OK
+./groups/68.json: OK
+./groups/69.json: OK
+./groups/7.json: OK
+./groups/70.json: OK
+./groups/71.json: OK
+./groups/72.json: OK
+./groups/73.json: OK
+./groups/74.json: OK
+./groups/75.json: OK
+./groups/76.json: OK
+./groups/77.json: OK
+./groups/78.json: OK
+./groups/79.json: OK
+./groups/8.json: OK
+./groups/80.json: OK
+./groups/81.json: OK
+./groups/82.json: OK
+./groups/83.json: OK
+./groups/84.json: OK
+./groups/85.json: OK
+./groups/86.json: OK
+./groups/87.json: OK
+./groups/88.json: OK
+./groups/89.json: OK
+./groups/9.json: OK
+./groups/90.json: OK
+./groups/91.json: OK
+./groups/92.json: OK
+./groups/93.json: OK
+./groups/94.json: OK
+./groups/95.json: OK
+./groups/96.json: OK
+./groups/97.json: OK
+./groups/98.json: OK
+./groups/99.json: OK
+./mosaic.py: OK
+./physical-cohorts.z: OK
+./replay.py: OK
+./replay.sh: OK
+./source_atlas.py: OK
+ACTUAL HEIGHT BANK CENSUS 3 28 labels 113 1659 auto 4 charts 103 {3: 31, 4: 66, 5: 6} 0c507999485bc0ac2b8e045801b99e4f57834df6fd88036418db5168764f1961
+ACTUAL HEIGHT BANK CENSUS 3 35 labels 306 2319 auto 2 charts 237 {3: 93, 4: 131, 5: 13} 234d6cb0c397d5dc818d0bc9a580927f39f75e052018822a1a30fd09a6f095d2
+ACTUAL HEIGHT BANK CENSUS 4 113 labels 204 1992 auto 2 charts 172 {3: 54, 4: 106, 5: 12} daa6f40bb5cdab4f306768fa28d440954afcf0cb463d11ca21986e2754183bca
+ACTUAL HEIGHT BANK CENSUS 4 99 labels 507 6301 auto 4 charts 117 {3: 34, 4: 75, 5: 8} 2fdc7450c3d7f083e79c7e43deaf6dd3e4fea6a91e60309c04f76ef4f0154f42
+LOW-CORNER GEOMETRY INDEPENDENCE 0c507999485bc0ac2b8e045801b99e4f57834df6fd88036418db5168764f1961
+ACTUAL HEIGHT BANK CENSUS 4 116 labels 340 2652 auto 2 charts 190 {3: 59, 4: 120, 5: 11} a19c923258bf939f6f092f685b2c561728efab9fe509ff6d79a247e917e44046
+LOW-CORNER GEOMETRY INDEPENDENCE 234d6cb0c397d5dc818d0bc9a580927f39f75e052018822a1a30fd09a6f095d2
+ACTUAL HEIGHT BANK CENSUS 5 115 labels 1145 14141 auto 4 charts 80 {3: 18, 4: 57, 5: 5} 7c39d66de98e552532c17cbb8ed94d58a1ff48e5b83908b37547ae7b622f8781
+LOW-CORNER GEOMETRY INDEPENDENCE daa6f40bb5cdab4f306768fa28d440954afcf0cb463d11ca21986e2754183bca
+LOW-CORNER GEOMETRY INDEPENDENCE 2fdc7450c3d7f083e79c7e43deaf6dd3e4fea6a91e60309c04f76ef4f0154f42
+ACTUAL HEIGHT BANK CENSUS 5 124 labels 861 11758 auto 4 charts 84 {3: 16, 4: 62, 5: 6} dcee2418ccf12442f5c4c1ff3745c48faf1fadc1cda896910a9ffb60f1a1c595
+ACTUAL HEIGHT BANK CENSUS 4 60 labels 1107 8825 auto 2 charts 164 {3: 45, 4: 108, 5: 11} 8613705549b8645dbffa9e9f5a4f9008697f7e179473b635649028f675ec0966
+LOW-CORNER GEOMETRY INDEPENDENCE a19c923258bf939f6f092f685b2c561728efab9fe509ff6d79a247e917e44046
+LOW-CORNER GEOMETRY INDEPENDENCE 7c39d66de98e552532c17cbb8ed94d58a1ff48e5b83908b37547ae7b622f8781
+LOW-CORNER GEOMETRY INDEPENDENCE dcee2418ccf12442f5c4c1ff3745c48faf1fadc1cda896910a9ffb60f1a1c595
+Source boards 28 103 words/integer/RUP/bytes [1296, 510, 1119, 34939]
+SOURCE_TOTAL [28,1296,510,1119,34939]
+LOW-CORNER GEOMETRY INDEPENDENCE 8613705549b8645dbffa9e9f5a4f9008697f7e179473b635649028f675ec0966
+Source boards 115 80 words/integer/RUP/bytes [7342, 2990, 3971, 134811]
+SOURCE_TOTAL [115,7342,2990,3971,134811]
+Source boards 99 117 words/integer/RUP/bytes [9307, 4372, 5537, 186323]
+SOURCE_TOTAL [99,9307,4372,5537,186323]
+Source boards 124 84 words/integer/RUP/bytes [5663, 2549, 4004, 117216]
+SOURCE_TOTAL [124,5663,2549,4004,117216]
+Source boards 35 237 words/integer/RUP/bytes [11642, 4100, 6048, 207818]
+SOURCE_TOTAL [35,11642,4100,6048,207818]
+Source boards 113 172 words/integer/RUP/bytes [9133, 3478, 5766, 179779]
+SOURCE_TOTAL [113,9133,3478,5766,179779]
+All direct {1: [24, 7584, 17934, 22581, 534988], 3: [58, 18020, 40760, 50559, 1194001], 4: [26, 8723, 18805, 23188, 562302], 5: [20, 6765, 15560, 19040, 467803]}
+Source boards 116 190 words/integer/RUP/bytes [13628, 6903, 9359, 294056]
+SOURCE_TOTAL [116,13628,6903,9359,294056]
+Source boards 60 164 words/integer/RUP/bytes [8786, 3316, 5105, 164596]
+SOURCE_TOTAL [60,8786,3316,5105,164596]
+05 15 23 24 34 35 45 rowMasks 38 autos 4 books 7319 old 0 stages [1948, 0, 660, 4711]
+0 Counter({0: 1948}) 8a70b37d8f5f6bafc77fc5a14aba959983cf1161be2d630c5757adf050eee406
+first witness ((0, 1, 28, 115), (0, '0345', 2, '34', 1, '0', 3, '5'))
+1 Counter() 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+2 Counter({1: 616, 2: 44}) 85eef4d29aab767d3665516993ab40adbf6d6d240e40f07be8446a41a5571f6f
+first witness ((0, 28, 35, 92), (1, '0235', 1, '23', 2, '05', 3, '14'))
+rest height {2: 24, 3: 523, 4: 2158, 5: 2006}
+Whole support census 1948 660 4711 7139d5341df406a11144688795637513072f816be167894711db03c855b1dcee

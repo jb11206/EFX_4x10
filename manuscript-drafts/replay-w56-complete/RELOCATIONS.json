@@ -1,0 +1,471 @@
+{
+  "schema": "w56-relative-document-relocation/v1",
+  "base": "Paths in this table are relative to this worksheet root.",
+  "graphs": [
+    {
+      "id": "G01",
+      "physical_key": "06 16 26 36 45 46 56",
+      "minimum_cover": 2,
+      "hand": "hand/upstream-3e3011201ceb23aee40de66bf2a7fa0ffb6d6ab9.md",
+      "anchor": "complete-original-physical-startriangle-graph",
+      "source": {
+        "git_blob": "3e3011201ceb23aee40de66bf2a7fa0ffb6d6ab9",
+        "sha256": "a89455e777e96b1e7e4db2c728eb825ed983d7530a7b3ff850db2c79cf9f79ab"
+      },
+      "carrier_locator": "verify-star-triangle.py",
+      "original_archive_sha256": "04e6357ecff5076ec63a26a251668801864aeab9360e1e861ea4dc2887b23080",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G02",
+      "physical_key": "01 02 03 04 05 12 16",
+      "minimum_cover": 2,
+      "hand": "hand/upstream-fb803b0241ebec63a45bbb5551206d9350ed79ef.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "fb803b0241ebec63a45bbb5551206d9350ed79ef",
+        "sha256": "954621b723f56a36c03e6c055c9ab0e0e134c475ac647ba043cd4bdf70f46e16"
+      },
+      "carrier_locator": "graphs/G02/authority.json",
+      "original_archive_sha256": "de760721a83530224e7d387bb4f66c3d14a8a9380c69f1e1d50832afe3d21c6f",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G03",
+      "physical_key": "05 12 15 25 34 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-e5b38ce5425dac55348efd105005fd2713ff3186.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "e5b38ce5425dac55348efd105005fd2713ff3186",
+        "sha256": "df7f0d82db91fbef4050b1e4712dc3be5483009c77d0888362e4d38f9d5f0489"
+      },
+      "carrier_locator": "graphs/G03/authority.json",
+      "original_archive_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G04",
+      "physical_key": "03 16 26 36 45 46 56",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-e5b38ce5425dac55348efd105005fd2713ff3186.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "e5b38ce5425dac55348efd105005fd2713ff3186",
+        "sha256": "df7f0d82db91fbef4050b1e4712dc3be5483009c77d0888362e4d38f9d5f0489"
+      },
+      "carrier_locator": "graphs/G04/authority.json",
+      "original_archive_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G05",
+      "physical_key": "01 27 37 47 56 57 67",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "four-more-whole-scopes-at-the-same-original-price-inlet",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G05/authority.json",
+      "original_archive_sha256": "fbd644176e7a29632e43eb8e82af1818f5f9721a25ab08bf9b9ef4c860cf523e",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G06",
+      "physical_key": "03 04 13 14 23 24 34",
+      "minimum_cover": 2,
+      "hand": "hand/upstream-d818673d8fa1addec263064fcd82acbb0e98a2c4.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "d818673d8fa1addec263064fcd82acbb0e98a2c4",
+        "sha256": "07dfda5a8d4b026f1f308f3432b5ce4e4e7941725932f89e21c789effd100959"
+      },
+      "carrier_locator": "graphs/G06/authority.json",
+      "original_archive_sha256": "c3a5d08d9bea4b07d42a517ec0b195d3baff91fd83a623805411741bdfc575be",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G07",
+      "physical_key": "01 02 03 04 12 13 15",
+      "minimum_cover": 2,
+      "hand": "hand/upstream-5d7c95982150389b2b52ebfa77263a10ed9c9e03.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "5d7c95982150389b2b52ebfa77263a10ed9c9e03",
+        "sha256": "e283cffa921ede962dd5a0c133ea17c1732c465c54a67c604d8d41c970bf6bcf"
+      },
+      "carrier_locator": "graphs/G07/authority.json",
+      "original_archive_sha256": "13b00ace9441b157d34810bd63aeb89a921a694c115edfb63b7e0a31177de3d3",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G08",
+      "physical_key": "02 04 13 14 23 24 34",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-747b05cd66ec3a66b02e9361622b4b927a261220.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "747b05cd66ec3a66b02e9361622b4b927a261220",
+        "sha256": "e81423ac6e299ec28ffdbd64acfacd94a0ea23cc3b7c19025607c6b7e3759803"
+      },
+      "carrier_locator": "graphs/G08/authority.json",
+      "original_archive_sha256": "1bf2ab76e99844e350b75997b540e1332f0d5e2d620dbb83ae0b56c27dee9247",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G09",
+      "physical_key": "03 15 24 25 34 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-a5b2c809f353abe8f1f7f7691f94bcf598872dab.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "a5b2c809f353abe8f1f7f7691f94bcf598872dab",
+        "sha256": "116551e8654fb686cd1b3d9047c92008e61741a1fbe7ddbd4da8db9e9361131f"
+      },
+      "carrier_locator": "graphs/G09/authority.json",
+      "original_archive_sha256": "b7794d2dfef5784893d404d0b7c5182e61fe6695ae9adeffacb64cb6ca9ff48c",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G10",
+      "physical_key": "01 15 24 25 34 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "twelfth-whole-graph-and-pure-star-height-three",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G10/authority.json",
+      "original_archive_sha256": "b9135b5f50f667eb6bf48e25e884fc7f8886f34839f10d7a8097eb30ba54eddb",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G11",
+      "physical_key": "01 26 35 36 45 46 56",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G11/authority.json",
+      "original_archive_sha256": "eefdb8b53a84b20efe9a625ac54825a8ce3d62c8eb9809e489fdac3dadebc626",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G12",
+      "physical_key": "27 37 48 58 67 68 78",
+      "minimum_cover": 2,
+      "hand": "hand/upstream-1e426e23adae1a85c30b9de0d20f2cf73f081c7a.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "1e426e23adae1a85c30b9de0d20f2cf73f081c7a",
+        "sha256": "61cd79967c0968d845001942d9b1d20c3d8b052dc6c9cf777d5e92b2ec9658b4"
+      },
+      "carrier_locator": "graphs/G12/authority.json",
+      "original_archive_sha256": "2bfca5c88e3e8af8a0f61c6b3b47547d7d61996d27b704153c872754d61dd748",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G13",
+      "physical_key": "05 15 23 24 34 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "seventeenth-whole-graph-low-corner-pendant-diamond",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G13/authority.json",
+      "original_archive_sha256": "7d00801ac36ca1caee0021b478ccbf532f1c04fef7f298c9d23ef2082f67c54f",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G14",
+      "physical_key": "04 12 15 25 34 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5884a74b56aa78a7097f2efaa8711ba950d44e59.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "5884a74b56aa78a7097f2efaa8711ba950d44e59",
+        "sha256": "b0357ab90fd12a6d3a21bac35dbe861ca9f99c972d26a8154a04cca648e454ce"
+      },
+      "carrier_locator": "graphs/G14/authority.json",
+      "original_archive_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G15",
+      "physical_key": "05 12 14 25 34 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-bdc907a9d723bc8926f7a689c52a3b490ce64962.md",
+      "anchor": "triangle-and-square-sharing-a-side-with-a-pendant",
+      "source": {
+        "git_blob": "bdc907a9d723bc8926f7a689c52a3b490ce64962",
+        "sha256": "57be22d703367068dd740b73eca5bd0a987f86726988dfb17b0b63aad89acedd"
+      },
+      "carrier_locator": "graphs/G15/authority.json",
+      "original_archive_sha256": "86ab9c2e873a36cdea6107ddfd6bfc4ef84883c19473c12b192ad1e5bbbdb20e",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G16",
+      "physical_key": "03 16 26 35 45 46 56",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "two-more-complete-original-price-graphs",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G16/authority.json",
+      "original_archive_sha256": "f29ef04d9566746a433a63201f59ce63d80d849897b50577690fd0e255bc7c58",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G17",
+      "physical_key": "05 15 26 34 36 46 56",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-bdc907a9d723bc8926f7a689c52a3b490ce64962.md",
+      "anchor": "unique-triangle-root-contact",
+      "source": {
+        "git_blob": "bdc907a9d723bc8926f7a689c52a3b490ce64962",
+        "sha256": "57be22d703367068dd740b73eca5bd0a987f86726988dfb17b0b63aad89acedd"
+      },
+      "carrier_locator": "graphs/G17/authority.json",
+      "original_archive_sha256": "2ce90f1f64d2d101685335c5997dc10bc83c2d8151ee8df3842f862a94e98701",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G18",
+      "physical_key": "01 02 15 25 34 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "four-more-whole-scopes-at-the-same-original-price-inlet",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G18/authority.json",
+      "original_archive_sha256": "88674a84c6308db6191f6501e263e7011c9d9535646bf6fb383b09c17e38651a",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G19",
+      "physical_key": "02 16 23 36 45 46 56",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "long-tail-triangle-and-one-stage-of-the-star",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G19/authority.json",
+      "original_archive_sha256": "e334d4ccb586de4dfc6de383d38d944f8eba2bfe154e1e6c920cf5b10924b3c8",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G20",
+      "physical_key": "02 12 37 47 56 57 67",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "four-more-whole-scopes-at-the-same-original-price-inlet",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G20/authority.json",
+      "original_archive_sha256": "ffbd12300336e53ecb8dcaa8de0c45de129310661d6dfa7e1ef649ba90a73ad1",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G21",
+      "physical_key": "06 16 26 34 35 45 56",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5884a74b56aa78a7097f2efaa8711ba950d44e59.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "5884a74b56aa78a7097f2efaa8711ba950d44e59",
+        "sha256": "b0357ab90fd12a6d3a21bac35dbe861ca9f99c972d26a8154a04cca648e454ce"
+      },
+      "carrier_locator": "graphs/G21/authority.json",
+      "original_archive_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G22",
+      "physical_key": "01 02 12 37 47 57 67",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "complete-original-price-pure-star-and-triangle-plus-four-spoke-star",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G22/authority.json",
+      "original_archive_sha256": "d74d757f92f7ae4311c11390e4cf34bb09b3c0233f9402fb81a13f14a0f507af",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G23",
+      "physical_key": "01 02 13 14 23 24 34",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-71b6a535973c15454505f64ee126d1d60826f7dd.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "71b6a535973c15454505f64ee126d1d60826f7dd",
+        "sha256": "7267a2866fcd08bb4a3769e6fdd8d365e3c1917c79f2a5cc399a611b81a03830"
+      },
+      "carrier_locator": "graphs/G23/authority.json",
+      "original_archive_sha256": "9bdac5e2ee16f1fc89c2410c60034bfe97d1a037c30142123eeb483778a0f653",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G24",
+      "physical_key": "02 13 24 25 34 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-e5b38ce5425dac55348efd105005fd2713ff3186.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "e5b38ce5425dac55348efd105005fd2713ff3186",
+        "sha256": "df7f0d82db91fbef4050b1e4712dc3be5483009c77d0888362e4d38f9d5f0489"
+      },
+      "carrier_locator": "graphs/G24/authority.json",
+      "original_archive_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G25",
+      "physical_key": "02 14 15 23 34 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G25/authority.json",
+      "original_archive_sha256": "95897f7991de0cdf30b6178a2cda2d97eceeb6671ec7f1ea67e7233f0995994b",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G26",
+      "physical_key": "02 12 35 36 45 46 56",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "four-more-whole-scopes-at-the-same-original-price-inlet",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G26/authority.json",
+      "original_archive_sha256": "533c71faea471a2f27b2559ac7c6a162649b35aa39416e5e60d9e8bf9dba7ce9",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G27",
+      "physical_key": "03 13 14 24 25 35 45",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5884a74b56aa78a7097f2efaa8711ba950d44e59.md",
+      "anchor": null,
+      "source": {
+        "git_blob": "5884a74b56aa78a7097f2efaa8711ba950d44e59",
+        "sha256": "b0357ab90fd12a6d3a21bac35dbe861ca9f99c972d26a8154a04cca648e454ce"
+      },
+      "carrier_locator": "graphs/G27/authority.json",
+      "original_archive_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G28",
+      "physical_key": "04 14 25 35 36 46 56",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "eleventh-whole-original-price-graph",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G28/authority.json",
+      "original_archive_sha256": "ebd23a4444fd2c239ca556e5995ca8f21afe10f2769e4d64963442ef3ea40d15",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G29",
+      "physical_key": "05 15 23 26 36 45 46",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "two-more-complete-original-price-graphs",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G29/authority.json",
+      "original_archive_sha256": "6ac8776b32a9470f40441c2562aa099b434cc60a75ca05adb8f65bccc10ee095",
+      "exact_key_found_in_target_section_or_body": true
+    },
+    {
+      "id": "G30",
+      "physical_key": "03 13 23 47 56 57 67",
+      "minimum_cover": 3,
+      "hand": "hand/upstream-5bcdfeaddc5f61691f5983d26399103d29ff4963.md",
+      "anchor": "eighth-whole-graph-and-pure-star-height-two",
+      "source": {
+        "git_blob": "5bcdfeaddc5f61691f5983d26399103d29ff4963",
+        "sha256": "d35ccccff9c8da4fc9034c5058dc1de96c630479fe4bb4fffa8bb85dd44603ad"
+      },
+      "carrier_locator": "graphs/G30/authority.json",
+      "original_archive_sha256": "5faf507ebbfd0e0843796008fdf5ceec13f32852595f81788ecde91a7aa77635",
+      "exact_key_found_in_target_section_or_body": true
+    }
+  ],
+  "foundations": [
+    {
+      "file": "hand/foundation-designated-eta-complete.md",
+      "source": {
+        "git_blob": "834a9fc8a816296cfcdeca5b2f542eee9d8f4e4d",
+        "sha256": "dcd45a25d3b6bbf2bd937141fd237e3cea26d50fbfe34e93f81bf3be0468a824"
+      }
+    },
+    {
+      "file": "hand/foundation-eta-relowering-physical-pair-stability.md",
+      "source": {
+        "git_blob": "a054a1cd939c1f4b645bec1a587e45453b0e2448",
+        "sha256": "2209651a2585743d231483170471ab3ff10acabd353125ae85c25065ea9c13f2"
+      }
+    },
+    {
+      "file": "hand/foundation-eta-relowering-with-fixed-cold-pair-floor.md",
+      "source": {
+        "git_blob": "a95611e039e095369cd584b8be7fd302837d8074",
+        "sha256": "4fc40a92fc51a7fce6de2df55e9a53a641c8b32dbc40d8919179131fa17f4fb0"
+      }
+    },
+    {
+      "file": "hand/foundation-old-short-actual-private-refund.md",
+      "source": {
+        "git_blob": "45e30f7eeac8544ffa251ca4c46763f5bbceedb9",
+        "sha256": "b6131ed33d069f76c6e2fff4347f3f9ed58cfeb78b418f481d2f3da8cfd7a39c"
+      }
+    },
+    {
+      "file": "hand/foundation-SOURCE-PREMISE-AUDIT.md",
+      "source": {
+        "git_blob": "021aa822e20e0cb573d6c077f895b68a9b0bfb81",
+        "sha256": "fd7de06627dbb969522d5741dbebdf9ba81be0c8fc11669bf06c0d5e754a9335"
+      }
+    }
+  ],
+  "prior_gzip_spot_check": {
+    "source_blob": "95451a3699c18cfb10efac9bd10c58da1b3fc571",
+    "role": "Historical comparison only; no new or purportedly identical gzip target.",
+    "currently_redistributed_as_that_historical_gzip": false
+  },
+  "historical_opaque_pieces_reviewed": 0,
+  "graph_count": 30,
+  "hand_only_graphs_outside_this_30": 8
+}

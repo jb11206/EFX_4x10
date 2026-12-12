@@ -1,0 +1,106 @@
+"""Recheck the six physical paid-graph proof distributions at original prices."""
+from pathlib import Path, PurePosixPath
+from tempfile import TemporaryDirectory
+from hashlib import sha256
+from contextlib import contextmanager
+import os, argparse, subprocess, sys, shutil, tarfile, json, re
+P=Path(__file__).resolve().parent
+p=argparse.ArgumentParser(description=__doc__)
+p.add_argument('--graph',type=int,choices=range(1,7),action='append')
+o=p.parse_args()
+chosen=o.graph or tuple(range(1,7))
+def require(x,msg):
+ if not x: raise ValueError(msg)
+def run(cmd,cwd=P):
+ subprocess.run(cmd,cwd=cwd,check=True,env=ENV)
+def py(name,*args,cwd=P):
+ run([sys.executable,'-I','-S','-B',name,*args],cwd)
+def digest(p): return sha256(p.read_bytes()).hexdigest()
+@contextmanager
+def unpack(p):
+ with TemporaryDirectory(prefix='w65-original-') as w:
+  w=Path(w)
+  with tarfile.open(p,'r:*') as t:
+   seen=set()
+   for m in t.getmembers():
+    n=PurePosixPath(m.name)
+    require(n.parts and not n.is_absolute() and '..' not in n.parts and (m.isdir() or m.isfile()),m.name)
+    require(n not in seen or m.isdir(),m.name)
+    seen.add(n)
+   t.extractall(w,filter='data')
+  yield w
+def child(a, name='replay.sh'):
+ with unpack(a) as t:
+  r,=list(t.iterdir())
+  if name=='replay.sh':run(['sh',name],r)
+  else:py(name,cwd=r)
+def graph1():
+ py('g1-dual/whole-graph-census.py')
+ # The parent URL labels these alternate transports; each is checked at its own
+ # original source. Only the max-five-both-omission support census changes its
+ # storage strategy; exact input files, arithmetic and prices are unchanged.
+ py('g1-parent-native.py',
+  'g1-alternates/exact-eight-adjacent-61-fullstar-privateco.tgz',
+  'g1-alternates/exact-eight-triangle-max-two-width3.tgz',
+  'g1-alias/triangle-star-max2-width4.tgz','g1-alias/max6-private.tgz',
+  'g1-alt2/max4-sole-mixed.tgz','g1-alt2/max4-atleast-three-sponsors.tgz',
+  'g1-alt2/max5-no-omission-sole-nonprivate.tgz','g1-alt2/exact-eight-triangle-max5zero-double-nonprivate-all-widths.tgz')
+ a=P/'g1-alias/exact-eight-triangle-max-six-and-five-slices.tgz'
+ require(digest(a)=='e0bf3dab91d9923bd0200ce2d22aee80be4676ac8e9b869fdef1ef29bd275247','original max six/five archive')
+ with unpack(a) as t:
+  run(['sh','replay.sh'],t/'m6tri')
+  for n in ('support-low-memory.py','replay-low-memory.sh'):
+   shutil.copyfile(P/'g1-low-memory'/n,t/'m5double'/n)
+  run(['sh','replay-low-memory.sh'],t/'m5double')
+ a=P/'g1-width-five/bundle.tar.xz'
+ require(digest(a)=='f66580377e2df0d7c653de3e3cd8f9160bbfed93c843f48044be7a2898faffbe','original width-five archive')
+ with unpack(a) as t:
+  r,=t.rglob('tri2-w5')
+  run(['sh','replay.sh'],r)
+ for n,h in json.loads((P/'g1-max3-manifest.json').read_text()):
+  a=P/'g1-max3'/n
+  require(digest(a)==h,n)
+  child(a)
+ a=P/'g1-final/payload.tar.xz'
+ require(digest(a)=='c8de239651126c2271150432135bb0ba01de36947034dc0b2035ab2d3841c131','original final master archive')
+ with unpack(a) as t:
+  run(['bash','export/replay-final.sh'],t)
+  bank=json.loads((t/'export/MEMBERS.json').read_bytes())
+  pinned={r['name']:r for q in bank.values() for r in q['members']}
+  swept={p.name for p in t.rglob('*.tgz')}|{'exact-eight-triangle-max3-two-nonmixed-G-hand.tgz'}
+  for a in sorted((P/'g1-reconstructed').glob('*.tgz')):
+   if a.name in swept:continue
+   r=pinned[a.name]
+   require(digest(a)==r['digest'],a.name)
+   require(r['mode']=='normal',a.name)
+   child(a)
+ print('T1: original price replays and 131,062 necessary books; hand entrances are in G1-BINDING.md.',flush=True)
+def sealed(k,file,h):
+ a=P/f'g{k}/original.tar.xz'
+ require(digest(a)==h,a.name)
+ with unpack(a) as t:
+  run(['sha256sum','-c','SHA256SUMS'],t)
+  py(file,'--replay',cwd=t)
+with TemporaryDirectory(prefix='w65-runtime-') as shim:
+ path=Path(shim)
+ (path/'python').symlink_to(sys.executable)
+ ENV=os.environ.copy()
+ ENV.pop('EFX_EXACT8_DISCOVERY_CACHE',None)
+ ENV['PATH']=shim+os.pathsep+ENV.get('PATH',os.defpath)
+ for key in ('PYTHONPATH','PYTHONHOME','PYTHONSTARTUP'):ENV.pop(key,None)
+ py('cover-two-geometry.py')
+ for k in chosen:
+  if k==1:graph1()
+  elif k==2:py('g2-replay.py')
+  elif k==3:
+   d=P/'g3';run(['sha256sum','-c','SHA256SUMS'],d);py('audit.py','--archives','archives','--replay',cwd=d)
+  elif k==4:
+   a=P/'g4/original.tar.xz'
+   require(digest(a)=='a1712d292d184ddfdf84ae25fd6b620ff2c4593fc586b24d7206ef41d49dbd00',a.name)
+   with unpack(a) as t:
+    run(['sha256sum','-c','SHA256SUMS'],t)
+    py(str(P/'w107-fallback/g4-parent.py'),str(t),'--replay',cwd=t)
+  elif k==5:
+   d=P/'g5';run(['sha256sum','-c','SHA256SUMS'],d);py('audit.py','--archives','archives','--replay',cwd=d)
+  elif k==6:sealed(6,'audit-whole-adj43.py','ca799b984ae3b0876dbd62f2472136a58b89777b83c1007d02d7c1318df370ae')
+  print('Original positive numerical replay complete for graph',k,flush=True)

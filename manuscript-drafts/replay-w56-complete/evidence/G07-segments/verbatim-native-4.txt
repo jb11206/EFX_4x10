@@ -1,0 +1,8 @@
+RESUMED geometry 1d6384aa334978312cfea1a48ce1772982fd21a1cc62b7b79c5fb1a952e1e2be
+START h3-w7-w4
+FRESH PURE W7 ANCHORED 4 140 Counter({'actual directed singleton-pair stock-cap and eta cone': 88, 'needing literal source': 44, 'old central bank leaves actual pairquiet seven': 8}) 44 [5001, 2216, 3019, 97039] 66b10dab7417d524d1dff5a6beeab75dde47e24ca9f7d7c80fd65a5ba0ecfa6e
+START h3-w7-w5
+FRESH PURE ORIGINAL H3 W7 5 11 Counter({'needing literal source': 11}) 11 [3540, 1649, 2341, 73220] 9de31db70160ac83c08516f529f800ba51432345134919282b15928474108094
+START h3-w14
+FRESH H3 W14 ORIGINAL ANCHORED all 209 Counter({'actual directed singleton-pair stock-cap and eta cone': 167, 'needing literal source': 42}) 42 [3838, 1925, 2724, 82966] d49959b7e0d58c055a665c8c661fc21f4d225cbd7d4ceeb89f735381ff5ee4a9
+VERIFIED 4 selected roles with prerequisites

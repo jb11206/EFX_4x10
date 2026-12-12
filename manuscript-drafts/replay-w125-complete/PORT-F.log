@@ -1,0 +1,5 @@
+Network controls active: new sockets denied. Only the extracted candidate follows.
+F-physical SOURCES.json 167ad9f8829c2a257d31be6bcf1d54c7639002cdb4ee609c3cd0e24ffee9f067 PASS
+F-anchor ANCHOR.json a74148fc86902c4dded31715f62542b9600c5c456324060c3f23e3491ab7c6db PASS
+F-bank BANKS.json 592c890fbf3b7bfdc7241fdb8cf9bc82c492e011d7745e6b8f6f0dce929b76ce PASS
+F COLD.json 40481a9e1382ce65946d355a2b332bb700462fb7692b24dc6ec68023821da175 PASS

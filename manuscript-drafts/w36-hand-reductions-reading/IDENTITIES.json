@@ -1,0 +1,98 @@
+{
+  "display_body_identity": {
+    "FIXED-MARKER.md": {
+      "git": "afdfda8bbaed92384bc1bf96f68f37451720b4d4",
+      "sha256": "bb1e9b78ed22dcd915cdc274e2714cb2ab4d953df2b05699e35e5f5ed9368e1f",
+      "size": 419
+    },
+    "FLEXIBLE-BANK.md": {
+      "git": "b7c3ff0008b8e88ce95be68c8edef662ce25916e",
+      "sha256": "ae1a80fd7baf8e0c006c240985bb376298af6c35591aa3bf950b0e6276f718e3",
+      "size": 5724
+    },
+    "HAND.md": {
+      "git": "864f07cd5c1a2abe2a4100104c43490b7e1d6454",
+      "sha256": "d7bced8d584667f3735a6373d520ce69ae1ea85bb16026efbff1f30c64e70d32",
+      "size": 14700
+    },
+    "MATCHING-ONE.md": {
+      "git": "5a7dbb154e447d0a63bb0cbb0ccbee93b29b0cfd",
+      "sha256": "95ebc2ed1c8ab2a544cfc319ac1b68ccdf23af7a2eee39fe87e74b974154d158",
+      "size": 2666
+    },
+    "REVIEW.md": {
+      "git": "64e8ce3a3eec2719d5dde68695c8e4c698271cfd",
+      "sha256": "76b66c8034f03514e035ddacedcdf6354d8ec841fd872f69e18f90ee0b5378fb",
+      "size": 8064
+    }
+  },
+  "historical_proof_actually_named_by_review": {
+    "git": "d817849be59f841cb4486f65bf3017e066f57c7b",
+    "sha256": "c8aae26a24f4ea2cd2fc5bf9b459e888ac671e7e150dc423e035e0dfdb92c21a",
+    "size": 15026
+  },
+  "historical_review_from_Verdict_to_end_is_byte_identical": true,
+  "required_adjacent_archives": {
+    "manuscript-drafts/replay-w2-neutral-reading/W2-NEUTRAL-READING.tar.xz": {
+      "git": "a3ee0a5d30a82db121aa95972a9d7d5bda6e0fcf",
+      "sha256": "cfef5e703d4eb5af3cd93b04203126231b3876cb69cf1ef3363da57e6b141a9e",
+      "size": 458324
+    },
+    "manuscript-drafts/replay-w3-complete/W3.tar.xz": {
+      "git": "6fed950898f90ec6ccd1aefa840c420117c42801",
+      "sha256": "fa8f4e30186ddd54c5d838b27aa2d4a98376971f94913807cf268a658c30ce01",
+      "size": 16556
+    }
+  },
+  "selected_native_scientific_source_members": {
+    "FIXED-MARKER.md": {
+      "git": "3edef54124b39fdd02b36e1ce13f6cbe6e872f42",
+      "sha256": "f41ed7761a505e21c4c672c7857f99e57d3c611fa41f8b1e41c7fbe9a52528cb",
+      "size": 416,
+      "source": "manuscript-drafts/w36-reading-sources/frontier-package/designated-eta-complete/README.md"
+    },
+    "FLEXIBLE-BANK.md": {
+      "git": "41ed686d0772c335472eb4e2b61addc36f877c94",
+      "sha256": "bdff080e04fe48fa4ea333a34550616bfc7a4add5d23e79354092c81fd0ffcc0",
+      "size": 5762,
+      "source": "manuscript-drafts/w36-reading-sources/analytical-continuation/exact-eight-flexible-bank-pair-cold-hand.md"
+    },
+    "HAND.md": {
+      "git": "a8008a99825363e812af3c26dd4e74602ac1dead",
+      "sha256": "113ba8aa295a24b9ecb668cccf77f36b58c9d7aade8fce7d628129c3b9b45fa3",
+      "size": 14886,
+      "source": "01-funded-receipts-extension/pro-prompts/pro-prompt-036/workings/shared-hand-lemmas.md"
+    },
+    "MATCHING-ONE.md": {
+      "git": "ef1582f117a3277d5f4ba40cee78e359ac52bee7",
+      "sha256": "6fe67eb05e98e168fefc65681fe3c4ac63b0b7a366260976f2f59551f0b9a33d",
+      "size": 2693,
+      "source": "manuscript-drafts/w36-reading-sources/analytical-continuation/one-author-matching-one.md"
+    },
+    "REVIEW.md": {
+      "git": "4e8e389bc4e0eb224391c9cfd081582a670fb239",
+      "sha256": "b33db795498837d39d578a5e7c8c58ef3c90fbe61ec8b7fc7fb09673113952be",
+      "size": 7958,
+      "source": "01-funded-receipts-extension/pro-prompts/pro-prompt-036/workings/shared-hand-review.md"
+    }
+  },
+  "two_substitutions_from_historical_to_selected_were_only_the_two_Markdown_destinations": true,
+  "use": "read-only display and source linkage; no native receipt, execution or publication permission",
+  "verified_reading_members_within_adjacent_archives": {
+    "manuscript-drafts/replay-w2-neutral-reading/W2-NEUTRAL-READING.tar.xz!/ROUTER.md": {
+      "git": "e3d39f0ff585ee473b3eb2e2367486da730ad4ea",
+      "sha256": "606c3b426dfc397fb710c189a8feb7207a01481cbfa139fb04495a0ecce2b215",
+      "size": 8805
+    },
+    "manuscript-drafts/replay-w3-complete/W3.tar.xz!/MIXED-ALTERNATIVE.md": {
+      "git": "2e3cb155beea8048c47945f35909ec6cb199335d",
+      "sha256": "3811c63ab3967db14492d2cd78c020a8717a101cd7d0cb603a43551c3699fd67",
+      "size": 19285
+    },
+    "manuscript-drafts/replay-w3-complete/W3.tar.xz!/PROOF.md": {
+      "git": "e4c48158708f8751f73009315450c06ac38c9660",
+      "sha256": "deb9a150396e6ab8453828169daa479166b4561aefd6468ea0b9e80383c6823a",
+      "size": 20195
+    }
+  }
+}

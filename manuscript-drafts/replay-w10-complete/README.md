@@ -1,0 +1,5 @@
+# Worksheet 10: whole original nineteen-edge case
+
+From this directory, run `python3 -ISB replay-w10-original.py /absolute/new/output` with Python 3.10 or later. The runner consumes the [exact original input package](mathematics/exact-nineteen/README.md) and requires no solver or network. Its output must be outside this reader directory and must not yet exist. The original archive SHA-256 is `2428403b753ac503a2a80844fe0ec3296c5971b7f72d10339c88b14af9b73af5`.
+
+Two independent exact physical source checkers agree on all 26,363 two-active supports: 24,872 fail the first and 1,491 fail the reverse nomination. The separate higher-activity proof covers the three-cover core and mixed branches and the no-three-cover case at the same genuine marker. It replays the 45-board original sparse-ac exception, three c-spoke layouts and tests rejection of bad cancellation and duplicate allocation. W2/W3, the actual no-K₄ hand/price proof and the actual cap-ten proof are common requirements. There is no new marker or assumed third active row in the two-active route.

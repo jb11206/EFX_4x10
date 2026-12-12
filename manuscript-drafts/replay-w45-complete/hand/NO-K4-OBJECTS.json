@@ -1,0 +1,52 @@
+{
+  "original_capture": {
+    "commit": "49f408acfb6e4d64a8c5130b3b74d9d2f3d1d25d",
+    "manifest_git_blob": "eb08e3fccbf57b89ccb4564a7e01f4df88dc06fe",
+    "original_receipt": {
+      "path": "manuscript-drafts/replay-shared-no-k4/RECEIPT.md",
+      "size": 3249,
+      "sha256": "e8d4ded16fdaaacb56cda5462741c73d28df6348b35d12d4db17eebb95246456",
+      "git_blob": "61ecac475ac5336aed3601743a806ca5efdccdb6"
+    }
+  },
+  "scope": "Original-price no-individual-K4, hand dispatch and separate 105-chart complement",
+  "edition": "Reading edition. Only the explanatory text of RECEIPT.md differs from the original capture. Both archives, the hand introduction, the numerical driver and the stored numerical summary retain their original identities.",
+  "files": [
+    {
+      "path": "manuscript-drafts/replay-original-no-k4-hand/README.md",
+      "size": 718,
+      "sha256": "876cf4748105f11c71f237e58bbe20fc0687a381246d3c9919a0bcabb479be86",
+      "git_blob": "b8f37a4e7c6c118810eb319d60a8245cbbd5a98c"
+    },
+    {
+      "path": "manuscript-drafts/replay-original-no-k4-hand/original-clique-hand.tar.xz",
+      "size": 14760,
+      "sha256": "aac62f1094aa9db0e1cefa6cc19e097501b3176bbdb46ec11e5a43b1900cce97",
+      "git_blob": "a8689fb391751ddc73dd2ff70e89c256ce7cf40b"
+    },
+    {
+      "path": "manuscript-drafts/replay-shared-no-k4/RECEIPT.md",
+      "size": 2921,
+      "sha256": "bec4343927c599b1041e547cd0c52e0f1bb814f0112c57bd96c27d90ec9bc8a8",
+      "git_blob": "c8dfe4ae47e1ecbd34a1ce7867e9cd3983f89bda"
+    },
+    {
+      "path": "manuscript-drafts/replay-shared-no-k4/original-k4-105-exact.tar.xz",
+      "size": 1904024,
+      "sha256": "3c1f3c29497150c2e746fd6ece7e2039be51440fef36cd8eb9ef3f892bed3fc2",
+      "git_blob": "fd362e25136b7b2dfd05c4a7e852ea62a20ad485"
+    },
+    {
+      "path": "manuscript-drafts/replay-shared-no-k4/replay.py",
+      "size": 4645,
+      "sha256": "44e395d5524f3d5c3da40978f4c1b085778f787e287450c9ae574fa65e75092d",
+      "git_blob": "4d2d5c70c372fb729272b2a3dc23a7921b9e1dd7"
+    },
+    {
+      "path": "manuscript-drafts/replay-shared-no-k4/summary.json",
+      "size": 798,
+      "sha256": "354082a712bfd30916188e17173135028d90becc2f19e4bfc299abbe38313b87",
+      "git_blob": "501ce9a8fafc3ee78829ed30184ca7308362716f"
+    }
+  ]
+}

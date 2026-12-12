@@ -1,0 +1,3 @@
+# Actual source admission for the cap-ten check
+
+Extract `row-cap-hand.tar.xz` (SHA-256 `a14a63d9dd99bf8665dbbbd424642f63292a7ffdb98d0f79f165b8c842e00e4d`). This companion packages the mathematical source argument for the [existing checked numerical tapes](RECEIPT.md), not a new set of price charts. It derives the genuine one-row marker change, checks the first possible clique against the actual original no-K₄ premise and only transfers inclusion of that row's original paid pairs. It does not transfer the union graph or assume cap monotonicity. Its physical checks match all 521 necessary rooted charts and five shifted first-clique keys, exclude the four superseded fragments and reject three incorrect admissions.

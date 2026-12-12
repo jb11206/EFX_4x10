@@ -1,0 +1,127 @@
+{
+  "filename": "G139-reader.tar.xz",
+  "bytes": 9215852,
+  "sha256": "10a34256860e0342c594a7fbec6fe00f4c988e345ef1366155993defb485745e",
+  "parts": [
+    {
+      "i": 0,
+      "name": "000.b64",
+      "bytes": 480000,
+      "sha256": "09b7a5f9a2ea79dda5e71b6a99492e5042a99724742769a3e41a1a18c98a6a88"
+    },
+    {
+      "i": 1,
+      "name": "001.b64",
+      "bytes": 480000,
+      "sha256": "cfa8b454fffb33eed1a336e062365eae0a57535b9ddf5740e996df0f8148ebf7"
+    },
+    {
+      "i": 2,
+      "name": "002.b64",
+      "bytes": 480000,
+      "sha256": "2d43b5e46d1e47d176d5a99cf4f64d9ff4b30458ac700bb4c2e49a5f0258adf7"
+    },
+    {
+      "i": 3,
+      "name": "003.b64",
+      "bytes": 480000,
+      "sha256": "d8498f9be3bc800d272327cf9c9aee82a2d809285dd54c67f623d37e11ab1922"
+    },
+    {
+      "i": 4,
+      "name": "004.b64",
+      "bytes": 480000,
+      "sha256": "cf98603b47175828257294d8ab8f79f4f621b636cbe25ee48b6f9108c5f20e9c"
+    },
+    {
+      "i": 5,
+      "name": "005.b64",
+      "bytes": 480000,
+      "sha256": "237cda75e2cef3cccf2e02d070962daaa89e0bed04a8d2db127c9b529d9ae7d0"
+    },
+    {
+      "i": 6,
+      "name": "006.b64",
+      "bytes": 480000,
+      "sha256": "523edbeb2708807d15d85a7ced91846f47610c642e1c726de7eb19de9c4eebf4"
+    },
+    {
+      "i": 7,
+      "name": "007.b64",
+      "bytes": 480000,
+      "sha256": "8a1fb29fff05149a1f3931df6b8e29e96b32cc27f43ae07749683897b549809d"
+    },
+    {
+      "i": 8,
+      "name": "008.b64",
+      "bytes": 480000,
+      "sha256": "b4b0d2280d8c7f7c4fc83350936a9ea6ca1a25bd2ff14cd8bf71d5632963f68a"
+    },
+    {
+      "i": 9,
+      "name": "009.b64",
+      "bytes": 480000,
+      "sha256": "61c2235cb01ff7ce168fc9fe668b6a5d2229e6bfeb9d3c50b9420012d55016b4"
+    },
+    {
+      "i": 10,
+      "name": "010.b64",
+      "bytes": 480000,
+      "sha256": "f682609661535fdcb68c241b3e3f40aac1072c934dd5e424ee0d299eec851cd8"
+    },
+    {
+      "i": 11,
+      "name": "011.b64",
+      "bytes": 480000,
+      "sha256": "5334a104e71214a5ae941cd5352b5ddd047b5be70472a6c2969ca116769bfaa8"
+    },
+    {
+      "i": 12,
+      "name": "012.b64",
+      "bytes": 480000,
+      "sha256": "3d30ab6df5d5ecd188d01cda36dc211c266f39f78083ec73c6e7d0fff5d73ff8"
+    },
+    {
+      "i": 13,
+      "name": "013.b64",
+      "bytes": 480000,
+      "sha256": "d35c994b20dac06393bb16dbe42bcb82bb64961c5b2688138d0962a97f113cec"
+    },
+    {
+      "i": 14,
+      "name": "014.b64",
+      "bytes": 480000,
+      "sha256": "9d0523804a9af1d4faa7bebf9a1b3f1b94e7bc2c05da7c45dbd5ef928249ef1a"
+    },
+    {
+      "i": 15,
+      "name": "015.b64",
+      "bytes": 480000,
+      "sha256": "7efb29bc919e307df7bbfbba45c0c2f1ffa4d10ed433cbb63b20a903a7822e68"
+    },
+    {
+      "i": 16,
+      "name": "016.b64",
+      "bytes": 480000,
+      "sha256": "8b5b1734e396a32889f006ab5fe55451e6d83310a2d81f18eb9ac5da51600ad4"
+    },
+    {
+      "i": 17,
+      "name": "017.b64",
+      "bytes": 480000,
+      "sha256": "023bc300b9dcaace831ddce89a7d75988a9a1739d69638cae497cba36869990e"
+    },
+    {
+      "i": 18,
+      "name": "018.b64",
+      "bytes": 480000,
+      "sha256": "8a16a48beab711e2322258a348cc516fc21413126e9a6405c23c7edf2eac7e86"
+    },
+    {
+      "i": 19,
+      "name": "019.b64",
+      "bytes": 95852,
+      "sha256": "a95070080976a81efc4ee54a3d0ccafff7e9e61b5a7ab45c481f2d42c5b50b0c"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+No-three-cover derived four-core frames, necessary candidates by union size [(21, 42500), (22, 10626), (23, 2024), (24, 276), (25, 24), (26, 1)] ; every one of 178192 present cross edges has two spare exterior representatives
+84 labelled full 21-edge three-core graphs; all 20 complementary labelled 3+3 splits per fixed core
+Physical funded-stock words across shared-leaf splits 1560
+Surviving necessary room assignments by padded width [(3, 1680), (4, 1440), (5, 360)] ; original free-label placements 12600 ; non-pure appended rooms 0
+Negative licence control: one additional sparse outer spoke admits 38 non-pure source room assignments

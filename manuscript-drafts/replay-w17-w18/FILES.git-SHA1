@@ -1,0 +1,12 @@
+1d90084bcdd22b76b727200a6091b08b7e8878c2  README.md
+e8ea5d81b4ee4d978e7339ed9ca04e34cdc3d412  SHA256SUMS
+6c679415a233b3b34a9eb71d1123008d527046d8  check.py
+f422cb76cca86bed4e228c7fd1fbfe4730e9a30c  evidence/exact-five-TSL-height4-book15-card19-independent.tgz
+113bbb51c1c27c2cfc0b9bbfecb10e0f8baa6ca7  evidence/exact-five-TSL-whole-graph.tgz
+3e9920d2e839135f611fa99274654250f4054a96  evidence/two-active-same-centre-complete.tgz
+0536e8eb11b37347b021c58e8ecd716ab556ccc3  hand/FLEXIBLE.md
+4d4d0f4daa2ce7a429add4275a0aa0ba9be4dda5  hand/H4-SHARED-BASE-HAND.md
+9a7f9ce7b5c15951b06d4f94636adb17e5984872  hand/SCOPE.md
+1c7f08ed338fde2781a8eb186be49e61a870a066  hand/SHARED-BANK.md
+799bec7c3b1799ef63a9c86abb2c81aeb1e6a307  hand/TWO-ACTIVE-LAST-RACK.md
+09402bd7189249ab5c42acf582209d2a519af0b1  hand/TWO-ACTIVE-LOWER.md

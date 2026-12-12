@@ -1,0 +1,3 @@
+bc PASS independent source clauses 911 terminal words 96 full/partial 90 6
+da PASS independent source clauses 1091 terminal words 160 full/partial 150 10
+PASS: independent semantic regeneration matches both Pro 35 sources and all 256 literal words.

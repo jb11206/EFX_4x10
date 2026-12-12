@@ -1,0 +1,21 @@
+{
+  "exact_integer_bills": 124,
+  "final_empty_clause_id": 17748,
+  "generated_physical_clauses": 9514,
+  "hybrid_cards_checked": 0,
+  "native_exit": 0,
+  "native_stderr_bytes": 0,
+  "native_stdout_bytes": 121,
+  "native_stdout_sha256": "d3f427f4b95cd169bc83b9763be94bad424946154dc812f17714836c87e9f5e9",
+  "outcome": "contradiction",
+  "positive_rup": 143,
+  "scope": "W6 / three-edge star / 0035 / failed-cut card 0",
+  "source": {
+    "source/star-failed-0-certificate.json.gz": "fdfdf0204a48f1cf407a800a2d975eb387f7b723cba18a4bc6ce902bc96942b4",
+    "source/star-failed-physical.py": "ba0ac7160914da8b4e282bb020009dbc898bbd4075c397b804b0a35ea90541ff",
+    "source/star-failed-replay.py": "6438246b357ab6cc1ac7d9398a8133cae3585a04ff9a044510092b35068349f8"
+  },
+  "used_physical_clauses": 81,
+  "whole_signed_key": false,
+  "whole_worksheet": false
+}

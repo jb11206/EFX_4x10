@@ -1,0 +1,133 @@
+"""Independent rooted exact original-source role deletions with physical sets, direct comparisons and injections."""
+from collections import defaultdict
+from functools import lru_cache
+from itertools import combinations, permutations
+import sys
+import board4 as B
+bits=lambda Q:sum(1<<x for x in Q)
+gs=lambda M:frozenset(B.goods(M))
+N=frozenset(B.goods(B.ORD))
+A=tuple(range(4))
+SETS=tuple(tuple(frozenset(q)for q in combinations(N,s))for s in range(6))
+H={q:tuple(q-{z}for z in q)for row in SETS for q in row}
+base=tuple(B.baseline_old_role_mask(q)for q in B.CARDS)
+u=0
+for m in base:u|=m
+# Preserve exactly the independent index order and sample, without allocating
+# one Python list element per (roster, chart) in the full physical domain.
+todo=[i for i in range(len(B.ROSTERS)) if u>>i&1]
+if len(sys.argv)>1:
+ n=int(sys.argv[1])
+ todo=[todo[k*len(todo)//n]for k in range(n)]
+V={i:tuple(j for j,m in enumerate(base)if m>>i&1)for i in todo}
+del base,u
+masks,st=B.final_role_masks()
+checked=removed=0
+for it,rowid in enumerate(todo):
+ if it and it%512==0:print('Independent intermediate',it,checked,removed,flush=True)
+ P=tuple(frozenset(map(gs,q))for q in (B.HOT,*B.ROSTERS[rowid]))
+ ords=[]
+ for i in A:
+  hi={a:{a}for a in N}
+  for x,y in permutations(N,2):
+   for z in N-{x,y}:
+    if frozenset((x,z))in P[i] and frozenset((y,z))not in P[i]:hi[x].add(y)
+  for z in N:
+   for x in N:
+    if z in hi[x]:hi[x].update(hi[z])
+  ords.append(hi)
+ @lru_cache(maxsize=None)
+ def dom(i,source,sink):
+  return any(all(x in ords[i][y]for x,y in zip(sorted(source),t))for t in permutations(sorted(sink),len(source)))
+ SLOTS=defaultdict(list)
+ for j,k in combinations(A,2):
+  for a in P[j]:
+   for b in P[k]:
+    if a&b:continue
+    for i in set(A)-{j,k}:
+     l=next(iter(set(A)-{i,j,k}))
+     if i!=0 and len(SETS[2])!=36:raise ValueError("not nine ordinary labels")
+     for d in range(2,6):
+      for q in combinations(N-(a|b),d):
+       SLOTS[i,frozenset(q)].append((j,a,k,b,l))
+ weak=[set(SETS[0])|set(SETS[1])|set(SETS[2])-p for p in P]
+ cold=[set(s)for s in weak]
+ def paid(i,q,bank,C):
+  return q in C[i] or dom(i,q,bank)
+ def narrow(i,q,C):
+  return any(all(paid(j,f,a,C)and paid(k,f,b,C)for f in H[q])
+    for j,a,k,b,l in SLOTS[i,q])
+ for d in range(3,6):
+  for q in SETS[d]:
+   for i in A:
+    if SLOTS[i,q] and all(f in weak[r]for f in H[q]for r in A if r!=i):
+     weak[i].add(q)
+    if narrow(i,q,cold):
+     cold[i].add(q)
+  for i in A:
+   seeds=frozenset(q for q in cold[i]if len(q)==d)
+   for q in SETS[d]:
+    if any(dom(i,q,s)for s in seeds):cold[i].add(q)
+ recuts=tuple(q for d in range(2,6)for q in SETS[d]if narrow(0,q,cold))
+ for j in V[rowid]:
+  U,J,K,_=B.CARDS[j];U,J,K=map(gs,(U,J,K));S=N-J-K
+  prior=J in weak[1]or K in weak[2] or all(h in weak[i]for h in H[S]for i in (1,2,3))
+  old=J in cold[1]or K in cold[2]
+  app=all(paid(1,h,J,cold)and paid(2,h,K,cold)for h in H[S])
+  cut=any(q!=U and dom(0,U,q)for q in recuts)
+  if prior or old or app or cut:
+   keep=False
+  else:
+   oldrooms=(U,J,K)
+   WARM=[set(P[0]),set(P[1])|{J},set(P[2])|{K},set(P[3])]
+   C0=[set(cold[i])for i in A]
+   def push(i,target):
+    oldn=len(C0[i])
+    C0[i].update(x for d0 in range(len(target)+1)for x in SETS[d0]if dom(i,x,target))
+    return len(C0[i])>oldn
+   ori=[(U,*H[J],*H[K]),(),(),(*H[U],*H[J],*H[K])]
+   for i in A:
+    for p in tuple(C0[i])+ori[i]:push(i,p)
+   hits=lambda:any(C0[i]&WARM[i]for i in A)
+   def budget(i,X,h):
+    if h in C0[i] or dom(i,h,X):return True
+    return i in (1,2)and dom(i,oldrooms[i],X)and any(
+        dom(i,h,z)for actor,Q in enumerate(oldrooms)if actor!=i for z in H[Q])
+   def check(i,X,anchors,skip=False):
+    order=((i,X),*anchors)
+    return all(budget(s,L,h)for s,L in order if not(skip and s==i)
+               for r,Q in order if r!=s for h in H[Q])
+   def subs(pool):
+    return (frozenset(x)for g in range(2,len(pool)+1)for x in combinations(pool,g))
+   CAND=[(i,Q,((1,J),(2,K)))for i in (0,3)for Q in subs(S)]
+   for r,D in ((1,J),(2,K)):
+    if len(D)<3:continue
+    for k in A:
+     if k==r:continue
+     for bank in P[k]:
+      if D&bank:continue
+      for T in subs(N-D-bank):
+       CAND.extend((i,T,((r,D),(k,bank)))for i in A if i not in (r,k))
+   moved=True
+   while moved and not hits():
+    moved=False
+    for i,T,anchors in CAND:
+     if T not in C0[i]and check(i,T,anchors):moved|=push(i,T)
+   rooted=hits()
+   if not rooted:
+    rooted=any(i==0 and T!=U and dom(0,U,T)and check(0,T,anchors,True)
+               for i,T,anchors in CAND)
+   if not rooted:
+    for d0 in range(2,6):
+     for T in SETS[d0]:
+      if T!=U and dom(0,U,T)and any(all(
+        h in C0[a]or dom(a,h,p)for a,p in ((u,D),(v,P0))for h in H[T])
+          for u,D,v,P0,_ in SLOTS[0,T]):
+       rooted=True;break
+     if rooted:break
+   keep=not rooted
+  assert bool(masks[j]>>rowid&1)==keep,(j,rowid,prior,old,app,cut)
+  checked+=1
+  removed+=not keep
+print('Independent rooted geometry',len(todo),checked,removed,flush=True)
+

@@ -1,0 +1,2 @@
+# Whole original W86 reader
+Run `python3 -I -B -S replay.py` here. The wrapper authenticates the compressed standalone source reader and invokes it. Python 3.12+, C++17 and a writable temporary directory are required. No internet, solver or Lean. See INLET.md for hypotheses and proof structure, and RECEIPT.md and VERIFIED-REPLAY.log for the checked output. This is the original case, not a Lean result.

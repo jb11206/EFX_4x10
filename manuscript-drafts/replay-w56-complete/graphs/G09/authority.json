@@ -1,0 +1,24 @@
+{
+  "command_stages": [
+    [
+      "python3",
+      "-I",
+      "-B",
+      "replay.py"
+    ]
+  ],
+  "graph_name": "Diamond with wing and centre pendants",
+  "id": "G09",
+  "mathematical_archive_sha256": "e297a6707d3d001866ef8b167aeade628d9065637eb2de9d167d1c7d2175a304",
+  "members_scanned_recursively": 27,
+  "original_upstream_archive_sha256": "b7794d2dfef5784893d404d0b7c5182e61fe6695ae9adeffacb64cb6ca9ff48c",
+  "parts": [
+    {
+      "bytes": 458104,
+      "file": "part-000",
+      "sha256": "e297a6707d3d001866ef8b167aeade628d9065637eb2de9d167d1c7d2175a304"
+    }
+  ],
+  "physical_key": "03 15 24 25 34 35 45",
+  "stdout_sha256": "9c3e3737bd2164978a91ce8a3db6415e14c100cb114b4355ef9401e8c22d1803"
+}

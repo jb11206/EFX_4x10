@@ -1,0 +1,166 @@
+{
+  "native_outputs": {
+    "2,6,107,112": {
+      "native_whole_sha256": "a2b2b83776e96208e5a11b28b3d8a64a29d0fa1347a2878e53d23c41973e4b67",
+      "originals": [
+        [
+          2,
+          6,
+          107,
+          112
+        ]
+      ],
+      "price_proofs": null
+    },
+    "2,6,107,120": {
+      "native_whole_sha256": "0db98872e88a6213bee8492d31c7929f7b352e90b1cfe0a4c336ee9057aa4e28",
+      "originals": [
+        [
+          2,
+          6,
+          107,
+          120
+        ]
+      ],
+      "price_proofs": null
+    },
+    "2,6,107,122": {
+      "native_whole_sha256": "fbcb053dadf39b5df8994abed9ceee0df0efa402a2090d9de91cbdd6ff2f7229",
+      "originals": [
+        [
+          2,
+          6,
+          107,
+          122
+        ]
+      ],
+      "price_proofs": null
+    },
+    "2,6,41,122": {
+      "native_whole_sha256": "a1e9b8c582023b77479899e67c37b0e56110a0e4063e18f24e8aad80bbd1e3d1",
+      "originals": [
+        [
+          2,
+          6,
+          41,
+          122
+        ]
+      ],
+      "price_proofs": null
+    },
+    "2,6,43,122": {
+      "native_whole_sha256": "38a36a0434c2dbe8a1e6db675e1350286acd954b919a8f00ea253405e0fbd79f",
+      "originals": [
+        [
+          2,
+          6,
+          43,
+          122
+        ]
+      ],
+      "price_proofs": null
+    },
+    "whole-2-h5-lead40-tail109-mixed": {
+      "native_whole_sha256": "6e2a546f00aa4fb95ee9d859ea25b30f4326b497f6da0b5dd039a651a4966c6c",
+      "originals": [
+        [
+          40,
+          62,
+          109,
+          109
+        ],
+        [
+          40,
+          94,
+          109,
+          109
+        ]
+      ],
+      "price_proofs": 4
+    },
+    "whole-3-h5-lead40-tail107-stock": {
+      "native_whole_sha256": "6c224000d1933d02822e8eb2bc48479ae383de031a20cccaefc21bb7cb1757ca",
+      "originals": [
+        [
+          40,
+          40,
+          107,
+          124
+        ],
+        [
+          40,
+          62,
+          107,
+          107
+        ],
+        [
+          40,
+          94,
+          107,
+          107
+        ]
+      ],
+      "price_proofs": 6
+    },
+    "whole-40-40-46-121-h5": {
+      "native_whole_sha256": "23e99160b0dbb1611a8e85bc5fd1330b8924e53ac7625fb794453a0ca0c1df55",
+      "originals": [
+        [
+          40,
+          40,
+          46,
+          121
+        ]
+      ],
+      "price_proofs": 10
+    },
+    "whole-40-40-62-109-h5": {
+      "native_whole_sha256": "c89922b363647a564ddf676e111c08517495b5324cc81c6ccd22a2e9a4fcf25d",
+      "originals": [
+        [
+          40,
+          40,
+          62,
+          109
+        ]
+      ],
+      "price_proofs": 14
+    },
+    "whole-40-40-62-77-h5": {
+      "native_whole_sha256": "d5d22195b4024fb229fff6c9b8facefda88fad03cba7f868a928428a440e15f2",
+      "originals": [
+        [
+          40,
+          40,
+          62,
+          77
+        ]
+      ],
+      "price_proofs": 4
+    },
+    "whole-40-40-77-118-h5": {
+      "native_whole_sha256": "5cb693659a7677749d56cb5595020621c3c6d5792490f1a9c9b41bd093e36f70",
+      "originals": [
+        [
+          40,
+          40,
+          77,
+          118
+        ]
+      ],
+      "price_proofs": 8
+    },
+    "whole-40-40-77-94-h5": {
+      "native_whole_sha256": "f200363b0969336d3bf55496f8afeceb182487dfaec94d31bb07a18d22b44d38",
+      "originals": [
+        [
+          40,
+          40,
+          77,
+          94
+        ]
+      ],
+      "price_proofs": 8
+    }
+  }
+}

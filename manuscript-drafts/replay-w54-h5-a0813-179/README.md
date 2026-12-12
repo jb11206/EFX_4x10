@@ -1,0 +1,3 @@
+# Worksheet 54: 179 original height-five supports
+
+Run `python3 -ISB replay.py fresh-output` with the five distribution files together. The reader restores the original cold price banks, reconstructs all appointed physical exteriors and verifies 51 named original-price admissions. Forty-six have a single nominated chart census; the five routed admissions use two original physical stocks and a joint same-price proof. Only the 179 exact labelled supports in the result are claimed. No network, solver or Lean installation is required. The result is conditional on the common worksheet reductions and does not close Worksheet 54.

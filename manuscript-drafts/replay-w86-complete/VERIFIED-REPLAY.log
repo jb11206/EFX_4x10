@@ -1,0 +1,13 @@
+Network controls active: new sockets denied. Only the extracted candidate follows.
+PASS continuation-2026-12-09-a-217/own/cold.py 3354b0b00fbc8025600f1926e054973dd6581cd67ed501b9d6ad2aceabfbf2e7
+PASS b-86/cold.py 363b1e21e66da58f0495d31486808b0929b687eb5b75a2b9884798dffc43da80
+PASS d-86/check-projection.py 024b4c019209d06617a9aa3ca13cf1c930c89b76aef2cef1fed0f6f38bcaff50
+PASS c-86/q/replay.py 970f6e52a529a6db8b1f69863ad9038177dcb0fc86d9ac69fe364ddf4b9476f4
+PASS d-86/replay.py 1c5e17504a8e5712c41d82d86b846dfd584efe6044867cb3da91060e174a4308
+PASS continuation-2026-12-09-e-86/q/cold.py 440bca497148083ba872971f3dc3892b627c5645ce7c6c687e9da4f8a9a0da35
+PASS f-86/replay.py 6f5041d74dd38cf0b70c1d46bb047d1a4fa84c79aadd11b3fb9fe6398b14e4c8
+PASS two exact 1124-key enumerators and historical 1045 proof admissions; 79 retained, the full frontier and ledger bytes agree.
+PASS check-one-nomination.py 1f01347989006d7a9e29645e992fbd66e5cfa3213322b68411d47e84ad98f70e
+PASS continuation-2026-12-09-a-217/final/whole86.py 5c583253cd464fa2ad99b6834b90fd7d45ae9d2dc91bcf7e1a3822d7c8115b57
+PASS continuation-2026-12-09-a-217/final/whole86.py fc01eee46a9ceca9483297d34fa1755ef3c81e072fa2610b4c7b9bf387b57bb5
+W86: 1124/1124 original signed books. Historical 1045 plus 79 with six freshly checked native proof portfolios, 1247 chosen marks, 292 roots; 37567 compatible pairs covered without gluing source wallets. No Lean.

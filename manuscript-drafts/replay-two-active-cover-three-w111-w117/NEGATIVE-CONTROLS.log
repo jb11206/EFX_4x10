@@ -1,0 +1,5 @@
+Network controls active: new sockets denied. Only the extracted candidate follows.
+PASS W117: removing one of two B-source slots while preserving both final signed books was rejected by the source-to-word check.
+PASS W111: duplicating one B-source slot in place of a different slot in 5583 (unchanged support and record counts) failed the actual-label check.
+PASS W111: count-preserving substitution of one genuine B-source entry on 5738 failed the original signed atlas to terminal merge.
+PASS shared original physical admissions: swap-role, reuse-common, wrong-keeper, lost-hole and paid-split were all rejected.

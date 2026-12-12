@@ -1,0 +1,22 @@
+# Eight pairs, a triangle, and minimum cover two
+For the precise original inlet, physical split and terminal argument, see
+[PROOF.md](PROOF.md). The source companions are the selected-marker and
+attained-source theorem in [worksheet 3](../replay-w3-complete/README.md)
+and the funded-seed completion in [worksheet 2](../replay-w2-complete/README.md).
+The [triangle-star partition](G1-BINDING.md) records its actual hand and
+numeric entrances, including where the established upper gap is used.
+
+Run `python3 -I -S -B replay.py` with Python 3.12+, POSIX utilities and
+Bash available. It runs on an empty writable scratch directory with
+ordinary system tools, and no solver, network, or formal prover is needed.
+The original native programs can be checked by graph to keep memory bounded:
+for example, `python3 -I -S -B replay.py --graph 4`. Checks from different
+invocations may be combined only if they used the identical sealed inputs.
+Graph 4 uses a memory-bounded replay for its original W107 branch; all
+price bytes, physical predicates and checked arithmetic stay unchanged.
+[Replay notes](w107-fallback/README.md) record the exact checks.
+The independent enumerator reports 117,432 distinct physical labelled graphs.
+
+The scope of this proof is exactly eight paid ordinary pairs, at least
+three genuine active rows, a physical triangle and minimum cover two.
+No unconditional theorem or Lean verification is claimed by this reader.

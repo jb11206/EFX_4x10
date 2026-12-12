@@ -1,0 +1,31 @@
+{
+  "archive_sha256": "3c1f3c29497150c2e746fd6ece7e2039be51440fef36cd8eb9ef3f892bed3fc2",
+  "cancellations": 54374,
+  "chart_count": 105,
+  "groups": {
+    "common": {
+      "charts": 15,
+      "exact_cancellations": 18488,
+      "rup_steps": 27129
+    },
+    "distinct": {
+      "charts": 75,
+      "exact_cancellations": 2932,
+      "rup_steps": 6595
+    },
+    "repeated": {
+      "charts": 10,
+      "exact_cancellations": 22992,
+      "rup_steps": 34703
+    },
+    "single": {
+      "charts": 5,
+      "exact_cancellations": 9962,
+      "rup_steps": 15413
+    }
+  },
+  "manifest_files": 325,
+  "replay_log_sha256": "e81c32afa0ed60413ebf0c487900b2752b360a486b2c0bca6099f49a5c44e973",
+  "rup_steps": 83840,
+  "scope": "Numerical authority only; written mathematical licences remain external."
+}

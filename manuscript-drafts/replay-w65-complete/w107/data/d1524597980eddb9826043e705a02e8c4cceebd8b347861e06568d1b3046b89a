@@ -1,0 +1,41 @@
+"""Replay the complete original W107 chart bank with memory bounded between phases."""
+import hashlib,json,os,pathlib,runpy,shutil,subprocess,sys,tarfile,tempfile
+HERE=pathlib.Path(__file__).resolve().parent
+EXPECTED='eb1dba6a9b23b3b1b4e70c686a1e01f5109ebffe4df48ce7c73bcb7c2f4e049b'
+def require(test,message):
+    if not test: raise ValueError(message)
+def check_rank_and_prices():
+    sys.path.insert(0,str(pathlib.Path.cwd()))
+    sys.argv=['INDEPENDENT-RANKED-COMPACT.py','32']
+    runpy.run_path(str(HERE/sys.argv[0]),run_name='__main__')
+    from board4 import CARDS,final_role_masks
+    m,d=final_role_masks()
+    require(d==json.loads(pathlib.Path('ROLE-TOTALS.json').read_text()),'exact role totals')
+    print('Original role projection',len(CARDS),sum(not x for x in m),sum(x.bit_count()for x in m),d,flush=True)
+    del m
+    sys.argv=['EXACT-ARITHMETIC.py']
+    runpy.run_path(str(HERE/sys.argv[0]),run_name='__main__')
+if len(sys.argv)>1 and sys.argv[1]=='--rank-and-prices':
+    check_rank_and_prices()
+elif __name__=='__main__':
+    archive=pathlib.Path(sys.argv[1]).resolve()
+    with archive.open('rb') as f:
+        require(hashlib.file_digest(f,'sha256').hexdigest()==EXPECTED,'Original W107 archive')
+    with tempfile.TemporaryDirectory(prefix='w65-w107-original-')as p:
+        with tarfile.open(archive,'r:*')as t:
+            seen=set()
+            for m in t.getmembers():
+                f=pathlib.PurePosixPath(m.name)
+                require(f.parts and not f.is_absolute() and '..' not in f.parts and (m.isfile() or m.isdir()),m.name)
+                require(f not in seen or m.isdir(),m.name)
+                seen.add(f)
+            t.extractall(p,filter='data')
+        top,=pathlib.Path(p).iterdir()
+        subprocess.run(['sha256sum','-c','SHA256SUMS'],cwd=top,check=True,stdout=subprocess.DEVNULL)
+        src=top/'g152-107'
+        # Change storage strategy only, with the unmodified inbound byte seal above.
+        shutil.copyfile(HERE/'ranked_gate.py',src/'ranked_gate.py')
+        env={k:v for k,v in os.environ.items() if k!='EFX_EXACT8_DISCOVERY_CACHE'}
+        subprocess.run([sys.executable,'-ISB','-c','import runpy,sys;sys.path.insert(0,str(__import__("pathlib").Path.cwd()));sys.argv=["independent.py","152:107"];runpy.run_path("independent.py",run_name="__main__")'],cwd=top,env=env,check=True)
+        subprocess.run([sys.executable,'-ISB','-c','import runpy,sys;sys.path.insert(0,".");p=sys.argv[1];sys.argv=["BASELINE-GEOMETRY.py"];runpy.run_path(p,run_name="__main__")',str(HERE/'BASELINE-COMPACT-POINTWISE.py')],cwd=src,env=env,check=True)
+        subprocess.run([sys.executable,'-ISB',str(pathlib.Path(__file__).resolve()),'--rank-and-prices'],cwd=src,env=env,check=True)

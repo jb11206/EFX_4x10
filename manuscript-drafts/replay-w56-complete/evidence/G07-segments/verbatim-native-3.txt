@@ -1,0 +1,9 @@
+START geometry
+ORIG WHOLE GRAPH HEADING JOIN 1d6384aa334978312cfea1a48ce1772982fd21a1cc62b7b79c5fb1a952e1e2be
+START h3-w11-w3
+COLD ORIGINAL H3 W11 WHOLE WIDTH 3 153 Counter({'all source labels covered hand': 66, 'needing literal source': 65, 'true original NoStock eta v5': 22}) 65 [5631, 7321, 11007, 342676] ee7d52d8e2c458f09f6b9e67a8621a69a56e0b0e903e2923ee25030eb2eb53ad
+START h3-w11-w4
+COLD ORIGINAL H3 W11 WHOLE WIDTH 4 232 Counter({'all source labels covered hand': 120, 'needing literal source': 66, 'old central bank leaves actual pairquiet seven': 46}) 66 [6264, 3509, 4729, 148923] e115a152ae92d5d9ca13d62148fec0de856a73e5d104271adb233862e2ed1c86
+START h3-w11-w5
+FRESH PURE H3 W11 ORIGINAL 5 21 Counter({'needing literal source': 21}) 21 [5049, 2194, 2960, 96121] 041e3f380f4e7b57139b0de6d6a0eaa7e02b6f82a687bcc0ef75377ef5010400
+VERIFIED 4 selected roles with prerequisites

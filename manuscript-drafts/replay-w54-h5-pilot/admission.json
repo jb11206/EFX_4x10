@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "8bbeece3f4a2e725799e7a01f0c50737229702a20eb9e992b16742a52e92408d",
+  "complete_marker_words": 12,
+  "custody_frontier_rows_sha256": "d9447701e16083c2a52cf7259554ab755dc696b06e35628f36154c767591d03f",
+  "custody_scope_sha256": "b1647d9cce1f664c0dc30ea81d70ec63134814d37edddbc5103f576b7a5f8875",
+  "deduplicated_whole_books": [
+    [
+      42,
+      46,
+      106,
+      121
+    ]
+  ],
+  "genuinely_fixed_nominee": 3,
+  "lean": false,
+  "literal_deletions": 2097,
+  "native_fixed_original_price_scope_sha256": "38adb45d2ff7eefa204f4bc254ed4eb0073a66dee6f7cbb075d715364f20bd17",
+  "original_feedback": 0,
+  "original_height": 5,
+  "original_old_budget": 122,
+  "original_physically_labelled_sources": 177,
+  "original_shortest": 36,
+  "source_group_sha256": {
+    "0": "a961e06cfe83c8b09f766a1653e38f17fc010dfad680d47a238e7ec63cf47063",
+    "1": "9395677625b0c120f85416fd81e6f88ac70406b89538d28d8b0ae10739fad3d7",
+    "2": "83e6abb8d7b8224608eace440e4403207a2ec8a3b1accb1e4673a703af40c82f",
+    "3": "921dccb2b07c731e8fac467720af2d0ad5af1900032f0d567faf0ba465d55cb4",
+    "4": "09b7e8cdbba15787763922241a91ff47833c33f15ca23e06b3fc0867b1cfc0cd"
+  },
+  "verdict": "PASS",
+  "whole_book_signed_charts": 7,
+  "whole_worksheet": false
+}

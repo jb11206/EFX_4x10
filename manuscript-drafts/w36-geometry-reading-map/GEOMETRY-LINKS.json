@@ -1,0 +1,995 @@
+{
+  "31_original_occurrences": [
+    {
+      "caller": "four-star-pair:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "ccad0a847d04e40cdde0c345baee31c6742064ecaf48f6672bf81a2b76c83f8a",
+      "destination": "common-favorite-top-three.md",
+      "destination_byte_span": [
+        5216,
+        5244
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 36,
+      "route": "two-retain"
+    },
+    {
+      "caller": "four-star-pair:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "e729002be86be3db97e4e8e7e94f82489a0bb27091c1d030f56ddd9a462fb68c",
+      "destination": "three-agents-eight-goods-with-capped-initial-receipts.md",
+      "destination_byte_span": [
+        5329,
+        5385
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 37,
+      "route": "cap-eight"
+    },
+    {
+      "caller": "four-star-pair:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "a11f8cc4a9e85a2c4ceaa353af9155d5a5435b66061e561f11e5c32a80c16e03",
+      "current_caller_also_proves_repair": [
+        "four-star-pair:robust-two-pair-stock-capped-residual.md",
+        38,
+        38,
+        "a11f8cc4a9e85a2c4ceaa353af9155d5a5435b66061e561f11e5c32a80c16e03"
+      ],
+      "destination": "common-favorite-matching.md",
+      "destination_byte_span": [
+        5528,
+        5555
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 38,
+      "route": "bare-repair"
+    },
+    {
+      "caller": "four-star-pair:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "dec1055f3ffa2652c0b7c8f1cb45f64a515c6134b1e3d5044070e01dd9316568",
+      "destination": "common-favourite-four-funded/README.md",
+      "destination_byte_span": [
+        6102,
+        6140
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 39,
+      "route": "common-funded"
+    },
+    {
+      "caller": "four-star-pair:common-all-four-thresholds.md",
+      "caller_line_sha256": "58a0c45f108a0b050fbd8798b181580326e252ac0f4ed660d432aa020e8b550b",
+      "destination": "three-shared-funding-completion.md",
+      "destination_byte_span": [
+        696,
+        730
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 5,
+      "route": "mixed-seed"
+    },
+    {
+      "caller": "four-star-pair:common-all-four-thresholds.md",
+      "caller_line_sha256": "0f351aa3ca0c871fcb4d1279d1567e830fdad043a84b7abc0825d500e1fb2d32",
+      "current_caller_also_proves_repair": [
+        "four-star-pair:common-all-four-thresholds.md",
+        7,
+        9,
+        "bcfd6abe3655715b763c1486cb6007027a9ec63111ae7de463aa4a575d3555b4"
+      ],
+      "destination": "common-favorite-matching.md",
+      "destination_byte_span": [
+        1418,
+        1445
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 7,
+      "route": "bare-repair"
+    },
+    {
+      "caller": "four-star-pair:common-all-four-thresholds.md",
+      "caller_line_sha256": "6a1c44e4dae1f9e70a386dc5d524828406a07360f1c4c1dd061f625e708feeb6",
+      "destination": "common-favorite-three-funded-slices.md",
+      "destination_byte_span": [
+        2188,
+        2226
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 11,
+      "route": "fixed-slice"
+    },
+    {
+      "caller": "four-star-pair:common-all-four-thresholds.md",
+      "caller_line_sha256": "6a1c44e4dae1f9e70a386dc5d524828406a07360f1c4c1dd061f625e708feeb6",
+      "destination": "../continuation-one-free-good.md",
+      "destination_byte_span": [
+        2778,
+        2810
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 11,
+      "route": "one-free"
+    },
+    {
+      "caller": "four-star-pair:common-all-four-thresholds.md",
+      "caller_line_sha256": "6a1c44e4dae1f9e70a386dc5d524828406a07360f1c4c1dd061f625e708feeb6",
+      "destination": "forced-deficit-omissions.md",
+      "destination_byte_span": [
+        3705,
+        3732
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 11,
+      "route": "local-omissions",
+      "selected_case_local_ranges": [
+        [
+          "four-star-pair:detached-four-star-and-pair-unpadded-common-source-map.md",
+          3,
+          12,
+          "0e12774ac38248cf3526fe1d4164aded1b7321c3910845c18bedf86b77284fb9"
+        ],
+        [
+          "four-star-pair:detached-four-star-and-pair-unpadded-common-source-map.md",
+          25,
+          36,
+          "1abd2c155497e6667d99842d7373a1f19338166ce7dcb11b22c7b4832c3d53fd"
+        ],
+        [
+          "four-star-pair:actual-eta-subpacket-upgrade-without-padding.md",
+          3,
+          25,
+          "ded63c26add314e0a0e6274483c7e1bb0a3ea2851b921f62f68eb203e6778f23"
+        ],
+        [
+          "four-star-pair:COVERAGE.md",
+          27,
+          41,
+          "e1adfdf25dbbb552308e3118d578665b25d46ee99bd452874deb3a019c53e531"
+        ]
+      ]
+    },
+    {
+      "caller": "paw:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "ccad0a847d04e40cdde0c345baee31c6742064ecaf48f6672bf81a2b76c83f8a",
+      "destination": "common-favorite-top-three.md",
+      "destination_byte_span": [
+        5216,
+        5244
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 36,
+      "route": "two-retain"
+    },
+    {
+      "caller": "paw:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "e729002be86be3db97e4e8e7e94f82489a0bb27091c1d030f56ddd9a462fb68c",
+      "destination": "three-agents-eight-goods-with-capped-initial-receipts.md",
+      "destination_byte_span": [
+        5329,
+        5385
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 37,
+      "route": "cap-eight"
+    },
+    {
+      "caller": "paw:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "a11f8cc4a9e85a2c4ceaa353af9155d5a5435b66061e561f11e5c32a80c16e03",
+      "current_caller_also_proves_repair": [
+        "paw:robust-two-pair-stock-capped-residual.md",
+        38,
+        38,
+        "a11f8cc4a9e85a2c4ceaa353af9155d5a5435b66061e561f11e5c32a80c16e03"
+      ],
+      "destination": "common-favorite-matching.md",
+      "destination_byte_span": [
+        5528,
+        5555
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 38,
+      "route": "bare-repair"
+    },
+    {
+      "caller": "paw:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "dec1055f3ffa2652c0b7c8f1cb45f64a515c6134b1e3d5044070e01dd9316568",
+      "destination": "common-favourite-four-funded/README.md",
+      "destination_byte_span": [
+        6102,
+        6140
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 39,
+      "route": "common-funded"
+    },
+    {
+      "caller": "paw:common-all-four-thresholds.md",
+      "caller_line_sha256": "58a0c45f108a0b050fbd8798b181580326e252ac0f4ed660d432aa020e8b550b",
+      "destination": "three-shared-funding-completion.md",
+      "destination_byte_span": [
+        696,
+        730
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 5,
+      "route": "mixed-seed"
+    },
+    {
+      "caller": "paw:common-all-four-thresholds.md",
+      "caller_line_sha256": "0f351aa3ca0c871fcb4d1279d1567e830fdad043a84b7abc0825d500e1fb2d32",
+      "current_caller_also_proves_repair": [
+        "paw:common-all-four-thresholds.md",
+        7,
+        9,
+        "bcfd6abe3655715b763c1486cb6007027a9ec63111ae7de463aa4a575d3555b4"
+      ],
+      "destination": "common-favorite-matching.md",
+      "destination_byte_span": [
+        1418,
+        1445
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 7,
+      "route": "bare-repair"
+    },
+    {
+      "caller": "paw:common-all-four-thresholds.md",
+      "caller_line_sha256": "6a1c44e4dae1f9e70a386dc5d524828406a07360f1c4c1dd061f625e708feeb6",
+      "destination": "common-favorite-three-funded-slices.md",
+      "destination_byte_span": [
+        2188,
+        2226
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 11,
+      "route": "fixed-slice"
+    },
+    {
+      "caller": "paw:common-all-four-thresholds.md",
+      "caller_line_sha256": "6a1c44e4dae1f9e70a386dc5d524828406a07360f1c4c1dd061f625e708feeb6",
+      "destination": "../continuation-one-free-good.md",
+      "destination_byte_span": [
+        2778,
+        2810
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 11,
+      "route": "one-free"
+    },
+    {
+      "caller": "paw:common-all-four-thresholds.md",
+      "caller_line_sha256": "6a1c44e4dae1f9e70a386dc5d524828406a07360f1c4c1dd061f625e708feeb6",
+      "destination": "forced-deficit-omissions.md",
+      "destination_byte_span": [
+        3705,
+        3732
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 11,
+      "route": "local-omissions",
+      "selected_case_local_ranges": [
+        [
+          "paw:paw-detached-single-payer-unpadded-source-map.md",
+          24,
+          43,
+          "cfa9d8b2e996e726800b4afb34d2fb5da8973f48c40b3021edde9aa7f7bb1566"
+        ],
+        [
+          "paw:actual-eta-subpacket-upgrade-without-padding.md",
+          3,
+          25,
+          "ded63c26add314e0a0e6274483c7e1bb0a3ea2851b921f62f68eb203e6778f23"
+        ],
+        [
+          "paw:COVERAGE.md",
+          19,
+          29,
+          "ec43f88328206ddb79a6676da418a00a147b2652092875d76122156f999c1323"
+        ]
+      ]
+    },
+    {
+      "caller": "two-stars:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "ccad0a847d04e40cdde0c345baee31c6742064ecaf48f6672bf81a2b76c83f8a",
+      "destination": "common-favorite-top-three.md",
+      "destination_byte_span": [
+        5216,
+        5244
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 36,
+      "route": "two-retain"
+    },
+    {
+      "caller": "two-stars:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "e729002be86be3db97e4e8e7e94f82489a0bb27091c1d030f56ddd9a462fb68c",
+      "destination": "three-agents-eight-goods-with-capped-initial-receipts.md",
+      "destination_byte_span": [
+        5329,
+        5385
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 37,
+      "route": "cap-eight"
+    },
+    {
+      "caller": "two-stars:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "a11f8cc4a9e85a2c4ceaa353af9155d5a5435b66061e561f11e5c32a80c16e03",
+      "current_caller_also_proves_repair": [
+        "two-stars:robust-two-pair-stock-capped-residual.md",
+        38,
+        38,
+        "a11f8cc4a9e85a2c4ceaa353af9155d5a5435b66061e561f11e5c32a80c16e03"
+      ],
+      "destination": "common-favorite-matching.md",
+      "destination_byte_span": [
+        5528,
+        5555
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 38,
+      "route": "bare-repair"
+    },
+    {
+      "caller": "two-stars:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "dec1055f3ffa2652c0b7c8f1cb45f64a515c6134b1e3d5044070e01dd9316568",
+      "destination": "common-favourite-four-funded/README.md",
+      "destination_byte_span": [
+        6102,
+        6140
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 39,
+      "route": "common-funded"
+    },
+    {
+      "caller": "triangle-star:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "ccad0a847d04e40cdde0c345baee31c6742064ecaf48f6672bf81a2b76c83f8a",
+      "destination": "common-favorite-top-three.md",
+      "destination_byte_span": [
+        5216,
+        5244
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 36,
+      "route": "two-retain"
+    },
+    {
+      "caller": "triangle-star:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "e729002be86be3db97e4e8e7e94f82489a0bb27091c1d030f56ddd9a462fb68c",
+      "destination": "three-agents-eight-goods-with-capped-initial-receipts.md",
+      "destination_byte_span": [
+        5329,
+        5385
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 37,
+      "route": "cap-eight"
+    },
+    {
+      "caller": "triangle-star:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "a11f8cc4a9e85a2c4ceaa353af9155d5a5435b66061e561f11e5c32a80c16e03",
+      "current_caller_also_proves_repair": [
+        "triangle-star:robust-two-pair-stock-capped-residual.md",
+        38,
+        38,
+        "a11f8cc4a9e85a2c4ceaa353af9155d5a5435b66061e561f11e5c32a80c16e03"
+      ],
+      "destination": "common-favorite-matching.md",
+      "destination_byte_span": [
+        5528,
+        5555
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 38,
+      "route": "bare-repair"
+    },
+    {
+      "caller": "triangle-star:robust-two-pair-stock-capped-residual.md",
+      "caller_line_sha256": "dec1055f3ffa2652c0b7c8f1cb45f64a515c6134b1e3d5044070e01dd9316568",
+      "destination": "common-favourite-four-funded/README.md",
+      "destination_byte_span": [
+        6102,
+        6140
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 39,
+      "route": "common-funded"
+    },
+    {
+      "caller": "triangle-star:common-all-four-thresholds.md",
+      "caller_line_sha256": "58a0c45f108a0b050fbd8798b181580326e252ac0f4ed660d432aa020e8b550b",
+      "destination": "three-shared-funding-completion.md",
+      "destination_byte_span": [
+        696,
+        730
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 5,
+      "route": "mixed-seed"
+    },
+    {
+      "caller": "triangle-star:common-all-four-thresholds.md",
+      "caller_line_sha256": "0f351aa3ca0c871fcb4d1279d1567e830fdad043a84b7abc0825d500e1fb2d32",
+      "current_caller_also_proves_repair": [
+        "triangle-star:common-all-four-thresholds.md",
+        7,
+        9,
+        "bcfd6abe3655715b763c1486cb6007027a9ec63111ae7de463aa4a575d3555b4"
+      ],
+      "destination": "common-favorite-matching.md",
+      "destination_byte_span": [
+        1418,
+        1445
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 7,
+      "route": "bare-repair"
+    },
+    {
+      "caller": "triangle-star:common-all-four-thresholds.md",
+      "caller_line_sha256": "6a1c44e4dae1f9e70a386dc5d524828406a07360f1c4c1dd061f625e708feeb6",
+      "destination": "common-favorite-three-funded-slices.md",
+      "destination_byte_span": [
+        2188,
+        2226
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 11,
+      "route": "fixed-slice"
+    },
+    {
+      "caller": "triangle-star:common-all-four-thresholds.md",
+      "caller_line_sha256": "6a1c44e4dae1f9e70a386dc5d524828406a07360f1c4c1dd061f625e708feeb6",
+      "destination": "../continuation-one-free-good.md",
+      "destination_byte_span": [
+        2778,
+        2810
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 11,
+      "route": "one-free"
+    },
+    {
+      "caller": "triangle-star:common-all-four-thresholds.md",
+      "caller_line_sha256": "6a1c44e4dae1f9e70a386dc5d524828406a07360f1c4c1dd061f625e708feeb6",
+      "destination": "forced-deficit-omissions.md",
+      "destination_byte_span": [
+        3705,
+        3732
+      ],
+      "historical_destination_in_carrier": false,
+      "line": 11,
+      "route": "local-omissions",
+      "selected_case_local_ranges": [
+        [
+          "triangle-star:detached-triangle-star-sole-star-unpadded-source-map.md",
+          13,
+          22,
+          "9d0f0df69599f99cec3852f1eac3ee5547fac97a98d1b42dcaf0b27dfe1b96f4"
+        ],
+        [
+          "triangle-star:detached-triangle-star-sole-star-unpadded-source-map.md",
+          24,
+          36,
+          "73ca63d8d12293654106a99ac21d1edafa56caf1e8ea3c4d16f5ac36a68e4589"
+        ],
+        [
+          "triangle-star:actual-eta-subpacket-upgrade-without-padding.md",
+          3,
+          25,
+          "ded63c26add314e0a0e6274483c7e1bb0a3ea2851b921f62f68eb203e6778f23"
+        ],
+        [
+          "triangle-star:COVERAGE.md",
+          24,
+          33,
+          "541896096d22b054f6a46b069d64b293c5a2c010c6067d4f3aac8641a1001ae1"
+        ]
+      ]
+    }
+  ],
+  "all_literal_relative_targets_absent_before": true,
+  "exact_private_archive_correction_or_rebind": false,
+  "identity": [
+    "bytes",
+    "Git blob",
+    "SHA-256"
+  ],
+  "narrow_route_counts": {
+    "explicitly_case_limited_omission": 3,
+    "scope_matched_proof": 28
+  },
+  "no_extracted_members_or_proof_bodies_shipped": true,
+  "range": [
+    "source ID",
+    "first inclusive line",
+    "last inclusive line",
+    "SHA-256 of inclusive original UTF-8 lines incl line endings"
+  ],
+  "reading_edition": {
+    "former_ROUTER_md_identity": [
+      8805,
+      "e3d39f0ff585ee473b3eb2e2367486da730ad4ea",
+      "606c3b426dfc397fb710c189a8feb7207a01481cbfa139fb04495a0ecce2b215"
+    ],
+    "former_W2_container_identity": [
+      458324,
+      "a3ee0a5d30a82db121aa95972a9d7d5bda6e0fcf",
+      "cfef5e703d4eb5af3cd93b04203126231b3876cb69cf1ef3363da57e6b141a9e"
+    ],
+    "note": "The four W36 archives and all 31 citation records are unchanged. This index identifies the W2 reading archive supplied here, not the earlier archive. In ROUTER.md only line 31 differs; the cited passage (lines 1–9) is byte-identical. This is a comparison of the passage, not a claim of identity of the two W2 archives. The optional robust-stock guide from the earlier index is omitted: no cited passage depends on it.",
+    "original_map_identity": [
+      38724,
+      "24c3f9da1de89cbc737f084d90e3522c88e0663f",
+      "6b00b7d120206be0a0b199d6a0dba86ce7dd3cfd577c47a91e25391cc9217989"
+    ]
+  },
+  "retaining_historical_notebook_would_require_more_sources": true,
+  "route_types": {
+    "../continuation-one-free-good.md": {
+      "code": "one-free",
+      "does_not_claim": "Not a claim that every maximiser has one spare, nor that adding it to the deficient room buys h.",
+      "relationship": "selected one-free existence proof",
+      "required_scoped_result": "A genuine maximiser exists with exactly one free physical ordinary good; the maximum itself is over all eligible partials. The three local geometry maps apply their finite tie-break only among such true one-free maximisers.",
+      "target_ranges": [
+        [
+          "fixed-marker",
+          46,
+          73,
+          "bb9e17ae1731567a1475448facc724392a6a40d8eb5c861f3a19d3a2445925ae"
+        ],
+        [
+          "fixed-marker",
+          88,
+          90,
+          "c1c6f6a64e81048a3ed85f8d8bbcd1849d58b0867bec55ae9e19146bb57d53a4"
+        ]
+      ]
+    },
+    "common-favorite-matching.md": {
+      "code": "bare-repair",
+      "does_not_claim": "Not general utility retention. For the robust callers, the full repair also appears in each calling line 38 itself; for the threshold callers line 9 explains preservation of the deficient nominee.",
+      "relationship": "proof supplied in the current sources",
+      "required_scoped_result": "Give bare h to the omitted owner; repeatedly transfer a greatest rejected literal head to the current bare holder while releasing a good. Three funded ordinary owners imply a four-funded partial.",
+      "target_ranges": [
+        [
+          "fixed-marker",
+          9,
+          13,
+          "4fd9a0cc1bba9cc040b6c72c939f54495f0342ffdae949ca0333f0a4cba0a245"
+        ]
+      ]
+    },
+    "common-favorite-three-funded-slices.md": {
+      "code": "fixed-slice",
+      "does_not_claim": "No simultaneous lowering or interchange of owners, no guarantee for a newly chosen price book.",
+      "relationship": "selected pointwise slice, same marker and nominee",
+      "required_scoped_result": "Maximum over every eligible partial with the three specific other rows funded. The one-coordinate completion threshold is its attained eta; other marker prices stay fixed.",
+      "target_ranges": [
+        [
+          "fixed-marker",
+          31,
+          48,
+          "6f543c0128aa2cdc895b217a92ddf7cad636ee9dadbbcffe1d7dd782acbc48a9"
+        ],
+        [
+          "fixed-marker",
+          75,
+          82,
+          "ffeb42747de757ede17d53275d627d05e6de1fc6e73c0a96b368ae4e22658593"
+        ]
+      ]
+    },
+    "common-favorite-top-three.md": {
+      "code": "two-retain",
+      "does_not_claim": "Not arbitrary partial stability under perturbation; old lines 5–16 versus W40 lines 3–14 differ in exactly one British spelling.",
+      "relationship": "theorem in historical named source, section identity checked",
+      "required_scoped_result": "Two agents retain both old receipts in a complete literal-EFX division on the seven remaining goods. Four callers use the nonnegative extension only from their matched singletons.",
+      "target_ranges": [
+        [
+          "retention",
+          3,
+          14,
+          "8875fd1ed226bebfce0e19b1178b2a6a38dcb40a412c1b0c7b535faf59921562"
+        ]
+      ]
+    },
+    "common-favourite-four-funded/README.md": {
+      "code": "common-funded",
+      "does_not_claim": "Not a receipt-preserving extension of the old seed; the historical README is not itself the selected proof bundle.",
+      "relationship": "selected W2 router for the same theorem",
+      "required_scoped_result": "From an actual partial literal-EFX allocation funding four at their individual common weak favourite on ten physical goods, a possibly different complete literal-EFX allocation exists. Read the entire listed W2 archive, not only its entrance.",
+      "target_ranges": [
+        [
+          "common-funded",
+          1,
+          9,
+          "172197c7c63150373bfef889ed208e0534461c3f8145257d4254916931126ee6"
+        ]
+      ]
+    },
+    "forced-deficit-omissions.md": {
+      "code": "local-omissions",
+      "does_not_claim": "The larger historical forced-omission body has not been authenticated by these four archives. Do not label its complete final sentence as re-established. Any release retaining that stronger promise needs the actual old body and its prerequisites or new independent support.",
+      "relationship": "case-specific replacement only, full historical notebook not supplied",
+      "required_scoped_result": "Use the original case-local layout and head proofs, listed separately for each caller, at its actual prices. There is no general omitted-case theorem here.",
+      "target_ranges": [
+        [
+          "fixed-marker",
+          88,
+          96,
+          "121eaf20e9b02d71668c4ffbd0a72116527ac554424ac04e561115f2701667ae"
+        ]
+      ]
+    },
+    "three-agents-eight-goods-with-capped-initial-receipts.md": {
+      "code": "cap-eight",
+      "does_not_claim": "Not ordinary three-agent existence or all old receipts. The capped source line 11 itself has an older relative path; use the actual funded-seed body here, not that pathname.",
+      "relationship": "same-named selected proof, plus a mandatory funded-seed operand",
+      "required_scoped_result": "A complete EFX two-agent cut on seven goods is extended on eight: one row receives at least its own h, the other two receive at least the lesser of h and their respective prior receipts. The funded-seed theorem on eight is separately present.",
+      "target_ranges": [
+        [
+          "capped",
+          3,
+          11,
+          "d0f8b5c6ac5e3a092d985997875e3a0728857dc58a50d7a832e084cbc19106c9"
+        ],
+        [
+          "funded-seed",
+          3,
+          21,
+          "b17b3c91cb54a436f5cddce55815b571bb816cc708788c369a7af1751e0bebe0"
+        ]
+      ]
+    },
+    "three-shared-funding-completion.md": {
+      "code": "mixed-seed",
+      "does_not_claim": "No theorem completing an arbitrary mixed funded partial. The historical four-agent theorem is not needed as a premise.",
+      "relationship": "selected W3 mixed theorem for this use",
+      "required_scoped_result": "When the nominated price is changed to the largest ordinary singleton, the three fans can designate h and the fourth a different tied favourite. The resulting complete-or-four-funded exit is transported back at this nominee.",
+      "target_ranges": [
+        [
+          "mixed",
+          3,
+          9,
+          "201ce6626b7bc9070cf86597b652e16e457da93698683d6453d2b2436ce35043"
+        ],
+        [
+          "mixed",
+          85,
+          88,
+          "5957bdb5da191ace1d0e604c04cb2e5289296f662b1c489e78f55adf9100b239"
+        ],
+        [
+          "fixed-marker",
+          35,
+          46,
+          "500f434e2ebab3df77dd7b46631e72e2976b1cb83e13013c3e5d9842d4ca4299"
+        ]
+      ]
+    }
+  },
+  "scope": "Selected four W36 geometry packets ONLY; independent static reading evidence. No new native execution, no whole W36/release authority.",
+  "source_objects": {
+    "capped": {
+      "bytes_git_sha256": [
+        9967,
+        "a6590495b5894395e1e4bf81a2035a4aaffebf4a",
+        "957d529c35389334b7b5f8c9a0a9471003abcf05de3bab13a7d234d79c9e1e0c"
+      ],
+      "relative_release_slot": "manuscript-drafts/replay-w45-complete/hand/three-agents-eight-goods-with-capped-initial-receipts.md"
+    },
+    "common-funded": {
+      "bytes_git_sha256": [
+        8521,
+        "6e6ab04ed58b564e06304e08d74163459ee44a7b",
+        "d3a68832ddd98e0c9c75661023e38de32687b79044c87929a82a2c626af0975f"
+      ],
+      "container_bytes_git_sha256": [
+        457404,
+        "ea2de02939711709bbae9238c7f3eb917cfe16af",
+        "845505966f3404288c7e6ada0a2a95cae8ad4bf7538d71863ecd40f6a780907b"
+      ],
+      "member": "ROUTER.md",
+      "relative_release_slot": "manuscript-drafts/replay-w2-neutral-reading/W2-NEUTRAL-READING.tar.xz"
+    },
+    "fixed-marker": {
+      "bytes_git_sha256": [
+        20234,
+        "618b403009e2ced0b8c86861e6ae61cff0b2572d",
+        "d9250c659dff7336a78ba56897c3ed4cbf7100d1381804f9e9cb96d9e7cf90ef"
+      ],
+      "original_source": {
+        "container": "manuscript-drafts/replay-w3-complete/W3.tar.xz",
+        "container_identity": [
+          16556,
+          "6fed950898f90ec6ccd1aefa840c420117c42801",
+          "fa8f4e30186ddd54c5d838b27aa2d4a98376971f94913807cf268a658c30ce01"
+        ],
+        "member": "PROOF.md",
+        "source_identity": [
+          20195,
+          "e4c48158708f8751f73009315450c06ac38c9660",
+          "deb9a150396e6ab8453828169daa479166b4561aefd6468ea0b9e80383c6823a"
+        ]
+      },
+      "relative_release_slot": "manuscript-drafts/w36-diamond-selected-source/PROOF.md"
+    },
+    "four-star-pair:COVERAGE.md": {
+      "bytes_git_sha256": [
+        2928,
+        "a21b6f40f8a7fd6bab32d789bca19203815079d8",
+        "a17bb95a7c219a76c7ba2d17c0b317ea77511679547587dad3bda6de2c57d116"
+      ],
+      "container_bytes_git_sha256": [
+        741879,
+        "a7d9741c9322596d6e170d23ed0e3cbb3812b7ca",
+        "9532baf325ed32b5457b60e674e69fbe7f1569663a21f60b9d90bb1d4f4fcaba"
+      ],
+      "member": "exact-five-detached-four-star-and-pair-all-supports-unpadded/COVERAGE.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-four-star-and-pair-all-supports-unpadded.tgz"
+    },
+    "four-star-pair:actual-eta-subpacket-upgrade-without-padding.md": {
+      "bytes_git_sha256": [
+        2154,
+        "b32f3e325c89ef808484726c8b69e8bf9144635a",
+        "cf7348b0bac45f9ec48765fc54d0f1ac59d5fda2a5604cd84b80635c1456baf3"
+      ],
+      "container_bytes_git_sha256": [
+        741879,
+        "a7d9741c9322596d6e170d23ed0e3cbb3812b7ca",
+        "9532baf325ed32b5457b60e674e69fbe7f1569663a21f60b9d90bb1d4f4fcaba"
+      ],
+      "member": "exact-five-detached-four-star-and-pair-all-supports-unpadded/hand/actual-eta-subpacket-upgrade-without-padding.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-four-star-and-pair-all-supports-unpadded.tgz"
+    },
+    "four-star-pair:common-all-four-thresholds.md": {
+      "bytes_git_sha256": [
+        3782,
+        "3ba6e98d7bcf8b43216d44007a586febbca5c677",
+        "7d68c7196e282596c0780b61843d5c7b389d78375e7fbb9ed45babf66f046767"
+      ],
+      "container_bytes_git_sha256": [
+        741879,
+        "a7d9741c9322596d6e170d23ed0e3cbb3812b7ca",
+        "9532baf325ed32b5457b60e674e69fbe7f1569663a21f60b9d90bb1d4f4fcaba"
+      ],
+      "member": "exact-five-detached-four-star-and-pair-all-supports-unpadded/foundation/common-all-four-thresholds.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-four-star-and-pair-all-supports-unpadded.tgz"
+    },
+    "four-star-pair:detached-four-star-and-pair-unpadded-common-source-map.md": {
+      "bytes_git_sha256": [
+        7615,
+        "ebb52aa17d41027bb525fdd2d44e8bcb50a79701",
+        "811f011278a697077e1a9a7e8d0a09ceb68031abf6339f99d8a860bc24bd1cfb"
+      ],
+      "container_bytes_git_sha256": [
+        741879,
+        "a7d9741c9322596d6e170d23ed0e3cbb3812b7ca",
+        "9532baf325ed32b5457b60e674e69fbe7f1569663a21f60b9d90bb1d4f4fcaba"
+      ],
+      "member": "exact-five-detached-four-star-and-pair-all-supports-unpadded/hand/detached-four-star-and-pair-unpadded-common-source-map.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-four-star-and-pair-all-supports-unpadded.tgz"
+    },
+    "four-star-pair:robust-two-pair-stock-capped-residual.md": {
+      "bytes_git_sha256": [
+        6670,
+        "bdc713cb9105ae39ecc54b3631474a07670fe40c",
+        "e979702b3deb08692be701e9a27d8554aa2583ffe3944335b1df2762d26ceaa3"
+      ],
+      "container_bytes_git_sha256": [
+        741879,
+        "a7d9741c9322596d6e170d23ed0e3cbb3812b7ca",
+        "9532baf325ed32b5457b60e674e69fbe7f1569663a21f60b9d90bb1d4f4fcaba"
+      ],
+      "member": "exact-five-detached-four-star-and-pair-all-supports-unpadded/foundation/robust-two-pair-stock-capped-residual.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-four-star-and-pair-all-supports-unpadded.tgz"
+    },
+    "funded-seed": {
+      "bytes_git_sha256": [
+        8375,
+        "c0418fe16274ba48763777e6b48d306888c9f296",
+        "32f18416c533ad65b5410912d6f0ac39a1e5457f5707859ce85564202d37448f"
+      ],
+      "relative_release_slot": "manuscript-drafts/replay-w45-complete/hand/funded-seed-completion.md"
+    },
+    "mixed": {
+      "bytes_git_sha256": [
+        19312,
+        "03ca436fe51b95878ae2dc79d749c6a8847739a3",
+        "592a0234d146502bdda5dc5fa66642890839438eccd23df890b8d198b1c79bcb"
+      ],
+      "original_source": {
+        "container": "manuscript-drafts/replay-w3-complete/W3.tar.xz",
+        "container_identity": [
+          16556,
+          "6fed950898f90ec6ccd1aefa840c420117c42801",
+          "fa8f4e30186ddd54c5d838b27aa2d4a98376971f94913807cf268a658c30ce01"
+        ],
+        "member": "MIXED-ALTERNATIVE.md",
+        "source_identity": [
+          19285,
+          "2e3cb155beea8048c47945f35909ec6cb199335d",
+          "3811c63ab3967db14492d2cd78c020a8717a101cd7d0cb603a43551c3699fd67"
+        ]
+      },
+      "relative_release_slot": "manuscript-drafts/w36-diamond-selected-source/MIXED-ALTERNATIVE.md"
+    },
+    "paw:COVERAGE.md": {
+      "bytes_git_sha256": [
+        1778,
+        "fc1c6eee0cac8e6c1539fe63c4474a77df986aa9",
+        "b849a3d81ff0ec3154b27979af8a9aae1e1c8b183565a0ecde07706cc2201eb0"
+      ],
+      "container_bytes_git_sha256": [
+        333670,
+        "b2b70400a694cc1946011b8bc6ea0b3058dfe177",
+        "bf1683ef5b51dae20a5d1379d7e99565db3e9641db71d67ae9b6c9ce8c93908c"
+      ],
+      "member": "exact-five-detached-paw-all-supports-unpadded/COVERAGE.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-paw-all-supports-unpadded.tgz"
+    },
+    "paw:actual-eta-subpacket-upgrade-without-padding.md": {
+      "bytes_git_sha256": [
+        2154,
+        "b32f3e325c89ef808484726c8b69e8bf9144635a",
+        "cf7348b0bac45f9ec48765fc54d0f1ac59d5fda2a5604cd84b80635c1456baf3"
+      ],
+      "container_bytes_git_sha256": [
+        333670,
+        "b2b70400a694cc1946011b8bc6ea0b3058dfe177",
+        "bf1683ef5b51dae20a5d1379d7e99565db3e9641db71d67ae9b6c9ce8c93908c"
+      ],
+      "member": "exact-five-detached-paw-all-supports-unpadded/hand/actual-eta-subpacket-upgrade-without-padding.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-paw-all-supports-unpadded.tgz"
+    },
+    "paw:common-all-four-thresholds.md": {
+      "bytes_git_sha256": [
+        3782,
+        "3ba6e98d7bcf8b43216d44007a586febbca5c677",
+        "7d68c7196e282596c0780b61843d5c7b389d78375e7fbb9ed45babf66f046767"
+      ],
+      "container_bytes_git_sha256": [
+        333670,
+        "b2b70400a694cc1946011b8bc6ea0b3058dfe177",
+        "bf1683ef5b51dae20a5d1379d7e99565db3e9641db71d67ae9b6c9ce8c93908c"
+      ],
+      "member": "exact-five-detached-paw-all-supports-unpadded/foundation/common-all-four-thresholds.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-paw-all-supports-unpadded.tgz"
+    },
+    "paw:paw-detached-single-payer-unpadded-source-map.md": {
+      "bytes_git_sha256": [
+        5120,
+        "e1eaff656e5f92414844d762f9065dde23a4bb8f",
+        "244fb5d9bbe5ae63a65561880826ddb5039b87d28d24ce6798e333bab5c8dd7e"
+      ],
+      "container_bytes_git_sha256": [
+        333670,
+        "b2b70400a694cc1946011b8bc6ea0b3058dfe177",
+        "bf1683ef5b51dae20a5d1379d7e99565db3e9641db71d67ae9b6c9ce8c93908c"
+      ],
+      "member": "exact-five-detached-paw-all-supports-unpadded/hand/paw-detached-single-payer-unpadded-source-map.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-paw-all-supports-unpadded.tgz"
+    },
+    "paw:robust-two-pair-stock-capped-residual.md": {
+      "bytes_git_sha256": [
+        6670,
+        "bdc713cb9105ae39ecc54b3631474a07670fe40c",
+        "e979702b3deb08692be701e9a27d8554aa2583ffe3944335b1df2762d26ceaa3"
+      ],
+      "container_bytes_git_sha256": [
+        333670,
+        "b2b70400a694cc1946011b8bc6ea0b3058dfe177",
+        "bf1683ef5b51dae20a5d1379d7e99565db3e9641db71d67ae9b6c9ce8c93908c"
+      ],
+      "member": "exact-five-detached-paw-all-supports-unpadded/foundation/robust-two-pair-stock-capped-residual.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-paw-all-supports-unpadded.tgz"
+    },
+    "retention": {
+      "bytes_git_sha256": [
+        2159,
+        "2e71ce9cb933ffe899e23d22a3dea44135885968",
+        "d024ba269874431d6203e7c759d4392b28b6f7efc107f16f74f5af23dda96f0f"
+      ],
+      "relative_release_slot": "manuscript-drafts/replay-w40-complete/hand/two-agent-retention.md"
+    },
+    "triangle-star:COVERAGE.md": {
+      "bytes_git_sha256": [
+        2335,
+        "193a3a033ea82ce8529f14e378b55eb45885c30e",
+        "e7d3aad81186a1cc6e82312590e6ed4809f57f469b39cd8294758cfcdf666b84"
+      ],
+      "container_bytes_git_sha256": [
+        116659,
+        "b42a305b693033a1c50a1906cd50c488cb362bb9",
+        "3380da5ce653d422b35ff26607e3de08e2b5b07ef1acf913b6e0e28b701a9862"
+      ],
+      "member": "exact-five-detached-triangle-star-all-supports-unpadded/COVERAGE.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-triangle-star-all-supports-unpadded.tgz"
+    },
+    "triangle-star:actual-eta-subpacket-upgrade-without-padding.md": {
+      "bytes_git_sha256": [
+        2154,
+        "b32f3e325c89ef808484726c8b69e8bf9144635a",
+        "cf7348b0bac45f9ec48765fc54d0f1ac59d5fda2a5604cd84b80635c1456baf3"
+      ],
+      "container_bytes_git_sha256": [
+        116659,
+        "b42a305b693033a1c50a1906cd50c488cb362bb9",
+        "3380da5ce653d422b35ff26607e3de08e2b5b07ef1acf913b6e0e28b701a9862"
+      ],
+      "member": "exact-five-detached-triangle-star-all-supports-unpadded/hand/actual-eta-subpacket-upgrade-without-padding.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-triangle-star-all-supports-unpadded.tgz"
+    },
+    "triangle-star:common-all-four-thresholds.md": {
+      "bytes_git_sha256": [
+        3782,
+        "3ba6e98d7bcf8b43216d44007a586febbca5c677",
+        "7d68c7196e282596c0780b61843d5c7b389d78375e7fbb9ed45babf66f046767"
+      ],
+      "container_bytes_git_sha256": [
+        116659,
+        "b42a305b693033a1c50a1906cd50c488cb362bb9",
+        "3380da5ce653d422b35ff26607e3de08e2b5b07ef1acf913b6e0e28b701a9862"
+      ],
+      "member": "exact-five-detached-triangle-star-all-supports-unpadded/foundation/common-all-four-thresholds.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-triangle-star-all-supports-unpadded.tgz"
+    },
+    "triangle-star:detached-triangle-star-sole-star-unpadded-source-map.md": {
+      "bytes_git_sha256": [
+        4147,
+        "dc0bea513e316d263199be1518d2beddeffb1ce8",
+        "be6bc574f0338a2075d65ad7ef6716c2ac3ebfc70a0c6567cb644642a76c54d6"
+      ],
+      "container_bytes_git_sha256": [
+        116659,
+        "b42a305b693033a1c50a1906cd50c488cb362bb9",
+        "3380da5ce653d422b35ff26607e3de08e2b5b07ef1acf913b6e0e28b701a9862"
+      ],
+      "member": "exact-five-detached-triangle-star-all-supports-unpadded/hand/detached-triangle-star-sole-star-unpadded-source-map.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-triangle-star-all-supports-unpadded.tgz"
+    },
+    "triangle-star:robust-two-pair-stock-capped-residual.md": {
+      "bytes_git_sha256": [
+        6670,
+        "bdc713cb9105ae39ecc54b3631474a07670fe40c",
+        "e979702b3deb08692be701e9a27d8554aa2583ffe3944335b1df2762d26ceaa3"
+      ],
+      "container_bytes_git_sha256": [
+        116659,
+        "b42a305b693033a1c50a1906cd50c488cb362bb9",
+        "3380da5ce653d422b35ff26607e3de08e2b5b07ef1acf913b6e0e28b701a9862"
+      ],
+      "member": "exact-five-detached-triangle-star-all-supports-unpadded/foundation/robust-two-pair-stock-capped-residual.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-triangle-star-all-supports-unpadded.tgz"
+    },
+    "two-stars:COVERAGE.md": {
+      "bytes_git_sha256": [
+        3313,
+        "e66a3c5b1a6fb74582164099fdec0aa8fdd22cc1",
+        "04e81068fdf07506e2e76ce1e340db400f5c65a42c2909070a35805745a3f0d9"
+      ],
+      "container_bytes_git_sha256": [
+        521560,
+        "bcdf2ce5724d48fb77b6c08e4e2c03820547e25f",
+        "939fe099b886b4ddb8fbbab1dcff5fc769f6785c7cea731e075f7e81cfd98d41"
+      ],
+      "member": "exact-five-detached-stars-all-supports-unpadded/COVERAGE.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-stars-all-supports-unpadded.tgz"
+    },
+    "two-stars:robust-two-pair-stock-capped-residual.md": {
+      "bytes_git_sha256": [
+        6670,
+        "bdc713cb9105ae39ecc54b3631474a07670fe40c",
+        "e979702b3deb08692be701e9a27d8554aa2583ffe3944335b1df2762d26ceaa3"
+      ],
+      "container_bytes_git_sha256": [
+        521560,
+        "bcdf2ce5724d48fb77b6c08e4e2c03820547e25f",
+        "939fe099b886b4ddb8fbbab1dcff5fc769f6785c7cea731e075f7e81cfd98d41"
+      ],
+      "member": "exact-five-detached-stars-all-supports-unpadded/hand/robust-two-pair-stock-capped-residual.md",
+      "relative_release_slot": "manuscript-drafts/replay-w36-geometry/evidence/exact-five-detached-stars-all-supports-unpadded.tgz"
+    }
+  },
+  "unchanged_native_archives": true
+}

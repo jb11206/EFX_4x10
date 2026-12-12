@@ -1,0 +1,32 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Bowtie with peripheral pendant",
+  "id": "G14",
+  "mathematical_archive_sha256": "b19890de5b9c40c82cdee644e0ef1f6a182ee015babb20c1d99856d7f9f161e7",
+  "members_scanned_recursively": 1050,
+  "original_upstream_archive_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "a03fcfc8b0ea9c821159bae050dd1fdf3cdc8f52a9825174cad431d04052d72c"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-001",
+      "sha256": "e21f98440d7ddb6fed311619269416173a2ddc8b0b12f7796aadb8983aeb4fbc"
+    },
+    {
+      "bytes": 430553,
+      "file": "part-002",
+      "sha256": "7d61014e891f2669704ad44c271dd1138eaff86139aab0032b54dc5cf177ac57"
+    }
+  ],
+  "physical_key": "04 12 15 25 34 35 45",
+  "stdout_sha256": "eee91f69b5fdd912bab75d8c71913be63451daf274e9ed1a40717a3d348c7229"
+}

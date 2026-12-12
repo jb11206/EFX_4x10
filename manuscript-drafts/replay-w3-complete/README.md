@@ -1,0 +1,5 @@
+# Worksheet 3: actual selected-marker and attained-source foundation
+
+Verify SHA-256 `fa8f4e30186ddd54c5d838b27aa2d4a98376971f94913807cf268a658c30ce01` of `W3.tar.xz` and extract in an empty offline directory. Read `PROOF.md` and run `python3 -IBS check.py`. The original proof starts from the actual weak common-favourite bad profile, establishes the genuine simultaneous upper gap, and proves all four actual one-free appointed maxima and the exact single-coordinate and lower-gap slice steps. Different designated sources need not share owners. The weak 3+1 complete-or-funded hand input is explicitly included; W3 does not call the stronger mixed four-funded completion or W2.
+
+An independent read checked the actual bare-holder displacement and two-spare cycle. The new cold physical control checks 16,200 repair-nomination instances, 1,944 witness maps and 2,016 physical cycles and rejects four mutations. These are scope and ownership checks, not a replacement for the written inequality arguments.

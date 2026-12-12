@@ -1,0 +1,36 @@
+{
+  "archive_sha256": "734507ea6949457e744eb4c9abd019f1f36f698a868944d8babef5d8a49fa8c2",
+  "archive_bytes": 1246268,
+  "parts": [
+    {
+      "file": "PRO79-SOURCE-CONTINUATION.tgz.part-00",
+      "bytes": 216000,
+      "sha256": "ce412313a10fe07dbaa6963a708810aa954167eb1ad077d4045346370830e539"
+    },
+    {
+      "file": "PRO79-SOURCE-CONTINUATION.tgz.part-01",
+      "bytes": 216000,
+      "sha256": "c0c556bac596e42e3a23f587876a6e26f262858640ac397522f46f234d16768e"
+    },
+    {
+      "file": "PRO79-SOURCE-CONTINUATION.tgz.part-02",
+      "bytes": 216000,
+      "sha256": "793c7f72efa7059bf591dd3660156ccb047110578a6e121d20b550f9208660b2"
+    },
+    {
+      "file": "PRO79-SOURCE-CONTINUATION.tgz.part-03",
+      "bytes": 216000,
+      "sha256": "8865ff0f0eb10eaa353d2e39864400dc5b24d671ac7c93e75fc7ba8287f602fe"
+    },
+    {
+      "file": "PRO79-SOURCE-CONTINUATION.tgz.part-04",
+      "bytes": 216000,
+      "sha256": "14b1fa6f2c826dcc81a60ed77d0c468f8cbd851d6076b0db20cf3a28f70cb2f7"
+    },
+    {
+      "file": "PRO79-SOURCE-CONTINUATION.tgz.part-05",
+      "bytes": 166268,
+      "sha256": "5d44a89a8c43388be2db8875efb66d3bdaff990becce4129dd01b09165ad171a"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Network controls active: new sockets denied. Only the extracted candidate follows.
+W111 fourteen edges, two active, triangle, exact cover three: 6,051 / 6,051 (4,367 actual cap-eligible). 18 -> 12; all 453 final paired projections joined to 6 + 2 + 1 + 3 physically checked hand exits. Regenerated final atlas (inflated bytes) daaf0b1959f6ee24a4f7558a0c1797c238815107f4cd8b17627580d26c85256e.
+W117 fifteen edges, two active, triangle, exact cover three: 3,252 / 3,252. Both oriented source lists agree: 0e116c257688ab4de4f424a7a3789be3dc98a2e9ce9bd2cce2ab01731e6feed4. 8 baseline, 2 survivors, 2 distinct complete physical allocations at 4 original B source slots.
+SHARED original no-K4 105/105; original row cap 521 rooted plus 5 shifted-first-clique charts; both hand constructor licences checked.

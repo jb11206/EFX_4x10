@@ -1,0 +1,59 @@
+{
+  "catalogue_sha256": "0f996d3c4f122af036a716004553da970ee2307ef0e9f18837cb79c4b4d23874",
+  "final_source_spare_counts": [
+    [
+      [
+        3,
+        3,
+        3,
+        "triple"
+      ],
+      5747
+    ],
+    [
+      [
+        4,
+        2,
+        3,
+        "private"
+      ],
+      24372
+    ],
+    [
+      [
+        4,
+        2,
+        3,
+        "shared"
+      ],
+      9312
+    ]
+  ],
+  "final_source_spare_total": 39431,
+  "stages": [
+    {
+      "exact_ledger_equal": true,
+      "published_file_sha256": "5d2d049fe954f9dc6246f4e9804e7070e5247ad15faf881808c40de2d903058b",
+      "stage": "base",
+      "support_count": 649
+    },
+    {
+      "exact_ledger_equal": true,
+      "published_file_sha256": "5c76ecc595d53de345f29cb1d808154c1126644d3b1c0fd0f7076f09e7ee84d7",
+      "stage": "escrow",
+      "support_count": 523
+    },
+    {
+      "exact_ledger_equal": true,
+      "published_file_sha256": "5ccc4fcbb134ad5af404b7da0dfec5411bb2f2f6abbbd3493d231ffc394c235b",
+      "stage": "spare",
+      "support_count": 517
+    },
+    {
+      "exact_ledger_equal": true,
+      "published_file_sha256": "cc29b27d7a7b904fcd3aa1dea368e3dd6a1fec45e9436c4cfdfec86cebd5449a",
+      "stage": "reciprocity",
+      "support_count": 513
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "final_download_accepted": false,
+  "format": "w36-archived-ledger-consumer-roles-1",
+  "historical_check_not_the_final_mathematical_route": {
+    "earlier_printed_bulk_net_is_not_a_new_price_result": 275,
+    "native_source_is_navigation_only": false,
+    "new_or_independent_whole_case_credit": 0,
+    "reads_28_original_named_keys_in_tranche_order": true,
+    "repaired_parent_names_explicitly_bookkeeping_only": 28,
+    "repaired_parent_separates_conservative_from_conditional_remaining": [
+      1028,
+      1005
+    ]
+  },
+  "historical_navigation": {
+    "all_href_destinations_removed_individually_and_collectively_preserve_the_ledger_string_checks": true,
+    "classification_of_106_distinct_historical_destinations": {
+      "conditional-no-credit": 1,
+      "double-D29-subfamily-superseded-as-separate-carrier": 6,
+      "historical-census-not-price-evidence": 1,
+      "historical-full-route-replaced-by-actual-full-nominee": 42,
+      "historical-individual-credit-no-independent-ownership": 27,
+      "in-page-historical-heading-anchor": 1,
+      "old-seven-prices-replaced-by-physical-pure-four-checks": 11,
+      "optional-independent-formalisation": 1,
+      "real-retained-selected-source": 3,
+      "retained-double-original": 13
+    },
+    "distinct_hrefs_per_copy": 106,
+    "href_destination_urls_retrieved_by_native_checker": false,
+    "href_occurrences_per_copy": 114,
+    "includes_genuinely_needed_paid_evidence_outside_ledger_checks": true,
+    "ordered_href_utf8_list_sha256": "f0e30c26ad1821172f6cfba5b98f383bd2b0569a2ab83b78f5d49bf8fc399d57"
+  },
+  "indexed_math_data": {
+    "distinct_original_keys": 28,
+    "ledger_load_lines_in_the_real_checker": {
+      "block": [
+        87,
+        88
+      ],
+      "compact": [
+        90,
+        92
+      ],
+      "ends": [
+        82,
+        83,
+        85
+      ],
+      "previous": [
+        94,
+        97,
+        99,
+        101,
+        105
+      ],
+      "raw": [
+        78,
+        79
+      ],
+      "text": [
+        81,
+        83,
+        86,
+        98
+      ]
+    },
+    "link_labels_with_direct_string_dependencies": [
+      {
+        "embedded_in_literal_tranche_marker": false,
+        "evidence": "lost literal key (0,6,15,24)",
+        "exact_label_utf8_bytes": [
+          49335,
+          49351
+        ],
+        "line": 328,
+        "old_destination_sha256": "a41fd801689fe04c302e55d283ccb217c88b82209bb29976de74e9990acfb265",
+        "old_visible_label": "book (0,6,15,24)",
+        "physical_key": [
+          0,
+          6,
+          15,
+          24
+        ]
+      },
+      {
+        "embedded_in_literal_tranche_marker": false,
+        "evidence": "lost literal key (0,2,24,29)",
+        "exact_label_utf8_bytes": [
+          49382,
+          49398
+        ],
+        "line": 328,
+        "old_destination_sha256": "2de5c1c265b0d3f52660ab2a3ae0df7335a5d1206dfe91930ab115c40f587288",
+        "old_visible_label": "book (0,2,24,29)",
+        "physical_key": [
+          0,
+          2,
+          24,
+          29
+        ]
+      },
+      {
+        "embedded_in_literal_tranche_marker": true,
+        "evidence": "missing exact tranche marker",
+        "exact_label_utf8_bytes": [
+          49803,
+          49819
+        ],
+        "line": 330,
+        "old_destination_sha256": "ebf34a6d9823f476faf0a7ba6e1e7097291de3428ec47d4adeddf5883a27a8b3",
+        "old_visible_label": "book (0,6,15,27)",
+        "physical_key": [
+          0,
+          6,
+          15,
+          27
+        ]
+      },
+      {
+        "embedded_in_literal_tranche_marker": true,
+        "evidence": "missing exact tranche marker",
+        "exact_label_utf8_bytes": [
+          50173,
+          50189
+        ],
+        "line": 332,
+        "old_destination_sha256": "1e9bee2eb7c116a17239479883980fa93769a2a02b6337e87800bab51c2fdcf8",
+        "old_visible_label": "book (0,6,15,25)",
+        "physical_key": [
+          0,
+          6,
+          15,
+          25
+        ]
+      },
+      {
+        "embedded_in_literal_tranche_marker": true,
+        "evidence": "missing exact tranche marker",
+        "exact_label_utf8_bytes": [
+          50534,
+          50550
+        ],
+        "line": 334,
+        "old_destination_sha256": "5a6730ae83b7ce3f25eaa9609bc2988b7e51526cfbdcf92c5cb60539e7546faa",
+        "old_visible_label": "book (0,6,15,29)",
+        "physical_key": [
+          0,
+          6,
+          15,
+          29
+        ]
+      },
+      {
+        "embedded_in_literal_tranche_marker": false,
+        "evidence": "lost literal key (0,6,11,21)",
+        "exact_label_utf8_bytes": [
+          53928,
+          53944
+        ],
+        "line": 358,
+        "old_destination_sha256": "3ba909ae70450aab06b781b0dc950b36dc4f697b4b57c6d330e03ba3b24f6111",
+        "old_visible_label": "book (0,6,11,21)",
+        "physical_key": [
+          0,
+          6,
+          11,
+          21
+        ]
+      },
+      {
+        "embedded_in_literal_tranche_marker": false,
+        "evidence": "lost literal key (0,3,21,24)",
+        "exact_label_utf8_bytes": [
+          54076,
+          54102
+        ],
+        "line": 358,
+        "old_destination_sha256": "60eaaafa690a5c94839b879ff0b24cf3efe2890ce9e7b63ca0905734f4fc71d2",
+        "old_visible_label": "canonical book (0,3,21,24)",
+        "physical_key": [
+          0,
+          3,
+          21,
+          24
+        ]
+      }
+    ],
+    "literal_tranche_markers": 23,
+    "ordered_28_native_key_list_sha256": "7ecfa71e05fe1806ba21f0ec5cc3ddff206aec0aedf7f9faba376f2e7ec7d771",
+    "other_107_complete_link_constructs_can_be_removed_collectively_before_the_string_predicates": true,
+    "tranche_transcript_sha256": "fad7662c39339170c78ba97788d89492af9c8b8f3e9261d2ce2e9ac761cdd700"
+  },
+  "negative_controls": [
+    "flatten every link to visible words, losing the three square-bracketed tranche markers",
+    "erase the seven named-key labels",
+    "exchange two tranche headings at the same row count",
+    "treat a prose-preserving href removal as the immutable native source",
+    "erase final published ledger comparison",
+    "replace the special compressed three-key assertion by an arbitrary tuple"
+  ],
+  "new_scientific_execution": false,
+  "object_id_fields": [
+    "bytes",
+    "Git blob",
+    "SHA-256"
+  ],
+  "raw_input_handling": "Keep both original complete bodies unchanged. The 114 hrefs are historical navigation, but the enclosing file, exact markers, seven visible link labels, and 28 names are native inputs. A modified historical body is not admitted by either immutable SHA/Git chain. A disclosure gate may not grant general Markdown or URL permission based on this report.",
+  "same_23_tranche_table": [
+    3517,
+    "c1dd337505f55db34621c0c8b1fa1a3e53df9801",
+    "417b87b047ba26f43e03a74de1ce42280dfdb12596db3d391280831ebfe7cd2e"
+  ],
+  "same_check": [
+    5403,
+    "58c049caf82c1c9409ec7537d7a0d43f6b6e9c64",
+    "982c3f2e2f2b4bde99b81a35466f574de026fc1f88bfd4f82fa5381796cddc03"
+  ],
+  "same_historical_subtraction_output_record": [
+    75480,
+    "463d8052539eec3f397a441b62cc0348fec5c13d",
+    "952ac3b90acfd78476354a73f4faec655cae988595666b252a4e3ad0bdd41b3a"
+  ],
+  "same_ledger": [
+    55833,
+    "f1070fbc2eab7f66a3d952674aee15f815e0269f",
+    "6202461f6f3623812db3d09a9fde802c51a3ae6a34bfebb8f94a1150bd5270e1"
+  ],
+  "same_repaired_output_record": [
+    148979,
+    "40d5bfa8c7a62fffb205ec5e3c0a35b4b0921bfd",
+    "c8d7a1843a626bd1bc4a484deea4935f4a78e5ceff21030b8fc291cd8d1079d4"
+  ],
+  "same_repaired_parent": [
+    5288,
+    "8b7fc5826575c1d6d57a5dd54c155b582153b26d",
+    "2552e92cf927f463b0f1a72a634bafa4a67094932002450bf29364fa99bbae27"
+  ],
+  "scope": "Two originally checked native branches. Static literal-use and file identity evidence only; no historical program executed and no whole W36 acceptance is issued.",
+  "two_source_placements": {
+    "ranked": {
+      "checksum_manifests_naming_this_exact_ledger": [
+        "whole-two-adjacent-original-v1/SHA256SUMS",
+        "whole-two-adjacent-original-v1/previous/SHA256SUMS",
+        "whole-two-adjacent-original-v1/previous/previous/SHA256SUMS",
+        "whole-two-adjacent-original-v1/previous/previous/previous/SHA256SUMS",
+        "whole-two-adjacent-original-v1/previous/previous/previous/previous/SHA256SUMS",
+        "whole-two-adjacent-original-v1/previous/previous/previous/previous/previous/SHA256SUMS",
+        "whole-two-adjacent-original-v1/previous/previous/previous/previous/previous/previous-audit/SHA256SUMS",
+        "whole-two-adjacent-original-v1/previous/previous/previous/previous/previous/previous-audit/previous/SHA256SUMS"
+      ],
+      "constituent_files": [
+        [
+          "manuscript-drafts/replay-w36-ranked-shift/w36-ranked-reader.part00",
+          316658,
+          "546d861c4c038838518b6c9032f218cbacf0a706",
+          "88e927dd5135d2f26885f74c00ce5cec2b530e6e697055bd3a8d7da98622e0fd"
+        ],
+        [
+          "manuscript-drafts/replay-w36-ranked-shift/w36-ranked-reader.part01",
+          316658,
+          "2a5a03f47834f5afdc00c9182a2335498337fe4d",
+          "f8ee6382f60466603cf428d433bb8daba883513be2a5939671d387f45054acc5"
+        ],
+        [
+          "manuscript-drafts/replay-w36-ranked-shift/w36-ranked-reader.part02",
+          316658,
+          "faa45089fac0b9df9c1f957550d95da2c430bd81",
+          "fa1701ab36584ed28cccf8f10ce45ace7498ef939203c127572333f8ff609677"
+        ],
+        [
+          "manuscript-drafts/replay-w36-ranked-shift/w36-ranked-reader.part03",
+          316658,
+          "73ef49a08a6e2a90bbc2b28f069062c6fe924cb9",
+          "213e9d6f7b49e947e4b4d1f07748c9a1367a56aec700575a931bbf536ca33264"
+        ]
+      ],
+      "immediate_reader": "whole-two-adjacent-original-v1/previous/previous/previous/previous/previous/previous-audit/previous/check.py",
+      "inner_container": [
+        537832,
+        "eb5f74d183bdcc145ff40cda3cb5d1dbf052d0e9",
+        "845f243847b38bd37b2344ea1f7caf0156103a276ffa56a2ba6e27aaa7195ca4"
+      ],
+      "inner_container_parts": [
+        "analytical-continuation/funded-pair-5-min-cover-two/diamond-triangle/whole-two-adjacent-original-v1.tar.xz.part-00",
+        "analytical-continuation/funded-pair-5-min-cover-two/diamond-triangle/whole-two-adjacent-original-v1.tar.xz.part-01",
+        "analytical-continuation/funded-pair-5-min-cover-two/diamond-triangle/whole-two-adjacent-original-v1.tar.xz.part-02"
+      ],
+      "joined_bytes_git_sha256": [
+        1266632,
+        "0daac67568350d3066852e8e0b01021db93e7de2",
+        "814110e13f50de33ff1be657f290fcb65d5ff374476661522455d810f92a7ad6"
+      ],
+      "ledger_relative_to_inner_container": "whole-two-adjacent-original-v1/previous/previous/previous/previous/previous/previous-audit/previous/ledger-main-7c18d22.md",
+      "parent_output_index": [
+        148979,
+        "40d5bfa8c7a62fffb205ec5e3c0a35b4b0921bfd",
+        "c8d7a1843a626bd1bc4a484deea4935f4a78e5ceff21030b8fc291cd8d1079d4"
+      ],
+      "repaired_parent": "whole-two-adjacent-original-v1/previous/previous/previous/previous/previous/previous-audit/check.py"
+    },
+    "three": {
+      "checksum_manifests_naming_this_exact_ledger": [
+        "bare-wide-positive-audit-v1/SHA256SUMS",
+        "bare-wide-positive-audit-v1/previous/SHA256SUMS"
+      ],
+      "constituent_files": [
+        [
+          "manuscript-drafts/replay-w36-three-historical/w36-three-reader.part00",
+          408564,
+          "ce8e6ddd7e93805a35b62c7aac69177a57fa0446",
+          "bdb3ed196e43d7ce68068ce5758ef85c7abe3fc6f3a7c2452dc21281168c591a"
+        ],
+        [
+          "manuscript-drafts/replay-w36-three-historical/w36-three-reader.part01",
+          408564,
+          "566e3455ec348c6c94b579e596fe48bd0cf1af2c",
+          "c92723a3a4d2d07e6e7611e1961bfe1ec499066c3081d2eff5ecb48652c33594"
+        ],
+        [
+          "manuscript-drafts/replay-w36-three-historical/w36-three-reader.part02",
+          408564,
+          "abfee3325ae014222eacae5a87092d1d8b9b0707",
+          "b75c263efd2494e528155114015f38f08b8ead5a7f1e167d2f1662c4a9b40883"
+        ],
+        [
+          "manuscript-drafts/replay-w36-three-historical/w36-three-reader.part03",
+          408564,
+          "f57ad856b3ad5f799b60070a82fdf237dd250726",
+          "f59d5e38e6a0d3c08e30666a71bd3b35afbef5590a0b42c85a2428d1501e4e9c"
+        ],
+        [
+          "manuscript-drafts/replay-w36-three-historical/w36-three-reader.part04",
+          408564,
+          "89feeff8b126f440fa2fa6d00877797bd61ab213",
+          "576bff5c833704c65c0759df09d655726164f291cc7fc7f2cea51ea9ddc75f18"
+        ],
+        [
+          "manuscript-drafts/replay-w36-three-historical/w36-three-reader.part05",
+          408560,
+          "9ead77307f0b406766ccf257b9acd0a5aa80f417",
+          "ee0e67b2f81b6f84adfb78d4bf649c52f6aadd8a3d64101349369c6e9bb22d4b"
+        ]
+      ],
+      "immediate_reader": "bare-wide-positive-audit-v1/previous/check.py",
+      "inner_container": [
+        41840,
+        "ed04211db5d3344340eb5e6e235c7c35a386f797",
+        "4d2d97029f28a624d32ed5c8db4cf4b7b458c8e5fb1d5ddd14017c52ce0e6409"
+      ],
+      "inner_container_parts": [
+        "analytical-continuation/funded-pair-5-min-cover-two/diamond-triangle/bare-wide-positive-audit-v1.tar.xz"
+      ],
+      "joined_bytes_git_sha256": [
+        2451380,
+        "ee827a1907fe568acb48c2342505bc290e7872ab",
+        "ec9bd3c458e3b6feb76c6ec2e1d1c8dd7ecfd36092567b22c9f798ea01b6720d"
+      ],
+      "ledger_relative_to_inner_container": "bare-wide-positive-audit-v1/previous/ledger-main-7c18d22.md",
+      "parent_output_index": [
+        148979,
+        "40d5bfa8c7a62fffb205ec5e3c0a35b4b0921bfd",
+        "c8d7a1843a626bd1bc4a484deea4935f4a78e5ceff21030b8fc291cd8d1079d4"
+      ],
+      "repaired_parent": "bare-wide-positive-audit-v1/check.py"
+    }
+  }
+}

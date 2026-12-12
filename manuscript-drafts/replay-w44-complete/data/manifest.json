@@ -1,0 +1,61 @@
+{
+  "parts": [
+    [
+      "w44-00.xzpart",
+      "74387c537b50d5b13d89fb842e7bbf951a47b3fbc7e702eec5a449bb81bc2b9e",
+      2500000
+    ],
+    [
+      "w44-01.xzpart",
+      "3c40199551a3302b4c371eaeb8508b3a152625a733d2e28682df5905bf392c08",
+      2500000
+    ],
+    [
+      "w44-02.xzpart",
+      "7b15e3f75160aec1ae1bd26656149cecf6dbeca3c9a2f077ea1183ac6b47da0d",
+      2500000
+    ],
+    [
+      "w44-03.xzpart",
+      "c973e17ef082a995d54ac7976717d7f36dc087eafc66ec3273fd9bc8b3e3f79b",
+      2500000
+    ],
+    [
+      "w44-04.xzpart",
+      "d62e846e36ab036ced12f95cfe4a2a5435310f66c64675c64e3ec2beaabde50e",
+      2500000
+    ],
+    [
+      "w44-05.xzpart",
+      "bd7896ab5821280df1bcca29b12bf3fefc7ef4b0ad4b4db1f936b10e19081cc2",
+      2500000
+    ],
+    [
+      "w44-06.xzpart",
+      "84d493daac3981dee680b072f833046e155d12dfdd3df2c6db3c32b699fec7b6",
+      2500000
+    ],
+    [
+      "w44-07.xzpart",
+      "67e89b79335266f762fc05c29dc94ca8c343e983e233370e2f5917fa44ccbfcb",
+      2500000
+    ],
+    [
+      "w44-08.xzpart",
+      "25d3f32993f0121455cf6054285fb8bd17e44656c96becef19311f7fc33c9fec",
+      2500000
+    ],
+    [
+      "w44-09.xzpart",
+      "2eb3dffed1e8345e04ade4ecaa958a7345ab43ca23522f14c0f9492a198c0952",
+      2500000
+    ],
+    [
+      "w44-10.xzpart",
+      "b1b3844d237eda962cfea183a30620e386e3ce4e60904bbaefc6322e0e9b2ad9",
+      729552
+    ]
+  ],
+  "whole": "e2afd5fc2431bfcfb4b36b5157575a8dfd54dd39fed13de466bd9d57ae3bbbb3",
+  "layout": "7a9cb07adbb7b35c6a26101fe544b1b76b8d204c741ec2471790f2f51e2b2f33"
+}

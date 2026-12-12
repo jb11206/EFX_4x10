@@ -1,0 +1,76 @@
+{
+  "base_sha256": "b96a26f6259cb1d84ba8d28d0c13e2387d237b893b8c652463d8841e89ed1b97",
+  "files": [
+    {
+      "bytes": 1438,
+      "mode": 420,
+      "path": "README.md",
+      "previous_sha256": "551f15c596dc0599e60470c96bb5c9d811c89e04fe758dd3770dc6614bd0f24a",
+      "sha256": "49ed9d9b765fde65531a1b21b083a05232f2298463baee1b0c35778ff791cb37"
+    },
+    {
+      "bytes": 12625,
+      "mode": 420,
+      "path": "SHA256.json",
+      "previous_sha256": "ba5a7a3c0940909f8eb97d24fde57f2bc4d2dd4eb6610c9f42b30340c829a29b",
+      "sha256": "0a5f64e87469e9ad64eb3743f8e5b1d71c9380651082995148f31adf6097fac6"
+    },
+    {
+      "bytes": 4813,
+      "mode": 420,
+      "path": "replay.py",
+      "previous_sha256": "396a63cd323e66879bd71ecdea545893436610d7cab807fa57e5cdeae4191b58",
+      "sha256": "ac96981b3e0e25b932994dc807b0f5264b538468c932e5c00dabb1e9dfd2bba2"
+    },
+    {
+      "bytes": 5264,
+      "mode": 420,
+      "path": "w107-fallback/BASELINE-COMPACT-POINTWISE.py",
+      "previous_sha256": null,
+      "sha256": "322efdf876cbbc69dc04546be62735d7b6f4ec089a78e40eeceaf97b07eee79d"
+    },
+    {
+      "bytes": 761,
+      "mode": 420,
+      "path": "w107-fallback/EXACT-ARITHMETIC.py",
+      "previous_sha256": null,
+      "sha256": "056014ba28e44f3c8e4c59e86408c2467469716150b6d5221d5d489649e5c164"
+    },
+    {
+      "bytes": 4962,
+      "mode": 420,
+      "path": "w107-fallback/INDEPENDENT-RANKED-COMPACT.py",
+      "previous_sha256": null,
+      "sha256": "757aa13145ac524a67fee663b35c43c45d844ee9f97ed26baab9a0fc9f4c015b"
+    },
+    {
+      "bytes": 1255,
+      "mode": 420,
+      "path": "w107-fallback/README.md",
+      "previous_sha256": null,
+      "sha256": "92f92ffb4265037280c02431e5b3e643c6981db413a43ac0a2ac6cf8cff537a7"
+    },
+    {
+      "bytes": 2726,
+      "mode": 420,
+      "path": "w107-fallback/check-original.py",
+      "previous_sha256": null,
+      "sha256": "d1524597980eddb9826043e705a02e8c4cceebd8b347861e06568d1b3046b89a"
+    },
+    {
+      "bytes": 1755,
+      "mode": 420,
+      "path": "w107-fallback/g4-parent.py",
+      "previous_sha256": null,
+      "sha256": "a949e43a4dc2dc58d0faecfc0811f3209f9a6948763d8eb439f75f7f8fb41a05"
+    },
+    {
+      "bytes": 10918,
+      "mode": 420,
+      "path": "w107-fallback/ranked_gate.py",
+      "previous_sha256": null,
+      "sha256": "5329f15aa2b5cc860689ea9d5188a8a15b9da986f26e9c7c25af9d69461d0957"
+    }
+  ],
+  "format": "W65 verified overlay v1"
+}

@@ -1,0 +1,7 @@
+# Original Worksheet 5: exact cones for the double-hybrid dispatch
+
+These receipts address the double-hybrid alternative of the [two-nomination dispatch](PRO05-PRIVATE-ADJACENT-TWO-NOMINATION-DISPATCH.md), with the original mathematical bridge stated in the [proof note](PRO05-PRIVATE-ADJACENT-DOUBLE-HYBRID-CLOSED.md). The [separate reverse append](PRO05-PRIVATE-ADJACENT-FAILED-CUT-REVERSE-APPEND-CLOSED.md) closes every actual failed cut. See [the full 0/1/2 proof map](PRO05-ORIGINAL-0-2-CLOSED.md) for all other cases. This is written and exact evidence, not Lean.
+
+Download the [first](double-hybrid.tgz.part-01) and [second](double-hybrid.tgz.part-02) source parts. Concatenate them in their numbered order, and check SHA-256 `b964614e907be510ed7ca50275cd98c0c30eb915e6f0e4415aaf1ee0d3d7e83a` before extracting. Verify the 13 internal hashes with `sha256sum -c SHA256SUMS-DOUBLE-HYBRID`. Use the proof note's supplied standard-library replay commands.
+
+**Recorded calculation.** The earlier archive (SHA-256 `e6c10524aa1e1111c709d655385177b997a64b8430c30989f0161f85840ec893`) gave 100/311/397, 105/404/519, 40/27/28 and 167/530/638 (used physical clauses / exact integer cancellations / positive RUP). Only the hand-note presentation, references, normalised archive headers and the affected manifest entries differ here. Both Python programs and the four compressed numerical inputs are byte-identical. These are prior results, not a new run.

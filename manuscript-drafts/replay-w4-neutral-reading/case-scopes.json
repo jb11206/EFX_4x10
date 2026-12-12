@@ -1,0 +1,1041 @@
+[
+  {
+    "id": 1,
+    "kind": "foundation",
+    "edge_counts": [],
+    "description": "At least two distinct weak favourite choices can be made across different agents. A complete literal EFX allocation must exist, including at weak prices."
+  },
+  {
+    "id": 2,
+    "kind": "foundation",
+    "edge_counts": [],
+    "description": "A common weak favourite and an actual partial literal EFX allocation paying every agent at least its own value of that good. Some complete literal EFX allocation must exist."
+  },
+  {
+    "id": 3,
+    "kind": "foundation",
+    "edge_counts": [],
+    "description": "A hypothetical obstruction outside cases 1 and 2. Obtain the common positive generic bad marker, per-nominee attained one-free witnesses at the same prices, their eligible upper bounds, and the justified changes of marker."
+  },
+  {
+    "id": 4,
+    "kind": "foundation",
+    "edge_counts": [],
+    "description": "At that single bad marker prove the actual activity split, existence somewhere of a different-sponsor disjoint matching if two paid edges are disjoint, the impossible geometric cells and the physical case dispatch."
+  },
+  {
+    "id": 5,
+    "kind": "terminal",
+    "edge_counts": [
+      0,
+      1,
+      2
+    ],
+    "description": "The genuine common marked obstruction has 0, 1 or 2 distinct paid ordinary pairs. All actual payer books and activity patterns are included."
+  },
+  {
+    "id": 6,
+    "kind": "terminal",
+    "edge_counts": [
+      3
+    ],
+    "description": "The genuine common marked obstruction has 3 distinct paid ordinary pairs. All actual payer books and activity patterns are included."
+  },
+  {
+    "id": 7,
+    "kind": "terminal",
+    "edge_counts": [
+      4
+    ],
+    "description": "The genuine common marked obstruction has 4 distinct paid ordinary pairs. All actual payer books and activity patterns are included."
+  },
+  {
+    "id": 8,
+    "kind": "terminal",
+    "edge_counts": [
+      17
+    ],
+    "description": "The genuine common marked obstruction has 17 distinct paid ordinary pairs. All actual payer books and activity patterns are included."
+  },
+  {
+    "id": 9,
+    "kind": "terminal",
+    "edge_counts": [
+      18
+    ],
+    "description": "The genuine common marked obstruction has 18 distinct paid ordinary pairs. All actual payer books and activity patterns are included."
+  },
+  {
+    "id": 10,
+    "kind": "terminal",
+    "edge_counts": [
+      19
+    ],
+    "description": "The genuine common marked obstruction has 19 distinct paid ordinary pairs. All actual payer books and activity patterns are included."
+  },
+  {
+    "id": 11,
+    "kind": "terminal",
+    "edge_counts": [
+      20
+    ],
+    "description": "The genuine common marked obstruction has 20 distinct paid ordinary pairs. All actual payer books and activity patterns are included."
+  },
+  {
+    "id": 12,
+    "kind": "terminal",
+    "edge_counts": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "description": "The genuine common marked obstruction has 21 through 36 distinct paid ordinary pairs. All actual payer books and activity patterns are included."
+  },
+  {
+    "id": 13,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the physical graph is the five-spoke star; maximum personal book size is exactly 3; the two actual payer books are disjoint."
+  },
+  {
+    "id": 14,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the physical graph is the five-spoke star; maximum personal book size is exactly 3; the two actual payer books intersect."
+  },
+  {
+    "id": 15,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the physical graph is the five-spoke star; maximum personal book size is exactly 4; the other real payer signs exactly one actual spoke."
+  },
+  {
+    "id": 16,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the physical graph is the five-spoke star; maximum personal book size is exactly 4; the other real payer signs at least two actual spokes."
+  },
+  {
+    "id": 17,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows, the same-centre-leaves triangle graph, and maximum personal book size exactly 3. Equivalent uncoloured shape: triangle abc and two leaves ax, ay at the same vertex. A genuine distinct-sponsor disjoint matching is required."
+  },
+  {
+    "id": 18,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows, the same-centre-leaves triangle graph, and maximum personal book size exactly 4. Equivalent uncoloured shape: triangle abc and two leaves ax, ay at the same vertex. A genuine distinct-sponsor disjoint matching is required."
+  },
+  {
+    "id": 19,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the triangle has leaves on distinct triangle vertices (edges ab,ac,bc,ax,by); maximum personal book size exactly 3."
+  },
+  {
+    "id": 20,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the triangle has leaves on distinct triangle vertices (edges ab,ac,bc,ax,by); maximum personal book size exactly 4."
+  },
+  {
+    "id": 21,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; graph K₄ minus one edge, no other ordinary edges; at least one actual row pays all five edges."
+  },
+  {
+    "id": 22,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; graph K₄ minus one edge, no other ordinary edges; neither actual active row pays all five edges."
+  },
+  {
+    "id": 23,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; unbalanced adjacent double-star (a centre edge, three private leaves at its larger centre, one private leaf at its smaller centre); centre-edge payer set is only the larger-side row."
+  },
+  {
+    "id": 24,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; unbalanced adjacent double-star (a centre edge, three private leaves at its larger centre, one private leaf at its smaller centre); centre-edge payer set is both centre rows."
+  },
+  {
+    "id": 25,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; unbalanced adjacent double-star (a centre edge, three private leaves at its larger centre, one private leaf at its smaller centre); centre-edge payer set is only the smaller-side row."
+  },
+  {
+    "id": 26,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 2. At the designated maximum-height row's real one-free source the two ordinary continuers include a funded physical pair."
+  },
+  {
+    "id": 27,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 2. At the designated maximum-height row's real one-free source the two ordinary continuers both hold funded trios."
+  },
+  {
+    "id": 28,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 3. At the designated maximum-height row's real one-free source the two ordinary continuers include a funded physical pair."
+  },
+  {
+    "id": 29,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 3. At the designated maximum-height row's real one-free source the two ordinary continuers both hold funded trios."
+  },
+  {
+    "id": 30,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 4. At the designated maximum-height row's real one-free source the two ordinary continuers include a funded physical pair."
+  },
+  {
+    "id": 31,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 4. At the designated maximum-height row's real one-free source the two ordinary continuers both hold funded trios."
+  },
+  {
+    "id": 32,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly 3 active rows; physical diamond; a real distinct-sponsor disjoint matching exists; no actual full payer; no indispensable row (all rows ready). Restricted to the complement of the previously certified exact keys in this slice."
+  },
+  {
+    "id": 33,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly 4 active rows; physical diamond; a real distinct-sponsor disjoint matching exists; no actual full payer; no indispensable row (all rows ready). Restricted to the complement of the previously certified exact keys in this slice."
+  },
+  {
+    "id": 34,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly 3 active rows; physical diamond; a real distinct-sponsor disjoint matching exists; no actual full payer; exactly one indispensable row. Restricted to the complement of the previously certified exact keys in this slice."
+  },
+  {
+    "id": 35,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "Exactly 5 funded ordinary physical pairs. Exactly 4 active rows; physical diamond; a real distinct-sponsor disjoint matching exists; no actual full payer; exactly one indispensable row. Restricted to the complement of the previously certified exact keys in this slice."
+  },
+  {
+    "id": 36,
+    "kind": "terminal",
+    "edge_counts": [
+      5
+    ],
+    "description": "All five-edge inputs not satisfying the complete predicates of cases 13–35 at the chosen witness. Includes failures of genuine signed-key gates; a terminal that remains unproved within a recognised predicate is not reassigned."
+  },
+  {
+    "id": 37,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows and the ordinary paid graph is a physical star (all actual edges through one good)."
+  },
+  {
+    "id": 38,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. At least three active rows and the ordinary paid graph is a physical star (all actual edges through one good)."
+  },
+  {
+    "id": 39,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 40,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 41,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 42,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 43,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 44,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two."
+  },
+  {
+    "id": 45,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three."
+  },
+  {
+    "id": 46,
+    "kind": "terminal",
+    "edge_counts": [
+      6
+    ],
+    "description": "Exactly 6 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 47,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows and the ordinary paid graph is a physical star (all actual edges through one good)."
+  },
+  {
+    "id": 48,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. At least three active rows and the ordinary paid graph is a physical star (all actual edges through one good)."
+  },
+  {
+    "id": 49,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 50,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 51,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 52,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 53,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 54,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. At least three active rows; the K₄-tail with canonical key 04 12 13 14 23 24 34. Shape is considered up to simultaneous physical relabelling."
+  },
+  {
+    "id": 55,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. At least three active rows; the fully nested adjacent (4,2) key 05 15 24 25 34 35 45. Shape is considered up to simultaneous physical relabelling."
+  },
+  {
+    "id": 56,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. At least three active rows; any other triangle-bearing graph with a cover of size at most three (exclude both named graphs above). Shape is considered up to simultaneous physical relabelling."
+  },
+  {
+    "id": 57,
+    "kind": "terminal",
+    "edge_counts": [
+      7
+    ],
+    "description": "Exactly 7 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 58,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows and the ordinary paid graph is a physical star (all actual edges through one good)."
+  },
+  {
+    "id": 59,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. At least three active rows and the ordinary paid graph is a physical star (all actual edges through one good)."
+  },
+  {
+    "id": 60,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 61,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 62,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 63,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 64,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 65,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two."
+  },
+  {
+    "id": 66,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three."
+  },
+  {
+    "id": 67,
+    "kind": "terminal",
+    "edge_counts": [
+      8
+    ],
+    "description": "Exactly 8 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 68,
+    "kind": "terminal",
+    "edge_counts": [
+      9
+    ],
+    "description": "Exactly 9 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 69,
+    "kind": "terminal",
+    "edge_counts": [
+      9
+    ],
+    "description": "Exactly 9 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 70,
+    "kind": "terminal",
+    "edge_counts": [
+      9
+    ],
+    "description": "Exactly 9 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 71,
+    "kind": "terminal",
+    "edge_counts": [
+      9
+    ],
+    "description": "Exactly 9 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 72,
+    "kind": "terminal",
+    "edge_counts": [
+      9
+    ],
+    "description": "Exactly 9 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 73,
+    "kind": "terminal",
+    "edge_counts": [
+      9
+    ],
+    "description": "Exactly 9 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two."
+  },
+  {
+    "id": 74,
+    "kind": "terminal",
+    "edge_counts": [
+      9
+    ],
+    "description": "Exactly 9 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three."
+  },
+  {
+    "id": 75,
+    "kind": "terminal",
+    "edge_counts": [
+      9
+    ],
+    "description": "Exactly 9 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 76,
+    "kind": "terminal",
+    "edge_counts": [
+      10
+    ],
+    "description": "Exactly 10 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 77,
+    "kind": "terminal",
+    "edge_counts": [
+      10
+    ],
+    "description": "Exactly 10 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 78,
+    "kind": "terminal",
+    "edge_counts": [
+      10
+    ],
+    "description": "Exactly 10 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 79,
+    "kind": "terminal",
+    "edge_counts": [
+      10
+    ],
+    "description": "Exactly 10 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 80,
+    "kind": "terminal",
+    "edge_counts": [
+      10
+    ],
+    "description": "Exactly 10 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 81,
+    "kind": "terminal",
+    "edge_counts": [
+      10
+    ],
+    "description": "Exactly 10 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two."
+  },
+  {
+    "id": 82,
+    "kind": "terminal",
+    "edge_counts": [
+      10
+    ],
+    "description": "Exactly 10 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three."
+  },
+  {
+    "id": 83,
+    "kind": "terminal",
+    "edge_counts": [
+      10
+    ],
+    "description": "Exactly 10 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 84,
+    "kind": "terminal",
+    "edge_counts": [
+      11
+    ],
+    "description": "Exactly 11 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 85,
+    "kind": "terminal",
+    "edge_counts": [
+      11
+    ],
+    "description": "Exactly 11 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 86,
+    "kind": "terminal",
+    "edge_counts": [
+      11
+    ],
+    "description": "Exactly 11 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 87,
+    "kind": "terminal",
+    "edge_counts": [
+      11
+    ],
+    "description": "Exactly 11 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 88,
+    "kind": "terminal",
+    "edge_counts": [
+      11
+    ],
+    "description": "Exactly 11 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 89,
+    "kind": "terminal",
+    "edge_counts": [
+      11
+    ],
+    "description": "Exactly 11 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two."
+  },
+  {
+    "id": 90,
+    "kind": "terminal",
+    "edge_counts": [
+      11
+    ],
+    "description": "Exactly 11 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three."
+  },
+  {
+    "id": 91,
+    "kind": "terminal",
+    "edge_counts": [
+      11
+    ],
+    "description": "Exactly 11 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 92,
+    "kind": "terminal",
+    "edge_counts": [
+      12
+    ],
+    "description": "Exactly 12 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 93,
+    "kind": "terminal",
+    "edge_counts": [
+      12
+    ],
+    "description": "Exactly 12 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 94,
+    "kind": "terminal",
+    "edge_counts": [
+      12
+    ],
+    "description": "Exactly 12 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 95,
+    "kind": "terminal",
+    "edge_counts": [
+      12
+    ],
+    "description": "Exactly 12 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 96,
+    "kind": "terminal",
+    "edge_counts": [
+      12
+    ],
+    "description": "Exactly 12 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 97,
+    "kind": "terminal",
+    "edge_counts": [
+      12
+    ],
+    "description": "Exactly 12 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two."
+  },
+  {
+    "id": 98,
+    "kind": "terminal",
+    "edge_counts": [
+      12
+    ],
+    "description": "Exactly 12 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three."
+  },
+  {
+    "id": 99,
+    "kind": "terminal",
+    "edge_counts": [
+      12
+    ],
+    "description": "Exactly 12 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 100,
+    "kind": "terminal",
+    "edge_counts": [
+      13
+    ],
+    "description": "Exactly 13 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 101,
+    "kind": "terminal",
+    "edge_counts": [
+      13
+    ],
+    "description": "Exactly 13 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 102,
+    "kind": "terminal",
+    "edge_counts": [
+      13
+    ],
+    "description": "Exactly 13 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 103,
+    "kind": "terminal",
+    "edge_counts": [
+      13
+    ],
+    "description": "Exactly 13 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 104,
+    "kind": "terminal",
+    "edge_counts": [
+      13
+    ],
+    "description": "Exactly 13 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 105,
+    "kind": "terminal",
+    "edge_counts": [
+      13
+    ],
+    "description": "Exactly 13 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two."
+  },
+  {
+    "id": 106,
+    "kind": "terminal",
+    "edge_counts": [
+      13
+    ],
+    "description": "Exactly 13 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three."
+  },
+  {
+    "id": 107,
+    "kind": "terminal",
+    "edge_counts": [
+      13
+    ],
+    "description": "Exactly 13 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 108,
+    "kind": "terminal",
+    "edge_counts": [
+      14
+    ],
+    "description": "Exactly 14 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 109,
+    "kind": "terminal",
+    "edge_counts": [
+      14
+    ],
+    "description": "Exactly 14 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star."
+  },
+  {
+    "id": 110,
+    "kind": "terminal",
+    "edge_counts": [
+      14
+    ],
+    "description": "Exactly 14 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 111,
+    "kind": "terminal",
+    "edge_counts": [
+      14
+    ],
+    "description": "Exactly 14 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 112,
+    "kind": "terminal",
+    "edge_counts": [
+      14
+    ],
+    "description": "Exactly 14 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 113,
+    "kind": "terminal",
+    "edge_counts": [
+      14
+    ],
+    "description": "Exactly 14 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two."
+  },
+  {
+    "id": 114,
+    "kind": "terminal",
+    "edge_counts": [
+      14
+    ],
+    "description": "Exactly 14 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three."
+  },
+  {
+    "id": 115,
+    "kind": "terminal",
+    "edge_counts": [
+      14
+    ],
+    "description": "Exactly 14 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 116,
+    "kind": "terminal",
+    "edge_counts": [
+      15
+    ],
+    "description": "Exactly 15 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two."
+  },
+  {
+    "id": 117,
+    "kind": "terminal",
+    "edge_counts": [
+      15
+    ],
+    "description": "Exactly 15 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 118,
+    "kind": "terminal",
+    "edge_counts": [
+      15
+    ],
+    "description": "Exactly 15 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 119,
+    "kind": "terminal",
+    "edge_counts": [
+      15
+    ],
+    "description": "Exactly 15 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two."
+  },
+  {
+    "id": 120,
+    "kind": "terminal",
+    "edge_counts": [
+      15
+    ],
+    "description": "Exactly 15 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three."
+  },
+  {
+    "id": 121,
+    "kind": "terminal",
+    "edge_counts": [
+      15
+    ],
+    "description": "Exactly 15 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 122,
+    "kind": "terminal",
+    "edge_counts": [
+      16
+    ],
+    "description": "Exactly 16 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three."
+  },
+  {
+    "id": 123,
+    "kind": "terminal",
+    "edge_counts": [
+      16
+    ],
+    "description": "Exactly 16 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair."
+  },
+  {
+    "id": 124,
+    "kind": "terminal",
+    "edge_counts": [
+      16
+    ],
+    "description": "Sixteen edges, at least three active agents, triangle, minimum cover three; some physical three-cover contains the two most valuable ordinary goods of every active row."
+  },
+  {
+    "id": 125,
+    "kind": "terminal",
+    "edge_counts": [
+      16
+    ],
+    "description": "Same sixteen-edge inlet; no all-core witness and some actual mixed native pair ax with both remaining core-to-exterior spoke sets nonempty."
+  },
+  {
+    "id": 126,
+    "kind": "terminal",
+    "edge_counts": [
+      16
+    ],
+    "description": "Same sixteen-edge inlet; neither preceding class is available, but some actual mixed native pair ax has one empty residual spoke set. Both sets cannot be empty."
+  },
+  {
+    "id": 127,
+    "kind": "terminal",
+    "edge_counts": [
+      16
+    ],
+    "description": "Same sixteen-edge inlet; no all-core, positive mixed, or zero mixed witness. This common complement is empty by EXACT-SIXTEEN.md; the three recognised families have separate terminal proofs."
+  },
+  {
+    "id": 128,
+    "kind": "terminal",
+    "edge_counts": [
+      16
+    ],
+    "description": "Exactly 16 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four."
+  },
+  {
+    "id": 129,
+    "kind": "assembly",
+    "edge_counts": [],
+    "description": "Logical assembly after the four foundations and all 124 terminal implications, followed by the strict-to-weak limit on one fixed labelled owner map. Not an additional counted worksheet."
+  }
+]

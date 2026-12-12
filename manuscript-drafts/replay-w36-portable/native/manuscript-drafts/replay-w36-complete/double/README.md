@@ -1,0 +1,9 @@
+# W36: the remaining 46 matched diamond originals
+
+From an empty workspace first run the marked-exchange closure, then:
+
+    python3 -I -B -S replay-w36-double.py EXCHANGE_OUTPUT NEW_OUTPUT
+
+The inputs directory contains nine exact original archives, including the original thin 30-key join and six required numerical inputs. Archive blobs are from the upstream 0aa729b95df5409cf7c95f318f91cf5e34be49e0 unchanged-price diamond source (paths and original blob pins: PINS.json). The first and largest one-full / no-full archives were concatenated in increasing part order. No network, solver, Lean, shell registration or previous checkout is required. Python 3.12+, POSIX sh, tar and sha256sum suffice. The run rebuilds every chart, verifies every old input manifest at its original inlet, reconstructs all 46 physical keys, and compares them by equality against the preceding independently checked complement. The source hand lemmas are included, along with tables of old-room licences and explicit treatment of the two nonready full-row cases. All inputs are original positive subset-generic, true shared favourite, physical diamond, actual designated attained-source prices, assuming no complete/no four-funded witness; the global inlet and generic reduction are separate.
+
+The 30 no-full originals split 18+4+2+2+4. The 1,779 chart executions include two D20 both-warm charts repeated in the D21 archive; this does not double count any physical keys. The other 14+2 are exactly-one-full and exactly-two-full, all with two indispensable rows. In particular the two-full phase does not assume that full rows are ready. Finite book counts are not counts of owner words. Together with the prior W36 exchange, the diamond matched portion assigned to W36 is 2,218 originals. The two unmatched keys have their distinct §3 hand proof; 123/68 further assigned keys are outside W36. No whole W36, whole 4×10, nor end-to-end formal proof follows from this archive.

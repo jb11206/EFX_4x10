@@ -1,0 +1,15 @@
+# Worksheet 54: every original height-three support
+
+**Scope.** The union of the seven funded ordinary pairs is the four-clique with one pendant edge. At least three rows are active, and the largest row funds exactly three pairs. There are 892 canonical support quadruples. The result excludes each under the original common-marker bad-profile hypotheses. It is one height, not the whole worksheet, nor a claim of Lean verification.
+
+From a fresh directory containing only this README, `replay.py`, `SHA256.json` and the ten numbered archives, run:
+
+    python3 -ISB replay.py new-output
+
+Use Python 3.11 or later; the output directory must not exist. The standard-library checker verifies archive bytes, reconstructs the support set independently, and emits `original-keys.json` with proof authorities and `summary.json`. No dependencies, download, solver, or prior output are required. The numbered archives are parts of a single proof portfolio, not independently countable rows.
+
+**Original-price implication.** At the selected positive generic bad profile the actual marker and the separately appointed maximal eligible partials come from the common-favourite reduction. A complete literal EFX word or an all-four-funded literal EFX partial is an exit by the funded-seed completion theorem. None of the argument changes the original prices or assumes that two different designated sources share a continuing owner. The threshold, no-clique, support and bank conditions are necessary conditions, not an assertion that every enumerated support is realisable.
+
+The reader regenerates the 892 support keys by checking threshold pair patterns, at least three active rows, all seven funded pairs, and common graph/row relabellings. It proves 713 distinct keys by original rank and asymmetric banks, triangle/star cases, source-cap and physical-budget contradictions, and marker-group comparisons. The remaining 179 keys are covered by 82 single original-price word proofs, 13 group proofs checked on every declared member, 37 proofs with explicitly nominated physical source charts, and three paired-source proofs. Several proof units cover more than one key. The criterion for closure is equality of the two original key sets, not addition of historical counters.
+
+A complete or funded-partial word is read as a physical allocation. Its certificate checks disjointness, required funding, and the head left by deleting every actual good from each other agent’s room. Signed price cancellations must hold on the same actual price coordinates and contain a positively weighted strict term. In a propositional certificate the independent checker enforces each unit propagation leading to the empty clause. Paired-source certificates exhaust the relative physical isolate permutations; coincidence of prices or roles is never silently assumed. The argument and source-licensing notes are included in the archives. Positivity and genericity are used only after the separate selected-profile reduction, not postulated for the unrestricted statement.

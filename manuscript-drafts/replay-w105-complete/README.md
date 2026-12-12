@@ -1,0 +1,3 @@
+# W105: three physical supports, both original thermal sectors
+
+Run `python3 -ISB replay.py` next to the tape, using Python 3.12+ and a C++17 compiler. No network or other checkout is required. The driver checks the exact tape, extracts it and runs three full native two-arm joins and an independent adversarial audit. Individual stage names: isolate, balanced, two-private, controls. See INLET.md for what the original price sectors and nominations mean; RECEIPT.md and VERIFIED-REPLAY.log record the clean independent runs. One selected 13-edge, triangle/two-cover worksheet only, not all exact-thirteen or end-to-end Lean.

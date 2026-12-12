@@ -1,0 +1,192 @@
+{
+  "Worksheet 9: all-core": {
+    "change_type": "Direct references and notes, inner archive above, refreshed manifest. Only the length and SHA-256 of that archive change in replay.py; undoing those two literals restores the complete original source.",
+    "changes": {
+      "exact18-all-core-standalone/DEPENDENCIES.md": {
+        "derived": "a0bb2ff89b53f0a3b07951b87773e3ee4d97a3d0f63f6469341e77978ef58c68",
+        "prior": "22fa594a82324cabea33be030fafb05683db7ab2a95421bd3a741995c05dc582"
+      },
+      "exact18-all-core-standalone/EVIDENCE.md": {
+        "derived": "6b1e3a4bcdcc066bc17f922d21118249bbddaf3a63f85c2ed4a22aac00620830",
+        "prior": "5c11e2dadf8ae14f6dd5624acc1a5cdc8d9bdda7e5929ff032ab00d62f462e37"
+      },
+      "exact18-all-core-standalone/MANIFEST.sha256": {
+        "derived": "bc8b7e0f2797019ffa89ccda29faf86b2c712adc79b029db96ec9d6dc5af82d1",
+        "prior": "610edcb86d459401ab0a5b02d533e123e81bcbf4f499151dfa46e798644f0c3f"
+      },
+      "exact18-all-core-standalone/evidence/eighteen-exceptional-c3-cx-exact.tgz": {
+        "derived": "5577e2971101c10da1ea759424a762a70512c28eb755c30a6f8271db6accd87d",
+        "prior": "ada6f0be4ce79e57d4ce913aae7e19aa1795edd3491d68cd0d2911860a9aba43"
+      },
+      "exact18-all-core-standalone/hand/a2-18-full-outer-both-shared-books-replay-source-map.md": {
+        "derived": "8ea824eb0a757420e5f5b739ad96b06cbb20a78c6232d8c36dcf9ead7d146a28",
+        "prior": "70eaf1c2cdc73e751c253a60581000d20ce033fcbfa04851f0bba181f046795e"
+      },
+      "exact18-all-core-standalone/hand/a2-18-full-outer-co-bc-B3-cold-T0-replay-source-map.md": {
+        "derived": "eee5d26466b6dc9ee50e33fbc96c7aeeb3c16ffcef6e87510cee92ab972f2310",
+        "prior": "99f6cc728a66d5ee7aab9aff7611524f97d89662ef8856920f4b3ff2044fb6ce"
+      },
+      "exact18-all-core-standalone/hand/a2-18-full-outer-co-bc-B3-paid-T0-replay-source-map.md": {
+        "derived": "4b424ebeda6d84a3b3cc4d51629fdcc178a02107bc51759e5e12b22be53896ee",
+        "prior": "14ecbd5bf55a43f8b01301bb203df3b59c9d5770eb87caad4f492221a3c74380"
+      },
+      "exact18-all-core-standalone/hand/a2-18-full-outer-proper-nonempty-nested-replay-source-map.md": {
+        "derived": "8a4ddc3e3400ceb067b13be956fe03de9796847cb06faf9b0f1a30208e0d4f7f",
+        "prior": "299372bdb09bdaf9e3cd3542174f74349313f35efd36407eb3181d8c1c5a0c13"
+      },
+      "exact18-all-core-standalone/hand/a2-18-full-outer-two-rich-complete-index.md": {
+        "derived": "e065d7817cf4c8ecbfc0eaf90705d7c69e8c6b794640d20bde9dab9f28984379",
+        "prior": "4a1773b7145c6b366b70e0f04516f9d943e8e2c33fd46ff8b995fd545fe6d662"
+      },
+      "exact18-all-core-standalone/hand/a2-18-shared-three-B-two-broad-paid.md": {
+        "derived": "976bab8484a689f24522125985372b6f80867e8e03f7563b1ea9401f5194f53c",
+        "prior": "c353b6d6919e6b31624409652daafd6ac474f366fd0905514c9807dfe273c81a"
+      },
+      "exact18-all-core-standalone/hand/a2-18-shared-three-B-two-broad-replay-source-map.md": {
+        "derived": "1f26987c2958b85f967dafe6e2b1695c67ad3bfff1ac5689e0b46f882728466d",
+        "prior": "69b7612b1c63728c7044de4508a474f4715fcb8dbdcc9def4f2915f7dd984e3a"
+      },
+      "exact18-all-core-standalone/hand/a2-exact18-all-core-joined-audit-20261204.md": {
+        "derived": "e460227bce4f67b9504682bb2752e9f2864220fc6a1d8ea1a8de188a717ae960",
+        "prior": "b0ceddb22daba1a09f0b470dcbc8bc2a7ef5ff0ee6a36d5eba1ed040c25088ae"
+      },
+      "exact18-all-core-standalone/hand/eighteen-exceptional-c3-cx-exact/SOURCE-MAP.md": {
+        "derived": "e9f1dfe11b6a8cfd6483c8f8fd94d9cc81f8cfcae092d6b03aaa8104c982cf4f",
+        "prior": "3c97e3cb95b714f05824f726be4b5d4def7e413af8c0ae449fca91931d07565a"
+      },
+      "exact18-all-core-standalone/hand/nineteen-exceptional-c-spoke-hole.md": {
+        "derived": "cb9cabb14c92e59421caa313d69c3253d887c053f150c5934babacd94f28ddce",
+        "prior": "db5d83bce6a061b8c642f0f1388c2b2e093c31abac2f1d68f189a5d010dfcffb"
+      },
+      "exact18-all-core-standalone/replay.py": {
+        "derived": "f17c9f7bd5a0cbd5fc1e8bd0b92b175dc0fe7013eed20364e0c49a233d78eb6b",
+        "prior": "4cd08fe5fa2a341f8c3a8fd5563bf3f2fd4e1159c66e3d0ea9d9de3b2db74ea0"
+      }
+    },
+    "files": 68,
+    "historical": "47848ea467ba123b22bb16efb546dc398b54c2892abf303ac70c3691779fbde2",
+    "reader": "dbbcae1a72d3ce0ebfeea17738e891e79de01ee3663306a78361f75b40c88b1e",
+    "unchanged": 53
+  },
+  "Worksheet 9: inner twelve-chart evidence": {
+    "change_type": "Offline citations in two documents; refreshed manifest. No calculation or chart changes.",
+    "changes": {
+      "eighteen-exceptional-c3-cx-exact/README.md": {
+        "derived": "1b7b247933b712c2d35758e925bd66d61aed2c2388c035c1d6c05091eb722973",
+        "prior": "066bc148d46769ec19fd20fff43699a426a71dbe5b3ac3781218fa035d4b4566"
+      },
+      "eighteen-exceptional-c3-cx-exact/SHA256SUMS": {
+        "derived": "7d3a490849484289e049251f8b2345106cfa784c5e962edd1a75b8e8a72cc2d7",
+        "prior": "2e18b704661083cbc3c4043f14417c728d0ebf87c38b81b19369090b8587875a"
+      },
+      "eighteen-exceptional-c3-cx-exact/SOURCE-MAP.md": {
+        "derived": "71369028695b97790e047d73381ab6125f39c700164f16fa64abd98d1a90dd48",
+        "prior": "3c97e3cb95b714f05824f726be4b5d4def7e413af8c0ae449fca91931d07565a"
+      }
+    },
+    "files": 17,
+    "historical": "ada6f0be4ce79e57d4ce913aae7e19aa1795edd3491d68cd0d2911860a9aba43",
+    "reader": "5577e2971101c10da1ea759424a762a70512c28eb755c30a6f8271db6accd87d",
+    "unchanged": 14
+  },
+  "Worksheet 9: joined packs": {
+    "change_type": "Three remounted packages, in the same order.",
+    "changes": {
+      "exact18-all-core-standalone-20261204.tgz": {
+        "derived": "dbbcae1a72d3ce0ebfeea17738e891e79de01ee3663306a78361f75b40c88b1e",
+        "prior": "47848ea467ba123b22bb16efb546dc398b54c2892abf303ac70c3691779fbde2"
+      },
+      "mixed18-both-present.tgz": {
+        "derived": "cd985b9e57d5690432f943b881a0764bd90c787e440dfd85c942f9779012baa4",
+        "prior": "99e6582acac23aa17d7187643b71a20a049bc627061bfcc2a47c09b6756f8dd7"
+      },
+      "mixed18-missing-x-hand.tgz": {
+        "derived": "a98faa7797440de46f694f28d0ee9cd67c15ad3fe5444711a8a35f1e375a5b94",
+        "prior": "c75e8c56c9596ad8eaaa7651417456bcbf00c5637d2e872297838c8b0486d99f"
+      }
+    },
+    "files": 3,
+    "historical": "c6bdedfa10423a61541a2e1642281b881193603fd87e861b3619e170e2f1be9b",
+    "reader": "aadf8aa6e2029810f594d132e74337fe31ad9b51fe5c0e3bd08c0c91b9afbdf2",
+    "unchanged": 0
+  },
+  "Worksheet 9: mixed18-both-present.tgz": {
+    "change_type": "Offline references and affected manifest entries only.",
+    "changes": {
+      "mixed18-both-present/COVERAGE.md": {
+        "derived": "c75a971e4a71513365519774e9addeef4f92047f55899441f59ff9e5c0241d2e",
+        "prior": "45b948fa65e5fe7d4bf111f13134777567b675821d80962eba404be31f0acb8d"
+      },
+      "mixed18-both-present/SHA256SUMS": {
+        "derived": "e4611e7edcb0d1cc262682d3d0349f3c78afffd680619630c9a9ef51702ac5bc",
+        "prior": "e69e7e665655750bb329345ed5617077ff81829635b9cb3b2ad4119899f5e15c"
+      },
+      "mixed18-both-present/missing-x-hand/00-inlets-and-structure.md": {
+        "derived": "db2df4b60511eb411ac0422f404d957fa1c4e6cdf05147b5137cb81e5fcbf0fe",
+        "prior": "17a21e208519c765e710117bcb5ac7c32290e226d9f0f21f4ee808debe49aed0"
+      },
+      "mixed18-both-present/missing-x-hand/SHA256SUMS": {
+        "derived": "c8420d00f316e273d2668da8ce9445315aaab93c53e8154b10a24957ea8f3078",
+        "prior": "8a7cde4e723f034d8b59e6905ef6f345001727539be506addefe2e056c8364dc"
+      },
+      "mixed18-both-present/missing-x-hand/prior/common-all-four-thresholds.md": {
+        "derived": "032b4121cd7a1cc65b7020a94f8f848c992356afc713ae0897c84c3dda8c81e0",
+        "prior": "9e3a367b626af7ff239ef984cf5eecacc91ac6707c868c6d5eb19855e1bc77b6"
+      },
+      "mixed18-both-present/missing-x-hand/prior/robust-two-pair-stock-capped-residual.md": {
+        "derived": "b55fe9ad2cf27ae49a0fb9d6e6b0b41d251d306f19a67aa26496998ad2bd7b0f",
+        "prior": "26de3e5d140e3f7b43013efc98d4e722bf8df2409017fd193bd6f33a402e7307"
+      }
+    },
+    "files": 50,
+    "historical": "99e6582acac23aa17d7187643b71a20a049bc627061bfcc2a47c09b6756f8dd7",
+    "reader": "cd985b9e57d5690432f943b881a0764bd90c787e440dfd85c942f9779012baa4",
+    "unchanged": 44
+  },
+  "Worksheet 9: mixed18-missing-x-hand.tgz": {
+    "change_type": "Offline references and affected manifest entries only.",
+    "changes": {
+      "mixed18-missing-x-hand/00-inlets-and-structure.md": {
+        "derived": "db2df4b60511eb411ac0422f404d957fa1c4e6cdf05147b5137cb81e5fcbf0fe",
+        "prior": "17a21e208519c765e710117bcb5ac7c32290e226d9f0f21f4ee808debe49aed0"
+      },
+      "mixed18-missing-x-hand/SHA256SUMS": {
+        "derived": "c8420d00f316e273d2668da8ce9445315aaab93c53e8154b10a24957ea8f3078",
+        "prior": "8a7cde4e723f034d8b59e6905ef6f345001727539be506addefe2e056c8364dc"
+      },
+      "mixed18-missing-x-hand/prior/common-all-four-thresholds.md": {
+        "derived": "032b4121cd7a1cc65b7020a94f8f848c992356afc713ae0897c84c3dda8c81e0",
+        "prior": "9e3a367b626af7ff239ef984cf5eecacc91ac6707c868c6d5eb19855e1bc77b6"
+      },
+      "mixed18-missing-x-hand/prior/robust-two-pair-stock-capped-residual.md": {
+        "derived": "b55fe9ad2cf27ae49a0fb9d6e6b0b41d251d306f19a67aa26496998ad2bd7b0f",
+        "prior": "26de3e5d140e3f7b43013efc98d4e722bf8df2409017fd193bd6f33a402e7307"
+      }
+    },
+    "files": 15,
+    "historical": "c75e8c56c9596ad8eaaa7651417456bcbf00c5637d2e872297838c8b0486d99f",
+    "reader": "a98faa7797440de46f694f28d0ee9cd67c15ad3fe5444711a8a35f1e375a5b94",
+    "unchanged": 11
+  },
+  "Worksheet 9: original all-core control": {
+    "archive": "eighteen-exceptional-c3-cx-exact.tgz",
+    "change_type": "The only edits are these two literals. Reinstating them produces the original wrapper byte for byte. All eight expected result tuples are unaltered.",
+    "length": 72112,
+    "program": "exact18-all-core-standalone/replay.py",
+    "reader_length": 71453,
+    "reader_sha256": "5577e2971101c10da1ea759424a762a70512c28eb755c30a6f8271db6accd87d",
+    "sha256": "ada6f0be4ce79e57d4ce913aae7e19aa1795edd3491d68cd0d2911860a9aba43"
+  },
+  "Worksheet 9: two-active enumeration": {
+    "verify_two_active.py": {
+      "change_type": "Worksheet label in the initial docstring only; all other bytes identical.",
+      "derived": "ffcfa5aa2d84747b1fab9f9ccc22e83b0319873936eb890ec6cda7f4cec135ca",
+      "prior": "06b081967f5c60d02200705ffbed76a7aacbd8f9740d27c28af5b25230112682"
+    },
+    "verify_two_active_independent.py": {
+      "change_type": "Worksheet label in the initial docstring only; all other bytes identical.",
+      "derived": "6299f5ee4eeeb12b801f75baae79d18ea516131432185899eb47c87d8db766fd",
+      "prior": "1b57d62172540d76e4f079ef63b42085c7f70a663056455a2c345ed11e8d1134"
+    }
+  }
+}

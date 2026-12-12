@@ -1,0 +1,27 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Triangle plus a four-spoke star",
+  "id": "G22",
+  "mathematical_archive_sha256": "fe22f66f4585a5aa64e80a64b85cd86746ac42d6b324a2211dbb413dc0901a68",
+  "members_scanned_recursively": 623,
+  "original_upstream_archive_sha256": "d74d757f92f7ae4311c11390e4cf34bb09b3c0233f9402fb81a13f14a0f507af",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "876c7459a9c7458b9b4320edd508272615f61e4300255a434499e0bb1dc19aaa"
+    },
+    {
+      "bytes": 120902,
+      "file": "part-001",
+      "sha256": "70c06b219eded26e7887471d7a92e440cf4d9633b6b2f0a6d28605a141ccebc5"
+    }
+  ],
+  "physical_key": "01 02 12 37 47 57 67",
+  "stdout_sha256": "bed309c2663e01754e4ccc2b1c63eb0468e877adc650c8d22d3c545c00a3b88b"
+}

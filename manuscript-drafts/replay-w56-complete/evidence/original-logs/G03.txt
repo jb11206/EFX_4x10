@@ -1,0 +1,1006 @@
+./JOIN.md: OK
+./SOURCE-LICENCES.md: OK
+./bowtie-centre-b015/abstract.py: OK
+./bowtie-centre-b015/boards.py: OK
+./bowtie-centre-b015/eta_discounted_stock_base.py: OK
+./bowtie-centre-b015/kernel.py: OK
+./bowtie-centre-b015/replay.py: OK
+./bowtie-centre-b015/selected.json: OK
+./bowtie-centre-b015/setting.py: OK
+./bowtie-centre-b015/seven_actual.py: OK
+./bowtie-centre-b015/tapes/0.bills.json: OK
+./bowtie-centre-b015/tapes/0.exact-words.json: OK
+./bowtie-centre-b015/tapes/0.lrat: OK
+./bowtie-centre-b015/tapes/1.bills.json: OK
+./bowtie-centre-b015/tapes/1.exact-words.json: OK
+./bowtie-centre-b015/tapes/1.lrat: OK
+./bowtie-centre-b015/tapes/10.bills.json: OK
+./bowtie-centre-b015/tapes/10.exact-words.json: OK
+./bowtie-centre-b015/tapes/10.lrat: OK
+./bowtie-centre-b015/tapes/11.bills.json: OK
+./bowtie-centre-b015/tapes/11.exact-words.json: OK
+./bowtie-centre-b015/tapes/11.lrat: OK
+./bowtie-centre-b015/tapes/12.bills.json: OK
+./bowtie-centre-b015/tapes/12.exact-words.json: OK
+./bowtie-centre-b015/tapes/12.lrat: OK
+./bowtie-centre-b015/tapes/13.bills.json: OK
+./bowtie-centre-b015/tapes/13.exact-words.json: OK
+./bowtie-centre-b015/tapes/13.lrat: OK
+./bowtie-centre-b015/tapes/14.bills.json: OK
+./bowtie-centre-b015/tapes/14.exact-words.json: OK
+./bowtie-centre-b015/tapes/14.lrat: OK
+./bowtie-centre-b015/tapes/15.bills.json: OK
+./bowtie-centre-b015/tapes/15.exact-words.json: OK
+./bowtie-centre-b015/tapes/15.lrat: OK
+./bowtie-centre-b015/tapes/16.bills.json: OK
+./bowtie-centre-b015/tapes/16.exact-words.json: OK
+./bowtie-centre-b015/tapes/16.lrat: OK
+./bowtie-centre-b015/tapes/17.bills.json: OK
+./bowtie-centre-b015/tapes/17.exact-words.json: OK
+./bowtie-centre-b015/tapes/17.lrat: OK
+./bowtie-centre-b015/tapes/18.bills.json: OK
+./bowtie-centre-b015/tapes/18.exact-words.json: OK
+./bowtie-centre-b015/tapes/18.lrat: OK
+./bowtie-centre-b015/tapes/19.bills.json: OK
+./bowtie-centre-b015/tapes/19.exact-words.json: OK
+./bowtie-centre-b015/tapes/19.lrat: OK
+./bowtie-centre-b015/tapes/2.bills.json: OK
+./bowtie-centre-b015/tapes/2.exact-words.json: OK
+./bowtie-centre-b015/tapes/2.lrat: OK
+./bowtie-centre-b015/tapes/20.bills.json: OK
+./bowtie-centre-b015/tapes/20.exact-words.json: OK
+./bowtie-centre-b015/tapes/20.lrat: OK
+./bowtie-centre-b015/tapes/21.bills.json: OK
+./bowtie-centre-b015/tapes/21.exact-words.json: OK
+./bowtie-centre-b015/tapes/21.lrat: OK
+./bowtie-centre-b015/tapes/22.bills.json: OK
+./bowtie-centre-b015/tapes/22.exact-words.json: OK
+./bowtie-centre-b015/tapes/22.lrat: OK
+./bowtie-centre-b015/tapes/23.bills.json: OK
+./bowtie-centre-b015/tapes/23.exact-words.json: OK
+./bowtie-centre-b015/tapes/23.lrat: OK
+./bowtie-centre-b015/tapes/24.bills.json: OK
+./bowtie-centre-b015/tapes/24.exact-words.json: OK
+./bowtie-centre-b015/tapes/24.lrat: OK
+./bowtie-centre-b015/tapes/25.bills.json: OK
+./bowtie-centre-b015/tapes/25.exact-words.json: OK
+./bowtie-centre-b015/tapes/25.lrat: OK
+./bowtie-centre-b015/tapes/26.bills.json: OK
+./bowtie-centre-b015/tapes/26.exact-words.json: OK
+./bowtie-centre-b015/tapes/26.lrat: OK
+./bowtie-centre-b015/tapes/27.bills.json: OK
+./bowtie-centre-b015/tapes/27.exact-words.json: OK
+./bowtie-centre-b015/tapes/27.lrat: OK
+./bowtie-centre-b015/tapes/28.bills.json: OK
+./bowtie-centre-b015/tapes/28.exact-words.json: OK
+./bowtie-centre-b015/tapes/28.lrat: OK
+./bowtie-centre-b015/tapes/29.bills.json: OK
+./bowtie-centre-b015/tapes/29.exact-words.json: OK
+./bowtie-centre-b015/tapes/29.lrat: OK
+./bowtie-centre-b015/tapes/3.bills.json: OK
+./bowtie-centre-b015/tapes/3.exact-words.json: OK
+./bowtie-centre-b015/tapes/3.lrat: OK
+./bowtie-centre-b015/tapes/30.bills.json: OK
+./bowtie-centre-b015/tapes/30.exact-words.json: OK
+./bowtie-centre-b015/tapes/30.lrat: OK
+./bowtie-centre-b015/tapes/31.bills.json: OK
+./bowtie-centre-b015/tapes/31.exact-words.json: OK
+./bowtie-centre-b015/tapes/31.lrat: OK
+./bowtie-centre-b015/tapes/32.bills.json: OK
+./bowtie-centre-b015/tapes/32.exact-words.json: OK
+./bowtie-centre-b015/tapes/32.lrat: OK
+./bowtie-centre-b015/tapes/33.bills.json: OK
+./bowtie-centre-b015/tapes/33.exact-words.json: OK
+./bowtie-centre-b015/tapes/33.lrat: OK
+./bowtie-centre-b015/tapes/34.bills.json: OK
+./bowtie-centre-b015/tapes/34.exact-words.json: OK
+./bowtie-centre-b015/tapes/34.lrat: OK
+./bowtie-centre-b015/tapes/35.bills.json: OK
+./bowtie-centre-b015/tapes/35.exact-words.json: OK
+./bowtie-centre-b015/tapes/35.lrat: OK
+./bowtie-centre-b015/tapes/36.bills.json: OK
+./bowtie-centre-b015/tapes/36.exact-words.json: OK
+./bowtie-centre-b015/tapes/36.lrat: OK
+./bowtie-centre-b015/tapes/37.bills.json: OK
+./bowtie-centre-b015/tapes/37.exact-words.json: OK
+./bowtie-centre-b015/tapes/37.lrat: OK
+./bowtie-centre-b015/tapes/38.bills.json: OK
+./bowtie-centre-b015/tapes/38.exact-words.json: OK
+./bowtie-centre-b015/tapes/38.lrat: OK
+./bowtie-centre-b015/tapes/39.bills.json: OK
+./bowtie-centre-b015/tapes/39.exact-words.json: OK
+./bowtie-centre-b015/tapes/39.lrat: OK
+./bowtie-centre-b015/tapes/4.bills.json: OK
+./bowtie-centre-b015/tapes/4.exact-words.json: OK
+./bowtie-centre-b015/tapes/4.lrat: OK
+./bowtie-centre-b015/tapes/40.bills.json: OK
+./bowtie-centre-b015/tapes/40.exact-words.json: OK
+./bowtie-centre-b015/tapes/40.lrat: OK
+./bowtie-centre-b015/tapes/41.bills.json: OK
+./bowtie-centre-b015/tapes/41.exact-words.json: OK
+./bowtie-centre-b015/tapes/41.lrat: OK
+./bowtie-centre-b015/tapes/42.bills.json: OK
+./bowtie-centre-b015/tapes/42.exact-words.json: OK
+./bowtie-centre-b015/tapes/42.lrat: OK
+./bowtie-centre-b015/tapes/43.bills.json: OK
+./bowtie-centre-b015/tapes/43.exact-words.json: OK
+./bowtie-centre-b015/tapes/43.lrat: OK
+./bowtie-centre-b015/tapes/44.bills.json: OK
+./bowtie-centre-b015/tapes/44.exact-words.json: OK
+./bowtie-centre-b015/tapes/44.lrat: OK
+./bowtie-centre-b015/tapes/45.bills.json: OK
+./bowtie-centre-b015/tapes/45.exact-words.json: OK
+./bowtie-centre-b015/tapes/45.lrat: OK
+./bowtie-centre-b015/tapes/46.bills.json: OK
+./bowtie-centre-b015/tapes/46.exact-words.json: OK
+./bowtie-centre-b015/tapes/46.lrat: OK
+./bowtie-centre-b015/tapes/47.bills.json: OK
+./bowtie-centre-b015/tapes/47.exact-words.json: OK
+./bowtie-centre-b015/tapes/47.lrat: OK
+./bowtie-centre-b015/tapes/48.bills.json: OK
+./bowtie-centre-b015/tapes/48.exact-words.json: OK
+./bowtie-centre-b015/tapes/48.lrat: OK
+./bowtie-centre-b015/tapes/49.bills.json: OK
+./bowtie-centre-b015/tapes/49.exact-words.json: OK
+./bowtie-centre-b015/tapes/49.lrat: OK
+./bowtie-centre-b015/tapes/5.bills.json: OK
+./bowtie-centre-b015/tapes/5.exact-words.json: OK
+./bowtie-centre-b015/tapes/5.lrat: OK
+./bowtie-centre-b015/tapes/50.bills.json: OK
+./bowtie-centre-b015/tapes/50.exact-words.json: OK
+./bowtie-centre-b015/tapes/50.lrat: OK
+./bowtie-centre-b015/tapes/51.bills.json: OK
+./bowtie-centre-b015/tapes/51.exact-words.json: OK
+./bowtie-centre-b015/tapes/51.lrat: OK
+./bowtie-centre-b015/tapes/52.bills.json: OK
+./bowtie-centre-b015/tapes/52.exact-words.json: OK
+./bowtie-centre-b015/tapes/52.lrat: OK
+./bowtie-centre-b015/tapes/53.bills.json: OK
+./bowtie-centre-b015/tapes/53.exact-words.json: OK
+./bowtie-centre-b015/tapes/53.lrat: OK
+./bowtie-centre-b015/tapes/54.bills.json: OK
+./bowtie-centre-b015/tapes/54.exact-words.json: OK
+./bowtie-centre-b015/tapes/54.lrat: OK
+./bowtie-centre-b015/tapes/55.bills.json: OK
+./bowtie-centre-b015/tapes/55.exact-words.json: OK
+./bowtie-centre-b015/tapes/55.lrat: OK
+./bowtie-centre-b015/tapes/56.bills.json: OK
+./bowtie-centre-b015/tapes/56.exact-words.json: OK
+./bowtie-centre-b015/tapes/56.lrat: OK
+./bowtie-centre-b015/tapes/57.bills.json: OK
+./bowtie-centre-b015/tapes/57.exact-words.json: OK
+./bowtie-centre-b015/tapes/57.lrat: OK
+./bowtie-centre-b015/tapes/58.bills.json: OK
+./bowtie-centre-b015/tapes/58.exact-words.json: OK
+./bowtie-centre-b015/tapes/58.lrat: OK
+./bowtie-centre-b015/tapes/59.bills.json: OK
+./bowtie-centre-b015/tapes/59.exact-words.json: OK
+./bowtie-centre-b015/tapes/59.lrat: OK
+./bowtie-centre-b015/tapes/6.bills.json: OK
+./bowtie-centre-b015/tapes/6.exact-words.json: OK
+./bowtie-centre-b015/tapes/6.lrat: OK
+./bowtie-centre-b015/tapes/60.bills.json: OK
+./bowtie-centre-b015/tapes/60.exact-words.json: OK
+./bowtie-centre-b015/tapes/60.lrat: OK
+./bowtie-centre-b015/tapes/61.bills.json: OK
+./bowtie-centre-b015/tapes/61.exact-words.json: OK
+./bowtie-centre-b015/tapes/61.lrat: OK
+./bowtie-centre-b015/tapes/62.bills.json: OK
+./bowtie-centre-b015/tapes/62.exact-words.json: OK
+./bowtie-centre-b015/tapes/62.lrat: OK
+./bowtie-centre-b015/tapes/63.bills.json: OK
+./bowtie-centre-b015/tapes/63.exact-words.json: OK
+./bowtie-centre-b015/tapes/63.lrat: OK
+./bowtie-centre-b015/tapes/64.bills.json: OK
+./bowtie-centre-b015/tapes/64.exact-words.json: OK
+./bowtie-centre-b015/tapes/64.lrat: OK
+./bowtie-centre-b015/tapes/65.bills.json: OK
+./bowtie-centre-b015/tapes/65.exact-words.json: OK
+./bowtie-centre-b015/tapes/65.lrat: OK
+./bowtie-centre-b015/tapes/66.bills.json: OK
+./bowtie-centre-b015/tapes/66.exact-words.json: OK
+./bowtie-centre-b015/tapes/66.lrat: OK
+./bowtie-centre-b015/tapes/67.bills.json: OK
+./bowtie-centre-b015/tapes/67.exact-words.json: OK
+./bowtie-centre-b015/tapes/67.lrat: OK
+./bowtie-centre-b015/tapes/68.bills.json: OK
+./bowtie-centre-b015/tapes/68.exact-words.json: OK
+./bowtie-centre-b015/tapes/68.lrat: OK
+./bowtie-centre-b015/tapes/69.bills.json: OK
+./bowtie-centre-b015/tapes/69.exact-words.json: OK
+./bowtie-centre-b015/tapes/69.lrat: OK
+./bowtie-centre-b015/tapes/7.bills.json: OK
+./bowtie-centre-b015/tapes/7.exact-words.json: OK
+./bowtie-centre-b015/tapes/7.lrat: OK
+./bowtie-centre-b015/tapes/70.bills.json: OK
+./bowtie-centre-b015/tapes/70.exact-words.json: OK
+./bowtie-centre-b015/tapes/70.lrat: OK
+./bowtie-centre-b015/tapes/8.bills.json: OK
+./bowtie-centre-b015/tapes/8.exact-words.json: OK
+./bowtie-centre-b015/tapes/8.lrat: OK
+./bowtie-centre-b015/tapes/9.bills.json: OK
+./bowtie-centre-b015/tapes/9.exact-words.json: OK
+./bowtie-centre-b015/tapes/9.lrat: OK
+./replay.sh: OK
+./verify-diamond-tail-join.py: OK
+EXACT 0 0 15 242
+EXACT 1 0 1 225
+EXACT 2 0 23 265
+EXACT 3 0 3 209
+EXACT 4 108 28 324
+EXACT 5 0 4 248
+EXACT 6 0 4 294
+EXACT 7 0 1 225
+EXACT 8 0 1 194
+EXACT 9 0 1 194
+EXACT 10 0 1 194
+EXACT 11 0 1 148
+EXACT 12 0 1 188
+EXACT 13 108 16 284
+EXACT 14 0 6 265
+EXACT 15 0 2 262
+EXACT 16 108 28 326
+EXACT 17 0 6 265
+EXACT 18 108 17 273
+EXACT 19 92 4 198
+EXACT 20 0 4 196
+EXACT 21 292 111 387
+EXACT 22 0 13 288
+EXACT 23 87 21 343
+EXACT 24 0 4 294
+EXACT 25 0 1 184
+EXACT 26 0 1 194
+EXACT 27 0 1 184
+EXACT 28 108 30 286
+EXACT 29 0 6 246
+EXACT 30 0 1 206
+EXACT 31 0 1 244
+EXACT 32 200 14 279
+EXACT 33 0 1 228
+EXACT 34 108 6 258
+EXACT 35 0 8 269
+EXACT 36 0 1 206
+EXACT 37 0 4 294
+EXACT 38 0 1 244
+EXACT 39 0 2 262
+EXACT 40 108 10 260
+EXACT 41 0 6 265
+EXACT 42 0 7 245
+EXACT 43 0 5 219
+EXACT 44 0 5 220
+EXACT 45 200 25 299
+EXACT 46 0 14 260
+EXACT 47 0 1 206
+EXACT 48 0 1 244
+EXACT 49 108 53 330
+EXACT 50 291 49 372
+EXACT 51 108 41 343
+EXACT 52 0 1 226
+EXACT 53 0 9 240
+EXACT 54 0 1 206
+EXACT 55 0 4 294
+EXACT 56 0 1 244
+EXACT 57 0 7 278
+EXACT 58 108 46 348
+EXACT 59 0 1 228
+EXACT 60 0 6 234
+EXACT 61 0 1 206
+EXACT 62 0 1 206
+EXACT 63 0 1 244
+EXACT 64 0 23 307
+EXACT 65 0 1 244
+EXACT 66 0 1 206
+EXACT 67 0 1 224
+EXACT 68 0 1 206
+EXACT 69 0 7 278
+EXACT 70 0 8 280
+TOTAL 71 2242 732 17877
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-centre-b015 539 7909 71 2242 732 17877
+./JOIN.md: OK
+./SOURCE-LICENCES.md: OK
+./bowtie-centre-b047/abstract.py: OK
+./bowtie-centre-b047/boards.py: OK
+./bowtie-centre-b047/eta_discounted_stock_base.py: OK
+./bowtie-centre-b047/kernel.py: OK
+./bowtie-centre-b047/replay.py: OK
+./bowtie-centre-b047/selected.json: OK
+./bowtie-centre-b047/setting.py: OK
+./bowtie-centre-b047/seven_actual.py: OK
+./bowtie-centre-b047/tapes/0.bills.json: OK
+./bowtie-centre-b047/tapes/0.exact-words.json: OK
+./bowtie-centre-b047/tapes/0.lrat: OK
+./bowtie-centre-b047/tapes/1.bills.json: OK
+./bowtie-centre-b047/tapes/1.exact-words.json: OK
+./bowtie-centre-b047/tapes/1.lrat: OK
+./bowtie-centre-b047/tapes/10.bills.json: OK
+./bowtie-centre-b047/tapes/10.exact-words.json: OK
+./bowtie-centre-b047/tapes/10.lrat: OK
+./bowtie-centre-b047/tapes/100.bills.json: OK
+./bowtie-centre-b047/tapes/100.exact-words.json: OK
+./bowtie-centre-b047/tapes/100.lrat: OK
+./bowtie-centre-b047/tapes/101.bills.json: OK
+./bowtie-centre-b047/tapes/101.exact-words.json: OK
+./bowtie-centre-b047/tapes/101.lrat: OK
+./bowtie-centre-b047/tapes/102.bills.json: OK
+./bowtie-centre-b047/tapes/102.exact-words.json: OK
+./bowtie-centre-b047/tapes/102.lrat: OK
+./bowtie-centre-b047/tapes/103.bills.json: OK
+./bowtie-centre-b047/tapes/103.exact-words.json: OK
+./bowtie-centre-b047/tapes/103.lrat: OK
+./bowtie-centre-b047/tapes/104.bills.json: OK
+./bowtie-centre-b047/tapes/104.exact-words.json: OK
+./bowtie-centre-b047/tapes/104.lrat: OK
+./bowtie-centre-b047/tapes/105.bills.json: OK
+./bowtie-centre-b047/tapes/105.exact-words.json: OK
+./bowtie-centre-b047/tapes/105.lrat: OK
+./bowtie-centre-b047/tapes/11.bills.json: OK
+./bowtie-centre-b047/tapes/11.exact-words.json: OK
+./bowtie-centre-b047/tapes/11.lrat: OK
+./bowtie-centre-b047/tapes/12.bills.json: OK
+./bowtie-centre-b047/tapes/12.exact-words.json: OK
+./bowtie-centre-b047/tapes/12.lrat: OK
+./bowtie-centre-b047/tapes/13.bills.json: OK
+./bowtie-centre-b047/tapes/13.exact-words.json: OK
+./bowtie-centre-b047/tapes/13.lrat: OK
+./bowtie-centre-b047/tapes/14.bills.json: OK
+./bowtie-centre-b047/tapes/14.exact-words.json: OK
+./bowtie-centre-b047/tapes/14.lrat: OK
+./bowtie-centre-b047/tapes/15.bills.json: OK
+./bowtie-centre-b047/tapes/15.exact-words.json: OK
+./bowtie-centre-b047/tapes/15.lrat: OK
+./bowtie-centre-b047/tapes/16.bills.json: OK
+./bowtie-centre-b047/tapes/16.exact-words.json: OK
+./bowtie-centre-b047/tapes/16.lrat: OK
+./bowtie-centre-b047/tapes/17.bills.json: OK
+./bowtie-centre-b047/tapes/17.exact-words.json: OK
+./bowtie-centre-b047/tapes/17.lrat: OK
+./bowtie-centre-b047/tapes/18.bills.json: OK
+./bowtie-centre-b047/tapes/18.exact-words.json: OK
+./bowtie-centre-b047/tapes/18.lrat: OK
+./bowtie-centre-b047/tapes/19.bills.json: OK
+./bowtie-centre-b047/tapes/19.exact-words.json: OK
+./bowtie-centre-b047/tapes/19.lrat: OK
+./bowtie-centre-b047/tapes/2.bills.json: OK
+./bowtie-centre-b047/tapes/2.exact-words.json: OK
+./bowtie-centre-b047/tapes/2.lrat: OK
+./bowtie-centre-b047/tapes/20.bills.json: OK
+./bowtie-centre-b047/tapes/20.exact-words.json: OK
+./bowtie-centre-b047/tapes/20.lrat: OK
+./bowtie-centre-b047/tapes/21.bills.json: OK
+./bowtie-centre-b047/tapes/21.exact-words.json: OK
+./bowtie-centre-b047/tapes/21.lrat: OK
+./bowtie-centre-b047/tapes/22.bills.json: OK
+./bowtie-centre-b047/tapes/22.exact-words.json: OK
+./bowtie-centre-b047/tapes/22.lrat: OK
+./bowtie-centre-b047/tapes/23.bills.json: OK
+./bowtie-centre-b047/tapes/23.exact-words.json: OK
+./bowtie-centre-b047/tapes/23.lrat: OK
+./bowtie-centre-b047/tapes/24.bills.json: OK
+./bowtie-centre-b047/tapes/24.exact-words.json: OK
+./bowtie-centre-b047/tapes/24.lrat: OK
+./bowtie-centre-b047/tapes/25.bills.json: OK
+./bowtie-centre-b047/tapes/25.exact-words.json: OK
+./bowtie-centre-b047/tapes/25.lrat: OK
+./bowtie-centre-b047/tapes/26.bills.json: OK
+./bowtie-centre-b047/tapes/26.exact-words.json: OK
+./bowtie-centre-b047/tapes/26.lrat: OK
+./bowtie-centre-b047/tapes/27.bills.json: OK
+./bowtie-centre-b047/tapes/27.exact-words.json: OK
+./bowtie-centre-b047/tapes/27.lrat: OK
+./bowtie-centre-b047/tapes/28.bills.json: OK
+./bowtie-centre-b047/tapes/28.exact-words.json: OK
+./bowtie-centre-b047/tapes/28.lrat: OK
+./bowtie-centre-b047/tapes/29.bills.json: OK
+./bowtie-centre-b047/tapes/29.exact-words.json: OK
+./bowtie-centre-b047/tapes/29.lrat: OK
+./bowtie-centre-b047/tapes/3.bills.json: OK
+./bowtie-centre-b047/tapes/3.exact-words.json: OK
+./bowtie-centre-b047/tapes/3.lrat: OK
+./bowtie-centre-b047/tapes/30.bills.json: OK
+./bowtie-centre-b047/tapes/30.exact-words.json: OK
+./bowtie-centre-b047/tapes/30.lrat: OK
+./bowtie-centre-b047/tapes/31.bills.json: OK
+./bowtie-centre-b047/tapes/31.exact-words.json: OK
+./bowtie-centre-b047/tapes/31.lrat: OK
+./bowtie-centre-b047/tapes/32.bills.json: OK
+./bowtie-centre-b047/tapes/32.exact-words.json: OK
+./bowtie-centre-b047/tapes/32.lrat: OK
+./bowtie-centre-b047/tapes/33.bills.json: OK
+./bowtie-centre-b047/tapes/33.exact-words.json: OK
+./bowtie-centre-b047/tapes/33.lrat: OK
+./bowtie-centre-b047/tapes/34.bills.json: OK
+./bowtie-centre-b047/tapes/34.exact-words.json: OK
+./bowtie-centre-b047/tapes/34.lrat: OK
+./bowtie-centre-b047/tapes/35.bills.json: OK
+./bowtie-centre-b047/tapes/35.exact-words.json: OK
+./bowtie-centre-b047/tapes/35.lrat: OK
+./bowtie-centre-b047/tapes/36.bills.json: OK
+./bowtie-centre-b047/tapes/36.exact-words.json: OK
+./bowtie-centre-b047/tapes/36.lrat: OK
+./bowtie-centre-b047/tapes/37.bills.json: OK
+./bowtie-centre-b047/tapes/37.exact-words.json: OK
+./bowtie-centre-b047/tapes/37.lrat: OK
+./bowtie-centre-b047/tapes/38.bills.json: OK
+./bowtie-centre-b047/tapes/38.exact-words.json: OK
+./bowtie-centre-b047/tapes/38.lrat: OK
+./bowtie-centre-b047/tapes/39.bills.json: OK
+./bowtie-centre-b047/tapes/39.exact-words.json: OK
+./bowtie-centre-b047/tapes/39.lrat: OK
+./bowtie-centre-b047/tapes/4.bills.json: OK
+./bowtie-centre-b047/tapes/4.exact-words.json: OK
+./bowtie-centre-b047/tapes/4.lrat: OK
+./bowtie-centre-b047/tapes/40.bills.json: OK
+./bowtie-centre-b047/tapes/40.exact-words.json: OK
+./bowtie-centre-b047/tapes/40.lrat: OK
+./bowtie-centre-b047/tapes/41.bills.json: OK
+./bowtie-centre-b047/tapes/41.exact-words.json: OK
+./bowtie-centre-b047/tapes/41.lrat: OK
+./bowtie-centre-b047/tapes/42.bills.json: OK
+./bowtie-centre-b047/tapes/42.exact-words.json: OK
+./bowtie-centre-b047/tapes/42.lrat: OK
+./bowtie-centre-b047/tapes/43.bills.json: OK
+./bowtie-centre-b047/tapes/43.exact-words.json: OK
+./bowtie-centre-b047/tapes/43.lrat: OK
+./bowtie-centre-b047/tapes/44.bills.json: OK
+./bowtie-centre-b047/tapes/44.exact-words.json: OK
+./bowtie-centre-b047/tapes/44.lrat: OK
+./bowtie-centre-b047/tapes/45.bills.json: OK
+./bowtie-centre-b047/tapes/45.exact-words.json: OK
+./bowtie-centre-b047/tapes/45.lrat: OK
+./bowtie-centre-b047/tapes/46.bills.json: OK
+./bowtie-centre-b047/tapes/46.exact-words.json: OK
+./bowtie-centre-b047/tapes/46.lrat: OK
+./bowtie-centre-b047/tapes/47.bills.json: OK
+./bowtie-centre-b047/tapes/47.exact-words.json: OK
+./bowtie-centre-b047/tapes/47.lrat: OK
+./bowtie-centre-b047/tapes/48.bills.json: OK
+./bowtie-centre-b047/tapes/48.exact-words.json: OK
+./bowtie-centre-b047/tapes/48.lrat: OK
+./bowtie-centre-b047/tapes/49.bills.json: OK
+./bowtie-centre-b047/tapes/49.exact-words.json: OK
+./bowtie-centre-b047/tapes/49.lrat: OK
+./bowtie-centre-b047/tapes/5.bills.json: OK
+./bowtie-centre-b047/tapes/5.exact-words.json: OK
+./bowtie-centre-b047/tapes/5.lrat: OK
+./bowtie-centre-b047/tapes/50.bills.json: OK
+./bowtie-centre-b047/tapes/50.exact-words.json: OK
+./bowtie-centre-b047/tapes/50.lrat: OK
+./bowtie-centre-b047/tapes/51.bills.json: OK
+./bowtie-centre-b047/tapes/51.exact-words.json: OK
+./bowtie-centre-b047/tapes/51.lrat: OK
+./bowtie-centre-b047/tapes/52.bills.json: OK
+./bowtie-centre-b047/tapes/52.exact-words.json: OK
+./bowtie-centre-b047/tapes/52.lrat: OK
+./bowtie-centre-b047/tapes/53.bills.json: OK
+./bowtie-centre-b047/tapes/53.exact-words.json: OK
+./bowtie-centre-b047/tapes/53.lrat: OK
+./bowtie-centre-b047/tapes/54.bills.json: OK
+./bowtie-centre-b047/tapes/54.exact-words.json: OK
+./bowtie-centre-b047/tapes/54.lrat: OK
+./bowtie-centre-b047/tapes/55.bills.json: OK
+./bowtie-centre-b047/tapes/55.exact-words.json: OK
+./bowtie-centre-b047/tapes/55.lrat: OK
+./bowtie-centre-b047/tapes/56.bills.json: OK
+./bowtie-centre-b047/tapes/56.exact-words.json: OK
+./bowtie-centre-b047/tapes/56.lrat: OK
+./bowtie-centre-b047/tapes/57.bills.json: OK
+./bowtie-centre-b047/tapes/57.exact-words.json: OK
+./bowtie-centre-b047/tapes/57.lrat: OK
+./bowtie-centre-b047/tapes/58.bills.json: OK
+./bowtie-centre-b047/tapes/58.exact-words.json: OK
+./bowtie-centre-b047/tapes/58.lrat: OK
+./bowtie-centre-b047/tapes/59.bills.json: OK
+./bowtie-centre-b047/tapes/59.exact-words.json: OK
+./bowtie-centre-b047/tapes/59.lrat: OK
+./bowtie-centre-b047/tapes/6.bills.json: OK
+./bowtie-centre-b047/tapes/6.exact-words.json: OK
+./bowtie-centre-b047/tapes/6.lrat: OK
+./bowtie-centre-b047/tapes/60.bills.json: OK
+./bowtie-centre-b047/tapes/60.exact-words.json: OK
+./bowtie-centre-b047/tapes/60.lrat: OK
+./bowtie-centre-b047/tapes/61.bills.json: OK
+./bowtie-centre-b047/tapes/61.exact-words.json: OK
+./bowtie-centre-b047/tapes/61.lrat: OK
+./bowtie-centre-b047/tapes/62.bills.json: OK
+./bowtie-centre-b047/tapes/62.exact-words.json: OK
+./bowtie-centre-b047/tapes/62.lrat: OK
+./bowtie-centre-b047/tapes/63.bills.json: OK
+./bowtie-centre-b047/tapes/63.exact-words.json: OK
+./bowtie-centre-b047/tapes/63.lrat: OK
+./bowtie-centre-b047/tapes/64.bills.json: OK
+./bowtie-centre-b047/tapes/64.exact-words.json: OK
+./bowtie-centre-b047/tapes/64.lrat: OK
+./bowtie-centre-b047/tapes/65.bills.json: OK
+./bowtie-centre-b047/tapes/65.exact-words.json: OK
+./bowtie-centre-b047/tapes/65.lrat: OK
+./bowtie-centre-b047/tapes/66.bills.json: OK
+./bowtie-centre-b047/tapes/66.exact-words.json: OK
+./bowtie-centre-b047/tapes/66.lrat: OK
+./bowtie-centre-b047/tapes/67.bills.json: OK
+./bowtie-centre-b047/tapes/67.exact-words.json: OK
+./bowtie-centre-b047/tapes/67.lrat: OK
+./bowtie-centre-b047/tapes/68.bills.json: OK
+./bowtie-centre-b047/tapes/68.exact-words.json: OK
+./bowtie-centre-b047/tapes/68.lrat: OK
+./bowtie-centre-b047/tapes/69.bills.json: OK
+./bowtie-centre-b047/tapes/69.exact-words.json: OK
+./bowtie-centre-b047/tapes/69.lrat: OK
+./bowtie-centre-b047/tapes/7.bills.json: OK
+./bowtie-centre-b047/tapes/7.exact-words.json: OK
+./bowtie-centre-b047/tapes/7.lrat: OK
+./bowtie-centre-b047/tapes/70.bills.json: OK
+./bowtie-centre-b047/tapes/70.exact-words.json: OK
+./bowtie-centre-b047/tapes/70.lrat: OK
+./bowtie-centre-b047/tapes/71.bills.json: OK
+./bowtie-centre-b047/tapes/71.exact-words.json: OK
+./bowtie-centre-b047/tapes/71.lrat: OK
+./bowtie-centre-b047/tapes/72.bills.json: OK
+./bowtie-centre-b047/tapes/72.exact-words.json: OK
+./bowtie-centre-b047/tapes/72.lrat: OK
+./bowtie-centre-b047/tapes/73.bills.json: OK
+./bowtie-centre-b047/tapes/73.exact-words.json: OK
+./bowtie-centre-b047/tapes/73.lrat: OK
+./bowtie-centre-b047/tapes/74.bills.json: OK
+./bowtie-centre-b047/tapes/74.exact-words.json: OK
+./bowtie-centre-b047/tapes/74.lrat: OK
+./bowtie-centre-b047/tapes/75.bills.json: OK
+./bowtie-centre-b047/tapes/75.exact-words.json: OK
+./bowtie-centre-b047/tapes/75.lrat: OK
+./bowtie-centre-b047/tapes/76.bills.json: OK
+./bowtie-centre-b047/tapes/76.exact-words.json: OK
+./bowtie-centre-b047/tapes/76.lrat: OK
+./bowtie-centre-b047/tapes/77.bills.json: OK
+./bowtie-centre-b047/tapes/77.exact-words.json: OK
+./bowtie-centre-b047/tapes/77.lrat: OK
+./bowtie-centre-b047/tapes/78.bills.json: OK
+./bowtie-centre-b047/tapes/78.exact-words.json: OK
+./bowtie-centre-b047/tapes/78.lrat: OK
+./bowtie-centre-b047/tapes/79.bills.json: OK
+./bowtie-centre-b047/tapes/79.exact-words.json: OK
+./bowtie-centre-b047/tapes/79.lrat: OK
+./bowtie-centre-b047/tapes/8.bills.json: OK
+./bowtie-centre-b047/tapes/8.exact-words.json: OK
+./bowtie-centre-b047/tapes/8.lrat: OK
+./bowtie-centre-b047/tapes/80.bills.json: OK
+./bowtie-centre-b047/tapes/80.exact-words.json: OK
+./bowtie-centre-b047/tapes/80.lrat: OK
+./bowtie-centre-b047/tapes/81.bills.json: OK
+./bowtie-centre-b047/tapes/81.exact-words.json: OK
+./bowtie-centre-b047/tapes/81.lrat: OK
+./bowtie-centre-b047/tapes/82.bills.json: OK
+./bowtie-centre-b047/tapes/82.exact-words.json: OK
+./bowtie-centre-b047/tapes/82.lrat: OK
+./bowtie-centre-b047/tapes/83.bills.json: OK
+./bowtie-centre-b047/tapes/83.exact-words.json: OK
+./bowtie-centre-b047/tapes/83.lrat: OK
+./bowtie-centre-b047/tapes/84.bills.json: OK
+./bowtie-centre-b047/tapes/84.exact-words.json: OK
+./bowtie-centre-b047/tapes/84.lrat: OK
+./bowtie-centre-b047/tapes/85.bills.json: OK
+./bowtie-centre-b047/tapes/85.exact-words.json: OK
+./bowtie-centre-b047/tapes/85.lrat: OK
+./bowtie-centre-b047/tapes/86.bills.json: OK
+./bowtie-centre-b047/tapes/86.exact-words.json: OK
+./bowtie-centre-b047/tapes/86.lrat: OK
+./bowtie-centre-b047/tapes/87.bills.json: OK
+./bowtie-centre-b047/tapes/87.exact-words.json: OK
+./bowtie-centre-b047/tapes/87.lrat: OK
+./bowtie-centre-b047/tapes/88.bills.json: OK
+./bowtie-centre-b047/tapes/88.exact-words.json: OK
+./bowtie-centre-b047/tapes/88.lrat: OK
+./bowtie-centre-b047/tapes/89.bills.json: OK
+./bowtie-centre-b047/tapes/89.exact-words.json: OK
+./bowtie-centre-b047/tapes/89.lrat: OK
+./bowtie-centre-b047/tapes/9.bills.json: OK
+./bowtie-centre-b047/tapes/9.exact-words.json: OK
+./bowtie-centre-b047/tapes/9.lrat: OK
+./bowtie-centre-b047/tapes/90.bills.json: OK
+./bowtie-centre-b047/tapes/90.exact-words.json: OK
+./bowtie-centre-b047/tapes/90.lrat: OK
+./bowtie-centre-b047/tapes/91.bills.json: OK
+./bowtie-centre-b047/tapes/91.exact-words.json: OK
+./bowtie-centre-b047/tapes/91.lrat: OK
+./bowtie-centre-b047/tapes/92.bills.json: OK
+./bowtie-centre-b047/tapes/92.exact-words.json: OK
+./bowtie-centre-b047/tapes/92.lrat: OK
+./bowtie-centre-b047/tapes/93.bills.json: OK
+./bowtie-centre-b047/tapes/93.exact-words.json: OK
+./bowtie-centre-b047/tapes/93.lrat: OK
+./bowtie-centre-b047/tapes/94.bills.json: OK
+./bowtie-centre-b047/tapes/94.exact-words.json: OK
+./bowtie-centre-b047/tapes/94.lrat: OK
+./bowtie-centre-b047/tapes/95.bills.json: OK
+./bowtie-centre-b047/tapes/95.exact-words.json: OK
+./bowtie-centre-b047/tapes/95.lrat: OK
+./bowtie-centre-b047/tapes/96.bills.json: OK
+./bowtie-centre-b047/tapes/96.exact-words.json: OK
+./bowtie-centre-b047/tapes/96.lrat: OK
+./bowtie-centre-b047/tapes/97.bills.json: OK
+./bowtie-centre-b047/tapes/97.exact-words.json: OK
+./bowtie-centre-b047/tapes/97.lrat: OK
+./bowtie-centre-b047/tapes/98.bills.json: OK
+./bowtie-centre-b047/tapes/98.exact-words.json: OK
+./bowtie-centre-b047/tapes/98.lrat: OK
+./bowtie-centre-b047/tapes/99.bills.json: OK
+./bowtie-centre-b047/tapes/99.exact-words.json: OK
+./bowtie-centre-b047/tapes/99.lrat: OK
+./replay.sh: OK
+./verify-diamond-tail-join.py: OK
+EXACT 0 0 16 263
+EXACT 1 0 1 225
+EXACT 2 0 18 265
+EXACT 3 0 3 209
+EXACT 4 0 27 298
+EXACT 5 0 4 250
+EXACT 6 0 4 294
+EXACT 7 0 1 209
+EXACT 8 0 1 225
+EXACT 9 0 1 209
+EXACT 10 0 1 188
+EXACT 11 104 30 342
+EXACT 12 0 4 250
+EXACT 13 0 4 281
+EXACT 14 0 1 225
+EXACT 15 0 1 209
+EXACT 16 0 1 209
+EXACT 17 0 1 209
+EXACT 18 0 1 188
+EXACT 19 101 22 302
+EXACT 20 0 6 268
+EXACT 21 0 2 245
+EXACT 22 95 29 331
+EXACT 23 0 4 216
+EXACT 24 108 16 241
+EXACT 25 108 4 201
+EXACT 26 483 91 396
+EXACT 27 0 13 333
+EXACT 28 0 1 222
+EXACT 29 108 33 321
+EXACT 30 0 4 281
+EXACT 31 108 55 392
+EXACT 32 0 1 244
+EXACT 33 0 1 209
+EXACT 34 200 31 327
+EXACT 35 0 7 262
+EXACT 36 0 1 222
+EXACT 37 0 1 244
+EXACT 38 557 163 522
+EXACT 39 0 1 228
+EXACT 40 464 351 809
+EXACT 41 0 4 250
+EXACT 42 0 1 222
+EXACT 43 0 4 294
+EXACT 44 0 1 244
+EXACT 45 0 1 184
+EXACT 46 0 1 209
+EXACT 47 0 1 184
+EXACT 48 200 22 321
+EXACT 49 0 7 261
+EXACT 50 0 1 222
+EXACT 51 0 1 244
+EXACT 52 108 14 259
+EXACT 53 0 1 228
+EXACT 54 108 20 321
+EXACT 55 0 6 269
+EXACT 56 0 1 222
+EXACT 57 0 4 281
+EXACT 58 0 1 244
+EXACT 59 0 2 245
+EXACT 60 80 9 282
+EXACT 61 0 6 268
+EXACT 62 0 7 261
+EXACT 63 0 5 219
+EXACT 64 0 5 220
+EXACT 65 200 39 332
+EXACT 66 0 13 265
+EXACT 67 0 1 222
+EXACT 68 0 1 222
+EXACT 69 0 1 244
+EXACT 70 0 1 244
+EXACT 71 108 77 419
+EXACT 72 108 77 409
+EXACT 73 199 44 367
+EXACT 74 200 55 361
+EXACT 75 0 1 226
+EXACT 76 0 1 226
+EXACT 77 0 9 257
+EXACT 78 0 1 222
+EXACT 79 0 1 222
+EXACT 80 0 4 281
+EXACT 81 0 1 244
+EXACT 82 0 1 244
+EXACT 83 0 1 244
+EXACT 84 0 7 278
+EXACT 85 200 30 317
+EXACT 86 0 1 228
+EXACT 87 0 5 247
+EXACT 88 0 1 222
+EXACT 89 0 1 222
+EXACT 90 0 1 244
+EXACT 91 200 64 357
+EXACT 92 0 1 228
+EXACT 93 0 7 259
+EXACT 94 0 1 222
+EXACT 95 0 1 222
+EXACT 96 0 1 244
+EXACT 97 0 20 282
+EXACT 98 0 1 244
+EXACT 99 0 1 222
+EXACT 100 0 1 244
+EXACT 101 0 1 222
+EXACT 102 0 1 224
+EXACT 103 0 1 222
+EXACT 104 0 8 282
+EXACT 105 0 8 280
+TOTAL 106 4147 1574 28081
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-centre-b047 1014 9863 106 4147 1574 28081
+./JOIN.md: OK
+./SOURCE-LICENCES.md: OK
+./bowtie-centre-b111/abstract.py: OK
+./bowtie-centre-b111/boards.py: OK
+./bowtie-centre-b111/eta_discounted_stock_base.py: OK
+./bowtie-centre-b111/kernel.py: OK
+./bowtie-centre-b111/replay.py: OK
+./bowtie-centre-b111/selected.json: OK
+./bowtie-centre-b111/setting.py: OK
+./bowtie-centre-b111/seven_actual.py: OK
+./bowtie-centre-b111/tapes/0.bills.json: OK
+./bowtie-centre-b111/tapes/0.exact-words.json: OK
+./bowtie-centre-b111/tapes/0.lrat: OK
+./bowtie-centre-b111/tapes/1.bills.json: OK
+./bowtie-centre-b111/tapes/1.exact-words.json: OK
+./bowtie-centre-b111/tapes/1.lrat: OK
+./bowtie-centre-b111/tapes/10.bills.json: OK
+./bowtie-centre-b111/tapes/10.exact-words.json: OK
+./bowtie-centre-b111/tapes/10.lrat: OK
+./bowtie-centre-b111/tapes/11.bills.json: OK
+./bowtie-centre-b111/tapes/11.exact-words.json: OK
+./bowtie-centre-b111/tapes/11.lrat: OK
+./bowtie-centre-b111/tapes/12.bills.json: OK
+./bowtie-centre-b111/tapes/12.exact-words.json: OK
+./bowtie-centre-b111/tapes/12.lrat: OK
+./bowtie-centre-b111/tapes/13.bills.json: OK
+./bowtie-centre-b111/tapes/13.exact-words.json: OK
+./bowtie-centre-b111/tapes/13.lrat: OK
+./bowtie-centre-b111/tapes/14.bills.json: OK
+./bowtie-centre-b111/tapes/14.exact-words.json: OK
+./bowtie-centre-b111/tapes/14.lrat: OK
+./bowtie-centre-b111/tapes/15.bills.json: OK
+./bowtie-centre-b111/tapes/15.exact-words.json: OK
+./bowtie-centre-b111/tapes/15.lrat: OK
+./bowtie-centre-b111/tapes/16.bills.json: OK
+./bowtie-centre-b111/tapes/16.exact-words.json: OK
+./bowtie-centre-b111/tapes/16.lrat: OK
+./bowtie-centre-b111/tapes/17.bills.json: OK
+./bowtie-centre-b111/tapes/17.exact-words.json: OK
+./bowtie-centre-b111/tapes/17.lrat: OK
+./bowtie-centre-b111/tapes/18.bills.json: OK
+./bowtie-centre-b111/tapes/18.exact-words.json: OK
+./bowtie-centre-b111/tapes/18.lrat: OK
+./bowtie-centre-b111/tapes/19.bills.json: OK
+./bowtie-centre-b111/tapes/19.exact-words.json: OK
+./bowtie-centre-b111/tapes/19.lrat: OK
+./bowtie-centre-b111/tapes/2.bills.json: OK
+./bowtie-centre-b111/tapes/2.exact-words.json: OK
+./bowtie-centre-b111/tapes/2.lrat: OK
+./bowtie-centre-b111/tapes/20.bills.json: OK
+./bowtie-centre-b111/tapes/20.exact-words.json: OK
+./bowtie-centre-b111/tapes/20.lrat: OK
+./bowtie-centre-b111/tapes/21.bills.json: OK
+./bowtie-centre-b111/tapes/21.exact-words.json: OK
+./bowtie-centre-b111/tapes/21.lrat: OK
+./bowtie-centre-b111/tapes/22.bills.json: OK
+./bowtie-centre-b111/tapes/22.exact-words.json: OK
+./bowtie-centre-b111/tapes/22.lrat: OK
+./bowtie-centre-b111/tapes/23.bills.json: OK
+./bowtie-centre-b111/tapes/23.exact-words.json: OK
+./bowtie-centre-b111/tapes/23.lrat: OK
+./bowtie-centre-b111/tapes/24.bills.json: OK
+./bowtie-centre-b111/tapes/24.exact-words.json: OK
+./bowtie-centre-b111/tapes/24.lrat: OK
+./bowtie-centre-b111/tapes/25.bills.json: OK
+./bowtie-centre-b111/tapes/25.exact-words.json: OK
+./bowtie-centre-b111/tapes/25.lrat: OK
+./bowtie-centre-b111/tapes/26.bills.json: OK
+./bowtie-centre-b111/tapes/26.exact-words.json: OK
+./bowtie-centre-b111/tapes/26.lrat: OK
+./bowtie-centre-b111/tapes/27.bills.json: OK
+./bowtie-centre-b111/tapes/27.exact-words.json: OK
+./bowtie-centre-b111/tapes/27.lrat: OK
+./bowtie-centre-b111/tapes/28.bills.json: OK
+./bowtie-centre-b111/tapes/28.exact-words.json: OK
+./bowtie-centre-b111/tapes/28.lrat: OK
+./bowtie-centre-b111/tapes/29.bills.json: OK
+./bowtie-centre-b111/tapes/29.exact-words.json: OK
+./bowtie-centre-b111/tapes/29.lrat: OK
+./bowtie-centre-b111/tapes/3.bills.json: OK
+./bowtie-centre-b111/tapes/3.exact-words.json: OK
+./bowtie-centre-b111/tapes/3.lrat: OK
+./bowtie-centre-b111/tapes/30.bills.json: OK
+./bowtie-centre-b111/tapes/30.exact-words.json: OK
+./bowtie-centre-b111/tapes/30.lrat: OK
+./bowtie-centre-b111/tapes/31.bills.json: OK
+./bowtie-centre-b111/tapes/31.exact-words.json: OK
+./bowtie-centre-b111/tapes/31.lrat: OK
+./bowtie-centre-b111/tapes/32.bills.json: OK
+./bowtie-centre-b111/tapes/32.exact-words.json: OK
+./bowtie-centre-b111/tapes/32.lrat: OK
+./bowtie-centre-b111/tapes/33.bills.json: OK
+./bowtie-centre-b111/tapes/33.exact-words.json: OK
+./bowtie-centre-b111/tapes/33.lrat: OK
+./bowtie-centre-b111/tapes/34.bills.json: OK
+./bowtie-centre-b111/tapes/34.exact-words.json: OK
+./bowtie-centre-b111/tapes/34.lrat: OK
+./bowtie-centre-b111/tapes/35.bills.json: OK
+./bowtie-centre-b111/tapes/35.exact-words.json: OK
+./bowtie-centre-b111/tapes/35.lrat: OK
+./bowtie-centre-b111/tapes/36.bills.json: OK
+./bowtie-centre-b111/tapes/36.exact-words.json: OK
+./bowtie-centre-b111/tapes/36.lrat: OK
+./bowtie-centre-b111/tapes/37.bills.json: OK
+./bowtie-centre-b111/tapes/37.exact-words.json: OK
+./bowtie-centre-b111/tapes/37.lrat: OK
+./bowtie-centre-b111/tapes/38.bills.json: OK
+./bowtie-centre-b111/tapes/38.exact-words.json: OK
+./bowtie-centre-b111/tapes/38.lrat: OK
+./bowtie-centre-b111/tapes/39.bills.json: OK
+./bowtie-centre-b111/tapes/39.exact-words.json: OK
+./bowtie-centre-b111/tapes/39.lrat: OK
+./bowtie-centre-b111/tapes/4.bills.json: OK
+./bowtie-centre-b111/tapes/4.exact-words.json: OK
+./bowtie-centre-b111/tapes/4.lrat: OK
+./bowtie-centre-b111/tapes/40.bills.json: OK
+./bowtie-centre-b111/tapes/40.exact-words.json: OK
+./bowtie-centre-b111/tapes/40.lrat: OK
+./bowtie-centre-b111/tapes/41.bills.json: OK
+./bowtie-centre-b111/tapes/41.exact-words.json: OK
+./bowtie-centre-b111/tapes/41.lrat: OK
+./bowtie-centre-b111/tapes/42.bills.json: OK
+./bowtie-centre-b111/tapes/42.exact-words.json: OK
+./bowtie-centre-b111/tapes/42.lrat: OK
+./bowtie-centre-b111/tapes/43.bills.json: OK
+./bowtie-centre-b111/tapes/43.exact-words.json: OK
+./bowtie-centre-b111/tapes/43.lrat: OK
+./bowtie-centre-b111/tapes/44.bills.json: OK
+./bowtie-centre-b111/tapes/44.exact-words.json: OK
+./bowtie-centre-b111/tapes/44.lrat: OK
+./bowtie-centre-b111/tapes/45.bills.json: OK
+./bowtie-centre-b111/tapes/45.exact-words.json: OK
+./bowtie-centre-b111/tapes/45.lrat: OK
+./bowtie-centre-b111/tapes/46.bills.json: OK
+./bowtie-centre-b111/tapes/46.exact-words.json: OK
+./bowtie-centre-b111/tapes/46.lrat: OK
+./bowtie-centre-b111/tapes/47.bills.json: OK
+./bowtie-centre-b111/tapes/47.exact-words.json: OK
+./bowtie-centre-b111/tapes/47.lrat: OK
+./bowtie-centre-b111/tapes/48.bills.json: OK
+./bowtie-centre-b111/tapes/48.exact-words.json: OK
+./bowtie-centre-b111/tapes/48.lrat: OK
+./bowtie-centre-b111/tapes/49.bills.json: OK
+./bowtie-centre-b111/tapes/49.exact-words.json: OK
+./bowtie-centre-b111/tapes/49.lrat: OK
+./bowtie-centre-b111/tapes/5.bills.json: OK
+./bowtie-centre-b111/tapes/5.exact-words.json: OK
+./bowtie-centre-b111/tapes/5.lrat: OK
+./bowtie-centre-b111/tapes/50.bills.json: OK
+./bowtie-centre-b111/tapes/50.exact-words.json: OK
+./bowtie-centre-b111/tapes/50.lrat: OK
+./bowtie-centre-b111/tapes/51.bills.json: OK
+./bowtie-centre-b111/tapes/51.exact-words.json: OK
+./bowtie-centre-b111/tapes/51.lrat: OK
+./bowtie-centre-b111/tapes/52.bills.json: OK
+./bowtie-centre-b111/tapes/52.exact-words.json: OK
+./bowtie-centre-b111/tapes/52.lrat: OK
+./bowtie-centre-b111/tapes/53.bills.json: OK
+./bowtie-centre-b111/tapes/53.exact-words.json: OK
+./bowtie-centre-b111/tapes/53.lrat: OK
+./bowtie-centre-b111/tapes/54.bills.json: OK
+./bowtie-centre-b111/tapes/54.exact-words.json: OK
+./bowtie-centre-b111/tapes/54.lrat: OK
+./bowtie-centre-b111/tapes/55.bills.json: OK
+./bowtie-centre-b111/tapes/55.exact-words.json: OK
+./bowtie-centre-b111/tapes/55.lrat: OK
+./bowtie-centre-b111/tapes/56.bills.json: OK
+./bowtie-centre-b111/tapes/56.exact-words.json: OK
+./bowtie-centre-b111/tapes/56.lrat: OK
+./bowtie-centre-b111/tapes/57.bills.json: OK
+./bowtie-centre-b111/tapes/57.exact-words.json: OK
+./bowtie-centre-b111/tapes/57.lrat: OK
+./bowtie-centre-b111/tapes/58.bills.json: OK
+./bowtie-centre-b111/tapes/58.exact-words.json: OK
+./bowtie-centre-b111/tapes/58.lrat: OK
+./bowtie-centre-b111/tapes/59.bills.json: OK
+./bowtie-centre-b111/tapes/59.exact-words.json: OK
+./bowtie-centre-b111/tapes/59.lrat: OK
+./bowtie-centre-b111/tapes/6.bills.json: OK
+./bowtie-centre-b111/tapes/6.exact-words.json: OK
+./bowtie-centre-b111/tapes/6.lrat: OK
+./bowtie-centre-b111/tapes/60.bills.json: OK
+./bowtie-centre-b111/tapes/60.exact-words.json: OK
+./bowtie-centre-b111/tapes/60.lrat: OK
+./bowtie-centre-b111/tapes/61.bills.json: OK
+./bowtie-centre-b111/tapes/61.exact-words.json: OK
+./bowtie-centre-b111/tapes/61.lrat: OK
+./bowtie-centre-b111/tapes/62.bills.json: OK
+./bowtie-centre-b111/tapes/62.exact-words.json: OK
+./bowtie-centre-b111/tapes/62.lrat: OK
+./bowtie-centre-b111/tapes/7.bills.json: OK
+./bowtie-centre-b111/tapes/7.exact-words.json: OK
+./bowtie-centre-b111/tapes/7.lrat: OK
+./bowtie-centre-b111/tapes/8.bills.json: OK
+./bowtie-centre-b111/tapes/8.exact-words.json: OK
+./bowtie-centre-b111/tapes/8.lrat: OK
+./bowtie-centre-b111/tapes/9.bills.json: OK
+./bowtie-centre-b111/tapes/9.exact-words.json: OK
+./bowtie-centre-b111/tapes/9.lrat: OK
+./replay.sh: OK
+./verify-diamond-tail-join.py: OK
+EXACT 0 0 16 263
+EXACT 1 0 1 225
+EXACT 2 108 24 297
+EXACT 3 0 3 209
+EXACT 4 0 26 289
+EXACT 5 0 4 237
+EXACT 6 0 4 281
+EXACT 7 0 1 225
+EXACT 8 292 62 388
+EXACT 9 0 1 209
+EXACT 10 292 24 291
+EXACT 11 0 1 188
+EXACT 12 108 28 309
+EXACT 13 0 4 216
+EXACT 14 0 2 245
+EXACT 15 0 20 273
+EXACT 16 0 20 273
+EXACT 17 583 217 627
+EXACT 18 0 1 222
+EXACT 19 108 66 411
+EXACT 20 0 1 244
+EXACT 21 0 1 209
+EXACT 22 165 20 315
+EXACT 23 0 6 263
+EXACT 24 0 1 222
+EXACT 25 0 1 244
+EXACT 26 577 175 591
+EXACT 27 0 1 228
+EXACT 28 577 163 531
+EXACT 29 0 8 261
+EXACT 30 0 1 222
+EXACT 31 0 4 281
+EXACT 32 0 1 244
+EXACT 33 0 2 245
+EXACT 34 108 30 305
+EXACT 35 0 6 255
+EXACT 36 0 7 262
+EXACT 37 292 60 372
+EXACT 38 0 1 222
+EXACT 39 0 1 222
+EXACT 40 0 1 244
+EXACT 41 292 31 363
+EXACT 42 200 46 378
+EXACT 43 104 27 319
+EXACT 44 0 1 226
+EXACT 45 0 1 222
+EXACT 46 0 1 222
+EXACT 47 0 1 244
+EXACT 48 0 1 244
+EXACT 49 96 76 432
+EXACT 50 200 33 316
+EXACT 51 0 1 228
+EXACT 52 0 6 250
+EXACT 53 0 1 222
+EXACT 54 0 1 222
+EXACT 55 0 1 244
+EXACT 56 0 1 222
+EXACT 57 0 1 244
+EXACT 58 0 1 222
+EXACT 59 0 1 224
+EXACT 60 0 1 222
+EXACT 61 0 7 278
+EXACT 62 105 35 365
+TOTAL 63 4207 1291 17569
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-centre-b111 751 11110 63 4207 1291 17569
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-centre-b111 751 11110 63 4207 1291 17569
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-centre-b047 1014 9863 106 4147 1574 28081
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-centre-b015 539 7909 71 2242 732 17877
+WHOLE SEVEN ORIGINAL BOWTIE CENTRE PENDANT 2304 28882 240 10596 3597 63527

@@ -1,0 +1,26 @@
+{
+  "additional_outer_coverage": [
+    "negative-controls.py",
+    "SHA256.json"
+  ],
+  "all_private_blob_readbacks_matched_local_bytes": true,
+  "all_restored_files_and_permissions_compared_to_original": true,
+  "base_files": 103,
+  "base_manifest_sha256": "b96a26f6259cb1d84ba8d28d0c13e2387d237b893b8c652463d8841e89ed1b97",
+  "decoded_bytes": 88842795,
+  "deduplicated_piece_count": 243,
+  "encoded_bytes_retrieved": 111826243,
+  "git_tree_of_independently_read_back_pieces": "6391dba7e597358139a817fcb3969529d329b37c",
+  "optional_W107_G4_overlay_fixture_checked": true,
+  "original_inner_manifest_preserved": true,
+  "original_stage_known_partial": "Original G4 W107/W105 mathematical work is not settled by this packaging.",
+  "overlay_negative_controls": [
+    "wrong overlay digest",
+    "unsafe relative path",
+    "unrelated file",
+    "wrong previous hash",
+    "unreviewed extra restored file"
+  ],
+  "scope": "Exact transport only; no W65 mathematical closure, Lean build, CI or changed refs.",
+  "unique_decoded_bytes": 83869390
+}

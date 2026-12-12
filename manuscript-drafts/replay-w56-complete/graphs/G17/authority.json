@@ -1,0 +1,29 @@
+{
+  "command_stages": [
+    [
+      "python3",
+      "-I",
+      "-B",
+      "replay.py"
+    ]
+  ],
+  "graph_name": "Unique-triangle root contact",
+  "id": "G17",
+  "mathematical_archive_sha256": "29c0ca741451fccfebd8d01c3f8fe9294d2647312868ef8d616fe88d1c744431",
+  "members_scanned_recursively": 640,
+  "original_upstream_archive_sha256": "2ce90f1f64d2d101685335c5997dc10bc83c2d8151ee8df3842f862a94e98701",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "e2dad7e27892e926c6e0d2c372b7943bc5ab71833a1c3d419aebf6605d9ecda7"
+    },
+    {
+      "bytes": 865428,
+      "file": "part-001",
+      "sha256": "f5f9da555c1683955b3284a62537827545b9e3902f5ee7da8333d212cfc994e1"
+    }
+  ],
+  "physical_key": "05 15 26 34 36 46 56",
+  "stdout_sha256": "c3fec6475646ac6d33e23ac59c8694cdd2e05c6df3bfabd404c6b2340326e8ed"
+}

@@ -1,0 +1,34 @@
+"""Audit all true author receipts and their disjoint collective consequence. Zero additional leaf credit."""
+from pathlib import Path
+import json,runpy,hashlib,itertools
+D=Path(__file__).absolute().parent
+census=runpy.run_path(str(D/'census.py'));g=census['graph'](5);e=[(1<<a)|(1<<b) for a,b in g]
+labels=runpy.run_path(str(D/'T5-FINAL-MIRRORS/geometry131.py'));S=labels['source_set']();O=labels['offer_set']
+rr=json.loads((D/'T5-TWENTY-IMMUTABLE-AUTHORITIES.json').read_bytes());seen=set();refs=[]
+for r in rr:
+ m=r['mask'];assert m not in seen;seen.add(m);assert set(r)=={'mask','receipt','sha256'} and type(m)is int and r['receipt']==f'generated/roles/t5/{m}/role.json'
+ b=(D/r['receipt']).read_bytes();assert hashlib.sha256(b).hexdigest()==r['sha256'];v=json.loads(b);assert v['worksheet']==73 and v['whole_worksheet'] is False
+ if m==131:
+  assert v['whole_exact_W_author'] is True and v['whole_graph_type'] is False and v['canonical_W_full_row']==131 and v['graph_edge_order']==e and v['original_graph_type']==5 and v['physical_W_hot']==[3,5,6]
+  assert v['paid_source_orbits']==len(S)==174 and sum(len(O(s))for s in S)==v['possible_offers']==756
+  pos=v['genuinely_priced_source_positions'];assert len(pos)==len(S); licenses=set()
+  for j,(k,s,row)in enumerate(pos):
+   assert j==k and tuple(s)==S[j];stud={(c,y)for c,y,origin,i in row};assert len(stud)==len(row) and (stud=={(0,0)}or stud==O(S[j]));assert all((origin=='E' if j>=111 else origin in ('A','D')) and type(i)==int and i>=0 for c,y,origin,i in row)
+   for c,y,origin,i in row:
+    assert (j,c,y)not in licenses;licenses.add((j,c,y))
+  n=len(S)
+ else:
+  assert v['whole_author_orbit']is True and not v['whole_type'] and v['physical_type']==5 and v['aggregate_edges']==e and v['whole_W_exact_row_mask']==m
+  assert v['W_implied_cold']==[k for j,k in enumerate(e)if not(m>>j&1)] and v['completed_actual_source_ids']==list(range(v['source_orbits'])) and v['complete_source_orbits']==v['source_orbits']>0
+  n=v['source_orbits']
+ refs.append({**r,'physical_sources':n,'possible_offers':v['possible_offers']})
+G=[]
+for sh in itertools.permutations((2,3)):
+ for priv in itertools.permutations((4,5,6,7)):
+  p=(0,1)+sh+priv+(8,);ed=[tuple(sorted((p[x],p[y])))for x,y in g];assert set(ed)==set(g);G.append([g.index(k)for k in ed])
+def orbit(m):return {sum(1<<p[j]for j in range(9)if(m>>j)&1)for p in G}
+allowed=[m for m in range(1,511)if census['threshold'](g,m)]
+# Every graph input pays physical 12, and the same original relabelling can send it to 13.
+wanted=sorted({min(orbit(m))for m in allowed if m&(128|256)});assert sorted(seen)==wanted and len(wanted)==20
+before=census['count'](5,[]);after=census['count'](5,wanted);assert before['canonical_by_activity']==[15454,1068148] and before['labelled_by_activity']==[7099008,742060884] and after['canonical_by_activity']==after['labelled_by_activity']==[0,0]
+print(json.dumps(dict(worksheet=73,original_graph_type=5,whole_graph_type=True,whole_worksheet=False,canonical_paid=sum(before['canonical_by_activity']),canonical_paid_by_activity=before['canonical_by_activity'],raw_labelled_paid_by_activity=before['labelled_by_activity'],canonical_residual=after['canonical_by_activity'],raw_labelled_residual=after['labelled_by_activity'],possible_designated_nonallkey_author_orbits=wanted,complete_actual_source_scopes=sum(x['physical_sources']for x in refs),native_receipts=refs,historical_all_nine='previous all-key proof; outside these non-all-key counts'),separators=(',',':'),sort_keys=True))

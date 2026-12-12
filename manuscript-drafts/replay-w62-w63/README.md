@@ -1,0 +1,5 @@
+# Worksheets 62 and 63: original eight-edge two-active triangles
+
+The two exact applications are different. [Worksheet 62](analytical-receipts-2026-12-06/pro62-whole-original/PROOF.md) covers minimum cover two and exactly 384 signed books; [Worksheet 63](analytical-receipts-2026-12-06/pro63-original/PRO63-WHOLE-ORIGINAL.md) covers minimum cover three and exactly 396. Within each case the nonrepeating, mixed and both-repeating author roles are disjoint. The watcher count is not used as mathematical evidence, and no same-keeper or changed-price shortcut is made.
+
+Run `sh replay.sh NEW-OUTPUT-DIRECTORY` from this folder. The shared archived inputs are supplied only once and checked on extraction. The launcher runs the original physical census and source-to-terminal checks, including both portfolios of 90 and 113 whole books and the final five cover-three signed supports. It then checks the individual hand-argument portfolios and literal price certificates. The original W2/W3 and individual no-four-clique results remain separately stated prerequisites. No Lean, solver or network is needed.

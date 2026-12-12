@@ -1,0 +1,1 @@
+Each numbered part is represented by its own unwrapped base64 text file. Decode each one separately, concatenate its decoded bytes in numeric order as W21-W22-reader.tar.xz, and check SHA256SUMS plus the bound whole SHA256 f4637c7a23c46483c0eb06fff82065a089d60e4cc1a6a5c4902255ddb7df876f. The creation/replay log is cold.log.

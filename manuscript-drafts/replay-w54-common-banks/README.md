@@ -1,0 +1,3 @@
+# Worksheet 54: original common banks, heights four and five
+
+In an empty directory containing this README, replay.py, SHA256.json and the two numbered archives, run `python3 -ISB replay.py new-output`. The offline verifier regenerates all original-order, asymmetric-pool, triangle and star witnesses with their actual labelled rows, checks every original price branch in the fixed core-rank certificates, rechecks the two cold stock sources and independently verifies joint funding. It emits the exact deduplicated height-four and height-five support quadruples, each with the licence or licences that cover it. Expected receipts alone cannot add a book. This is a partial portfolio conditional on the shared worksheet reductions, not a whole worksheet or Lean replay.

@@ -1,0 +1,16 @@
+from board4 import CARDS,board,ORD
+from kernel import read,validate,rup
+from pathlib import Path
+from collections import Counter
+J=read('totals.json')
+assert set(map(int,J))==set(range(len(CARDS)))
+out={w:Counter() for w in (3,4,5)}
+for i,card in enumerate(CARDS):
+    p=Path(f'chart{i}');W=read(p.with_suffix('.exact-words.json'))
+    R=read(p.with_suffix('.bills.json'))
+    F,C=validate(board(i,W),R['extra'],R['bills'])
+    measured=[len(W),len(R['bills']),rup(C,p.with_suffix('.lrat').read_text(),len(F))]
+    assert measured==J[str(i)],(i,measured,J[str(i)])
+    w=(ORD^card[1]^card[2]).bit_count()
+    out[w].update(dict(zip(('charts','words','integer','RUP'),(1,*measured))))
+for w in sorted(out):print('Original-price width',w,dict(out[w]),flush=True)

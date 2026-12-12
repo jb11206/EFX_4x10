@@ -1,0 +1,9 @@
+# Worksheet 54: eight original height-five price-certificate families
+
+These families concern only their listed original support quadruples. This is neither a whole-height proof nor a claim of end-to-end Lean verification.
+
+Run `python3 -ISB replay.py new-output` in a fresh directory containing this README, the two numbered archives, `SHA256.json` and `replay.py`. No internet, external solver, historical checkout, or compiled proof is required. The program regenerates the two source-cap authorities, the original support universe, the complete outer stock and source cover, and the exact remaining original-price deductions. All dependencies are recorded by content. The output gives an ordered original-support register and its SHA-256.
+
+For the original nominee in each book, the outer argument checks every physical stock, admissible role and spare. It leaves one or two actual remaining charts, whose exact identities the price checker must match. Original source premises from that same book license strict and non-strict affine comparisons. At a complete allocation the checker verifies all named goods belong to exactly one recipient and verifies every required physical deletion. A partial exit must be funded at the actual markers or improve the nominee's actual eligible receipt under its proper hypotheses. Alternative price branches include equality where required. Each strict contradiction cancels in all forty original agent–good coordinates and contains a strict term with positive coefficient.
+
+The context checker included here is the original height-five, version-two budget checker. Its inputs are revalidated independently, and all physical terminals and signed bill certificates are checked afresh against its licensed premises; this does not assume equivalence to a historical staging copy of the context checker. An outer row needing an unexpanded Hall argument is excluded rather than credited.

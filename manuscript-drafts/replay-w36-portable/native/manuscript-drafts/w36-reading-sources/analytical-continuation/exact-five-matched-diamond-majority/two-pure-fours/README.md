@@ -1,0 +1,23 @@
+# Remove both opposite-payer price restrictions by an actual pure four-room
+
+Retain the [true marked exchange proof](../true-marked-exchange/README.md), at its actual subset-generic common-strict-h, unique-indispensable F, original one-free F-deficient inlet. The following two physical recuts drop both opposite-pair tests. Keep only the Stock requirements in tests 1 and 2. In particular we need not assume F pays the opposite Q or that a non-F row does not. Opposite means the distinct two complementary diamond labels irrespective of whether they form a funded pair.
+
+**Width two.** The minimum wished-for W=P is a genuine pair. If both continuing rooms are tripods, use the proved Stock test. Otherwise some continuer holds a genuine pair physically disjoint from P, necessarily its complementary pair Q, and the other continuer R holds a funded four-room C. Since P and Q consume all four marks, C consists of four actual graph isolates. All proper three-heads of C are marker-cold at each non-F row by readiness as above. F has exactly the same old opposing C; its deficient receipt guarded all three-heads in the old literal source, so these too are strictly below f_F. Now use R:C and two genuinely paid disjoint pair rooms at their two real payers outside ready R, and the remaining h. This is a genuine four-funded partial, not a bulk room swap. The real pair recipients need not be the old Q owner or any hypothetical P holder.
+
+**Width three, before the physical z check.** The [previous proof](../true-marked-exchange/README.md) already obtained all its cuts and caps before checking whether Q funds at F. Indeed, the old R-funded K must contain a mark; D+z cannot contain Q, so a non-F-funded minimal wisher W must be a tripod. W and K each contain one complementary mark by readiness; the same holds after maximising W and making any R-funded switch. All divider words are safe, independent of anyone's actual Q budget. In particular the established strict inequalities are
+
+  v_F(W)<m_F,    v_F(K+z)<m_F,    m_F=max of the two actual P singleton prices at F,
+
+and the free physical z belongs to W; l, the omitted atom, is a graph isolate. No payer of Q was used to obtain these statements.
+
+If z is plain, the existing last-veto argument consumes only the physical separation: K+z has one mark, an actually funded non-F three-head retains it, and all later required rooms are safely separated. If z is marked, K and W contain distinct complementary marks, say q in K and z in W. Write the actual disjoint rooms K=q+k1+k2 and W=z+w1+w2 with all four pads graph isolates. Let C={k1,k2,w1,w2}. At R both K,W fund and W is strictly dearer than K. At R the pair Q={q,z} is cold: otherwise old B's actual funded P and R's actual Q are disjoint paid pairs at distinct non-F rows, contradicting F's indispensability. Subtracting the actual Q from K+W therefore gives v_R(C)>f_R.
+
+All actual three-heads of C are cold at all non-F rows by readiness. At F, additivity and nonnegativity in the two displayed strict caps give
+
+  v_F(k1+k2)<m_F,    v_F(w1+w2)<m_F.
+
+Each actual C three-head consists of one of these whole two-pad blocks and a single isolate from the other block. Its cost at F is strictly less than m_F plus that single isolate. That physical mark-plus-isolate pair is genuinely **cold at F**, by the exact physical diamond support. Thus F also pays every exposed head from f_F; no whole-isolate-pool bound is asserted. Give R:C, two real disjoint funded pairs to their two actual payers outside ready R, and h to the remaining actual row. This is forbidden four-funded literal EFX stock. It rules out a marked z even when Q is funded exclusively at the old pair holder B and not at F. No B(P) versus B(Q) order is required.
+
+Consequently only the anchor-exchange obligations from the previous package survive. For each non-F-funded P, require Stock(P,i,j) for all distinct non-F i,j if P is F-cold; also require Stock(P,B,R) for each actual non-F P payer B and each other non-F R. Reconstructing the dated conservative 398 with these tests excludes **330 canonical, 21,504 fixed-core labelled**. This includes all 306 previously excluded; **24 new, 1,536 labelled**, all four-active. Remaining in this lane: **68 = 34 three-active + 34 four-active**, or 6,480 fixed-core labelled supports. The distinct all-ready 754 and unrelated inlets are unaffected. This is not a full exact-five or unrestricted theorem.
+
+Run `python3 -B -I -S check.py --keys` for the two independent rank/word tests and exact 330/68, plus literal pure-four stock and pad-head enumeration. No GitHub Actions.

@@ -1,0 +1,27 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Long-tail triangle",
+  "id": "G19",
+  "mathematical_archive_sha256": "be04da9cc0c100a4a0b911e756ce1c3a644fa153b4115b857206fcdf6daf047a",
+  "members_scanned_recursively": 415,
+  "original_upstream_archive_sha256": "e334d4ccb586de4dfc6de383d38d944f8eba2bfe154e1e6c920cf5b10924b3c8",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "1de27bd33b0918d1fbff57828e6b6f67255daeabc306306ed84feebd7372a589"
+    },
+    {
+      "bytes": 1101958,
+      "file": "part-001",
+      "sha256": "d1f97a05c00bd09af4eebe7924452f1b2dd6917158dbff1ae178cee77be50fa0"
+    }
+  ],
+  "physical_key": "02 16 23 36 45 46 56",
+  "stdout_sha256": "23003a4fc4806d16e8a994e3fcfcf9615a08f043cb52594a9aed036dbe334610"
+}

@@ -1,0 +1,5 @@
+# Exact-five attached triangle with a two-edge tail
+
+This full physical five-edge graph consists of `ab, ac, bc, ad, de`. Under the genuine previously stated unchanged-price reduction, [the whole graph archive](../../../SELECTED-SOURCE-MAP.md#source-11) accounts for 367 actual support books. The single triangle-payer branches are hand proofs, with both shared and sole terminal payers treated without assuming the expanded deficient receipt funds. The other actual support families use 334 shared-terminal and 796 sole-terminal source layouts. The fresh local proof replay verified 1,130 configurations, 1,138 owner/source words, 23,626 integer checks, and 39,058 RUP steps, plus a separate physical census.
+
+SHA-256 `79cc1988d62e76526c2ac56093e3db1624d38b32b3d8470cf6fb95b17e4151d3`. From fresh extraction read `COVERAGE.md` and `SOLE-TRIANGLE.md`, verify `SHA256SUMS`, and run `./replay.sh`. These are hand-and-exact certificates at the genuine unchanged prices, not an unrestricted five-pair result or a Lean theorem.

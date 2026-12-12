@@ -1,0 +1,29 @@
+Network controls active: new sockets denied. Only the extracted candidate follows.
+PASS threshold_book_census.py  ffa213ecd44de2f6d57d1b6453bd6c06068ddb0b0fe210d027a108fa03cff209
+PASS retained_bank_screen.py  b3e6f47990140a13c031643561a01aaf706239ae2d226cdf56f0795c7810ad9d
+PASS source_gate_screen.py  92cc653c4b9a2a189916c0d32f4e7a7b499e9a1220588c826cc6673f6cf01cb8
+PASS continuation-2026-12-09-a-scope/check-899.py pro-prompt-078 51dfa84672ca221c370b3665df71e8edb33372f892b670d209d1d05c97884df8
+PASS continuation-2026-12-09-f-shape0/entry-audit/recheck.py  4ef9542e9ea439bf4ceeaceb76950795636d4be75c9f440102318699f800ad27
+PASS continuation-2026-12-09-b-shape2/cold.py B78-FIRST4-manifest.json e11c44c7f9bdf7b4a618596f25687c0c835f6423a2d1e09b6c8fe44bbc6f17d4
+PASS continuation-2026-12-09-f-shape0/source/cold.py 35 39 59 60 64 65 69 70 157 166 175 1b4dce92ad1920e495d60a20e6b1fd31d059112b1bf080993f5070d9a5bb7d96
+PASS continuation-2026-12-09-f-shape0/join.py  a3ac8de02ab164075475c0daf3b6a108195f4ec40c69d9a6b6becf184c74582c
+PASS continuation-2026-12-09-b-shape2/cold-v2.py B78-MORE18-manifest.json 0f6c3bfa7e8be4873892672180451ac57f6e21c47650abbec8923c6d8d06457a
+PASS continuation-2026-12-09-c-shape5/exact/join.py  cbfe4f22d9c06f0ec4266a3b4d74dc79afb776b1e40ea79bbc083fdaf48d9248
+PASS continuation-2026-12-09-a-scope/quiet-tripod-scope.py  c9b1a93501299623092670f096b7dc186077501f85ac38f3327a9dcb8cbea28d
+PASS continuation-2026-12-09-e-shape5/audit/quiet-licence.py  4938a6a3ea0a1650b528296658de518ae8dc9e951ab0e35da0c01cb14621bc5a
+PASS continuation-2026-12-09-e-shape5/native/cold-seven.py  804502267cebaf00bb672c9c52c0123a6847bf01e257ef61c4c3383e705aeaa9
+PASS continuation-2026-12-09-e-shape5/native/cold-onehot.py  519d77fb8376bb348be5372edc60123744fff07d75207fef8564c5f6ac2323ad
+PASS continuation-2026-12-09-e-shape5/native/join.py  29cfd90ab0216bfaabded7292a3757dc31827c25df173ae079734497d5b674c4
+PASS 35 historical archives and 44 hand authorities, including the 501/502 correction
+PASS continuation-after-572/replay_prior_572.py  25b2aa67b91060063eb88afab7f72bb68e88c2e51d54b0dc5831876a7e66a41f
+PASS continuation-after-572/replay_scope.py  1e18a9ac477262fd6e75fd995e701718f8a9012835642f96907726baf840ac32
+PASS continuation-completion/replay_hand_scope.py  8b60f7688d94aef92c6dbaba1f2d1b8b265803a5f672aaa2b0514818470661cb
+PASS continuation-completion/replay_shape4_shelves.py  7b1eba58b617dded2b9999f1e97ef26153562554b78b7aa28d5aecc0f21b2c7d
+PASS continuation-2026-12-09-f-shape0/from-b-shape2/source/cold.py 135 136 137 138 141 142 be2c7273bfd31d36b5859cbe2e597fd26876ffb052c68791a1026fe36e165dca
+PASS continuation-2026-12-09-f-shape0/from-b-shape2/join.py  ccfa801dc671c501c632e9ccd57251529f9c711e376f0a03f2d3e275b722f6aa
+PASS continuation-2026-12-09-d-transfer/native/join.py --cold 60afb8abc5e3a894da06fb8fa6ce0ae92d33453960ed9bd3970e30126c352b96
+PASS continuation-2026-12-09-b-shape2/aggregation/bind28.py --worksheet pro-prompt-078 facb71b3de6c2c9e34501efabce8f8ba64e8bea6a11c94f9153017a51c84d1b2
+PASS continuation-2026-12-09-b-shape2/aggregation/bind55.py --worksheet pro-prompt-078 4617b6ae3518c692e9659dbacb78baa4a5d3892a84d44ef2fb71a1e78db2fa04
+PASS continuation-2026-12-09-e-shape5/audit/shape5.py  2fcdc7941070478132a1b80d6661c70241300ba71549ffe65e30f5fa00981557
+PASS continuation-2026-12-09-a-scope/final/join-899.py pro-prompt-078 8066136a3bb7054fb1de55e54c0f9cfbb1d09025734d8facc07a8cb071d826c5
+W78: 899/899 original signed support books; 47+572+43+132+1+104 disjoint, all five original native price subgroups freshly rerun. No Lean.

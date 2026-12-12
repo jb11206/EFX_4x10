@@ -1,0 +1,86 @@
+{
+  "worksheet": 73,
+  "T": 5,
+  "mask": 135,
+  "exact_new_actual_sources": [
+    16,
+    19
+  ],
+  "two_of_147_total": true,
+  "whole_T5": false,
+  "scope_sha256": "97f84f5d2c4f6b13c317d5db56593645305a0bca5ee61a1103f896f1625bdef3",
+  "checked": [
+    {
+      "original_source": [
+        135,
+        17,
+        228,
+        10,
+        256
+      ],
+      "source_index": 16,
+      "original_offer": [
+        1,
+        10
+      ],
+      "cold_original_words": 89,
+      "literal_deletions": 1873,
+      "integer_fees": 356,
+      "sha256": "ff2c5d6313911bbdfc3e181703b3514b19b56df8948d0a18ae8f7671fc9d7241"
+    },
+    {
+      "original_source": [
+        135,
+        17,
+        228,
+        10,
+        256
+      ],
+      "source_index": 16,
+      "original_offer": [
+        2,
+        10
+      ],
+      "cold_original_words": 226,
+      "literal_deletions": 4729,
+      "integer_fees": 875,
+      "sha256": "0b9e5f87b59edffbb9b2629f3a207fa5b61caf55ecb580878930ecfee86cb3e5"
+    },
+    {
+      "original_source": [
+        135,
+        17,
+        356,
+        10,
+        128
+      ],
+      "source_index": 19,
+      "original_offer": [
+        1,
+        10
+      ],
+      "cold_original_words": 507,
+      "literal_deletions": 11103,
+      "integer_fees": 4740,
+      "sha256": "84bc0c052c60d7bc98e78c578d46fa1c0489b0da8056c1335d8a5fdd4a1cdcab"
+    },
+    {
+      "original_source": [
+        135,
+        17,
+        356,
+        10,
+        128
+      ],
+      "source_index": 19,
+      "original_offer": [
+        2,
+        10
+      ],
+      "cold_original_words": 564,
+      "literal_deletions": 12445,
+      "integer_fees": 6192,
+      "sha256": "b16eca2f21ed70c1b3bb1c40953f10d6361613c92566e2300364d999e5249a9b"
+    }
+  ]
+}

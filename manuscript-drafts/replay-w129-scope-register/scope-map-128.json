@@ -1,0 +1,1523 @@
+{
+  "assembly_scope": {
+    "description": "Logical assembly after the four foundations and all 124 terminal implications, followed by the strict-to-weak limit on one fixed labelled owner map. Not an additional counted worksheet.",
+    "edge_counts": [],
+    "id": 129,
+    "kind": "assembly"
+  },
+  "complete": true,
+  "entrance_blobs": {
+    "manuscript-drafts/W34-W35-SOURCE-MAP.md": "883c55576c7287bc41d76b87d79543bb82596f1b",
+    "manuscript-drafts/no-three-cover-eleven/README.md": "1c296bdb2e57c5f67c98b6cdabee1256db254a95",
+    "manuscript-drafts/no-three-cover-low/README.md": "bd16a17b523ae3e050905bafb3f7beeae1c10148",
+    "manuscript-drafts/reader-case-register/EXACT-SIXTEEN.md": "4fb3cab80769357e707f56b4c99bce119c634d98",
+    "manuscript-drafts/replay-fourteen-three-cover/README.md": "1d021a3832e6f56bb90c14b3f4c584056bccef07",
+    "manuscript-drafts/replay-pilot-w50/WHOLE-INLET.md": "5df9f03168a960d1466d4a914de4c82ae6efaf3f",
+    "manuscript-drafts/replay-pilot-w71/WHOLE-INLET.md": "ff729daf1ec54d2f657955734d5038745a1735c3",
+    "manuscript-drafts/replay-two-active-band-clean/WHOLE-INLETS.md": "96aa70a340e536d63bc8257190fc824580238859",
+    "manuscript-drafts/replay-two-active-cover-three-w111-w117/README.md": "738a57f2b2540123565db1ce09b545cba565592b",
+    "manuscript-drafts/replay-two-active-six-seven/README.md": "562481d55421f528b2f6e258f1fbb8fe23da9d5b",
+    "manuscript-drafts/replay-w1-complete/README.md": "96a26540327cd1ec767b2ee78aa1870e9f925470",
+    "manuscript-drafts/replay-w10-complete/README.md": "789f3b3c12e966f94c998bff7658be65baf6c129",
+    "manuscript-drafts/replay-w101/README.md": "7c5892dfc15377c20bca396c532d1ec477d7ccea",
+    "manuscript-drafts/replay-w102/README.md": "7b54ae61b0e056ff4c477a4d6ed2e0659a5e1cb4",
+    "manuscript-drafts/replay-w103-complete/README.md": "537ad362c776d7f8591ff2c36473e387c5f7896c",
+    "manuscript-drafts/replay-w105-complete/README.md": "e4cc4bedb817f2e737a6e59c36c48cdd3b63b41d",
+    "manuscript-drafts/replay-w106-complete/README.md": "d02887e0408b4b1930e29f466f49ba0c70c2b697",
+    "manuscript-drafts/replay-w107/README.md": "4e012c33d15a785b00868f46584762d1c52d77e1",
+    "manuscript-drafts/replay-w109-complete/README.md": "461f915faddd4cb16ad8a46b76b3ea7590d07e67",
+    "manuscript-drafts/replay-w11-complete/README.md": "2deb6d36166f5e21e9efa285199593b4d42a4070",
+    "manuscript-drafts/replay-w113-complete/README.md": "964959f1e85b7fc929bcc58af42d6bb2b5a80b8a",
+    "manuscript-drafts/replay-w115-complete/README.md": "2d5e8cea7703ab0ae3e20e193203a604f7d580d8",
+    "manuscript-drafts/replay-w119-saturated/README.md": "ef09368ce47a2d832e7e78a22d508b8c4e6c93d4",
+    "manuscript-drafts/replay-w12-complete/mathematics/upper-twenty/README.md": "e7de248b073e308ad4f777860f5b5e2650873644",
+    "manuscript-drafts/replay-w120-complete/README.md": "506f57fa571497fcd2bb09abdac44c76375a0e51",
+    "manuscript-drafts/replay-w121/README.md": "de0a0736fa9b480e8e61e21639651214b457a29d",
+    "manuscript-drafts/replay-w122-complete/README.md": "8ae966c951dc9d43141340dc9d6bab93be3e42b6",
+    "manuscript-drafts/replay-w124-complete/README.md": "dc01f7ac32e97da5d594f441c5aada4286fff345",
+    "manuscript-drafts/replay-w125-complete/README.md": "54f321d2591dec035c11fa5de6a0d4788d85fef1",
+    "manuscript-drafts/replay-w126-complete/README.md": "8e5cf0c4532f7ba623e27a05a87d85ff231ffb24",
+    "manuscript-drafts/replay-w128/README.md": "8cae744b5be4565c7eb9bba584513e6771ae309a",
+    "manuscript-drafts/replay-w13-w15/README.md": "04e5a889eb1adeefdf5a48c725976febf2613043",
+    "manuscript-drafts/replay-w14-w16/README.md": "f41e81d03b1654a63c42c64ff80c9198f07e9273",
+    "manuscript-drafts/replay-w17-w18/README.md": "1d90084bcdd22b76b727200a6091b08b7e8878c2",
+    "manuscript-drafts/replay-w19-w20/README.md": "20e62545a5179fc5e5ea839ae844e7fc756f67a7",
+    "manuscript-drafts/replay-w2-complete/README.md": "9f1df7f8a1c53c43920a9b57d0b35b76b6e1a447",
+    "manuscript-drafts/replay-w21-w22/RESTORE.md": "551068e68571057b5327a291de1b90d3fc605d3a",
+    "manuscript-drafts/replay-w23-w25/README.md": "8374434d8191a90e3a592f169d376c3f5fcc571b",
+    "manuscript-drafts/replay-w26-w31/mathematics/five-spoke-star/README.md": "171158d973a7b1c6b516db7b1b7dd897d77c3615",
+    "manuscript-drafts/replay-w3-complete/README.md": "eb756d0747678a9bf2a6843bdf6b8b025fb244e8",
+    "manuscript-drafts/replay-w32-w33/mathematics/all-ready-diamond/README.md": "9858c11c7a46cb986d03f0ac705aa0c468393b57",
+    "manuscript-drafts/replay-w36-complete/README.md": "b6646192d6ee65c4a0978b44dd797101c26341e8",
+    "manuscript-drafts/replay-w38-complete/README.md": "52ee95b01eded827ef1e11c0aed83e57303f4321",
+    "manuscript-drafts/replay-w38-complete/SEGMENTED-REPLAY.md": "8720f48e76a232c6e85df74fb5a00e0c9e77b74a",
+    "manuscript-drafts/replay-w4-complete/README.md": "d23ce43b92ea8abd442cf24883891fcb7bc987f9",
+    "manuscript-drafts/replay-w40-complete/README.md": "ebffd5c6dae4e3a008d2dfd8023d5604c14e4e99",
+    "manuscript-drafts/replay-w43-w53/README.md": "f54faacbd1de0c45d996eb0b1d4d1f9e9c9fe00f",
+    "manuscript-drafts/replay-w44-complete/README.md": "d657244b320bdcf12ab362af5c0c8ff9e073188e",
+    "manuscript-drafts/replay-w45-complete/README.md": "51e11a34f8ee34b9bff403efefe779a8fa7481e5",
+    "manuscript-drafts/replay-w46-w57/README.md": "a6b450ad44ed1de6e092394e067bf3d2922a5b22",
+    "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/README.md": "308637be628f3970142931525bd107c2a59c50c8",
+    "manuscript-drafts/replay-w5-complete/README.md": "a2372b8a3ac9ac9bd787f99f08020588a46b02dc",
+    "manuscript-drafts/replay-w54-complete/README.md": "8b439f990d39b6864856ed2609ce1bd505b1ab62",
+    "manuscript-drafts/replay-w55-complete/W55-README.md": "745a607327716f098ebb2bce4edfeccca7e1f42a",
+    "manuscript-drafts/replay-w56-complete/README.md": "9906670d596d728caf15f4af16438f4fe1888400",
+    "manuscript-drafts/replay-w60-complete/README.md": "0f65be445938cda0469974d45fa77e2555872e52",
+    "manuscript-drafts/replay-w61-complete/README.md": "9709fd339963e3f35d0e5fb6594fd417fb2ae891",
+    "manuscript-drafts/replay-w62-w63/README.md": "b0cdaea1ed434cc98529e80076445b3adeef7858",
+    "manuscript-drafts/replay-w65-complete/README.md": "ed26d47f42592d0fec635c941d0fe8a9c7d776ba",
+    "manuscript-drafts/replay-w66-complete/README.md": "dd647d2be3ddc34e0ef8ce6586dd3809d982badb",
+    "manuscript-drafts/replay-w67-w75/README.md": "428bb02342b73eedda0b8f300375a405ffb9d824",
+    "manuscript-drafts/replay-w69-complete/README.md": "ca35771042383f746923f2afae9ca1524f9d995c",
+    "manuscript-drafts/replay-w70-complete/README.md": "efa2f4e4e0b8d40ab6cfbdf8701b79b1fe8572d2",
+    "manuscript-drafts/replay-w73-original/README.md": "e46214518786f37a6698db171e98f2b55a3f55f1",
+    "manuscript-drafts/replay-w74-original/README.md": "cc7ba264030d6986b9b81b5e3811ba6934892da2",
+    "manuscript-drafts/replay-w77/README.md": "ce604125be30c6e7a10b99f873d2ee0a0a492322",
+    "manuscript-drafts/replay-w78-complete/README.md": "9a88d6507464c9daa3c8ecbba29c05903a6f776d",
+    "manuscript-drafts/replay-w79-complete/README.md": "b577be6677a56dd5bd4abd1082ed4f85c5a5d53e",
+    "manuscript-drafts/replay-w8-complete/README.md": "9c8aef942d961fdbd6d0aef5079bac1562735eab",
+    "manuscript-drafts/replay-w81-original/README.md": "033b21894b5bb95b694e78bc98df9a3bf4689864",
+    "manuscript-drafts/replay-w82-original/README.md": "e20259464f7dc9b0b8620a8c71cb72b7eba9fe0e",
+    "manuscript-drafts/replay-w83-w91-w99/README.md": "02148919a026a4468dcac96fdc0a445c2814c2cd",
+    "manuscript-drafts/replay-w85/README.md": "cc5c68814d2bc50143f943aad91dfa51dad4759f",
+    "manuscript-drafts/replay-w86-complete/README.md": "96b21232a1535cc3bac3f298293bb5019053a04f",
+    "manuscript-drafts/replay-w87-complete/README.md": "8396e35d51bbf852d1edff888d5a4723a78b6148",
+    "manuscript-drafts/replay-w89-complete/README.md": "11b43f1e8d097537c27bf885b0a6443815499063",
+    "manuscript-drafts/replay-w9-complete/README.md": "e5bea54a51eec37490cb2a1904f5cb6d05c1ff6a",
+    "manuscript-drafts/replay-w90-complete/README.md": "be7f7b72e1df95c5cb91340167cc3024241e722c",
+    "manuscript-drafts/replay-w93/README.md": "a1096ea1d67d682ef025452323aebbba270c7e31",
+    "manuscript-drafts/replay-w94-complete/README.md": "39b12f4d075edec0093d45eeb164f8f831469100",
+    "manuscript-drafts/replay-w95-complete/README.md": "288d4340b2a3282e8a2163cb125d1406637173d1",
+    "manuscript-drafts/replay-w97-complete/README.md": "f529aeea55f4caa75c16a7c5e1060f630516b397",
+    "manuscript-drafts/replay-w98-complete/README.md": "5210077f8f6f0169b7317ba874537517abc951c1",
+    "manuscript-drafts/two-active-dense-cover/README.md": "23c25da54452a75951ef915dea956c021c824987",
+    "manuscript-drafts/two-active-nine-to-fourteen/README.md": "98aebbece537b2410c011a120982b22f3fe830ea",
+    "manuscript-drafts/w67-hand-licences/README.md": "ecf9c2149607e4aa11ec550badfbe78b4ae284cf",
+    "manuscript-drafts/whole-eight-spoke/README.md": "ec5b3efa72d0f8d9ca5f39ae16ee63c27cbdf8b9"
+  },
+  "format": "provisional-original-scope-reader-crosswalk",
+  "ledger": "a4c32ea7a658251a2dd5dd349c58757f3dafd89c",
+  "missing_entrances": [],
+  "revision": "e59e34d10805122e531683b4b9db01259ebea73d",
+  "scope_index": "966b0313049133fe284590ce7b0f8d966ed99f1c",
+  "scopes": [
+    {
+      "description": "At least two distinct weak favourite choices can be made across different agents. A complete literal EFX allocation must exist, including at weak prices.",
+      "edge_counts": [],
+      "evidence": [
+        "manuscript-drafts/replay-w1-complete/README.md"
+      ],
+      "id": 1,
+      "kind": "foundation"
+    },
+    {
+      "description": "A common weak favourite and an actual partial literal EFX allocation paying every agent at least its own value of that good. Some complete literal EFX allocation must exist.",
+      "edge_counts": [],
+      "evidence": [
+        "manuscript-drafts/replay-w2-complete/README.md"
+      ],
+      "id": 2,
+      "kind": "foundation"
+    },
+    {
+      "description": "A hypothetical obstruction outside cases 1 and 2. Obtain the common positive generic bad marker, per-nominee attained one-free witnesses at the same prices, their eligible upper bounds, and the justified changes of marker.",
+      "edge_counts": [],
+      "evidence": [
+        "manuscript-drafts/replay-w3-complete/README.md"
+      ],
+      "id": 3,
+      "kind": "foundation"
+    },
+    {
+      "description": "At that single bad marker prove the actual activity split, existence somewhere of a different-sponsor disjoint matching if two paid edges are disjoint, the impossible geometric cells and the physical case dispatch.",
+      "edge_counts": [],
+      "evidence": [
+        "manuscript-drafts/replay-w4-complete/README.md"
+      ],
+      "id": 4,
+      "kind": "foundation"
+    },
+    {
+      "description": "The genuine common marked obstruction has 0, 1 or 2 distinct paid ordinary pairs. All actual payer books and activity patterns are included.",
+      "edge_counts": [
+        0,
+        1,
+        2
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w5-complete/README.md"
+      ],
+      "id": 5,
+      "kind": "terminal"
+    },
+    {
+      "description": "The genuine common marked obstruction has 3 distinct paid ordinary pairs. All actual payer books and activity patterns are included.",
+      "edge_counts": [
+        3
+      ],
+      "evidence": [
+        "manuscript-drafts/w67-hand-licences/README.md"
+      ],
+      "id": 6,
+      "kind": "terminal"
+    },
+    {
+      "description": "The genuine common marked obstruction has 4 distinct paid ordinary pairs. All actual payer books and activity patterns are included.",
+      "edge_counts": [
+        4
+      ],
+      "evidence": [
+        "manuscript-drafts/w67-hand-licences/README.md"
+      ],
+      "id": 7,
+      "kind": "terminal"
+    },
+    {
+      "description": "The genuine common marked obstruction has 17 distinct paid ordinary pairs. All actual payer books and activity patterns are included.",
+      "edge_counts": [
+        17
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w8-complete/README.md"
+      ],
+      "id": 8,
+      "kind": "terminal"
+    },
+    {
+      "description": "The genuine common marked obstruction has 18 distinct paid ordinary pairs. All actual payer books and activity patterns are included.",
+      "edge_counts": [
+        18
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w9-complete/README.md"
+      ],
+      "id": 9,
+      "kind": "terminal"
+    },
+    {
+      "description": "The genuine common marked obstruction has 19 distinct paid ordinary pairs. All actual payer books and activity patterns are included.",
+      "edge_counts": [
+        19
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w10-complete/README.md"
+      ],
+      "id": 10,
+      "kind": "terminal"
+    },
+    {
+      "description": "The genuine common marked obstruction has 20 distinct paid ordinary pairs. All actual payer books and activity patterns are included.",
+      "edge_counts": [
+        20
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w11-complete/README.md"
+      ],
+      "id": 11,
+      "kind": "terminal"
+    },
+    {
+      "description": "The genuine common marked obstruction has 21 through 36 distinct paid ordinary pairs. All actual payer books and activity patterns are included.",
+      "edge_counts": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w12-complete/mathematics/upper-twenty/README.md"
+      ],
+      "id": 12,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the physical graph is the five-spoke star; maximum personal book size is exactly 3; the two actual payer books are disjoint.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w13-w15/README.md"
+      ],
+      "id": 13,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the physical graph is the five-spoke star; maximum personal book size is exactly 3; the two actual payer books intersect.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w14-w16/README.md"
+      ],
+      "id": 14,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the physical graph is the five-spoke star; maximum personal book size is exactly 4; the other real payer signs exactly one actual spoke.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w13-w15/README.md"
+      ],
+      "id": 15,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the physical graph is the five-spoke star; maximum personal book size is exactly 4; the other real payer signs at least two actual spokes.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w14-w16/README.md"
+      ],
+      "id": 16,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows, the same-centre-leaves triangle graph, and maximum personal book size exactly 3. Equivalent uncoloured shape: triangle abc and two leaves ax, ay at the same vertex. A genuine distinct-sponsor disjoint matching is required.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w17-w18/README.md"
+      ],
+      "id": 17,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows, the same-centre-leaves triangle graph, and maximum personal book size exactly 4. Equivalent uncoloured shape: triangle abc and two leaves ax, ay at the same vertex. A genuine distinct-sponsor disjoint matching is required.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w17-w18/README.md"
+      ],
+      "id": 18,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the triangle has leaves on distinct triangle vertices (edges ab,ac,bc,ax,by); maximum personal book size exactly 3.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w19-w20/README.md"
+      ],
+      "id": 19,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; the triangle has leaves on distinct triangle vertices (edges ab,ac,bc,ax,by); maximum personal book size exactly 4.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w19-w20/README.md"
+      ],
+      "id": 20,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; graph K\u2084 minus one edge, no other ordinary edges; at least one actual row pays all five edges.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w21-w22/RESTORE.md"
+      ],
+      "id": 21,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; graph K\u2084 minus one edge, no other ordinary edges; neither actual active row pays all five edges.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w21-w22/RESTORE.md"
+      ],
+      "id": 22,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; unbalanced adjacent double-star (a centre edge, three private leaves at its larger centre, one private leaf at its smaller centre); centre-edge payer set is only the larger-side row.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w23-w25/README.md"
+      ],
+      "id": 23,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; unbalanced adjacent double-star (a centre edge, three private leaves at its larger centre, one private leaf at its smaller centre); centre-edge payer set is both centre rows.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w23-w25/README.md"
+      ],
+      "id": 24,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly two active rows; unbalanced adjacent double-star (a centre edge, three private leaves at its larger centre, one private leaf at its smaller centre); centre-edge payer set is only the smaller-side row.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w23-w25/README.md"
+      ],
+      "id": 25,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 2. At the designated maximum-height row's real one-free source the two ordinary continuers include a funded physical pair.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w26-w31/mathematics/five-spoke-star/README.md"
+      ],
+      "id": 26,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 2. At the designated maximum-height row's real one-free source the two ordinary continuers both hold funded trios.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w26-w31/mathematics/five-spoke-star/README.md"
+      ],
+      "id": 27,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 3. At the designated maximum-height row's real one-free source the two ordinary continuers include a funded physical pair.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w26-w31/mathematics/five-spoke-star/README.md"
+      ],
+      "id": 28,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 3. At the designated maximum-height row's real one-free source the two ordinary continuers both hold funded trios.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w26-w31/mathematics/five-spoke-star/README.md"
+      ],
+      "id": 29,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 4. At the designated maximum-height row's real one-free source the two ordinary continuers include a funded physical pair.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w26-w31/mathematics/five-spoke-star/README.md"
+      ],
+      "id": 30,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. At least three active rows; graph is the physical five-spoke star; maximum personal book size exactly 4. At the designated maximum-height row's real one-free source the two ordinary continuers both hold funded trios.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w26-w31/mathematics/five-spoke-star/README.md"
+      ],
+      "id": 31,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly 3 active rows; physical diamond; a real distinct-sponsor disjoint matching exists; no actual full payer; no indispensable row (all rows ready). Restricted to the complement of the previously certified exact keys in this slice.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w32-w33/mathematics/all-ready-diamond/README.md"
+      ],
+      "id": 32,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly 4 active rows; physical diamond; a real distinct-sponsor disjoint matching exists; no actual full payer; no indispensable row (all rows ready). Restricted to the complement of the previously certified exact keys in this slice.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w32-w33/mathematics/all-ready-diamond/README.md"
+      ],
+      "id": 33,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly 3 active rows; physical diamond; a real distinct-sponsor disjoint matching exists; no actual full payer; exactly one indispensable row. Restricted to the complement of the previously certified exact keys in this slice.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/W34-W35-SOURCE-MAP.md"
+      ],
+      "id": 34,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 5 funded ordinary physical pairs. Exactly 4 active rows; physical diamond; a real distinct-sponsor disjoint matching exists; no actual full payer; exactly one indispensable row. Restricted to the complement of the previously certified exact keys in this slice.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/W34-W35-SOURCE-MAP.md"
+      ],
+      "id": 35,
+      "kind": "terminal"
+    },
+    {
+      "description": "All five-edge inputs not satisfying the complete predicates of cases 13\u201335 at the chosen witness. Includes failures of genuine signed-key gates; a terminal that remains unproved within a recognised predicate is not reassigned.",
+      "edge_counts": [
+        5
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w36-complete/README.md"
+      ],
+      "id": 36,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows and the ordinary paid graph is a physical star (all actual edges through one good).",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-six-seven/README.md"
+      ],
+      "id": 37,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. At least three active rows and the ordinary paid graph is a physical star (all actual edges through one good).",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w38-complete/README.md",
+        "manuscript-drafts/replay-w38-complete/SEGMENTED-REPLAY.md"
+      ],
+      "id": 38,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-six-seven/README.md"
+      ],
+      "id": 39,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w40-complete/README.md"
+      ],
+      "id": 40,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-six-seven/README.md"
+      ],
+      "id": 41,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-six-seven/README.md"
+      ],
+      "id": 42,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w43-w53/README.md"
+      ],
+      "id": 43,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two.",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w44-complete/README.md"
+      ],
+      "id": 44,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three.",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w45-complete/README.md"
+      ],
+      "id": 45,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 6 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        6
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w46-w57/README.md"
+      ],
+      "id": 46,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows and the ordinary paid graph is a physical star (all actual edges through one good).",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-six-seven/README.md"
+      ],
+      "id": 47,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. At least three active rows and the ordinary paid graph is a physical star (all actual edges through one good).",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/README.md"
+      ],
+      "id": 48,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-six-seven/README.md"
+      ],
+      "id": 49,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-pilot-w50/WHOLE-INLET.md"
+      ],
+      "id": 50,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-six-seven/README.md"
+      ],
+      "id": 51,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-six-seven/README.md"
+      ],
+      "id": 52,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w43-w53/README.md"
+      ],
+      "id": 53,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. At least three active rows; the K\u2084-tail with canonical key 04 12 13 14 23 24 34. Shape is considered up to simultaneous physical relabelling.",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w54-complete/README.md"
+      ],
+      "id": 54,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. At least three active rows; the fully nested adjacent (4,2) key 05 15 24 25 34 35 45. Shape is considered up to simultaneous physical relabelling.",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w55-complete/W55-README.md"
+      ],
+      "id": 55,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. At least three active rows; any other triangle-bearing graph with a cover of size at most three (exclude both named graphs above). Shape is considered up to simultaneous physical relabelling.",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w56-complete/README.md"
+      ],
+      "id": 56,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 7 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        7
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w46-w57/README.md"
+      ],
+      "id": 57,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows and the ordinary paid graph is a physical star (all actual edges through one good).",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/whole-eight-spoke/README.md"
+      ],
+      "id": 58,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. At least three active rows and the ordinary paid graph is a physical star (all actual edges through one good).",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/whole-eight-spoke/README.md"
+      ],
+      "id": 59,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w60-complete/README.md"
+      ],
+      "id": 60,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w61-complete/README.md"
+      ],
+      "id": 61,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w62-w63/README.md"
+      ],
+      "id": 62,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w62-w63/README.md"
+      ],
+      "id": 63,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/no-three-cover-low/README.md"
+      ],
+      "id": 64,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two.",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w65-complete/README.md"
+      ],
+      "id": 65,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three.",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w66-complete/README.md"
+      ],
+      "id": 66,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 8 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        8
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w67-w75/README.md"
+      ],
+      "id": 67,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 9 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        9
+      ],
+      "evidence": [
+        "manuscript-drafts/two-active-nine-to-fourteen/README.md"
+      ],
+      "id": 68,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 9 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        9
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w69-complete/README.md"
+      ],
+      "id": 69,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 9 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        9
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w70-complete/README.md"
+      ],
+      "id": 70,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 9 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        9
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-pilot-w71/WHOLE-INLET.md"
+      ],
+      "id": 71,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 9 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        9
+      ],
+      "evidence": [
+        "manuscript-drafts/no-three-cover-low/README.md"
+      ],
+      "id": 72,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 9 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two.",
+      "edge_counts": [
+        9
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w73-original/README.md"
+      ],
+      "id": 73,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 9 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three.",
+      "edge_counts": [
+        9
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w74-original/README.md"
+      ],
+      "id": 74,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 9 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        9
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w67-w75/README.md"
+      ],
+      "id": 75,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 10 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        10
+      ],
+      "evidence": [
+        "manuscript-drafts/two-active-nine-to-fourteen/README.md"
+      ],
+      "id": 76,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 10 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        10
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w77/README.md"
+      ],
+      "id": 77,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 10 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        10
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w78-complete/README.md"
+      ],
+      "id": 78,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 10 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        10
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w79-complete/README.md"
+      ],
+      "id": 79,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 10 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        10
+      ],
+      "evidence": [
+        "manuscript-drafts/no-three-cover-low/README.md"
+      ],
+      "id": 80,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 10 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two.",
+      "edge_counts": [
+        10
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w81-original/README.md"
+      ],
+      "id": 81,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 10 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three.",
+      "edge_counts": [
+        10
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w82-original/README.md"
+      ],
+      "id": 82,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 10 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        10
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w83-w91-w99/README.md"
+      ],
+      "id": 83,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 11 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        11
+      ],
+      "evidence": [
+        "manuscript-drafts/two-active-nine-to-fourteen/README.md"
+      ],
+      "id": 84,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 11 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        11
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w85/README.md"
+      ],
+      "id": 85,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 11 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        11
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w86-complete/README.md"
+      ],
+      "id": 86,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 11 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        11
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w87-complete/README.md"
+      ],
+      "id": 87,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 11 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        11
+      ],
+      "evidence": [
+        "manuscript-drafts/no-three-cover-eleven/README.md"
+      ],
+      "id": 88,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 11 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two.",
+      "edge_counts": [
+        11
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w89-complete/README.md"
+      ],
+      "id": 89,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 11 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three.",
+      "edge_counts": [
+        11
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w90-complete/README.md"
+      ],
+      "id": 90,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 11 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        11
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w83-w91-w99/README.md"
+      ],
+      "id": 91,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 12 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        12
+      ],
+      "evidence": [
+        "manuscript-drafts/two-active-nine-to-fourteen/README.md"
+      ],
+      "id": 92,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 12 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        12
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w93/README.md"
+      ],
+      "id": 93,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 12 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        12
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w94-complete/README.md"
+      ],
+      "id": 94,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 12 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        12
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w95-complete/README.md"
+      ],
+      "id": 95,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 12 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        12
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-band-clean/WHOLE-INLETS.md"
+      ],
+      "id": 96,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 12 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two.",
+      "edge_counts": [
+        12
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w97-complete/README.md"
+      ],
+      "id": 97,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 12 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three.",
+      "edge_counts": [
+        12
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w98-complete/README.md"
+      ],
+      "id": 98,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 12 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        12
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w83-w91-w99/README.md"
+      ],
+      "id": 99,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 13 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        13
+      ],
+      "evidence": [
+        "manuscript-drafts/two-active-nine-to-fourteen/README.md"
+      ],
+      "id": 100,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 13 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        13
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w101/README.md"
+      ],
+      "id": 101,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 13 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        13
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w102/README.md"
+      ],
+      "id": 102,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 13 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        13
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w103-complete/README.md"
+      ],
+      "id": 103,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 13 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        13
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-band-clean/WHOLE-INLETS.md"
+      ],
+      "id": 104,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 13 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two.",
+      "edge_counts": [
+        13
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w105-complete/README.md"
+      ],
+      "id": 105,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 13 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three.",
+      "edge_counts": [
+        13
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w106-complete/README.md"
+      ],
+      "id": 106,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 13 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        13
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w107/README.md"
+      ],
+      "id": 107,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 14 funded ordinary physical pairs. Exactly two active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        14
+      ],
+      "evidence": [
+        "manuscript-drafts/two-active-nine-to-fourteen/README.md"
+      ],
+      "id": 108,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 14 funded ordinary physical pairs. At least three active rows, no physical triangle, and not a star.",
+      "edge_counts": [
+        14
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w109-complete/README.md"
+      ],
+      "id": 109,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 14 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        14
+      ],
+      "evidence": [
+        "manuscript-drafts/two-active-dense-cover/README.md"
+      ],
+      "id": 110,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 14 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        14
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-cover-three-w111-w117/README.md"
+      ],
+      "id": 111,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 14 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        14
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-band-clean/WHOLE-INLETS.md"
+      ],
+      "id": 112,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 14 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two.",
+      "edge_counts": [
+        14
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w113-complete/README.md"
+      ],
+      "id": 113,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 14 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three.",
+      "edge_counts": [
+        14
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-fourteen-three-cover/README.md"
+      ],
+      "id": 114,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 14 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        14
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w115-complete/README.md"
+      ],
+      "id": 115,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 15 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly two.",
+      "edge_counts": [
+        15
+      ],
+      "evidence": [
+        "manuscript-drafts/two-active-dense-cover/README.md"
+      ],
+      "id": 116,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 15 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        15
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-cover-three-w111-w117/README.md"
+      ],
+      "id": 117,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 15 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        15
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-band-clean/WHOLE-INLETS.md"
+      ],
+      "id": 118,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 15 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly two.",
+      "edge_counts": [
+        15
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w119-saturated/README.md"
+      ],
+      "id": 119,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 15 funded ordinary physical pairs. At least three active rows; physical triangle and minimum cover size exactly three.",
+      "edge_counts": [
+        15
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w120-complete/README.md"
+      ],
+      "id": 120,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 15 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        15
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w121/README.md"
+      ],
+      "id": 121,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 16 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; minimum physical vertex cover size exactly three.",
+      "edge_counts": [
+        16
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w122-complete/README.md"
+      ],
+      "id": 122,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 16 funded ordinary physical pairs. Exactly two active rows; contains a physical triangle; no set of at most three goods meets every actual paid pair.",
+      "edge_counts": [
+        16
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-two-active-band-clean/WHOLE-INLETS.md"
+      ],
+      "id": 123,
+      "kind": "terminal"
+    },
+    {
+      "description": "Sixteen edges, at least three active agents, triangle, minimum cover three; some physical three-cover contains the two most valuable ordinary goods of every active row.",
+      "edge_counts": [
+        16
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w124-complete/README.md"
+      ],
+      "id": 124,
+      "kind": "terminal"
+    },
+    {
+      "description": "Same sixteen-edge inlet; no all-core witness and some actual mixed native pair ax with both remaining core-to-exterior spoke sets nonempty.",
+      "edge_counts": [
+        16
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w125-complete/README.md"
+      ],
+      "id": 125,
+      "kind": "terminal"
+    },
+    {
+      "description": "Same sixteen-edge inlet; neither preceding class is available, but some actual mixed native pair ax has one empty residual spoke set. Both sets cannot be empty.",
+      "edge_counts": [
+        16
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w126-complete/README.md"
+      ],
+      "id": 126,
+      "kind": "terminal"
+    },
+    {
+      "description": "Same sixteen-edge inlet; no all-core, positive mixed, or zero mixed witness. This common complement is empty by EXACT-SIXTEEN.md; the three recognised families have separate terminal proofs.",
+      "edge_counts": [
+        16
+      ],
+      "evidence": [
+        "manuscript-drafts/reader-case-register/EXACT-SIXTEEN.md"
+      ],
+      "id": 127,
+      "kind": "terminal"
+    },
+    {
+      "description": "Exactly 16 funded ordinary physical pairs. At least three active rows; contains a physical triangle; minimum physical cover size at least four.",
+      "edge_counts": [
+        16
+      ],
+      "evidence": [
+        "manuscript-drafts/replay-w128/README.md"
+      ],
+      "id": 128,
+      "kind": "terminal"
+    }
+  ]
+}

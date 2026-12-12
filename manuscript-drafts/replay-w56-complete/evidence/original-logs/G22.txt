@@ -1,0 +1,805 @@
+./COMPONENT-SOURCE.md: OK
+./JOIN.md: OK
+./LITERAL-HEAD-RANK-FREEZE.md: OK
+./SOURCE-LICENCES.md: OK
+./replay.sh: OK
+./triangle-star4-b003/abstract.py: OK
+./triangle-star4-b003/boards.py: OK
+./triangle-star4-b003/eta_discounted_stock_base.py: OK
+./triangle-star4-b003/kernel.py: OK
+./triangle-star4-b003/replay.py: OK
+./triangle-star4-b003/selected.json: OK
+./triangle-star4-b003/setting.py: OK
+./triangle-star4-b003/seven_actual.py: OK
+./triangle-star4-b003/tapes/0.bills.json: OK
+./triangle-star4-b003/tapes/0.exact-words.json: OK
+./triangle-star4-b003/tapes/0.lrat: OK
+./triangle-star4-b003/tapes/1.bills.json: OK
+./triangle-star4-b003/tapes/1.exact-words.json: OK
+./triangle-star4-b003/tapes/1.lrat: OK
+./triangle-star4-b003/tapes/10.bills.json: OK
+./triangle-star4-b003/tapes/10.exact-words.json: OK
+./triangle-star4-b003/tapes/10.lrat: OK
+./triangle-star4-b003/tapes/11.bills.json: OK
+./triangle-star4-b003/tapes/11.exact-words.json: OK
+./triangle-star4-b003/tapes/11.lrat: OK
+./triangle-star4-b003/tapes/12.bills.json: OK
+./triangle-star4-b003/tapes/12.exact-words.json: OK
+./triangle-star4-b003/tapes/12.lrat: OK
+./triangle-star4-b003/tapes/13.bills.json: OK
+./triangle-star4-b003/tapes/13.exact-words.json: OK
+./triangle-star4-b003/tapes/13.lrat: OK
+./triangle-star4-b003/tapes/14.bills.json: OK
+./triangle-star4-b003/tapes/14.exact-words.json: OK
+./triangle-star4-b003/tapes/14.lrat: OK
+./triangle-star4-b003/tapes/15.bills.json: OK
+./triangle-star4-b003/tapes/15.exact-words.json: OK
+./triangle-star4-b003/tapes/15.lrat: OK
+./triangle-star4-b003/tapes/16.bills.json: OK
+./triangle-star4-b003/tapes/16.exact-words.json: OK
+./triangle-star4-b003/tapes/16.lrat: OK
+./triangle-star4-b003/tapes/17.bills.json: OK
+./triangle-star4-b003/tapes/17.exact-words.json: OK
+./triangle-star4-b003/tapes/17.lrat: OK
+./triangle-star4-b003/tapes/18.bills.json: OK
+./triangle-star4-b003/tapes/18.exact-words.json: OK
+./triangle-star4-b003/tapes/18.lrat: OK
+./triangle-star4-b003/tapes/19.bills.json: OK
+./triangle-star4-b003/tapes/19.exact-words.json: OK
+./triangle-star4-b003/tapes/19.lrat: OK
+./triangle-star4-b003/tapes/2.bills.json: OK
+./triangle-star4-b003/tapes/2.exact-words.json: OK
+./triangle-star4-b003/tapes/2.lrat: OK
+./triangle-star4-b003/tapes/20.bills.json: OK
+./triangle-star4-b003/tapes/20.exact-words.json: OK
+./triangle-star4-b003/tapes/20.lrat: OK
+./triangle-star4-b003/tapes/21.bills.json: OK
+./triangle-star4-b003/tapes/21.exact-words.json: OK
+./triangle-star4-b003/tapes/21.lrat: OK
+./triangle-star4-b003/tapes/22.bills.json: OK
+./triangle-star4-b003/tapes/22.exact-words.json: OK
+./triangle-star4-b003/tapes/22.lrat: OK
+./triangle-star4-b003/tapes/23.bills.json: OK
+./triangle-star4-b003/tapes/23.exact-words.json: OK
+./triangle-star4-b003/tapes/23.lrat: OK
+./triangle-star4-b003/tapes/24.bills.json: OK
+./triangle-star4-b003/tapes/24.exact-words.json: OK
+./triangle-star4-b003/tapes/24.lrat: OK
+./triangle-star4-b003/tapes/25.bills.json: OK
+./triangle-star4-b003/tapes/25.exact-words.json: OK
+./triangle-star4-b003/tapes/25.lrat: OK
+./triangle-star4-b003/tapes/26.bills.json: OK
+./triangle-star4-b003/tapes/26.exact-words.json: OK
+./triangle-star4-b003/tapes/26.lrat: OK
+./triangle-star4-b003/tapes/27.bills.json: OK
+./triangle-star4-b003/tapes/27.exact-words.json: OK
+./triangle-star4-b003/tapes/27.lrat: OK
+./triangle-star4-b003/tapes/28.bills.json: OK
+./triangle-star4-b003/tapes/28.exact-words.json: OK
+./triangle-star4-b003/tapes/28.lrat: OK
+./triangle-star4-b003/tapes/29.bills.json: OK
+./triangle-star4-b003/tapes/29.exact-words.json: OK
+./triangle-star4-b003/tapes/29.lrat: OK
+./triangle-star4-b003/tapes/3.bills.json: OK
+./triangle-star4-b003/tapes/3.exact-words.json: OK
+./triangle-star4-b003/tapes/3.lrat: OK
+./triangle-star4-b003/tapes/30.bills.json: OK
+./triangle-star4-b003/tapes/30.exact-words.json: OK
+./triangle-star4-b003/tapes/30.lrat: OK
+./triangle-star4-b003/tapes/31.bills.json: OK
+./triangle-star4-b003/tapes/31.exact-words.json: OK
+./triangle-star4-b003/tapes/31.lrat: OK
+./triangle-star4-b003/tapes/32.bills.json: OK
+./triangle-star4-b003/tapes/32.exact-words.json: OK
+./triangle-star4-b003/tapes/32.lrat: OK
+./triangle-star4-b003/tapes/33.bills.json: OK
+./triangle-star4-b003/tapes/33.exact-words.json: OK
+./triangle-star4-b003/tapes/33.lrat: OK
+./triangle-star4-b003/tapes/34.bills.json: OK
+./triangle-star4-b003/tapes/34.exact-words.json: OK
+./triangle-star4-b003/tapes/34.lrat: OK
+./triangle-star4-b003/tapes/35.bills.json: OK
+./triangle-star4-b003/tapes/35.exact-words.json: OK
+./triangle-star4-b003/tapes/35.lrat: OK
+./triangle-star4-b003/tapes/36.bills.json: OK
+./triangle-star4-b003/tapes/36.exact-words.json: OK
+./triangle-star4-b003/tapes/36.lrat: OK
+./triangle-star4-b003/tapes/37.bills.json: OK
+./triangle-star4-b003/tapes/37.exact-words.json: OK
+./triangle-star4-b003/tapes/37.lrat: OK
+./triangle-star4-b003/tapes/38.bills.json: OK
+./triangle-star4-b003/tapes/38.exact-words.json: OK
+./triangle-star4-b003/tapes/38.lrat: OK
+./triangle-star4-b003/tapes/39.bills.json: OK
+./triangle-star4-b003/tapes/39.exact-words.json: OK
+./triangle-star4-b003/tapes/39.lrat: OK
+./triangle-star4-b003/tapes/4.bills.json: OK
+./triangle-star4-b003/tapes/4.exact-words.json: OK
+./triangle-star4-b003/tapes/4.lrat: OK
+./triangle-star4-b003/tapes/40.bills.json: OK
+./triangle-star4-b003/tapes/40.exact-words.json: OK
+./triangle-star4-b003/tapes/40.lrat: OK
+./triangle-star4-b003/tapes/41.bills.json: OK
+./triangle-star4-b003/tapes/41.exact-words.json: OK
+./triangle-star4-b003/tapes/41.lrat: OK
+./triangle-star4-b003/tapes/42.bills.json: OK
+./triangle-star4-b003/tapes/42.exact-words.json: OK
+./triangle-star4-b003/tapes/42.lrat: OK
+./triangle-star4-b003/tapes/43.bills.json: OK
+./triangle-star4-b003/tapes/43.exact-words.json: OK
+./triangle-star4-b003/tapes/43.lrat: OK
+./triangle-star4-b003/tapes/44.bills.json: OK
+./triangle-star4-b003/tapes/44.exact-words.json: OK
+./triangle-star4-b003/tapes/44.lrat: OK
+./triangle-star4-b003/tapes/45.bills.json: OK
+./triangle-star4-b003/tapes/45.exact-words.json: OK
+./triangle-star4-b003/tapes/45.lrat: OK
+./triangle-star4-b003/tapes/46.bills.json: OK
+./triangle-star4-b003/tapes/46.exact-words.json: OK
+./triangle-star4-b003/tapes/46.lrat: OK
+./triangle-star4-b003/tapes/47.bills.json: OK
+./triangle-star4-b003/tapes/47.exact-words.json: OK
+./triangle-star4-b003/tapes/47.lrat: OK
+./triangle-star4-b003/tapes/48.bills.json: OK
+./triangle-star4-b003/tapes/48.exact-words.json: OK
+./triangle-star4-b003/tapes/48.lrat: OK
+./triangle-star4-b003/tapes/49.bills.json: OK
+./triangle-star4-b003/tapes/49.exact-words.json: OK
+./triangle-star4-b003/tapes/49.lrat: OK
+./triangle-star4-b003/tapes/5.bills.json: OK
+./triangle-star4-b003/tapes/5.exact-words.json: OK
+./triangle-star4-b003/tapes/5.lrat: OK
+./triangle-star4-b003/tapes/50.bills.json: OK
+./triangle-star4-b003/tapes/50.exact-words.json: OK
+./triangle-star4-b003/tapes/50.lrat: OK
+./triangle-star4-b003/tapes/51.bills.json: OK
+./triangle-star4-b003/tapes/51.exact-words.json: OK
+./triangle-star4-b003/tapes/51.lrat: OK
+./triangle-star4-b003/tapes/52.bills.json: OK
+./triangle-star4-b003/tapes/52.exact-words.json: OK
+./triangle-star4-b003/tapes/52.lrat: OK
+./triangle-star4-b003/tapes/53.bills.json: OK
+./triangle-star4-b003/tapes/53.exact-words.json: OK
+./triangle-star4-b003/tapes/53.lrat: OK
+./triangle-star4-b003/tapes/54.bills.json: OK
+./triangle-star4-b003/tapes/54.exact-words.json: OK
+./triangle-star4-b003/tapes/54.lrat: OK
+./triangle-star4-b003/tapes/55.bills.json: OK
+./triangle-star4-b003/tapes/55.exact-words.json: OK
+./triangle-star4-b003/tapes/55.lrat: OK
+./triangle-star4-b003/tapes/56.bills.json: OK
+./triangle-star4-b003/tapes/56.exact-words.json: OK
+./triangle-star4-b003/tapes/56.lrat: OK
+./triangle-star4-b003/tapes/57.bills.json: OK
+./triangle-star4-b003/tapes/57.exact-words.json: OK
+./triangle-star4-b003/tapes/57.lrat: OK
+./triangle-star4-b003/tapes/58.bills.json: OK
+./triangle-star4-b003/tapes/58.exact-words.json: OK
+./triangle-star4-b003/tapes/58.lrat: OK
+./triangle-star4-b003/tapes/59.bills.json: OK
+./triangle-star4-b003/tapes/59.exact-words.json: OK
+./triangle-star4-b003/tapes/59.lrat: OK
+./triangle-star4-b003/tapes/6.bills.json: OK
+./triangle-star4-b003/tapes/6.exact-words.json: OK
+./triangle-star4-b003/tapes/6.lrat: OK
+./triangle-star4-b003/tapes/60.bills.json: OK
+./triangle-star4-b003/tapes/60.exact-words.json: OK
+./triangle-star4-b003/tapes/60.lrat: OK
+./triangle-star4-b003/tapes/61.bills.json: OK
+./triangle-star4-b003/tapes/61.exact-words.json: OK
+./triangle-star4-b003/tapes/61.lrat: OK
+./triangle-star4-b003/tapes/62.bills.json: OK
+./triangle-star4-b003/tapes/62.exact-words.json: OK
+./triangle-star4-b003/tapes/62.lrat: OK
+./triangle-star4-b003/tapes/63.bills.json: OK
+./triangle-star4-b003/tapes/63.exact-words.json: OK
+./triangle-star4-b003/tapes/63.lrat: OK
+./triangle-star4-b003/tapes/64.bills.json: OK
+./triangle-star4-b003/tapes/64.exact-words.json: OK
+./triangle-star4-b003/tapes/64.lrat: OK
+./triangle-star4-b003/tapes/65.bills.json: OK
+./triangle-star4-b003/tapes/65.exact-words.json: OK
+./triangle-star4-b003/tapes/65.lrat: OK
+./triangle-star4-b003/tapes/66.bills.json: OK
+./triangle-star4-b003/tapes/66.exact-words.json: OK
+./triangle-star4-b003/tapes/66.lrat: OK
+./triangle-star4-b003/tapes/67.bills.json: OK
+./triangle-star4-b003/tapes/67.exact-words.json: OK
+./triangle-star4-b003/tapes/67.lrat: OK
+./triangle-star4-b003/tapes/68.bills.json: OK
+./triangle-star4-b003/tapes/68.exact-words.json: OK
+./triangle-star4-b003/tapes/68.lrat: OK
+./triangle-star4-b003/tapes/69.bills.json: OK
+./triangle-star4-b003/tapes/69.exact-words.json: OK
+./triangle-star4-b003/tapes/69.lrat: OK
+./triangle-star4-b003/tapes/7.bills.json: OK
+./triangle-star4-b003/tapes/7.exact-words.json: OK
+./triangle-star4-b003/tapes/7.lrat: OK
+./triangle-star4-b003/tapes/70.bills.json: OK
+./triangle-star4-b003/tapes/70.exact-words.json: OK
+./triangle-star4-b003/tapes/70.lrat: OK
+./triangle-star4-b003/tapes/71.bills.json: OK
+./triangle-star4-b003/tapes/71.exact-words.json: OK
+./triangle-star4-b003/tapes/71.lrat: OK
+./triangle-star4-b003/tapes/72.bills.json: OK
+./triangle-star4-b003/tapes/72.exact-words.json: OK
+./triangle-star4-b003/tapes/72.lrat: OK
+./triangle-star4-b003/tapes/73.bills.json: OK
+./triangle-star4-b003/tapes/73.exact-words.json: OK
+./triangle-star4-b003/tapes/73.lrat: OK
+./triangle-star4-b003/tapes/74.bills.json: OK
+./triangle-star4-b003/tapes/74.exact-words.json: OK
+./triangle-star4-b003/tapes/74.lrat: OK
+./triangle-star4-b003/tapes/75.bills.json: OK
+./triangle-star4-b003/tapes/75.exact-words.json: OK
+./triangle-star4-b003/tapes/75.lrat: OK
+./triangle-star4-b003/tapes/76.bills.json: OK
+./triangle-star4-b003/tapes/76.exact-words.json: OK
+./triangle-star4-b003/tapes/76.lrat: OK
+./triangle-star4-b003/tapes/77.bills.json: OK
+./triangle-star4-b003/tapes/77.exact-words.json: OK
+./triangle-star4-b003/tapes/77.lrat: OK
+./triangle-star4-b003/tapes/78.bills.json: OK
+./triangle-star4-b003/tapes/78.exact-words.json: OK
+./triangle-star4-b003/tapes/78.lrat: OK
+./triangle-star4-b003/tapes/79.bills.json: OK
+./triangle-star4-b003/tapes/79.exact-words.json: OK
+./triangle-star4-b003/tapes/79.lrat: OK
+./triangle-star4-b003/tapes/8.bills.json: OK
+./triangle-star4-b003/tapes/8.exact-words.json: OK
+./triangle-star4-b003/tapes/8.lrat: OK
+./triangle-star4-b003/tapes/80.bills.json: OK
+./triangle-star4-b003/tapes/80.exact-words.json: OK
+./triangle-star4-b003/tapes/80.lrat: OK
+./triangle-star4-b003/tapes/9.bills.json: OK
+./triangle-star4-b003/tapes/9.exact-words.json: OK
+./triangle-star4-b003/tapes/9.lrat: OK
+./verify-component-join.py: OK
+EXACT 0 0 6 78
+EXACT 1 0 3 83
+EXACT 2 0 6 78
+EXACT 3 0 4 102
+EXACT 4 0 6 131
+EXACT 5 0 6 85
+EXACT 6 0 15 317
+EXACT 7 200 68 465
+EXACT 8 0 3 83
+EXACT 9 0 5 35
+EXACT 10 108 17 314
+EXACT 11 0 3 56
+EXACT 12 0 4 82
+EXACT 13 0 4 61
+EXACT 14 0 2 22
+EXACT 15 0 1 9
+EXACT 16 0 6 161
+EXACT 17 0 1 9
+EXACT 18 0 1 205
+EXACT 19 0 1 9
+EXACT 20 0 1 9
+EXACT 21 0 4 270
+EXACT 22 0 4 246
+EXACT 23 0 1 379
+EXACT 24 0 1 9
+EXACT 25 0 1 9
+EXACT 26 0 17 211
+EXACT 27 0 1 380
+EXACT 28 0 23 321
+EXACT 29 0 7 197
+EXACT 30 0 24 312
+EXACT 31 0 4 257
+EXACT 32 0 20 209
+EXACT 33 0 27 323
+EXACT 34 0 1 169
+EXACT 35 0 1 167
+EXACT 36 108 8 311
+EXACT 37 0 15 279
+EXACT 38 0 3 56
+EXACT 39 0 4 82
+EXACT 40 0 4 58
+EXACT 41 0 2 22
+EXACT 42 0 1 9
+EXACT 43 0 6 161
+EXACT 44 0 1 9
+EXACT 45 108 2 262
+EXACT 46 0 12 458
+EXACT 47 0 1 194
+EXACT 48 0 1 9
+EXACT 49 0 1 9
+EXACT 50 0 1 9
+EXACT 51 0 1 9
+EXACT 52 0 1 9
+EXACT 53 0 1 9
+EXACT 54 0 1 9
+EXACT 55 0 1 9
+EXACT 56 0 3 277
+EXACT 57 0 1 381
+EXACT 58 0 1 382
+EXACT 59 0 1 382
+EXACT 60 0 1 9
+EXACT 61 0 1 9
+EXACT 62 0 1 229
+EXACT 63 0 4 258
+EXACT 64 0 1 201
+EXACT 65 0 1 9
+EXACT 66 0 3 269
+EXACT 67 0 30 333
+EXACT 68 0 28 262
+EXACT 69 0 4 269
+EXACT 70 0 1 377
+EXACT 71 0 18 209
+EXACT 72 0 1 167
+EXACT 73 0 1 167
+EXACT 74 188 169 628
+EXACT 75 0 1 232
+EXACT 76 0 15 284
+EXACT 77 0 1 9
+EXACT 78 0 3 286
+EXACT 79 0 1 382
+EXACT 80 0 4 201
+TOTAL 81 712 661 14038
+SEVEN ORIGINAL PHYSICAL JOIN triangle-star4-b003 2 54 81 712 661 14038
+./COMPONENT-SOURCE.md: OK
+./JOIN.md: OK
+./LITERAL-HEAD-RANK-FREEZE.md: OK
+./SOURCE-LICENCES.md: OK
+./replay.sh: OK
+./triangle-star4-b007/abstract.py: OK
+./triangle-star4-b007/boards.py: OK
+./triangle-star4-b007/eta_discounted_stock_base.py: OK
+./triangle-star4-b007/kernel.py: OK
+./triangle-star4-b007/replay.py: OK
+./triangle-star4-b007/selected.json: OK
+./triangle-star4-b007/setting.py: OK
+./triangle-star4-b007/seven_actual.py: OK
+./triangle-star4-b007/tapes/0.bills.json: OK
+./triangle-star4-b007/tapes/0.exact-words.json: OK
+./triangle-star4-b007/tapes/0.lrat: OK
+./triangle-star4-b007/tapes/1.bills.json: OK
+./triangle-star4-b007/tapes/1.exact-words.json: OK
+./triangle-star4-b007/tapes/1.lrat: OK
+./triangle-star4-b007/tapes/2.bills.json: OK
+./triangle-star4-b007/tapes/2.exact-words.json: OK
+./triangle-star4-b007/tapes/2.lrat: OK
+./verify-component-join.py: OK
+EXACT 0 0 4 51
+EXACT 1 0 4 51
+EXACT 2 0 1 9
+TOTAL 3 0 9 111
+SEVEN ORIGINAL PHYSICAL JOIN triangle-star4-b007 35 1974 3 0 9 111
+./COMPONENT-SOURCE.md: OK
+./JOIN.md: OK
+./LITERAL-HEAD-RANK-FREEZE.md: OK
+./SOURCE-LICENCES.md: OK
+./replay.sh: OK
+./triangle-star4-b056/abstract.py: OK
+./triangle-star4-b056/boards.py: OK
+./triangle-star4-b056/eta_discounted_stock_base.py: OK
+./triangle-star4-b056/kernel.py: OK
+./triangle-star4-b056/replay.py: OK
+./triangle-star4-b056/selected.json: OK
+./triangle-star4-b056/setting.py: OK
+./triangle-star4-b056/seven_actual.py: OK
+./triangle-star4-b056/tapes/0.bills.json: OK
+./triangle-star4-b056/tapes/0.exact-words.json: OK
+./triangle-star4-b056/tapes/0.lrat: OK
+./triangle-star4-b056/tapes/1.bills.json: OK
+./triangle-star4-b056/tapes/1.exact-words.json: OK
+./triangle-star4-b056/tapes/1.lrat: OK
+./triangle-star4-b056/tapes/10.bills.json: OK
+./triangle-star4-b056/tapes/10.exact-words.json: OK
+./triangle-star4-b056/tapes/10.lrat: OK
+./triangle-star4-b056/tapes/11.bills.json: OK
+./triangle-star4-b056/tapes/11.exact-words.json: OK
+./triangle-star4-b056/tapes/11.lrat: OK
+./triangle-star4-b056/tapes/12.bills.json: OK
+./triangle-star4-b056/tapes/12.exact-words.json: OK
+./triangle-star4-b056/tapes/12.lrat: OK
+./triangle-star4-b056/tapes/13.bills.json: OK
+./triangle-star4-b056/tapes/13.exact-words.json: OK
+./triangle-star4-b056/tapes/13.lrat: OK
+./triangle-star4-b056/tapes/14.bills.json: OK
+./triangle-star4-b056/tapes/14.exact-words.json: OK
+./triangle-star4-b056/tapes/14.lrat: OK
+./triangle-star4-b056/tapes/15.bills.json: OK
+./triangle-star4-b056/tapes/15.exact-words.json: OK
+./triangle-star4-b056/tapes/15.lrat: OK
+./triangle-star4-b056/tapes/16.bills.json: OK
+./triangle-star4-b056/tapes/16.exact-words.json: OK
+./triangle-star4-b056/tapes/16.lrat: OK
+./triangle-star4-b056/tapes/17.bills.json: OK
+./triangle-star4-b056/tapes/17.exact-words.json: OK
+./triangle-star4-b056/tapes/17.lrat: OK
+./triangle-star4-b056/tapes/18.bills.json: OK
+./triangle-star4-b056/tapes/18.exact-words.json: OK
+./triangle-star4-b056/tapes/18.lrat: OK
+./triangle-star4-b056/tapes/19.bills.json: OK
+./triangle-star4-b056/tapes/19.exact-words.json: OK
+./triangle-star4-b056/tapes/19.lrat: OK
+./triangle-star4-b056/tapes/2.bills.json: OK
+./triangle-star4-b056/tapes/2.exact-words.json: OK
+./triangle-star4-b056/tapes/2.lrat: OK
+./triangle-star4-b056/tapes/20.bills.json: OK
+./triangle-star4-b056/tapes/20.exact-words.json: OK
+./triangle-star4-b056/tapes/20.lrat: OK
+./triangle-star4-b056/tapes/21.bills.json: OK
+./triangle-star4-b056/tapes/21.exact-words.json: OK
+./triangle-star4-b056/tapes/21.lrat: OK
+./triangle-star4-b056/tapes/22.bills.json: OK
+./triangle-star4-b056/tapes/22.exact-words.json: OK
+./triangle-star4-b056/tapes/22.lrat: OK
+./triangle-star4-b056/tapes/23.bills.json: OK
+./triangle-star4-b056/tapes/23.exact-words.json: OK
+./triangle-star4-b056/tapes/23.lrat: OK
+./triangle-star4-b056/tapes/24.bills.json: OK
+./triangle-star4-b056/tapes/24.exact-words.json: OK
+./triangle-star4-b056/tapes/24.lrat: OK
+./triangle-star4-b056/tapes/25.bills.json: OK
+./triangle-star4-b056/tapes/25.exact-words.json: OK
+./triangle-star4-b056/tapes/25.lrat: OK
+./triangle-star4-b056/tapes/26.bills.json: OK
+./triangle-star4-b056/tapes/26.exact-words.json: OK
+./triangle-star4-b056/tapes/26.lrat: OK
+./triangle-star4-b056/tapes/27.bills.json: OK
+./triangle-star4-b056/tapes/27.exact-words.json: OK
+./triangle-star4-b056/tapes/27.lrat: OK
+./triangle-star4-b056/tapes/28.bills.json: OK
+./triangle-star4-b056/tapes/28.exact-words.json: OK
+./triangle-star4-b056/tapes/28.lrat: OK
+./triangle-star4-b056/tapes/29.bills.json: OK
+./triangle-star4-b056/tapes/29.exact-words.json: OK
+./triangle-star4-b056/tapes/29.lrat: OK
+./triangle-star4-b056/tapes/3.bills.json: OK
+./triangle-star4-b056/tapes/3.exact-words.json: OK
+./triangle-star4-b056/tapes/3.lrat: OK
+./triangle-star4-b056/tapes/30.bills.json: OK
+./triangle-star4-b056/tapes/30.exact-words.json: OK
+./triangle-star4-b056/tapes/30.lrat: OK
+./triangle-star4-b056/tapes/31.bills.json: OK
+./triangle-star4-b056/tapes/31.exact-words.json: OK
+./triangle-star4-b056/tapes/31.lrat: OK
+./triangle-star4-b056/tapes/32.bills.json: OK
+./triangle-star4-b056/tapes/32.exact-words.json: OK
+./triangle-star4-b056/tapes/32.lrat: OK
+./triangle-star4-b056/tapes/33.bills.json: OK
+./triangle-star4-b056/tapes/33.exact-words.json: OK
+./triangle-star4-b056/tapes/33.lrat: OK
+./triangle-star4-b056/tapes/34.bills.json: OK
+./triangle-star4-b056/tapes/34.exact-words.json: OK
+./triangle-star4-b056/tapes/34.lrat: OK
+./triangle-star4-b056/tapes/35.bills.json: OK
+./triangle-star4-b056/tapes/35.exact-words.json: OK
+./triangle-star4-b056/tapes/35.lrat: OK
+./triangle-star4-b056/tapes/36.bills.json: OK
+./triangle-star4-b056/tapes/36.exact-words.json: OK
+./triangle-star4-b056/tapes/36.lrat: OK
+./triangle-star4-b056/tapes/37.bills.json: OK
+./triangle-star4-b056/tapes/37.exact-words.json: OK
+./triangle-star4-b056/tapes/37.lrat: OK
+./triangle-star4-b056/tapes/38.bills.json: OK
+./triangle-star4-b056/tapes/38.exact-words.json: OK
+./triangle-star4-b056/tapes/38.lrat: OK
+./triangle-star4-b056/tapes/39.bills.json: OK
+./triangle-star4-b056/tapes/39.exact-words.json: OK
+./triangle-star4-b056/tapes/39.lrat: OK
+./triangle-star4-b056/tapes/4.bills.json: OK
+./triangle-star4-b056/tapes/4.exact-words.json: OK
+./triangle-star4-b056/tapes/4.lrat: OK
+./triangle-star4-b056/tapes/40.bills.json: OK
+./triangle-star4-b056/tapes/40.exact-words.json: OK
+./triangle-star4-b056/tapes/40.lrat: OK
+./triangle-star4-b056/tapes/41.bills.json: OK
+./triangle-star4-b056/tapes/41.exact-words.json: OK
+./triangle-star4-b056/tapes/41.lrat: OK
+./triangle-star4-b056/tapes/42.bills.json: OK
+./triangle-star4-b056/tapes/42.exact-words.json: OK
+./triangle-star4-b056/tapes/42.lrat: OK
+./triangle-star4-b056/tapes/43.bills.json: OK
+./triangle-star4-b056/tapes/43.exact-words.json: OK
+./triangle-star4-b056/tapes/43.lrat: OK
+./triangle-star4-b056/tapes/44.bills.json: OK
+./triangle-star4-b056/tapes/44.exact-words.json: OK
+./triangle-star4-b056/tapes/44.lrat: OK
+./triangle-star4-b056/tapes/45.bills.json: OK
+./triangle-star4-b056/tapes/45.exact-words.json: OK
+./triangle-star4-b056/tapes/45.lrat: OK
+./triangle-star4-b056/tapes/46.bills.json: OK
+./triangle-star4-b056/tapes/46.exact-words.json: OK
+./triangle-star4-b056/tapes/46.lrat: OK
+./triangle-star4-b056/tapes/47.bills.json: OK
+./triangle-star4-b056/tapes/47.exact-words.json: OK
+./triangle-star4-b056/tapes/47.lrat: OK
+./triangle-star4-b056/tapes/48.bills.json: OK
+./triangle-star4-b056/tapes/48.exact-words.json: OK
+./triangle-star4-b056/tapes/48.lrat: OK
+./triangle-star4-b056/tapes/49.bills.json: OK
+./triangle-star4-b056/tapes/49.exact-words.json: OK
+./triangle-star4-b056/tapes/49.lrat: OK
+./triangle-star4-b056/tapes/5.bills.json: OK
+./triangle-star4-b056/tapes/5.exact-words.json: OK
+./triangle-star4-b056/tapes/5.lrat: OK
+./triangle-star4-b056/tapes/50.bills.json: OK
+./triangle-star4-b056/tapes/50.exact-words.json: OK
+./triangle-star4-b056/tapes/50.lrat: OK
+./triangle-star4-b056/tapes/51.bills.json: OK
+./triangle-star4-b056/tapes/51.exact-words.json: OK
+./triangle-star4-b056/tapes/51.lrat: OK
+./triangle-star4-b056/tapes/52.bills.json: OK
+./triangle-star4-b056/tapes/52.exact-words.json: OK
+./triangle-star4-b056/tapes/52.lrat: OK
+./triangle-star4-b056/tapes/53.bills.json: OK
+./triangle-star4-b056/tapes/53.exact-words.json: OK
+./triangle-star4-b056/tapes/53.lrat: OK
+./triangle-star4-b056/tapes/54.bills.json: OK
+./triangle-star4-b056/tapes/54.exact-words.json: OK
+./triangle-star4-b056/tapes/54.lrat: OK
+./triangle-star4-b056/tapes/55.bills.json: OK
+./triangle-star4-b056/tapes/55.exact-words.json: OK
+./triangle-star4-b056/tapes/55.lrat: OK
+./triangle-star4-b056/tapes/56.bills.json: OK
+./triangle-star4-b056/tapes/56.exact-words.json: OK
+./triangle-star4-b056/tapes/56.lrat: OK
+./triangle-star4-b056/tapes/57.bills.json: OK
+./triangle-star4-b056/tapes/57.exact-words.json: OK
+./triangle-star4-b056/tapes/57.lrat: OK
+./triangle-star4-b056/tapes/58.bills.json: OK
+./triangle-star4-b056/tapes/58.exact-words.json: OK
+./triangle-star4-b056/tapes/58.lrat: OK
+./triangle-star4-b056/tapes/59.bills.json: OK
+./triangle-star4-b056/tapes/59.exact-words.json: OK
+./triangle-star4-b056/tapes/59.lrat: OK
+./triangle-star4-b056/tapes/6.bills.json: OK
+./triangle-star4-b056/tapes/6.exact-words.json: OK
+./triangle-star4-b056/tapes/6.lrat: OK
+./triangle-star4-b056/tapes/60.bills.json: OK
+./triangle-star4-b056/tapes/60.exact-words.json: OK
+./triangle-star4-b056/tapes/60.lrat: OK
+./triangle-star4-b056/tapes/61.bills.json: OK
+./triangle-star4-b056/tapes/61.exact-words.json: OK
+./triangle-star4-b056/tapes/61.lrat: OK
+./triangle-star4-b056/tapes/62.bills.json: OK
+./triangle-star4-b056/tapes/62.exact-words.json: OK
+./triangle-star4-b056/tapes/62.lrat: OK
+./triangle-star4-b056/tapes/63.bills.json: OK
+./triangle-star4-b056/tapes/63.exact-words.json: OK
+./triangle-star4-b056/tapes/63.lrat: OK
+./triangle-star4-b056/tapes/64.bills.json: OK
+./triangle-star4-b056/tapes/64.exact-words.json: OK
+./triangle-star4-b056/tapes/64.lrat: OK
+./triangle-star4-b056/tapes/65.bills.json: OK
+./triangle-star4-b056/tapes/65.exact-words.json: OK
+./triangle-star4-b056/tapes/65.lrat: OK
+./triangle-star4-b056/tapes/66.bills.json: OK
+./triangle-star4-b056/tapes/66.exact-words.json: OK
+./triangle-star4-b056/tapes/66.lrat: OK
+./triangle-star4-b056/tapes/67.bills.json: OK
+./triangle-star4-b056/tapes/67.exact-words.json: OK
+./triangle-star4-b056/tapes/67.lrat: OK
+./triangle-star4-b056/tapes/68.bills.json: OK
+./triangle-star4-b056/tapes/68.exact-words.json: OK
+./triangle-star4-b056/tapes/68.lrat: OK
+./triangle-star4-b056/tapes/7.bills.json: OK
+./triangle-star4-b056/tapes/7.exact-words.json: OK
+./triangle-star4-b056/tapes/7.lrat: OK
+./triangle-star4-b056/tapes/8.bills.json: OK
+./triangle-star4-b056/tapes/8.exact-words.json: OK
+./triangle-star4-b056/tapes/8.lrat: OK
+./triangle-star4-b056/tapes/9.bills.json: OK
+./triangle-star4-b056/tapes/9.exact-words.json: OK
+./triangle-star4-b056/tapes/9.lrat: OK
+./verify-component-join.py: OK
+EXACT 0 0 1 9
+EXACT 1 0 1 9
+EXACT 2 0 1 9
+EXACT 3 0 1 9
+EXACT 4 0 1 9
+EXACT 5 0 0 1
+EXACT 6 0 1 203
+EXACT 7 0 1 9
+EXACT 8 0 1 9
+EXACT 9 0 1 9
+EXACT 10 0 1 203
+EXACT 11 0 1 9
+EXACT 12 0 4 43
+EXACT 13 0 3 70
+EXACT 14 0 1 215
+EXACT 15 0 3 70
+EXACT 16 0 3 267
+EXACT 17 0 4 210
+EXACT 18 0 1 11
+EXACT 19 0 23 211
+EXACT 20 0 1 129
+EXACT 21 0 3 268
+EXACT 22 0 25 167
+EXACT 23 0 36 119
+EXACT 24 0 26 101
+EXACT 25 0 25 218
+EXACT 26 0 27 271
+EXACT 27 0 9 269
+EXACT 28 0 1 227
+EXACT 29 0 1 9
+EXACT 30 0 1 9
+EXACT 31 0 1 9
+EXACT 32 0 1 9
+EXACT 33 0 1 11
+EXACT 34 0 18 282
+EXACT 35 0 2 18
+EXACT 36 0 5 52
+EXACT 37 0 4 38
+EXACT 38 0 7 86
+EXACT 39 0 9 83
+EXACT 40 0 4 37
+EXACT 41 0 4 67
+EXACT 42 0 10 212
+EXACT 43 200 46 416
+EXACT 44 0 8 29
+EXACT 45 0 7 104
+EXACT 46 0 2 18
+EXACT 47 0 5 70
+EXACT 48 0 7 86
+EXACT 49 0 6 273
+EXACT 50 0 1 9
+EXACT 51 0 1 215
+EXACT 52 0 4 210
+EXACT 53 0 1 129
+EXACT 54 0 5 253
+EXACT 55 0 1 11
+EXACT 56 0 1 125
+EXACT 57 0 28 292
+EXACT 58 0 7 236
+EXACT 59 286 388 981
+EXACT 60 0 1 203
+EXACT 61 0 1 9
+EXACT 62 0 1 9
+EXACT 63 0 4 231
+EXACT 64 0 16 254
+EXACT 65 0 7 26
+EXACT 66 0 6 45
+EXACT 67 0 6 273
+EXACT 68 0 6 249
+TOTAL 69 486 840 9032
+SEVEN ORIGINAL PHYSICAL JOIN triangle-star4-b056 4 144 69 486 840 9032
+./COMPONENT-SOURCE.md: OK
+./JOIN.md: OK
+./LITERAL-HEAD-RANK-FREEZE.md: OK
+./SOURCE-LICENCES.md: OK
+./replay.sh: OK
+./triangle-star4-b120/abstract.py: OK
+./triangle-star4-b120/boards.py: OK
+./triangle-star4-b120/eta_discounted_stock_base.py: OK
+./triangle-star4-b120/kernel.py: OK
+./triangle-star4-b120/replay.py: OK
+./triangle-star4-b120/selected.json: OK
+./triangle-star4-b120/setting.py: OK
+./triangle-star4-b120/seven_actual.py: OK
+./triangle-star4-b120/tapes/0.bills.json: OK
+./triangle-star4-b120/tapes/0.exact-words.json: OK
+./triangle-star4-b120/tapes/0.lrat: OK
+./triangle-star4-b120/tapes/1.bills.json: OK
+./triangle-star4-b120/tapes/1.exact-words.json: OK
+./triangle-star4-b120/tapes/1.lrat: OK
+./triangle-star4-b120/tapes/10.bills.json: OK
+./triangle-star4-b120/tapes/10.exact-words.json: OK
+./triangle-star4-b120/tapes/10.lrat: OK
+./triangle-star4-b120/tapes/11.bills.json: OK
+./triangle-star4-b120/tapes/11.exact-words.json: OK
+./triangle-star4-b120/tapes/11.lrat: OK
+./triangle-star4-b120/tapes/12.bills.json: OK
+./triangle-star4-b120/tapes/12.exact-words.json: OK
+./triangle-star4-b120/tapes/12.lrat: OK
+./triangle-star4-b120/tapes/13.bills.json: OK
+./triangle-star4-b120/tapes/13.exact-words.json: OK
+./triangle-star4-b120/tapes/13.lrat: OK
+./triangle-star4-b120/tapes/14.bills.json: OK
+./triangle-star4-b120/tapes/14.exact-words.json: OK
+./triangle-star4-b120/tapes/14.lrat: OK
+./triangle-star4-b120/tapes/15.bills.json: OK
+./triangle-star4-b120/tapes/15.exact-words.json: OK
+./triangle-star4-b120/tapes/15.lrat: OK
+./triangle-star4-b120/tapes/16.bills.json: OK
+./triangle-star4-b120/tapes/16.exact-words.json: OK
+./triangle-star4-b120/tapes/16.lrat: OK
+./triangle-star4-b120/tapes/17.bills.json: OK
+./triangle-star4-b120/tapes/17.exact-words.json: OK
+./triangle-star4-b120/tapes/17.lrat: OK
+./triangle-star4-b120/tapes/18.bills.json: OK
+./triangle-star4-b120/tapes/18.exact-words.json: OK
+./triangle-star4-b120/tapes/18.lrat: OK
+./triangle-star4-b120/tapes/19.bills.json: OK
+./triangle-star4-b120/tapes/19.exact-words.json: OK
+./triangle-star4-b120/tapes/19.lrat: OK
+./triangle-star4-b120/tapes/2.bills.json: OK
+./triangle-star4-b120/tapes/2.exact-words.json: OK
+./triangle-star4-b120/tapes/2.lrat: OK
+./triangle-star4-b120/tapes/20.bills.json: OK
+./triangle-star4-b120/tapes/20.exact-words.json: OK
+./triangle-star4-b120/tapes/20.lrat: OK
+./triangle-star4-b120/tapes/21.bills.json: OK
+./triangle-star4-b120/tapes/21.exact-words.json: OK
+./triangle-star4-b120/tapes/21.lrat: OK
+./triangle-star4-b120/tapes/22.bills.json: OK
+./triangle-star4-b120/tapes/22.exact-words.json: OK
+./triangle-star4-b120/tapes/22.lrat: OK
+./triangle-star4-b120/tapes/23.bills.json: OK
+./triangle-star4-b120/tapes/23.exact-words.json: OK
+./triangle-star4-b120/tapes/23.lrat: OK
+./triangle-star4-b120/tapes/24.bills.json: OK
+./triangle-star4-b120/tapes/24.exact-words.json: OK
+./triangle-star4-b120/tapes/24.lrat: OK
+./triangle-star4-b120/tapes/25.bills.json: OK
+./triangle-star4-b120/tapes/25.exact-words.json: OK
+./triangle-star4-b120/tapes/25.lrat: OK
+./triangle-star4-b120/tapes/26.bills.json: OK
+./triangle-star4-b120/tapes/26.exact-words.json: OK
+./triangle-star4-b120/tapes/26.lrat: OK
+./triangle-star4-b120/tapes/27.bills.json: OK
+./triangle-star4-b120/tapes/27.exact-words.json: OK
+./triangle-star4-b120/tapes/27.lrat: OK
+./triangle-star4-b120/tapes/28.bills.json: OK
+./triangle-star4-b120/tapes/28.exact-words.json: OK
+./triangle-star4-b120/tapes/28.lrat: OK
+./triangle-star4-b120/tapes/29.bills.json: OK
+./triangle-star4-b120/tapes/29.exact-words.json: OK
+./triangle-star4-b120/tapes/29.lrat: OK
+./triangle-star4-b120/tapes/3.bills.json: OK
+./triangle-star4-b120/tapes/3.exact-words.json: OK
+./triangle-star4-b120/tapes/3.lrat: OK
+./triangle-star4-b120/tapes/30.bills.json: OK
+./triangle-star4-b120/tapes/30.exact-words.json: OK
+./triangle-star4-b120/tapes/30.lrat: OK
+./triangle-star4-b120/tapes/4.bills.json: OK
+./triangle-star4-b120/tapes/4.exact-words.json: OK
+./triangle-star4-b120/tapes/4.lrat: OK
+./triangle-star4-b120/tapes/5.bills.json: OK
+./triangle-star4-b120/tapes/5.exact-words.json: OK
+./triangle-star4-b120/tapes/5.lrat: OK
+./triangle-star4-b120/tapes/6.bills.json: OK
+./triangle-star4-b120/tapes/6.exact-words.json: OK
+./triangle-star4-b120/tapes/6.lrat: OK
+./triangle-star4-b120/tapes/7.bills.json: OK
+./triangle-star4-b120/tapes/7.exact-words.json: OK
+./triangle-star4-b120/tapes/7.lrat: OK
+./triangle-star4-b120/tapes/8.bills.json: OK
+./triangle-star4-b120/tapes/8.exact-words.json: OK
+./triangle-star4-b120/tapes/8.lrat: OK
+./triangle-star4-b120/tapes/9.bills.json: OK
+./triangle-star4-b120/tapes/9.exact-words.json: OK
+./triangle-star4-b120/tapes/9.lrat: OK
+./verify-component-join.py: OK
+EXACT 0 0 1 9
+EXACT 1 0 1 9
+EXACT 2 0 1 9
+EXACT 3 0 1 771
+EXACT 4 0 1 771
+EXACT 5 0 1 771
+EXACT 6 108 1 802
+EXACT 7 0 5 823
+EXACT 8 0 5 67
+EXACT 9 0 2 816
+EXACT 10 108 15 919
+EXACT 11 0 5 822
+EXACT 12 0 4 823
+EXACT 13 108 7 800
+EXACT 14 0 1 769
+EXACT 15 0 7 854
+EXACT 16 0 28 121
+EXACT 17 0 5 817
+EXACT 18 0 8 819
+EXACT 19 0 7 780
+EXACT 20 0 4 38
+EXACT 21 0 4 70
+EXACT 22 0 1 771
+EXACT 23 0 5 823
+EXACT 24 0 4 822
+EXACT 25 0 1 767
+EXACT 26 0 7 852
+EXACT 27 0 1 761
+EXACT 28 0 8 813
+EXACT 29 0 8 826
+EXACT 30 0 7 780
+TOTAL 31 324 156 19695
+SEVEN ORIGINAL PHYSICAL JOIN triangle-star4-b120 47 1375 31 324 156 19695
+SEVEN ORIGINAL PHYSICAL JOIN triangle-star4-b003 2 54 81 712 661 14038
+SEVEN ORIGINAL PHYSICAL JOIN triangle-star4-b007 35 1974 3 0 9 111
+SEVEN ORIGINAL PHYSICAL JOIN triangle-star4-b056 4 144 69 486 840 9032
+SEVEN ORIGINAL PHYSICAL JOIN triangle-star4-b120 47 1375 31 324 156 19695
+WHOLE SEVEN COMPONENT-EXCLUSIVE triangle-star4 112 24 88 184 1522 1666 42876

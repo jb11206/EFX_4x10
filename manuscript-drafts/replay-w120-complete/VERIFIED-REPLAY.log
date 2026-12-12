@@ -1,0 +1,19 @@
+Network controls active: new sockets denied. Only the extracted candidate follows.
+Original 15-edge Hall: all 54261 fixed-cover candidates with all three exterior neighbourhoods nonempty admit the actual three-matching. Repeated spoke and same-row extender controls rejected.
+SHARED original no-K4 105/105; original row cap 521 rooted plus 5 shifted-first-clique charts; both hand constructor licences checked.
+A COLD.json 09cb5d2ea78e1b0fc688f9e204d9f206cb6bdf85589997646c015add668216c3 PASS
+B COLD.json 6df1360d184d0c19f014634e34d8ce7fc8b2e6caaf72f2f634ab2fd6dc2e9b59 PASS
+C COLD.json a44ae93b11bdad41df9e13012b9fc1cf7037356e6660e13c53399f0b02cc69c0 PASS
+D FINAL-COLD.json c6d1b8043d614867b3bd31d492ec0ce28bd7787bbf9fda10f338847a69be2a46 PASS
+E COLD.json b36cf029dd15d9a1fd03502563207f7d4df5e1ba0a5f1de5bf578dc4174e0b13 PASS
+F COLD.json 27090f381f333e34f055f694a3ee00b759989cd5bf7ddde1a2592e12aa4652fb PASS
+Network controls active: new sockets denied. Only the extracted candidate follows.
+B-guards B-GUARD-REFEREE.json ec23e3e26e7ba54c115d91bbe3416d1a1e16752d0de2c9ef198bb2ba570e0b15 PASS
+C-owners RECEIPT.json 6662916ad8d404b7b5b2a10be05b67a154e280919c46e6bcb3dd6d65279f45b2 PASS
+C-election RECEIPT.json e48ce7252eb6ed37534b09501922d5c2a0c469fc9fdd1c352e917860b98bd495 PASS
+C-transport COLD.json 63f4b1f4cea2ed5ba93c844dfb9a8703504065358153a8adfdbec4e6f38b22de PASS
+E-anchor ANCHOR-AUDIT.json 5bedcc301a606b63ae117ae672043419a102992227d1b9bac63da24166f1d955 PASS
+F-remainder REMAINDER.json 8d2d9b9e61512d78bfd224efda656edb891d207f754b5fc603f7754b8c967c3a PASS
+F-raw DOMAIN.json 99c072c28e6831dfb93300fee23107d3d48ba2681bd932dfe4a3903d36f17e30 PASS
+F-seven SEVEN-BILLS.json c32666396b31156d74ea2dce8c4287ef92f04bd48661ede441d2eb944eaa46a5 PASS
+W120 PASS: whole original same-archive join across two fresh socket-denied invocations, all six original price lanes, eight independent native referees, both shared prerequisites, and the election controls.

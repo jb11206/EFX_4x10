@@ -1,0 +1,23 @@
+{
+  "worksheet": 113,
+  "exact_union": 14,
+  "raw_sha256": "a5f007be60e17f3f0f362e5a18aa317b12339a2242617d751b490a1ad72b6df2",
+  "parts": [
+    [
+      "price-000.xz.b64",
+      "4c777311ebe04c23adae4ea5d3cc2e627918aaf7ed45ab0c20dcb02c96946222"
+    ],
+    [
+      "price-001.xz.b64",
+      "66e3dcfcd5df493379ed0ab48346bbb4ce5faf7623ea8962de283ce79242be15"
+    ],
+    [
+      "price-002.xz.b64",
+      "14890938dd0195a9c718e61ee7f1541fc7cd1608e4edd20dcf4f0eb2b51d9fa1"
+    ],
+    [
+      "price-003.xz.b64",
+      "0c2ab330f513bdc67189596bcab03f443baa681204ebe262bb1effcc404bcb44"
+    ]
+  ]
+}

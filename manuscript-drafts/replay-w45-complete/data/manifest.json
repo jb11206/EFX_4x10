@@ -1,0 +1,31 @@
+{
+  "parts": [
+    [
+      "w45-00.xzpart",
+      "f4507b5fc30ede8578bec357e7dc6a809cf9838af34fe1ef6c93956e8bb6abb4",
+      2500000
+    ],
+    [
+      "w45-01.xzpart",
+      "2aebd9b22f7e26f402fd11bb095c796ed9e7c0b75542131eab4b81c2b5b86979",
+      2500000
+    ],
+    [
+      "w45-02.xzpart",
+      "8ff53f81dad29aea5511e567487fd43a4b96b0bfdf2975b4ced8d5a890dd39df",
+      2500000
+    ],
+    [
+      "w45-03.xzpart",
+      "5b44c30e1633f8331a065a0d0cee23c8974ef14f58c92e142014b640c3165bac",
+      2500000
+    ],
+    [
+      "w45-04.xzpart",
+      "03e2c90fdd0581460ec027cdec67347a0236c81cab21f3f903fc73e366ca99e3",
+      2230168
+    ]
+  ],
+  "whole": "29d1c291adc6d2e2edc5936518aa6a995b03f4a5f548e50f884dffa9395d0141",
+  "layout": "8450c2cf4de34898fbdc6177eec141eb08884dcc0daab7790d1a8ccdf4d80ea6"
+}

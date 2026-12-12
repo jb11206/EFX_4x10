@@ -1,0 +1,10 @@
+Pro prompt 34: independent scope replay; no upstream imports, solver, or Lean.
+Necessary row masks: 23; no-full masks: 22; physical diamond automorphisms: 4.
+Exactly-three-active whole leaf: 85 canonical matched one-indispensable books.
+Physical stock screen: 51 closed; exactly 34 residual canonical books.
+Real blocked issuer/reserve/anchor/order incidences: 702.
+Actual physical cone dispatch: bc 260; da 390; dc 52.
+Exceptional indispensable role: (0,2,17,29) uses row 1 (mask 2), not the final row.
+PASS: all 34 residual keys and every necessary actual incidence reach a checked cone envelope.
+LIMIT: this is the finite scope check; physical source and numerical cone proofs are separate.
+Wrote exact dispatch receipts: W34-rebuilt.json

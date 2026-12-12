@@ -1,0 +1,62 @@
+[
+  {
+    "path": "entrances/check.py",
+    "blob_sha": "4fcc88ba187be9d5afc525597157355a93c9de4d",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/entrances/check.py",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  },
+  {
+    "path": "entrances/audited-ledger-754.json",
+    "blob_sha": "7e3f78deb86f94e2bc92a71de6f1b3de9b63da95",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/entrances/audited-ledger-754.json",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  },
+  {
+    "path": "true-marked-exchange/check.py",
+    "blob_sha": "a45094cbf483ab820e4c7a294afc45854ebc9464",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/true-marked-exchange/check.py",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  },
+  {
+    "path": "true-marked-exchange/independent.py",
+    "blob_sha": "4f9bb2fc26eebf5e34ee77f2fe7bb06dc05ba817",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/true-marked-exchange/independent.py",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  },
+  {
+    "path": "all-ready-designated-exchange/check.py",
+    "blob_sha": "824866c1627d34c01ad44fd4021bf871b85b77cf",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/all-ready-designated-exchange/check.py",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  },
+  {
+    "path": "two-pure-fours/check.py",
+    "blob_sha": "9b245441456e818d1a85622f6c24a2e433a61409",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/two-pure-fours/check.py",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  },
+  {
+    "path": "majority-live-reserve/check.py",
+    "blob_sha": "3cc36f7086a82d1c0152342a52bda4d2a5b68bfb",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/majority-live-reserve/check.py",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  },
+  {
+    "path": "two-author-central/check.py",
+    "blob_sha": "017e9366c6ba023dfb05e8bd3dd13c759a567060",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/two-author-central/check.py",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  },
+  {
+    "path": "two-author-cross/check.py",
+    "blob_sha": "93d591e05d43bbaf25359257774d6c42d7d3269b",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/two-author-cross/check.py",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  },
+  {
+    "path": "three-author-one-opposite/physical_check.py",
+    "blob_sha": "c79732f84f64af16fff2710bd9e2bbeff51855bb",
+    "repository_path": "06-four-agents-ten-goods/analytical-continuation/exact-five-matched-diamond-majority/three-author-one-opposite/physical_check.py",
+    "ref": "7b1fbeac36f64213a939133eb025a614fc9facd1"
+  }
+]

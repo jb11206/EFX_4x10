@@ -1,0 +1,22 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Diamond with a two-edge tail",
+  "id": "G10",
+  "mathematical_archive_sha256": "b9135b5f50f667eb6bf48e25e884fc7f8886f34839f10d7a8097eb30ba54eddb",
+  "members_scanned_recursively": 365,
+  "original_upstream_archive_sha256": "b9135b5f50f667eb6bf48e25e884fc7f8886f34839f10d7a8097eb30ba54eddb",
+  "parts": [
+    {
+      "bytes": 1156350,
+      "file": "part-000",
+      "sha256": "b9135b5f50f667eb6bf48e25e884fc7f8886f34839f10d7a8097eb30ba54eddb"
+    }
+  ],
+  "physical_key": "01 15 24 25 34 35 45",
+  "stdout_sha256": "a2b2e5b55efbd7e2e9629d0526c780d776f116778bab5bbdd6fe404075f3d953"
+}

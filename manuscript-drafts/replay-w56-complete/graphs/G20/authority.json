@@ -1,0 +1,27 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Path plus same-centre triangle",
+  "id": "G20",
+  "mathematical_archive_sha256": "5533a741f527572f5193839c4371685b0816db109a173ff4b73a36e1615a282c",
+  "members_scanned_recursively": 259,
+  "original_upstream_archive_sha256": "ffbd12300336e53ecb8dcaa8de0c45de129310661d6dfa7e1ef649ba90a73ad1",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "90a338b1e0ecfc9df67efdde2fe83bc10826b1e46476f497bdfe9bb3448d3dcd"
+    },
+    {
+      "bytes": 266513,
+      "file": "part-001",
+      "sha256": "ebcee34404a4449e09408354ae74043f5f8505ec702f8b0c5cb6386dc49a1301"
+    }
+  ],
+  "physical_key": "02 12 37 47 56 57 67",
+  "stdout_sha256": "f0e54a38c238edf50b4ba35837939c50672fc25ff90194ffcf76aa3dd9a7cd6e"
+}

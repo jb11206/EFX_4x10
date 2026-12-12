@@ -1,0 +1,26 @@
+"""Audit source-scope licences mechanically: underlying exact edge order, every actual maximising marker row, 3/4 active physical lifts. Never infer a price from a census. Supply native receipt locators separately; read each whole native receipt's exact domain."""
+from pathlib import Path
+import runpy,sys,json,hashlib,itertools
+D=Path(__file__).absolute().parent
+def run(typ,authority):
+ c=runpy.run_path(str(D/'census.py'));g=c['graph'](typ);e=[(1<<a)|(1<<b)for a,b in g]
+ seen=set();refs=[]
+ for item in authority:
+  assert set(item)=={'mask','receipt','sha256'};m,fn,sha=item['mask'],item['receipt'],item['sha256']
+  assert m not in seen;seen.add(m);assert type(m)is int and typ==6 and fn==f'generated/roles/t{typ}/{m}/role.json'
+  by=(D/fn).read_bytes();assert hashlib.sha256(by).hexdigest()==sha;v=json.loads(by);assert v['whole_author_orbit']is True and not v['whole_type'] and v['physical_type']==typ and v['aggregate_edges']==e and v['whole_W_exact_row_mask']==m
+  assert v['W_implied_cold']==[v for j,v in enumerate(e)if not(m>>j&1)] and v['completed_actual_source_ids']==list(range(v['source_orbits'])) and v['complete_source_orbits']==v['source_orbits']>0
+  refs.append(dict(original_author=m,receipt=fn,sha256=sha,source_orbits=v['source_orbits'],admissible_offers=v['possible_offers']))
+ allr=[x for x in range(1,511)if c['threshold'](g,x)]
+ # Independently identify all row profiles containing one of the designated edge orbit. The explicit product of the two leaf permutations is a graph automorphism; no unlicensed swap is taken.
+ shared=(2,3);leaf=tuple(range(4,8 if typ==5 else 7));geos=[]
+ for a in itertools.permutations(shared):
+  for b in itertools.permutations(leaf):
+   q=(0,1)+a+b+(()if typ==5 else(7,))+(8,);ed=[tuple(sorted((q[x],q[y])))for x,y in g];assert set(ed)==set(g);geos.append([g.index(k)for k in ed])
+ def images(m):
+  return {sum(1<<perm[j]for j in range(9)if(m>>j)&1)for perm in geos}
+ designated=({(1,2),(1,3)}if typ==5 else{(1,7)});edgeindices=[g.index(k)for k in designated]
+ payer=sorted({min(images(m))for m in allr if any(m>>j&1 for j in edgeindices)})
+ survived=[m for m in payer if not images(m)&seen];before=c['count'](typ,[]);after=c['count'](typ,sorted(seen));isclosed=not any(after['canonical_by_activity']);assert survived or isclosed
+ return dict(worksheet=73,original_graph_type=typ,whole_graph_type=isclosed,canonical_paid=sum(before['canonical_by_activity'])-sum(after['canonical_by_activity']),canonical_residual=after['canonical_by_activity'],raw_residual=after['labelled_by_activity'],whole_worksheet=False,native_receipts=refs,necessary_designated_physical_edges=sorted(designated),all_designated_payer_masks=payer,unresolved_designated_payer_classes=survived,note='Exact canonical union/inclusion-exclusion, without double counting. All-nine is historical and excluded from both numerator and denominator.')
+if __name__=='__main__':print(json.dumps(run(int(sys.argv[1]),json.loads(Path(sys.argv[2]).read_text())),separators=(',',':'),sort_keys=True))

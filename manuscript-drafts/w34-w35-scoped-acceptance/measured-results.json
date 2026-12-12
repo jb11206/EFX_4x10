@@ -1,0 +1,116 @@
+{
+  "W36_new_edition_replayed_here": false,
+  "canonical_wrapper": {
+    "bytes": 5404,
+    "git_blob": "c792a92a3b4b649852e763326d04da1d41c933cf",
+    "sha256": "f8aba38095c5da1ac8ec485d74ac8876d63c62648141ecc9b7d81589fc5262aa"
+  },
+  "computed_original_terminal_tail_sha256": "2f87be5839b26e90a1574844da06a9a3a627c0114386b1185a7f365c49cb2b9f",
+  "final_source_report": {
+    "W34-rebuilt.json": {
+      "bytes": 598121,
+      "git_blob": "f190153103319c79b9d7eb26b9d21c4d50b6c212",
+      "sha256": "5efea168fde2474234e95fe9db9102bf42857af139aed8d84a6980729743b0ea"
+    },
+    "summary.json": {
+      "bytes": 719,
+      "git_blob": "2cc5c64095245408dac6fb2280ab166178d70427",
+      "sha256": "30d895a78c547d23d592c7bb5b25f963d050c12dcfa8b1ab385b4df973586c38"
+    }
+  },
+  "fresh_same_edition_6_stage_inputs_and_outputs": true,
+  "global_theorem_or_publication_clearance": false,
+  "kind": "published results and reference digests for the two conditional finite assignments",
+  "same_edition_six_native_stages": {
+    "published-price": {
+      "native_program_name": "check_prices.py",
+      "original_stdout": {
+        "bytes": 318,
+        "git_blob": "062e85182a0574e7cae627fac0066deef1f13e90",
+        "sha256": "eaa7eb9c389c457ea776bcc33fe09c43057601d5e6dd6a4efa441401ac701936"
+      },
+      "program": {
+        "bytes": 1876,
+        "git_blob": "e14b25296d126862ac4639c15653a64d37fffcc2",
+        "sha256": "502d9abc91764f5bdf3a6ed52571f5063659d0857340cc22b732a10bea427e9c"
+      }
+    },
+    "published-roles": {
+      "native_program_name": "check_roles.py",
+      "original_stdout": {
+        "bytes": 230,
+        "git_blob": "b91200fdb9efa47a3c0daec968f145c23a4b6d56",
+        "sha256": "cb921d7520b255dcc5ddb9073b2bfee6289251d4630d183d6b1f5ccaba065a89"
+      },
+      "program": {
+        "bytes": 1683,
+        "git_blob": "0cc48da564e6636a0e968984d686b29f813613f5",
+        "sha256": "d7ac48524cd3e8fe48ca678fb2ce35d11c79a6b9f6c9dcf9af4471049ea1a6d4"
+      }
+    },
+    "w34-domain": {
+      "native_program_name": "verify_scope_34.py",
+      "original_stdout": {
+        "bytes": 742,
+        "git_blob": "c4dbb14f75fe10884b51c5dfd086f5fffc56ccfe",
+        "sha256": "258fae143ce6c43313e2efcff9456348879bb5b2c371bc433227863d435b28b2"
+      },
+      "program": {
+        "bytes": 13190,
+        "git_blob": "50d211e00b3a0cae7dbc29ed28a2b32a1288c1a3",
+        "sha256": "89417bab31cd0641bc888034d634d34b9fcb612eeffd0a9d01eef98da627ab51"
+      }
+    },
+    "w34-literal-price": {
+      "native_program_name": "verify_prices_independent.py",
+      "original_stdout": {
+        "bytes": 1249,
+        "git_blob": "1f78b5c4efd70183c6d15d94f6ff04e8a6a73dd9",
+        "sha256": "24d2919c82fd3376e0d9107aceb3b2de75f301b9bc1ae1664d708a990e992e06"
+      },
+      "program": {
+        "bytes": 10526,
+        "git_blob": "60ac69a2794b9f0b6bb9242159517f15a7b22926",
+        "sha256": "439c4c66711d7e75a848628ac0c488b18df253e0e42abb8dc9ede0e245eb8df7"
+      }
+    },
+    "w35-domain": {
+      "native_program_name": "check_pro35_coverage.py",
+      "original_stdout": {
+        "bytes": 1609,
+        "git_blob": "27a68055ef33455f6b22699bd588d98fdc04e076",
+        "sha256": "58103bdd0ece40d666637a15ead16e105cce4e416cf60e3e8c33f66722256a04"
+      },
+      "program": {
+        "bytes": 9087,
+        "git_blob": "823b88de9cd1aa5797aa67daadcdc0e541ce7083",
+        "sha256": "4cba9a345223c79801eaa000c07bb367e74de1c19768e5477707dbd7f96a5cd6"
+      }
+    },
+    "w35-literal": {
+      "native_program_name": "check_literal_cnf.py",
+      "original_stdout": {
+        "bytes": 249,
+        "git_blob": "e03adccdb9e3833c71657cbb8158a185536a7c4e",
+        "sha256": "5b4983ed7f94a6f4b06233965d5a997c28025e41551fa37309cb4a7dcc05a420"
+      },
+      "program": {
+        "bytes": 5113,
+        "git_blob": "02338447872b2c3a5ac8d4d0269bf733f9609e04",
+        "sha256": "078ecb950e817ec6e7ef19b61c89732443b175b10034167664729068240dea2f"
+      }
+    }
+  },
+  "separate_sealed_execution_record_content_id": "1c437c038b10da30a716dfdab7e94ff5fd737a97653ce86db84a9f5428b99f75",
+  "shared_price_tgz": {
+    "bytes": 147899,
+    "git_blob": "942a6160e2a81cebc8efd529ff1b176634ec159d",
+    "sha256": "2c2abf2f246fba03f4e7d222784eaa50f39ccfd0532866a99bb28c6340bcbfe0"
+  },
+  "source_archive": {
+    "bytes": 236428,
+    "git_blob": "de2d73d3e8ea6889cee5aac79d210754beee8166",
+    "sha256": "92b6ce192efa7adefa22c4a3f1967ae46ce452a6a77b03d6ce7cc10eb93f35cb"
+  },
+  "uninterrupted_wrapper_invocation": false
+}

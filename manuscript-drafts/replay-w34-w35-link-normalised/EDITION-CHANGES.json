@@ -1,0 +1,199 @@
+{
+  "archive_counts": {
+    "inner": 51,
+    "inner_relative_links": 36,
+    "outer": 29,
+    "outer_relative_links": 49,
+    "pinned_outer_inputs": 11,
+    "price_manifest": 13,
+    "unchanged_stage_programs": 6
+  },
+  "changes": {
+    "01-funded-receipts-extension/cases/05/one-indispensable-diamond/one-indispensable-replay.tgz": {
+      "reading": {
+        "bytes": 147899,
+        "git_blob": "942a6160e2a81cebc8efd529ff1b176634ec159d",
+        "sha256": "2c2abf2f246fba03f4e7d222784eaa50f39ccfd0532866a99bb28c6340bcbfe0"
+      },
+      "reference": {
+        "bytes": 145461,
+        "git_blob": "907a6c4364660722455ebdb88d4efe59b54b07c3",
+        "sha256": "c4aec410b5aec48da9fb6a214e7c0a2af8bd35778dbe3f2a4b07286cd57c4655"
+      }
+    },
+    "01-funded-receipts-extension/pro-prompts/pro-prompt-034/PROOF.md": {
+      "reading": {
+        "bytes": 33958,
+        "git_blob": "494a9d5e672af10a88263862e119f0f62d01a22f",
+        "sha256": "1b94a2c1791441fe04957b7f5e76c4663d76e85eefa82c7754792232e2436c2d"
+      },
+      "reference": {
+        "bytes": 34149,
+        "git_blob": "4a4b47a290056910c8c5f930f3f4b92c3aa1a3d5",
+        "sha256": "107b3ba3e5a7bc682ac356d8815625cb6ff9e62a75142e493a42f479cbbe5b79"
+      }
+    },
+    "01-funded-receipts-extension/pro-prompts/pro-prompt-034/README.md": {
+      "reading": {
+        "bytes": 1581,
+        "git_blob": "0d57bde9a22a59991190a84e5322c1ef37e2a5d1",
+        "sha256": "52d7327b333842084ce847071cac4ccbe89d18a01708ec7ae6be1eafc185fe0d"
+      },
+      "reference": {
+        "bytes": 4419,
+        "git_blob": "d524acb2163c0343caec87a3677170e190dc499a",
+        "sha256": "659c857075cfe9cb9a55e5d5e770d1bd81b170ee70e371366814a60d90e9711a"
+      }
+    },
+    "01-funded-receipts-extension/pro-prompts/pro-prompt-035/PROOF.md": {
+      "reading": {
+        "bytes": 33439,
+        "git_blob": "df17372d6355a0ac8742d23002c347c17af969a2",
+        "sha256": "c19cdfbad7201f560967d5dc4ca5ce89ad9a085fcd075583aeea4b2cc1966bae"
+      },
+      "reference": {
+        "bytes": 33684,
+        "git_blob": "eed0f1b65018c4808b34060d00c90398b04ef4b0",
+        "sha256": "c32898c6e2ed28deaa59a2936cbc3e16e795538126057b45a7c168444b086b37"
+      }
+    },
+    "01-funded-receipts-extension/pro-prompts/pro-prompt-035/README.md": {
+      "reading": {
+        "bytes": 1800,
+        "git_blob": "eaf093f70641cbb1baa3b057619b239c228f7973",
+        "sha256": "f30ca7eca3858901d1e9f2119b156a30ab9531b234ee3ee879cc6ea69a2dfeca"
+      },
+      "reference": {
+        "bytes": 3432,
+        "git_blob": "d456f09cfeb494e0f7068c4e0831472ecddef719",
+        "sha256": "3f13ae74e3def5b129ec550ab7c65bd219234e3bdbedcf8cb4a0bee8a005168c"
+      }
+    },
+    "READER.md": {
+      "reading": {
+        "bytes": 1472,
+        "git_blob": "6f30675d59213108aaca579bcf39aedc2e4fd06d",
+        "sha256": "378c6ac573de96209b06ccea70a49868a2728d1fed5b0e5cf04c6d4f3f76624a"
+      },
+      "reference": {
+        "bytes": 1684,
+        "git_blob": "a735ff3eaab389da173e6aa7bc31f2df8f8af072",
+        "sha256": "3bc1877dd1f299ef99ecd83344f71cafd74a6942efa90b466f17ace4bffd20bc"
+      }
+    },
+    "reader-references/diamond-391020.md": {
+      "reading": {
+        "bytes": 1503,
+        "git_blob": "73dcb3a1c901988d44da4e99ccbb8ae330f63050",
+        "sha256": "9645d0e1a20f74081f5084116b31a9486f110421e60388de7367a4d58863b7d9"
+      },
+      "reference": {
+        "bytes": 1306,
+        "git_blob": "5e6c6c87c3a8ff008282970bf4ad789476d985e1",
+        "sha256": "7132cef3e9fd8d39bbf85d8897e8db217d1b47b891576f10ca43d480b73166e3"
+      }
+    },
+    "reader-references/entrances/README.md": {
+      "reading": {
+        "bytes": 5294,
+        "git_blob": "f605f92c80a9640427caf70a900cc0df1225df28",
+        "sha256": "e544e94276e76eec7bf7503f3d56526603912ac48fc03c0fbc20311ac86929f7"
+      },
+      "reference": {
+        "bytes": 5065,
+        "git_blob": "d5f88a6ba8f3e729fcbf89d864017e5d98064ce3",
+        "sha256": "a88aa33deda54f9e93f8da1114fcf183b043c13b850e814ce708c856c48d0275"
+      }
+    },
+    "reader-references/one-indispensable-scope.md": {
+      "reading": {
+        "bytes": 2208,
+        "git_blob": "379ffdb28a9f8bbf3218e7a9a31cb92f890baa50",
+        "sha256": "734c7404fe1c519689f65674691a6c8f14e7cd63fcf4e07c1e78afa0d78a31a5"
+      },
+      "reference": {
+        "bytes": 1912,
+        "git_blob": "2c9c03a29c36850d69248b7d6dc186d4777ce2ff",
+        "sha256": "9c3c6351c94a34c6bfaefeb5e40fff46cbb3591539f068324b3c5b000775a60d"
+      }
+    },
+    "reader-references/partition.md": {
+      "reading": {
+        "bytes": 6780,
+        "git_blob": "67257ba9cdf23ae26ab8f3a7ed27debf67cebe8a",
+        "sha256": "04305958095ffbab7c54c68f6825b80a1365e2e447e5f7156ddcdce4b7dfc5b2"
+      },
+      "reference": {
+        "bytes": 7343,
+        "git_blob": "23bc9792f9dc594b638cc2e4ed70b3ce5590aa0e",
+        "sha256": "ca38445648cc479714b88d978256b664df3b5b9b56b28ef6654c5a653df9739a"
+      }
+    },
+    "reader-references/three-author-one-opposite/README.md": {
+      "reading": {
+        "bytes": 9826,
+        "git_blob": "ee11957163efbdd5c4ed69e17900a68ed9dd1f4b",
+        "sha256": "b663356babb7563f6f0860e009fb3f98901e3be283773763e0bdc01b4de58f85"
+      },
+      "reference": null
+    },
+    "reader-references/true-marked-exchange/README.md": {
+      "reading": {
+        "bytes": 10403,
+        "git_blob": "0b5a3ccbdeca1bc64cfb0bef1c557d7a0fa4ccb2",
+        "sha256": "b406e70be16ccccf69a82f99a89a7d9340e4916a086b61d058d032e0e73db6bb"
+      },
+      "reference": {
+        "bytes": 10163,
+        "git_blob": "e41e763ef9ab5b06f2749961d99e3484ad5cacaa",
+        "sha256": "2fdacb30bb846360432570fec9558d1caed518982232bd898a741edaa7fcc91b"
+      }
+    },
+    "reader-references/two-pure-fours/README.md": {
+      "reading": {
+        "bytes": 4818,
+        "git_blob": "540a340dc4ecc9278aede0d877586dfe8dce7894",
+        "sha256": "eda9dd4e0d0b3d1c6eadc1cb407654ad589b92d58774b07afd5bc6549c75dfa0"
+      },
+      "reference": {
+        "bytes": 4603,
+        "git_blob": "cab840a37eb5623e4742c01355db430a34101153",
+        "sha256": "53246f0759d56ee0d9610a72ebfadaf428f9c66e8f9207f841b80bb81120137a"
+      }
+    },
+    "replay-w34-w35.py": {
+      "reading": {
+        "bytes": 5404,
+        "git_blob": "10aa3ea1e65a9944f494e4df13ca139ed86c30c8",
+        "sha256": "b93094066e74af6a76d6f11ed87f522cb7b112621dfb47ee12f46c74dd44044d"
+      },
+      "reference": {
+        "bytes": 5404,
+        "git_blob": "2590e4a7ef3044c0f85380dd90e16a3a318a39b5",
+        "sha256": "d8d0291f5f5dc3bda9c223ad21e41aa20614a0103a26366998d983f3c490155e"
+      }
+    }
+  },
+  "earlier_router_archive": {
+    "bytes": 218396,
+    "git_blob": "ec5b2e92b7ecb2186fc07a0834c5bbe973c4bdea",
+    "sha256": "ce07db4fcd3146239625dd20eb74c11db48927bdee2db09da5e442a274cfc9a4"
+  },
+  "interpretation": "The old routing archive supplies the physical baseline, the outer programs and incidence table, and auxiliary texts. The supplied price archive is byte-identical to the one named in the segmented comparison. Its six original program identities and six stdout files have been checked against the measured record. The joined wrapper retains the original terminal comparison exactly. Only five Git names (four documents and the price archive) and the corresponding archive digest changed in the executable. Historical output is not a new run of this edition.",
+  "native_run_this_edition": false,
+  "omitted_old_presentation_records": [
+    "DERIVATION.json",
+    "REPLAY-COMPARISON.json"
+  ],
+  "price_archive_as_measured": {
+    "bytes": 147899,
+    "git_blob": "942a6160e2a81cebc8efd529ff1b176634ec159d",
+    "sha256": "2c2abf2f246fba03f4e7d222784eaa50f39ccfd0532866a99bb28c6340bcbfe0"
+  },
+  "recorded_terminal_sha256": "2f87be5839b26e90a1574844da06a9a3a627c0114386b1185a7f365c49cb2b9f",
+  "selected_archive": {
+    "bytes": 216976,
+    "git_blob": "987fc3acedb9e8321ae2f6b5b3980e6eae8b4114",
+    "sha256": "23b6f3164305e08365095bc2ea6546e97b075d6205d79a40047acafc7b9419a5"
+  }
+}

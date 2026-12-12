@@ -1,0 +1,210 @@
+{
+  "does_not_add_seven_to_W35_or_W34": true,
+  "historical_named_archive_locations_from_one_source": {
+    "bytes": 103224,
+    "git_blob": "ea9e05b1da226c2ec4f9f6e4e8342f55470761be",
+    "sha256": "48489d5deb577e99f8d02013013c2faad37e0c4e3427a250b18734556ed85193"
+  },
+  "keys": [
+    {
+      "actual_literal_pad_head_checks_in_earlier_pure7_check": 1440,
+      "actual_stock_maps_in_earlier_pure7_check": 60,
+      "archival_digest_transcribed_from_pinned_source": true,
+      "archive": "exact-diamond-22920-v1.tar.xz",
+      "archive_rechecked_here": false,
+      "book": [
+        2,
+        2,
+        9,
+        20
+      ],
+      "historical_archive_sha256": "69855da4a97195bee39cf361dc121e4adfac0894224c6dfef362e1f665d4a5c0",
+      "indispensable_row_zero_based": 3
+    },
+    {
+      "actual_literal_pad_head_checks_in_earlier_pure7_check": 1440,
+      "actual_stock_maps_in_earlier_pure7_check": 60,
+      "archival_digest_transcribed_from_pinned_source": true,
+      "archive": "exact-diamond-23920-complete-v1.tar.xz",
+      "archive_rechecked_here": false,
+      "book": [
+        2,
+        3,
+        9,
+        20
+      ],
+      "historical_archive_sha256": "f83c336d16871d88a23d1ee281500b9eb202e10ed1fb57d83cf5fda6cf8e63a9",
+      "indispensable_row_zero_based": 3
+    },
+    {
+      "actual_literal_pad_head_checks_in_earlier_pure7_check": 1920,
+      "actual_stock_maps_in_earlier_pure7_check": 80,
+      "archival_digest_transcribed_from_pinned_source": true,
+      "archive": "exact-diamond-291020-v1.tar.xz",
+      "archive_rechecked_here": false,
+      "book": [
+        2,
+        9,
+        10,
+        20
+      ],
+      "historical_archive_sha256": "04dca663970f7d31c18be0fc3f93ee0abf7072c5458d50c0fae4b1d9926486cf",
+      "indispensable_row_zero_based": 3
+    },
+    {
+      "actual_literal_pad_head_checks_in_earlier_pure7_check": 1920,
+      "actual_stock_maps_in_earlier_pure7_check": 80,
+      "archival_digest_transcribed_from_pinned_source": true,
+      "archive": "exact-diamond-291120-v1.tar.xz",
+      "archive_rechecked_here": false,
+      "book": [
+        2,
+        9,
+        11,
+        20
+      ],
+      "historical_archive_sha256": "0bc9f0b4330db9fbe64ca81eeebefd35b7b22cb61fa0c8ef5e4fb7ff3c8003bc",
+      "indispensable_row_zero_based": 3
+    },
+    {
+      "actual_literal_pad_head_checks_in_earlier_pure7_check": 1920,
+      "actual_stock_maps_in_earlier_pure7_check": 80,
+      "archival_digest_transcribed_from_pinned_source": true,
+      "archive": "exact-diamond-391020-v1.tar.xz",
+      "archive_rechecked_here": false,
+      "book": [
+        3,
+        9,
+        10,
+        20
+      ],
+      "historical_archive_sha256": "53fa1e7de5b84bf5038ed67c98b4cf662502392bb21da6165d274d94186ce79d",
+      "indispensable_row_zero_based": 3
+    },
+    {
+      "actual_literal_pad_head_checks_in_earlier_pure7_check": 1920,
+      "actual_stock_maps_in_earlier_pure7_check": 80,
+      "archival_digest_transcribed_from_pinned_source": true,
+      "archive": "exact-diamond-391120-v1.tar.xz",
+      "archive_rechecked_here": false,
+      "book": [
+        3,
+        9,
+        11,
+        20
+      ],
+      "historical_archive_sha256": "a695af0de15220fb6bee37a63a59fb729d56b259564c8ef0132fbc9e4c2abfb4",
+      "indispensable_row_zero_based": 3
+    },
+    {
+      "actual_literal_pad_head_checks_in_earlier_pure7_check": 2400,
+      "actual_stock_maps_in_earlier_pure7_check": 100,
+      "archival_digest_transcribed_from_pinned_source": true,
+      "archive": "exact-diamond-3101120-v1.tar.xz",
+      "archive_rechecked_here": false,
+      "book": [
+        3,
+        10,
+        11,
+        20
+      ],
+      "historical_archive_sha256": "03c641f7d8b522b386c36a88c11a46cde0d5044de15d047491fbf76d97c9d72e",
+      "indispensable_row_zero_based": 3
+    }
+  ],
+  "kind": "seven earlier four-active keys: source linkage, not new price evidence",
+  "selected_independent_link": {
+    "actual_edge_order_and_predicates": {
+      "all-ready-designated-exchange/check.py": {
+        "bytes": 3264,
+        "git_blob": "824866c1627d34c01ad44fd4021bf871b85b77cf",
+        "sha256": "a4a97071ebc4ffab93d0b6b0664ce3d9f86c5129171cfd335f121b2016758c31"
+      },
+      "three-author-one-opposite/physical_check.py": {
+        "bytes": 4570,
+        "git_blob": "c79732f84f64af16fff2710bd9e2bbeff51855bb",
+        "sha256": "a2027c054f412b5093072b7313930ea75ad652b3ca5c5a424c14f064cf45e1a9"
+      },
+      "true-marked-exchange/check.py": {
+        "bytes": 2750,
+        "git_blob": "a45094cbf483ab820e4c7a294afc45854ebc9464",
+        "sha256": "c363aec1fcb59240acbf9c822ca861143849b415cd221e5845b84b29f8498e84"
+      },
+      "true-marked-exchange/independent.py": {
+        "bytes": 4419,
+        "git_blob": "4f9bb2fc26eebf5e34ee77f2fe7bb06dc05ba817",
+        "sha256": "ae0c65879910f6ec87d8ad47b5538afc624effd221599d56686f0279f3065369"
+      },
+      "two-pure-fours/check.py": {
+        "bytes": 2181,
+        "git_blob": "9b245441456e818d1a85622f6c24a2e433a61409",
+        "sha256": "243dac7be4da40eff65477da9888968375c1fb7005d02ef3c216f0e07aa1f109"
+      }
+    },
+    "actual_shared_source": {
+      "bytes": 147899,
+      "git_blob": "942a6160e2a81cebc8efd529ff1b176634ec159d",
+      "sha256": "2c2abf2f246fba03f4e7d222784eaa50f39ccfd0532866a99bb28c6340bcbfe0"
+    },
+    "current_combined_exchange_integration_requirement": "The unmodified complete exchange driver first requires the authentic joined 562-key predecessor product. It runs the actual exchange and pure-four dependencies before applying pure7; it is not a seven-only launcher. The hashes named for the selected inner predicates are not a replacement for the full authenticated source tree or its transitive imports.",
+    "distinct_earlier_positive_result": {
+      "exchange_key_set": {
+        "bytes": 31547,
+        "git_blob": "fb64b915b0b86e3eaabf15832756609692fb8f8e",
+        "sha256": "19d39df8bbefc76768520d38add4e1153348c2589063c0ab1f1ae761ed59c5f5"
+      },
+      "exchange_summary": {
+        "bytes": 639,
+        "git_blob": "c24a85c1560efeacffb0a2138977e01de356f352",
+        "sha256": "aeff1a7ea4afabfa23e5f29975d9c1b261cb640731000692749a22ba941cad57"
+      },
+      "new_W36_execution": false
+    },
+    "earlier_driver_for_comparison": {
+      "bytes": 7322,
+      "git_blob": "11db7a99c95d61d412f8915be4bc2581d0f6ff29",
+      "sha256": "ede6723734fa52f8a26d44051eb852a6f04f07950e7d099cc4bfceaa49ec4a58"
+    },
+    "exchange_driver_member": {
+      "bytes": 7322,
+      "git_blob": "655e3b3460be4ade979e4db23b78a0f017691e74",
+      "name": "replay-w36-exchange-closure.py",
+      "sha256": "141049c1a61da25cea7539eba8308b32864d1df0946cafa2050c3b4a70ab6aea"
+    },
+    "exchange_scope_member": {
+      "bytes": 6440,
+      "git_blob": "d33f97df53325d50ae43adc76cd7ef3efff8fb4a",
+      "name": "SCOPE.md",
+      "sha256": "504ac1cdb462ca5314a436a22fbcee161f39f6ca0bf610703c341386625e9408"
+    },
+    "frozen_seven_key_input": {
+      "bytes": 150895,
+      "git_blob": "1a42037062aaf893ae75a6734b8905390d11d4c9",
+      "sha256": "1fbc093ef3732a3a58ef4b9b82d02b5f49a68405b1e1d9b28ae76b4f1aba112a"
+    },
+    "joined_predecessor_required_by_current_driver_sha256": "59b125d7cea1c9a9cb535548c5e433ac681fab5cd987096ed633c322ad9bbc32",
+    "key_group": "old_one_indispensable_7",
+    "new_exchange_archive": {
+      "bytes": 6196,
+      "git_blob": "bbd289c8f5bc2ffb1b0887af0a5593c8e6d08715",
+      "sha256": "b11ebaa257d0942675e829f41b35f5ec7692675f587d6f1d38545fa65d891674"
+    },
+    "other_required_hand": {
+      "bytes": 10163,
+      "git_blob": "e41e763ef9ab5b06f2749961d99e3484ad5cacaa",
+      "name": "true-marked-exchange/README.md",
+      "sha256": "2fdacb30bb846360432570fec9558d1caed518982232bd898a741edaa7fcc91b"
+    },
+    "pure7_function_identical_in_both": {
+      "bytes": 957,
+      "git_blob": "429e31bd0fa2e4a21c2226e2808cf512784040a4",
+      "sha256": "c3561c4790e726f0c8781da2071fb75aec2ad91bea773310a8a4f7a0c57abd85"
+    },
+    "standing_two_pure_fours_hand": {
+      "bytes": 4603,
+      "git_blob": "cab840a37eb5623e4742c01355db430a34101153",
+      "name": "two-pure-fours/README.md",
+      "sha256": "53246f0759d56ee0d9610a72ebfadaf428f9c66e8f9207f841b80bb81120137a"
+    }
+  }
+}

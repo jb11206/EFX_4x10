@@ -1,0 +1,10 @@
+Network controls active: new sockets denied. Only the extracted candidate follows.
+A COLD.json 41d11281ef67594e793264667863d313641ecd8ee89876cc1cda57b72457768b PASS
+B COLD.json a57867f31abdde8a2c603e9dabbeca6d69f3d9fd47f786c366ca306f7b8eca0e PASS
+empty-controls COLD.json 2b53ee587042c39d643a0971935946c90551df916ea80e2b65d03022d6cac19a PASS
+Confirmed all 59 original source records including physical banks, labels, and all 4 residual union-incidence totals; roster SHA256 9c58446b6b509de668c15133ef645f357a90776dbb4c6a3526fa905a83833c14
+E-anchor ANCHOR-AUDIT.json 305caa9642caf08c1d35347578075adc6d8805e77a73173888ba7a20973ac0e9 PASS
+F-remainder REMAINDER.json c59e5245af60587fd3491ad1eb6a2f6f3c8e2ce531ab30c593a285b59aa08809 PASS
+F-domain DOMAIN.json 0915ca4ca5a1e517bc4ba3d1fea046ff89dc433d707547e8d0c4368d57ad846c PASS
+F-eight EIGHT-BILLS.json 99fba18098f186683fbb9e547863247395d54e44d01a8101b51c04c58283a68e PASS
+SHARED original no-K4 105/105; original row cap 521 rooted plus 5 shifted-first-clique charts; both hand constructor licences checked.

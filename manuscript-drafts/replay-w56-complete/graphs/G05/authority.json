@@ -1,0 +1,22 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Detached five-spoke triangle",
+  "id": "G05",
+  "mathematical_archive_sha256": "53497c587dd8217228fe9689a299dc0c58b63be1b08ff268a0da5e64723f2daf",
+  "members_scanned_recursively": 136,
+  "original_upstream_archive_sha256": "fbd644176e7a29632e43eb8e82af1818f5f9721a25ab08bf9b9ef4c860cf523e",
+  "parts": [
+    {
+      "bytes": 632707,
+      "file": "part-000",
+      "sha256": "53497c587dd8217228fe9689a299dc0c58b63be1b08ff268a0da5e64723f2daf"
+    }
+  ],
+  "physical_key": "01 27 37 47 56 57 67",
+  "stdout_sha256": "77ec0ed4f7a2bcfd248a842bcbfdb0d6fe9ab4f558e21dda087fcffb16cde567"
+}

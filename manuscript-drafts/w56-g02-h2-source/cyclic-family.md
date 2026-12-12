@@ -1,0 +1,16 @@
+# Cyclic real reserve-exchange families, at original literal prices
+
+Let four nonnegative additive rows share an actual common favourite h on ten physical objects, and assume absence of complete literal EFX and of weak four-funded literal partial. For a nonempty finite family F of physical four-sets of ordinary goods, suppose the following holds for every actual row i and every M in F:
+1. There is an N in F which is physically decomposed into two exact pairs, each funding at a real distinct sponsor other than i.
+2. There is a bijection sending each real atom in N\\M to one in M\\N priced at least as high at i. Both differences are physical, not formal placeholders.
+The exchange target may depend on i and M, and may lie on a cycle. No fixed M needs to have two sponsors after every omission.
+
+Then for every M and every i, the five-good complement U(M) is strictly marker-cold at i and strictly cheaper than i's most valuable physical singleton of M. To prove coldness, choose a genuinely funded packet X of minimum cardinality across all actual rows and all actual pools U(M), if any. Use i's exchange N for its actual payer. Replace each item of X in N\\M with its designated, no-cheaper counterpart in M\\N. Counterparts are distinct and were all outside X; the new actual packet X' has the same cardinality and price no lower and lies in U(N). Each literal deletion head of actual X' is shorter and in the same physical family, so is marker-cold at every row. Give X' to i, the two physically disjoint actual paid pairs in N to the true distinct sponsors, and bare h to the last row. The three actual rooms and h are disjoint; heads of the two paid pairs are atoms and bare h empty, so all four actual rows fund and each original comparison holds. Contradiction.
+
+For the maximum-atom cap, if i(U(M))≥max_i(M), the same full-pool exchange gives i(U(N))≥i(U(M)), and each added marked atom in N\\M has price ≤ the corresponding removed marked M atom, hence max_i(N)≤max_i(M). Give i the whole U(N), the two genuine exact bank pairs in N their true distinct owners and bare h to the last. Every actual head of U(N) is already globally marker-cold, and i pays the atom heads of both banks; this is true complete literal EFX. Contradiction.
+
+Consequently the purely numerical freeze theorem from original-marked-four-set-stage-zero-freeze-hand-2026-12-05.md can use any member of this family, not just an initially one-set robust mark. This is not an inductive transfer from an already known cap on a donor; the global minimum gives the caps simultaneously even if every available donor depends on another.
+
+## Finite source test
+
+For any labelled true support geometry, form the set of all physical M containing two disjoint paid pairs with some distinct actual sponsors. Derive sufficient strict atomic ranks by transitive actual paid-versus-cold same-endpoint comparison. At each stage discard a mark M if there is some omitted actual row i for which no remaining target N has both (a) live actual distinct bank sponsors after i's omission, (b) an i-rank bijection as stated. Stop at the greatest fixed point. Every surviving mark satisfies the mathematical hypothesis above within the surviving set; absence of a surviving mark has no mathematical negative conclusion. This construction does not yet assert that any particular terminal freezes.

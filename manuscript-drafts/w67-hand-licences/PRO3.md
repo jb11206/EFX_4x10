@@ -1,0 +1,9 @@
+# The W3 source licence used at the appointed marker
+
+This is a concordance to the [W3 hand proof](../replay-w3-complete/README.md), not the historical document cited as Pro3, §§6–7 (Git blob `8a4e15efdf6a04aff4a07c213f2796850b6e04ce`). For those citations, including the ones in W71 and W87, use `PROOF.md` in the [selected W3 source](../replay-w3-complete/W3.tar.xz). Its SHA-256 is `fa8f4e30186ddd54c5d838b27aa2d4a98376971f94913807cf268a658c30ce01`. The line numbers below refer to this copy of `PROOF.md`.
+
+* **The omission thresholds** (lines 15–29) fixes one upper marker for all four rows. The ordinary subset signs at each marker price are the signs required by that row’s omission threshold. Neither a new price profile nor a separately chosen marker for each nomination is needed.
+* **An attained maximum and the last spare good** (lines 31–48) defines eligibility over *all* partial literal-EFX owner maps with the nominated agent holding only ordinary goods and every other agent funded. The maximum is taken before restricting the number of free goods. Read the accompanying `MIXED-ALTERNATIVE.md` for the seed. The maximum lies strictly above each ordinary singleton and strictly below the nominated agent’s marker. The secondary sum breaks ties among the maximisers.
+* **Fewer free goods than sources** and **Excluding exactly two free goods** (lines 50–74) yield an actual one-spare witness. As recorded in **Exactly what the later graph split receives** (lines 88–90), each nominated row retains the universal bound over partial maps with any number of free goods. The four witnesses need not share their owners, bundles or spare.
+
+The [four-funded implication](../replay-w2-neutral-reading/README.md) is a separate W2 input to the outer contradiction, not a consequence of this licence.

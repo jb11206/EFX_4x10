@@ -1,0 +1,91 @@
+./ROOT-COLD-H3.log: OK
+./ROOT-COLD-H6-H5-H4.log: OK
+./ROOT-GEOMETRY.log: OK
+./lib/abstract.py: OK
+./lib/boards.py: OK
+./lib/eta_discounted_stock_base.py: OK
+./lib/kernel.py: OK
+./lib/seven_actual.py: OK
+./replay.sh: OK
+./roles/w106/capsules.json: OK
+./roles/w106/checker.py: OK
+./roles/w106/expected: OK
+./roles/w106/replay.log: OK
+./roles/w106/source-map.md: OK
+./roles/w107/capsules.json: OK
+./roles/w107/checker.py: OK
+./roles/w107/expected: OK
+./roles/w107/replay.log: OK
+./roles/w107/source-map.md: OK
+./roles/w113/capsules.json: OK
+./roles/w113/checker.py: OK
+./roles/w113/expected: OK
+./roles/w113/replay.log: OK
+./roles/w113/source-map.md: OK
+./roles/w114/capsules.json: OK
+./roles/w114/checker.py: OK
+./roles/w114/expected: OK
+./roles/w114/replay.log: OK
+./roles/w114/source-map.md: OK
+./roles/w115/capsules.json: OK
+./roles/w115/checker.py: OK
+./roles/w115/expected: OK
+./roles/w115/replay.log: OK
+./roles/w115/source-map.md: OK
+./roles/w122/capsules.json: OK
+./roles/w122/checker.py: OK
+./roles/w122/expected: OK
+./roles/w122/replay.log: OK
+./roles/w122/source-map.md: OK
+./roles/w123/capsules.json: OK
+./roles/w123/checker.py: OK
+./roles/w123/expected: OK
+./roles/w123/replay.log: OK
+./roles/w123/source-map.md: OK
+./roles/w35/capsules.json: OK
+./roles/w35/checker.py: OK
+./roles/w35/expected: OK
+./roles/w35/replay.log: OK
+./roles/w35/source-map.md: OK
+./roles/w43/capsules.json: OK
+./roles/w43/checker.py: OK
+./roles/w43/expected: OK
+./roles/w43/replay.log: OK
+./roles/w43/source-map.md: OK
+./roles/w51/capsules.json: OK
+./roles/w51/checker.py: OK
+./roles/w51/expected: OK
+./roles/w51/replay.log: OK
+./roles/w51/source-map.md: OK
+./roles/w99/capsules.json: OK
+./roles/w99/checker.py: OK
+./roles/w99/expected: OK
+./roles/w99/replay.log: OK
+./roles/w99/source-map.md: OK
+./sources/exact-seven-square-core-three-complete-original-physical-graph-join-2026-12-05.md: OK
+./sources/exact-seven-square-core-three-original-role-join-2026-12-05.md: OK
+./sources/exact-seven-square-core-three-whole-max4-original-height-join-2026-12-05.md: OK
+./sources/exact-seven-square-core-three-whole-max5-original-height-join-2026-12-05.md: OK
+./sources/original-marked-four-set-stage-zero-freeze-hand-2026-12-05.md: OK
+./sources/original-physical-chart-hand-tags-standalone-2026-12-05.md: OK
+./sources/original-real-marked-reserve-family-cyclic-exchange-2026-12-05.md: OK
+./sources/original-single-marker-aperture-weak-badness-full-proof-2026-12-05.md: OK
+./structural-census.py: OK
+real graph physical supports 49 2 41699 247a5a8e7a2cbab7cf38a0bb928712081db8f3408368667a7f9d06cbd465768a
+fixed and cyclic family 38259 40936 ac870a2ecc6bb70fa9ddc328ad2b9f5b9bc7fb8d04dffeea92d69dcefa02fcac 250cbfb9b5a6e880e0e8e24378dff85510362235036ae7bbc2de4222aaaf5a87
+fixed and cyclic hand 17355 28626 f096d7b89ae7a8a4c913364ed19cdcdad255911ed4befeffc3d7b2c0255ca08d 3d2d1e9022215cb64dc3e3806fff59cf23cf247cacb5e9b0dea262b3707ca745 new 11271 84029584cdb51730dc88ed5542e21a8aabafe9b047a7cc9e6da730b39db7d683 remaining 13073 609288dae9ec857118a64efb117b5224ee74227d16fda0e96bc2dcfd16780e66
+new without any fixed family 1740
+first [((0, 1, 4, 122), (0, 1, [0, 2], 2, [1], 3, [4])), ((0, 1, 4, 123), (0, 1, [0, 2], 2, [1], 3, [4])), ((0, 1, 8, 126), (1, 1, [0, 2], 2, [1], 3, [3]))]
+remaining heights [(3, 159), (4, 2765), (5, 5544), (6, 4605)]
+SQUARE CORE TRUE CENSUS [(123, 4605, 'f837117abda3bc2a3fb19763df96dfd01481eb633f5153859f691433a49a1feb'), (115, 3569, '1b4dae8ab2cc854ab5a02c008a5a4c69f0c6c433c42f914b38702b557ab25aeb'), (107, 1687, '3e71862ad07ba20a1c8d74863f130e268978eb2f28d9838b4a2ad5dc76d40b58'), (122, 288, '70206114b2df158bfc60da79a9a88277b3251c122b9b0354224c2f26c0ccd346'), (43, 1307, 'd34304a3cac48bb65857d73c7a15baf723b4c133b17f66ca17524cc2281bf1b7'), (99, 794, '17b1a66ae16b6e5c585e9bc5f160ad6db1ac19f6220888e5580a1459a96aabea'), (51, 452, 'd806e2835e9a43247f12b60d681ea266d823571be032b05172c723c208aeafb3'), (113, 100, '45d12ec5d03ba7fc499f9e0e8fac6077378487c8ed7b1728d89c1e1f65fdf9b6'), (114, 83, '5058b4455c445e5bc2c4f7e0b04b7f3f19cb9ab8184dfc4f97942a1d8bfa025e'), (106, 29, '2af2cfcf2cd74288979b92b1acfd3985ed2619eb8d41abb1f4595294cff8ff4a'), (35, 159, 'd9463619e04bdd01c823cb1c426be2142ffe09fa74f1d8e809e5451ff3d5d79b')]
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W123 all 76 Counter({'actual raw original board': 34, 'strict actual spare swap after rank': 31, 'actual adaptive quiet rank': 5, 'roster-adaptive actual spare swap': 4, 'actual literal roster-adaptive reserve recut': 2}) 34 [7073, 2505, 3780, 120694] bf0ee64a77f45684b1ecde09821d461c168fb2215d3da5daadd2de16c4e5e2e8
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W115 all 99 Counter({'actual raw original board': 53, 'strict actual spare swap after rank': 26, 'actual adaptive quiet rank': 10, 'actual literal roster-adaptive reserve recut': 5, 'roster-adaptive actual spare swap': 5}) 53 [10351, 2791, 4592, 149886] c7a8e4db27822eae9b1b1aa8170b98553e159a7ec7a3e3f19753106f288dea67
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W107 all 110 Counter({'actual raw original board': 45, 'strict actual spare swap after rank': 32, 'actual adaptive quiet rank': 18, 'actual literal roster-adaptive reserve recut': 7, 'actual fixed-W jointly improved secondary': 3, 'roster-adaptive actual spare swap': 3, 'strict true old quiet trio eta gain': 2}) 45 [9742, 3386, 5325, 164715] 3a14ae7e6d27eb8d52080912da36dd6ba33d04f8b6691c9e638455a1a12b8040
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W122 all 63 Counter({'actual adaptive quiet rank': 34, 'actual raw original board': 23, 'actual literal roster-adaptive reserve recut': 4, 'strict actual spare swap after rank': 2}) 23 [4345, 1687, 2532, 81177] c36d6a7728f7cc605875213459d35429110cab8b863c314384d8697710cc70b6
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W43 all 126 Counter({'actual raw original board': 51, 'strict actual spare swap after rank': 31, 'actual adaptive quiet rank': 23, 'actual literal roster-adaptive reserve recut': 9, 'roster-adaptive actual spare swap': 6, 'actual fixed-W jointly improved secondary': 3, 'strict true old quiet trio eta gain': 3}) 51 [9388, 3518, 5536, 167645] e9a12f1d6c5136269df3bc82d1a8880b7d04580645a578d616b529fe663a87c4
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W99 all 137 Counter({'actual raw original board': 64, 'actual adaptive quiet rank': 36, 'strict actual spare swap after rank': 29, 'roster-adaptive actual spare swap': 5, 'actual literal roster-adaptive reserve recut': 2, 'actual fixed-W jointly improved secondary': 1}) 64 [7193, 3584, 5649, 157874] 181fac2403b85f7b176ce72de5ea64bf1047978e4801928dadaae333d40ae600
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W51 all 111 Counter({'actual raw original board': 52, 'actual adaptive quiet rank': 28, 'strict actual spare swap after rank': 25, 'roster-adaptive actual spare swap': 3, 'actual literal roster-adaptive reserve recut': 2, 'actual fixed-W jointly improved secondary': 1}) 52 [5077, 1901, 3360, 92682] f8288be03b825c0010841dfce0c72f4ce0c78b6840bf09cfdcd6a4dc7010e30c
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W113 all 137 Counter({'actual adaptive quiet rank': 74, 'actual raw original board': 41, 'actual literal roster-adaptive reserve recut': 11, 'strict actual spare swap after rank': 8, 'strict true old quiet trio eta gain': 3}) 41 [3377, 1603, 2806, 74194] 7fce604381d03b2ad8b893d383e91b6add40670571622f135fc51550147629b2
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W114 all 148 Counter({'actual adaptive quiet rank': 83, 'actual raw original board': 49, 'strict actual spare swap after rank': 8, 'actual literal roster-adaptive reserve recut': 8}) 49 [6506, 3486, 5583, 150201] 88117b59cd7e23750385b831f102eca7f6d61317abf60f9d6a50036c6cc65629
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W106 all 86 Counter({'actual adaptive quiet rank': 42, 'actual raw original board': 35, 'actual literal roster-adaptive reserve recut': 9}) 35 [3922, 2425, 3925, 105874] 0218742d8a313cd32606e062777560222e860f6ecabce2be7df8c0ddebf1f24c
+FRESH EXACT SEVEN SQUARE CORE THREE ORIGINAL W35 all 164 Counter({'actual raw original board': 71, 'actual adaptive quiet rank': 62, 'actual literal roster-adaptive reserve recut': 24, 'strict actual spare swap after rank': 6, 'strict true old quiet trio eta gain': 1}) 71 [4753, 2268, 4359, 108810] b8a69d15590d28259a5f4327fd5ec7dc94868f400a4066a3ace6c96e8be6ae91

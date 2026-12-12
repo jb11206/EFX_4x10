@@ -1,0 +1,9 @@
+# Worksheet 4: shared original activity, sponsor and partition foundation
+
+The [original solution](SOLUTION.md) with its three written proof modules applies to the actual common marker and genuine W2/W3 inlet. It proves at least two real active rows, a genuine distinct-sponsor matching *somewhere* when disjoint paid pairs exist, the empty graph cells, the exact continuing-width split at the actual star source and the ordered dispatch of all original worksheet gates. It does not claim every preselected disjoint pair has distinct sponsors, or assume common source owners across nominations.
+
+The fixed-bank terminal derives its actual strict comparison against the real keeper’s whole old receipt, preserving the assigned physical pair and nominee utility during its free-good recut. The graph arguments apply to both activity classes. Unrecognised five-edge cases are sent to Worksheet 36, not eliminated by a tape. The marked sixteen-edge core/positive/zero predicates are tested in order and the literal complement remains explicit until Worksheet 127 proves it empty.
+
+Run `python3 -IBS check-w4-geometry.py` for the independent finite checks of the five-edge refinements, elementary cover bounds and eight truth rows of ordered recognition. It passes the 940 fixed-matching triangle-free cases and the 45 genuine detached-edge triangle orientations; the actual price implications are in the corresponding hand proof. The [case scope register](case-scopes.json) lists the 128 worksheet inlets and the separate assembly row. This is a whole shared foundation, not an assertion that all its downstream leaves have passed.
+
+The four written arguments, the authenticated case-scope register and the unmodified optional geometry script are local. The register identifies cases; it does not prove their price premises. The proof is conditional on W2 and W3; their theorems are not established by this diagnostic.

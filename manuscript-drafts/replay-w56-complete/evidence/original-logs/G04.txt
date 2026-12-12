@@ -1,0 +1,791 @@
+./JOIN.md: OK
+./SOURCE-LICENCES.md: OK
+./replay.sh: OK
+./tri-two-leaf-tail-height5/abstract.py: OK
+./tri-two-leaf-tail-height5/boards.py: OK
+./tri-two-leaf-tail-height5/eta_discounted_stock_base.py: OK
+./tri-two-leaf-tail-height5/kernel.py: OK
+./tri-two-leaf-tail-height5/replay.py: OK
+./tri-two-leaf-tail-height5/selected.json: OK
+./tri-two-leaf-tail-height5/setting.py: OK
+./tri-two-leaf-tail-height5/seven_actual.py: OK
+./tri-two-leaf-tail-height5/tapes/0.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/0.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/0.lrat: OK
+./tri-two-leaf-tail-height5/tapes/1.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/1.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/1.lrat: OK
+./tri-two-leaf-tail-height5/tapes/10.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/10.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/10.lrat: OK
+./tri-two-leaf-tail-height5/tapes/100.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/100.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/100.lrat: OK
+./tri-two-leaf-tail-height5/tapes/11.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/11.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/11.lrat: OK
+./tri-two-leaf-tail-height5/tapes/12.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/12.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/12.lrat: OK
+./tri-two-leaf-tail-height5/tapes/13.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/13.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/13.lrat: OK
+./tri-two-leaf-tail-height5/tapes/14.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/14.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/14.lrat: OK
+./tri-two-leaf-tail-height5/tapes/15.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/15.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/15.lrat: OK
+./tri-two-leaf-tail-height5/tapes/16.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/16.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/16.lrat: OK
+./tri-two-leaf-tail-height5/tapes/17.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/17.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/17.lrat: OK
+./tri-two-leaf-tail-height5/tapes/18.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/18.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/18.lrat: OK
+./tri-two-leaf-tail-height5/tapes/19.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/19.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/19.lrat: OK
+./tri-two-leaf-tail-height5/tapes/2.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/2.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/2.lrat: OK
+./tri-two-leaf-tail-height5/tapes/20.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/20.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/20.lrat: OK
+./tri-two-leaf-tail-height5/tapes/21.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/21.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/21.lrat: OK
+./tri-two-leaf-tail-height5/tapes/22.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/22.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/22.lrat: OK
+./tri-two-leaf-tail-height5/tapes/23.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/23.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/23.lrat: OK
+./tri-two-leaf-tail-height5/tapes/24.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/24.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/24.lrat: OK
+./tri-two-leaf-tail-height5/tapes/25.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/25.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/25.lrat: OK
+./tri-two-leaf-tail-height5/tapes/26.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/26.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/26.lrat: OK
+./tri-two-leaf-tail-height5/tapes/27.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/27.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/27.lrat: OK
+./tri-two-leaf-tail-height5/tapes/28.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/28.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/28.lrat: OK
+./tri-two-leaf-tail-height5/tapes/29.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/29.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/29.lrat: OK
+./tri-two-leaf-tail-height5/tapes/3.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/3.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/3.lrat: OK
+./tri-two-leaf-tail-height5/tapes/30.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/30.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/30.lrat: OK
+./tri-two-leaf-tail-height5/tapes/31.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/31.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/31.lrat: OK
+./tri-two-leaf-tail-height5/tapes/32.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/32.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/32.lrat: OK
+./tri-two-leaf-tail-height5/tapes/33.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/33.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/33.lrat: OK
+./tri-two-leaf-tail-height5/tapes/34.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/34.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/34.lrat: OK
+./tri-two-leaf-tail-height5/tapes/35.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/35.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/35.lrat: OK
+./tri-two-leaf-tail-height5/tapes/36.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/36.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/36.lrat: OK
+./tri-two-leaf-tail-height5/tapes/37.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/37.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/37.lrat: OK
+./tri-two-leaf-tail-height5/tapes/38.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/38.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/38.lrat: OK
+./tri-two-leaf-tail-height5/tapes/39.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/39.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/39.lrat: OK
+./tri-two-leaf-tail-height5/tapes/4.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/4.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/4.lrat: OK
+./tri-two-leaf-tail-height5/tapes/40.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/40.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/40.lrat: OK
+./tri-two-leaf-tail-height5/tapes/41.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/41.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/41.lrat: OK
+./tri-two-leaf-tail-height5/tapes/42.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/42.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/42.lrat: OK
+./tri-two-leaf-tail-height5/tapes/43.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/43.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/43.lrat: OK
+./tri-two-leaf-tail-height5/tapes/44.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/44.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/44.lrat: OK
+./tri-two-leaf-tail-height5/tapes/45.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/45.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/45.lrat: OK
+./tri-two-leaf-tail-height5/tapes/46.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/46.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/46.lrat: OK
+./tri-two-leaf-tail-height5/tapes/47.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/47.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/47.lrat: OK
+./tri-two-leaf-tail-height5/tapes/48.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/48.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/48.lrat: OK
+./tri-two-leaf-tail-height5/tapes/49.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/49.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/49.lrat: OK
+./tri-two-leaf-tail-height5/tapes/5.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/5.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/5.lrat: OK
+./tri-two-leaf-tail-height5/tapes/50.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/50.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/50.lrat: OK
+./tri-two-leaf-tail-height5/tapes/51.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/51.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/51.lrat: OK
+./tri-two-leaf-tail-height5/tapes/52.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/52.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/52.lrat: OK
+./tri-two-leaf-tail-height5/tapes/53.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/53.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/53.lrat: OK
+./tri-two-leaf-tail-height5/tapes/54.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/54.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/54.lrat: OK
+./tri-two-leaf-tail-height5/tapes/55.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/55.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/55.lrat: OK
+./tri-two-leaf-tail-height5/tapes/56.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/56.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/56.lrat: OK
+./tri-two-leaf-tail-height5/tapes/57.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/57.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/57.lrat: OK
+./tri-two-leaf-tail-height5/tapes/58.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/58.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/58.lrat: OK
+./tri-two-leaf-tail-height5/tapes/59.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/59.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/59.lrat: OK
+./tri-two-leaf-tail-height5/tapes/6.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/6.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/6.lrat: OK
+./tri-two-leaf-tail-height5/tapes/60.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/60.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/60.lrat: OK
+./tri-two-leaf-tail-height5/tapes/61.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/61.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/61.lrat: OK
+./tri-two-leaf-tail-height5/tapes/62.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/62.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/62.lrat: OK
+./tri-two-leaf-tail-height5/tapes/63.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/63.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/63.lrat: OK
+./tri-two-leaf-tail-height5/tapes/64.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/64.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/64.lrat: OK
+./tri-two-leaf-tail-height5/tapes/65.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/65.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/65.lrat: OK
+./tri-two-leaf-tail-height5/tapes/66.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/66.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/66.lrat: OK
+./tri-two-leaf-tail-height5/tapes/67.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/67.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/67.lrat: OK
+./tri-two-leaf-tail-height5/tapes/68.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/68.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/68.lrat: OK
+./tri-two-leaf-tail-height5/tapes/69.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/69.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/69.lrat: OK
+./tri-two-leaf-tail-height5/tapes/7.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/7.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/7.lrat: OK
+./tri-two-leaf-tail-height5/tapes/70.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/70.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/70.lrat: OK
+./tri-two-leaf-tail-height5/tapes/71.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/71.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/71.lrat: OK
+./tri-two-leaf-tail-height5/tapes/72.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/72.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/72.lrat: OK
+./tri-two-leaf-tail-height5/tapes/73.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/73.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/73.lrat: OK
+./tri-two-leaf-tail-height5/tapes/74.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/74.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/74.lrat: OK
+./tri-two-leaf-tail-height5/tapes/75.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/75.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/75.lrat: OK
+./tri-two-leaf-tail-height5/tapes/76.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/76.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/76.lrat: OK
+./tri-two-leaf-tail-height5/tapes/77.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/77.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/77.lrat: OK
+./tri-two-leaf-tail-height5/tapes/78.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/78.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/78.lrat: OK
+./tri-two-leaf-tail-height5/tapes/79.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/79.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/79.lrat: OK
+./tri-two-leaf-tail-height5/tapes/8.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/8.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/8.lrat: OK
+./tri-two-leaf-tail-height5/tapes/80.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/80.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/80.lrat: OK
+./tri-two-leaf-tail-height5/tapes/81.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/81.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/81.lrat: OK
+./tri-two-leaf-tail-height5/tapes/82.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/82.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/82.lrat: OK
+./tri-two-leaf-tail-height5/tapes/83.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/83.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/83.lrat: OK
+./tri-two-leaf-tail-height5/tapes/84.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/84.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/84.lrat: OK
+./tri-two-leaf-tail-height5/tapes/85.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/85.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/85.lrat: OK
+./tri-two-leaf-tail-height5/tapes/86.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/86.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/86.lrat: OK
+./tri-two-leaf-tail-height5/tapes/87.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/87.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/87.lrat: OK
+./tri-two-leaf-tail-height5/tapes/88.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/88.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/88.lrat: OK
+./tri-two-leaf-tail-height5/tapes/89.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/89.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/89.lrat: OK
+./tri-two-leaf-tail-height5/tapes/9.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/9.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/9.lrat: OK
+./tri-two-leaf-tail-height5/tapes/90.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/90.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/90.lrat: OK
+./tri-two-leaf-tail-height5/tapes/91.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/91.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/91.lrat: OK
+./tri-two-leaf-tail-height5/tapes/92.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/92.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/92.lrat: OK
+./tri-two-leaf-tail-height5/tapes/93.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/93.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/93.lrat: OK
+./tri-two-leaf-tail-height5/tapes/94.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/94.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/94.lrat: OK
+./tri-two-leaf-tail-height5/tapes/95.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/95.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/95.lrat: OK
+./tri-two-leaf-tail-height5/tapes/96.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/96.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/96.lrat: OK
+./tri-two-leaf-tail-height5/tapes/97.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/97.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/97.lrat: OK
+./tri-two-leaf-tail-height5/tapes/98.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/98.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/98.lrat: OK
+./tri-two-leaf-tail-height5/tapes/99.bills.json: OK
+./tri-two-leaf-tail-height5/tapes/99.exact-words.json: OK
+./tri-two-leaf-tail-height5/tapes/99.lrat: OK
+./verify-diamond-tail-join.py: OK
+EXACT 0 0 1 173
+EXACT 1 0 1 208
+EXACT 2 200 8 237
+EXACT 3 0 1 175
+EXACT 4 0 5 208
+EXACT 5 0 1 126
+EXACT 6 0 1 146
+EXACT 7 0 1 173
+EXACT 8 0 1 173
+EXACT 9 0 1 173
+EXACT 10 0 1 126
+EXACT 11 0 1 173
+EXACT 12 99 1 203
+EXACT 13 0 5 192
+EXACT 14 0 5 192
+EXACT 15 200 8 243
+EXACT 16 0 1 176
+EXACT 17 0 4 192
+EXACT 18 0 3 182
+EXACT 19 0 2 185
+EXACT 20 0 3 259
+EXACT 21 0 1 208
+EXACT 22 106 8 212
+EXACT 23 0 5 208
+EXACT 24 0 1 175
+EXACT 25 95 19 265
+EXACT 26 0 3 259
+EXACT 27 345 48 300
+EXACT 28 0 4 193
+EXACT 29 0 5 178
+EXACT 30 0 3 182
+EXACT 31 0 2 185
+EXACT 32 108 8 230
+EXACT 33 0 5 192
+EXACT 34 108 5 223
+EXACT 35 0 1 176
+EXACT 36 0 4 192
+EXACT 37 0 3 162
+EXACT 38 0 2 159
+EXACT 39 106 16 223
+EXACT 40 108 26 257
+EXACT 41 0 3 162
+EXACT 42 0 2 159
+EXACT 43 0 1 173
+EXACT 44 108 1 203
+EXACT 45 0 1 208
+EXACT 46 0 1 175
+EXACT 47 0 5 208
+EXACT 48 0 1 175
+EXACT 49 108 15 227
+EXACT 50 0 1 208
+EXACT 51 0 1 171
+EXACT 52 0 6 188
+EXACT 53 0 6 187
+EXACT 54 0 1 164
+EXACT 55 0 1 164
+EXACT 56 0 1 173
+EXACT 57 100 1 202
+EXACT 58 0 5 192
+EXACT 59 0 5 192
+EXACT 60 107 1 202
+EXACT 61 0 1 176
+EXACT 62 0 1 176
+EXACT 63 0 4 186
+EXACT 64 108 11 222
+EXACT 65 0 4 262
+EXACT 66 0 1 208
+EXACT 67 0 5 208
+EXACT 68 0 1 175
+EXACT 69 108 15 243
+EXACT 70 195 392 872
+EXACT 71 0 1 208
+EXACT 72 0 3 259
+EXACT 73 0 5 204
+EXACT 74 0 1 173
+EXACT 75 0 6 189
+EXACT 76 0 7 182
+EXACT 77 95 5 213
+EXACT 78 0 1 176
+EXACT 79 0 4 191
+EXACT 80 0 4 201
+EXACT 81 0 5 205
+EXACT 82 0 1 175
+EXACT 83 0 1 208
+EXACT 84 0 4 191
+EXACT 85 0 1 175
+EXACT 86 0 1 171
+EXACT 87 0 1 208
+EXACT 88 0 6 189
+EXACT 89 0 1 171
+EXACT 90 0 5 176
+EXACT 91 0 23 207
+EXACT 92 0 1 176
+EXACT 93 0 1 176
+EXACT 94 0 3 179
+EXACT 95 0 5 205
+EXACT 96 0 1 173
+EXACT 97 0 5 178
+EXACT 98 0 1 208
+EXACT 99 0 4 262
+EXACT 100 0 7 182
+TOTAL 101 2404 832 20366
+SEVEN ORIGINAL PHYSICAL JOIN tri-two-leaf-tail-height5 58 424 101 2404 832 20366
+./JOIN.md: OK
+./SOURCE-LICENCES.md: OK
+./replay.sh: OK
+./tri-two-leaf-tail-height6/abstract.py: OK
+./tri-two-leaf-tail-height6/boards.py: OK
+./tri-two-leaf-tail-height6/eta_discounted_stock_base.py: OK
+./tri-two-leaf-tail-height6/kernel.py: OK
+./tri-two-leaf-tail-height6/replay.py: OK
+./tri-two-leaf-tail-height6/selected.json: OK
+./tri-two-leaf-tail-height6/setting.py: OK
+./tri-two-leaf-tail-height6/seven_actual.py: OK
+./tri-two-leaf-tail-height6/tapes/0.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/0.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/0.lrat: OK
+./tri-two-leaf-tail-height6/tapes/1.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/1.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/1.lrat: OK
+./tri-two-leaf-tail-height6/tapes/10.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/10.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/10.lrat: OK
+./tri-two-leaf-tail-height6/tapes/11.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/11.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/11.lrat: OK
+./tri-two-leaf-tail-height6/tapes/12.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/12.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/12.lrat: OK
+./tri-two-leaf-tail-height6/tapes/13.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/13.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/13.lrat: OK
+./tri-two-leaf-tail-height6/tapes/14.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/14.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/14.lrat: OK
+./tri-two-leaf-tail-height6/tapes/15.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/15.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/15.lrat: OK
+./tri-two-leaf-tail-height6/tapes/16.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/16.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/16.lrat: OK
+./tri-two-leaf-tail-height6/tapes/17.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/17.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/17.lrat: OK
+./tri-two-leaf-tail-height6/tapes/18.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/18.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/18.lrat: OK
+./tri-two-leaf-tail-height6/tapes/19.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/19.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/19.lrat: OK
+./tri-two-leaf-tail-height6/tapes/2.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/2.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/2.lrat: OK
+./tri-two-leaf-tail-height6/tapes/20.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/20.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/20.lrat: OK
+./tri-two-leaf-tail-height6/tapes/21.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/21.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/21.lrat: OK
+./tri-two-leaf-tail-height6/tapes/22.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/22.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/22.lrat: OK
+./tri-two-leaf-tail-height6/tapes/23.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/23.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/23.lrat: OK
+./tri-two-leaf-tail-height6/tapes/24.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/24.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/24.lrat: OK
+./tri-two-leaf-tail-height6/tapes/25.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/25.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/25.lrat: OK
+./tri-two-leaf-tail-height6/tapes/26.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/26.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/26.lrat: OK
+./tri-two-leaf-tail-height6/tapes/27.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/27.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/27.lrat: OK
+./tri-two-leaf-tail-height6/tapes/28.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/28.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/28.lrat: OK
+./tri-two-leaf-tail-height6/tapes/29.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/29.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/29.lrat: OK
+./tri-two-leaf-tail-height6/tapes/3.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/3.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/3.lrat: OK
+./tri-two-leaf-tail-height6/tapes/30.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/30.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/30.lrat: OK
+./tri-two-leaf-tail-height6/tapes/31.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/31.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/31.lrat: OK
+./tri-two-leaf-tail-height6/tapes/32.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/32.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/32.lrat: OK
+./tri-two-leaf-tail-height6/tapes/33.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/33.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/33.lrat: OK
+./tri-two-leaf-tail-height6/tapes/34.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/34.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/34.lrat: OK
+./tri-two-leaf-tail-height6/tapes/35.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/35.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/35.lrat: OK
+./tri-two-leaf-tail-height6/tapes/36.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/36.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/36.lrat: OK
+./tri-two-leaf-tail-height6/tapes/37.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/37.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/37.lrat: OK
+./tri-two-leaf-tail-height6/tapes/38.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/38.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/38.lrat: OK
+./tri-two-leaf-tail-height6/tapes/39.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/39.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/39.lrat: OK
+./tri-two-leaf-tail-height6/tapes/4.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/4.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/4.lrat: OK
+./tri-two-leaf-tail-height6/tapes/40.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/40.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/40.lrat: OK
+./tri-two-leaf-tail-height6/tapes/41.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/41.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/41.lrat: OK
+./tri-two-leaf-tail-height6/tapes/42.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/42.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/42.lrat: OK
+./tri-two-leaf-tail-height6/tapes/43.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/43.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/43.lrat: OK
+./tri-two-leaf-tail-height6/tapes/44.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/44.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/44.lrat: OK
+./tri-two-leaf-tail-height6/tapes/45.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/45.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/45.lrat: OK
+./tri-two-leaf-tail-height6/tapes/46.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/46.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/46.lrat: OK
+./tri-two-leaf-tail-height6/tapes/47.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/47.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/47.lrat: OK
+./tri-two-leaf-tail-height6/tapes/48.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/48.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/48.lrat: OK
+./tri-two-leaf-tail-height6/tapes/49.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/49.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/49.lrat: OK
+./tri-two-leaf-tail-height6/tapes/5.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/5.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/5.lrat: OK
+./tri-two-leaf-tail-height6/tapes/50.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/50.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/50.lrat: OK
+./tri-two-leaf-tail-height6/tapes/51.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/51.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/51.lrat: OK
+./tri-two-leaf-tail-height6/tapes/52.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/52.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/52.lrat: OK
+./tri-two-leaf-tail-height6/tapes/53.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/53.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/53.lrat: OK
+./tri-two-leaf-tail-height6/tapes/54.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/54.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/54.lrat: OK
+./tri-two-leaf-tail-height6/tapes/55.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/55.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/55.lrat: OK
+./tri-two-leaf-tail-height6/tapes/56.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/56.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/56.lrat: OK
+./tri-two-leaf-tail-height6/tapes/57.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/57.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/57.lrat: OK
+./tri-two-leaf-tail-height6/tapes/58.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/58.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/58.lrat: OK
+./tri-two-leaf-tail-height6/tapes/59.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/59.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/59.lrat: OK
+./tri-two-leaf-tail-height6/tapes/6.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/6.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/6.lrat: OK
+./tri-two-leaf-tail-height6/tapes/60.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/60.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/60.lrat: OK
+./tri-two-leaf-tail-height6/tapes/61.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/61.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/61.lrat: OK
+./tri-two-leaf-tail-height6/tapes/62.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/62.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/62.lrat: OK
+./tri-two-leaf-tail-height6/tapes/63.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/63.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/63.lrat: OK
+./tri-two-leaf-tail-height6/tapes/64.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/64.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/64.lrat: OK
+./tri-two-leaf-tail-height6/tapes/65.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/65.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/65.lrat: OK
+./tri-two-leaf-tail-height6/tapes/66.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/66.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/66.lrat: OK
+./tri-two-leaf-tail-height6/tapes/67.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/67.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/67.lrat: OK
+./tri-two-leaf-tail-height6/tapes/68.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/68.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/68.lrat: OK
+./tri-two-leaf-tail-height6/tapes/69.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/69.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/69.lrat: OK
+./tri-two-leaf-tail-height6/tapes/7.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/7.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/7.lrat: OK
+./tri-two-leaf-tail-height6/tapes/70.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/70.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/70.lrat: OK
+./tri-two-leaf-tail-height6/tapes/71.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/71.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/71.lrat: OK
+./tri-two-leaf-tail-height6/tapes/72.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/72.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/72.lrat: OK
+./tri-two-leaf-tail-height6/tapes/73.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/73.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/73.lrat: OK
+./tri-two-leaf-tail-height6/tapes/74.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/74.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/74.lrat: OK
+./tri-two-leaf-tail-height6/tapes/75.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/75.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/75.lrat: OK
+./tri-two-leaf-tail-height6/tapes/76.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/76.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/76.lrat: OK
+./tri-two-leaf-tail-height6/tapes/77.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/77.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/77.lrat: OK
+./tri-two-leaf-tail-height6/tapes/78.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/78.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/78.lrat: OK
+./tri-two-leaf-tail-height6/tapes/79.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/79.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/79.lrat: OK
+./tri-two-leaf-tail-height6/tapes/8.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/8.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/8.lrat: OK
+./tri-two-leaf-tail-height6/tapes/80.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/80.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/80.lrat: OK
+./tri-two-leaf-tail-height6/tapes/81.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/81.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/81.lrat: OK
+./tri-two-leaf-tail-height6/tapes/82.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/82.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/82.lrat: OK
+./tri-two-leaf-tail-height6/tapes/83.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/83.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/83.lrat: OK
+./tri-two-leaf-tail-height6/tapes/84.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/84.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/84.lrat: OK
+./tri-two-leaf-tail-height6/tapes/85.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/85.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/85.lrat: OK
+./tri-two-leaf-tail-height6/tapes/86.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/86.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/86.lrat: OK
+./tri-two-leaf-tail-height6/tapes/87.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/87.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/87.lrat: OK
+./tri-two-leaf-tail-height6/tapes/88.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/88.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/88.lrat: OK
+./tri-two-leaf-tail-height6/tapes/9.bills.json: OK
+./tri-two-leaf-tail-height6/tapes/9.exact-words.json: OK
+./tri-two-leaf-tail-height6/tapes/9.lrat: OK
+./verify-diamond-tail-join.py: OK
+EXACT 0 0 1 173
+EXACT 1 0 1 208
+EXACT 2 107 9 206
+EXACT 3 0 1 175
+EXACT 4 0 5 192
+EXACT 5 0 1 146
+EXACT 6 0 1 173
+EXACT 7 0 1 173
+EXACT 8 0 1 173
+EXACT 9 0 2 185
+EXACT 10 108 8 205
+EXACT 11 0 5 192
+EXACT 12 0 5 192
+EXACT 13 200 5 239
+EXACT 14 0 1 176
+EXACT 15 0 4 192
+EXACT 16 0 1 146
+EXACT 17 0 1 173
+EXACT 18 0 3 246
+EXACT 19 0 1 208
+EXACT 20 108 8 210
+EXACT 21 0 5 192
+EXACT 22 0 1 175
+EXACT 23 87 37 292
+EXACT 24 0 3 246
+EXACT 25 242 49 291
+EXACT 26 0 5 179
+EXACT 27 0 5 178
+EXACT 28 0 3 182
+EXACT 29 108 32 258
+EXACT 30 108 14 227
+EXACT 31 0 5 192
+EXACT 32 292 47 312
+EXACT 33 86 54 263
+EXACT 34 0 3 179
+EXACT 35 0 1 173
+EXACT 36 98 1 203
+EXACT 37 0 1 208
+EXACT 38 0 1 175
+EXACT 39 0 5 192
+EXACT 40 0 1 175
+EXACT 41 108 1 192
+EXACT 42 0 1 208
+EXACT 43 0 1 171
+EXACT 44 0 1 172
+EXACT 45 0 5 176
+EXACT 46 0 1 173
+EXACT 47 96 5 212
+EXACT 48 0 5 192
+EXACT 49 0 5 192
+EXACT 50 108 7 209
+EXACT 51 0 1 176
+EXACT 52 0 1 176
+EXACT 53 0 4 186
+EXACT 54 77 1 193
+EXACT 55 0 4 249
+EXACT 56 0 1 208
+EXACT 57 0 5 192
+EXACT 58 0 1 175
+EXACT 59 108 5 209
+EXACT 60 95 24 270
+EXACT 61 0 1 208
+EXACT 62 0 3 246
+EXACT 63 0 1 174
+EXACT 64 0 1 173
+EXACT 65 0 6 189
+EXACT 66 0 7 182
+EXACT 67 378 159 458
+EXACT 68 0 1 176
+EXACT 69 0 4 186
+EXACT 70 0 1 175
+EXACT 71 0 1 208
+EXACT 72 0 5 193
+EXACT 73 0 1 175
+EXACT 74 0 1 171
+EXACT 75 0 1 208
+EXACT 76 0 1 172
+EXACT 77 0 1 171
+EXACT 78 0 5 176
+EXACT 79 0 8 189
+EXACT 80 0 1 176
+EXACT 81 0 1 176
+EXACT 82 0 3 179
+EXACT 83 0 1 174
+EXACT 84 0 1 173
+EXACT 85 0 6 190
+EXACT 86 0 1 208
+EXACT 87 0 4 249
+EXACT 88 0 7 182
+TOTAL 89 2514 650 17743
+SEVEN ORIGINAL PHYSICAL JOIN tri-two-leaf-tail-height6 68 482 89 2514 650 17743
+SEVEN ORIGINAL PHYSICAL JOIN tri-two-leaf-tail-height5 58 424 101 2404 832 20366
+SEVEN ORIGINAL PHYSICAL JOIN tri-two-leaf-tail-height6 68 482 89 2514 650 17743
+WHOLE SEVEN TRI-TWO-LEAF-TAIL 126 906 190 4918 1482 38109

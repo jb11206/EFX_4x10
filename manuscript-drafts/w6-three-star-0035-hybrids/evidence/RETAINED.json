@@ -1,0 +1,142 @@
+{
+  "changed_native_inputs": [],
+  "historical_exit_and_comparison_driver_sha256": "d4658da663c82ca6c3c438828c1aeb441ba6551282a4dc3a6edef7e3df2cec3a",
+  "historical_finished_outer_stdout_sha256": "2118da98ad6ac5e566613b9a421821495b572f116de09d0f72144a819be03922",
+  "historical_input_transport_sha256": "8e5e11027460d1f232ee8250538af9cc5815336bba6d7921f2bcf1dc8f647111",
+  "historical_recovery_driver_sha256": "78d791225030455af47288b2adb1dbe5666d8badfa61f165c8b04a4ed13e143b",
+  "method": "Each loose native file was byte-compared with the actual earlier successful run\u2019s restored source and the independently hashed original 0035 author archive and internal manifest. Each output line was compared with the saved process stdout in exact historical order. The historical comparator required an exit of zero before saving that output. The failed-cut result is a separate prior pass, not one of these ten.",
+  "native_full_stdout_bytes": 1160,
+  "native_full_stdout_sha256": "d2bb85d71686b1d061460b181de1fe70f5926b262dae2b55407f7909f84a7bf5",
+  "native_input_bytes": 89737,
+  "native_inputs_unchanged": 12,
+  "one_prior_native_process_finished_all_ten": true,
+  "original_0035_dispatch_sha256": "cfd983b66c0ad6890ce88954d1b924b032ed9449a1396ba50cdc8f9951fa0cbf",
+  "original_paper_archive_sha256": "ac6d16b1a068fac7ed5a5e9a28deee56e9bfdadc75c66c13ee908a0a8454c3f8",
+  "original_scope_sha256": "8dc6fae997b9c5563e494f858192968a7765eda43af96c69cf2bc94d36fc2e61",
+  "original_source_to_hybrids_join_sha256": "9bfae90f7af57a872498956b157d1a95d98b54f278ac52ebbd66e4a433f1613d",
+  "per_card_process_exits_were_not_separately_recorded": true,
+  "price_reruns_in_this_review": 0,
+  "required_earned_failed_cut_result_sha256": "0fc7409d5cf2dd88137494e79970728b5325788007d764653fca49c18d94e3f4",
+  "required_failed_cut_hand_sha256": "5254224a3de48e2d334c22742d04ead566c53704038c9524a68706ead6246681",
+  "retained_prices": 10,
+  "rows": [
+    {
+      "card": 0,
+      "certificate_sha256": "0a21532670645a5df6928697fa000fa5c8d8a5d04423b92c6de0146bd85febab",
+      "integer_bills": 214,
+      "overlap_type": 0,
+      "positive_rup": 241,
+      "raw_stdout_line_sha256": "dc40df6f3e40c8c00cb00d54cefd0f5768575e9707d41717a7902e3bde712f3a",
+      "shared_leaf": "a",
+      "used_physical": 87
+    },
+    {
+      "card": 1,
+      "certificate_sha256": "27941dbe7c91f9c54c4b8ef3019aa7c9cce7b4a591080b3bdf94c79faeef5e86",
+      "integer_bills": 275,
+      "overlap_type": 1,
+      "positive_rup": 342,
+      "raw_stdout_line_sha256": "b00b3c6a14007c859a915c56486d165c391f41a6361f19c05a2d8cc560403331",
+      "shared_leaf": "b",
+      "used_physical": 95
+    },
+    {
+      "card": 2,
+      "certificate_sha256": "a26f3347353cdfbdbf4f42d35f1d3c07b3c890834ad126663414ee15e3cef333",
+      "integer_bills": 232,
+      "overlap_type": 2,
+      "positive_rup": 289,
+      "raw_stdout_line_sha256": "839d8b4e9eb98818a27c178407d0812d4c92819673bea209ab9642fae74d8aab",
+      "shared_leaf": "a",
+      "used_physical": 105
+    },
+    {
+      "card": 3,
+      "certificate_sha256": "30b7afec61fa0b48efd927ba8bc6f6f29378716be1ab646a4771b6683031f08a",
+      "integer_bills": 25,
+      "overlap_type": 2,
+      "positive_rup": 27,
+      "raw_stdout_line_sha256": "87fffb3338da920797a8eb061b8a9ce7e5942a58fd57bda6067eb38a92504526",
+      "shared_leaf": "b",
+      "used_physical": 37
+    },
+    {
+      "card": 4,
+      "certificate_sha256": "47b23628b942a5381316e5ab1991782fcabf1856d53aed2e3ef422509dd092f8",
+      "integer_bills": 25,
+      "overlap_type": 2,
+      "positive_rup": 27,
+      "raw_stdout_line_sha256": "9fe8313509e329c481813d445a8482fda446a938e3680f274f350ea056022b5c",
+      "shared_leaf": "c",
+      "used_physical": 37
+    },
+    {
+      "card": 5,
+      "certificate_sha256": "eb712d2bcd0e4e60ae9ccc88700025d98a3731c0d1b08674e8ac3d7f4e21a0fe",
+      "integer_bills": 27,
+      "overlap_type": 2,
+      "positive_rup": 28,
+      "raw_stdout_line_sha256": "e7ddbc88d1caa1539f74d9dd6f74d4ce337265050dd385778d950523d2915e7b",
+      "shared_leaf": "f",
+      "used_physical": 39
+    },
+    {
+      "card": 6,
+      "certificate_sha256": "9afc81a43732ff6e9e782ce3d73adb2c1e3dc94340b4cfe0476985ce7ff33607",
+      "integer_bills": 748,
+      "overlap_type": 3,
+      "positive_rup": 921,
+      "raw_stdout_line_sha256": "dbb334df77fe232f08b27eea86c76bd45534b9fff57c12066032c9c03de5a59a",
+      "shared_leaf": "a",
+      "used_physical": 181
+    },
+    {
+      "card": 7,
+      "certificate_sha256": "547a20c5dfddefbd962342e636f4e99bb46484dcd03e8e4f0ad29185ee33a509",
+      "integer_bills": 1,
+      "overlap_type": 3,
+      "positive_rup": 1,
+      "raw_stdout_line_sha256": "19e469fd06976bfbb6308121217736989b5cadbb8e09715fbac29c38d2c86f2a",
+      "shared_leaf": "c",
+      "used_physical": 4
+    },
+    {
+      "card": 8,
+      "certificate_sha256": "d35b9d39b5bceba041f29ba25eb1b1104c358b0e423ff2b63fc32ce0ddace6c6",
+      "integer_bills": 557,
+      "overlap_type": 3,
+      "positive_rup": 637,
+      "raw_stdout_line_sha256": "0b3500c5b24fe9afdaad7433297db7d0dc321844f46b82bcd1551ff6b1e6814d",
+      "shared_leaf": "e",
+      "used_physical": 144
+    },
+    {
+      "card": 9,
+      "certificate_sha256": "53eadc8b7ed82061fc3f1919668ae108d801731be1e95fcccea6ce18f001794b",
+      "integer_bills": 25,
+      "overlap_type": 3,
+      "positive_rup": 27,
+      "raw_stdout_line_sha256": "cb5f2385693312776fc8abf0a41fbd530fd73e14e8dcfc990df6870c402d4cb1",
+      "shared_leaf": "f",
+      "used_physical": 38
+    }
+  ],
+  "scope": "W6 / three-edge star 0035 / ten original hybrid inputs",
+  "separate_earlier_saved_stdout_matches": true,
+  "source_role_record_sha256": "1407986daad39f8278cba5db48c99c01aa016054e9bab32813795d0383231466",
+  "unchanged_numerical_inputs": {
+    "star-hybrid-0-certificate.json.gz": "0a21532670645a5df6928697fa000fa5c8d8a5d04423b92c6de0146bd85febab",
+    "star-hybrid-1-certificate.json.gz": "27941dbe7c91f9c54c4b8ef3019aa7c9cce7b4a591080b3bdf94c79faeef5e86",
+    "star-hybrid-2-certificate.json.gz": "a26f3347353cdfbdbf4f42d35f1d3c07b3c890834ad126663414ee15e3cef333",
+    "star-hybrid-3-certificate.json.gz": "30b7afec61fa0b48efd927ba8bc6f6f29378716be1ab646a4771b6683031f08a",
+    "star-hybrid-4-certificate.json.gz": "47b23628b942a5381316e5ab1991782fcabf1856d53aed2e3ef422509dd092f8",
+    "star-hybrid-5-certificate.json.gz": "eb712d2bcd0e4e60ae9ccc88700025d98a3731c0d1b08674e8ac3d7f4e21a0fe",
+    "star-hybrid-6-certificate.json.gz": "9afc81a43732ff6e9e782ce3d73adb2c1e3dc94340b4cfe0476985ce7ff33607",
+    "star-hybrid-7-certificate.json.gz": "547a20c5dfddefbd962342e636f4e99bb46484dcd03e8e4f0ad29185ee33a509",
+    "star-hybrid-8-certificate.json.gz": "d35b9d39b5bceba041f29ba25eb1b1104c358b0e423ff2b63fc32ce0ddace6c6",
+    "star-hybrid-9-certificate.json.gz": "53eadc8b7ed82061fc3f1919668ae108d801731be1e95fcccea6ce18f001794b",
+    "star-hybrid-physical.py": "85862241aedb038c9d82addf62c1c80028b457b43876993952a7e0a7cf3debe8",
+    "star-hybrid-replay.py": "8fc336d538aea1afbdf92653124fb4c5a801c46caf17b8d97e71850854f3d00d"
+  },
+  "whole_worksheet": false
+}

@@ -1,0 +1,3 @@
+# Worksheet 54: 44 height-five originals
+
+From here, use `python3 -ISB replay.py --check-bindings` for the input-only check, or `python3 -ISB replay.py` to request the independent price results. The 22 originals belonging to the separate source group are excluded. The selected scientific results are named by relative paths and content checksums, not by repository location. The accompanying comparison preserves the actual 44 historical keys and all 24 scientific results, replacing only their previous repository-revision metadata by exact source-result digests. The full older record remains with its original edition. This packaging check is not a new price replay.

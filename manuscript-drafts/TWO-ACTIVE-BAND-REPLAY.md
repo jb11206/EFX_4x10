@@ -1,0 +1,7 @@
+# Two active rows, eleven to twenty funded pairs
+
+The earlier numerical check applies at the original marked source, with exactly two active rows, no individual funded four-clique, at most ten funded pairs per row, and no cover by three goods. Read the [original source argument, §§2–7](no-three-cover-low/PROOF.md), the [no-four-clique licence](replay-original-no-k4-hand/README.md) and the [cap-ten licence](replay-shared-cap-ten/HAND-LICENCE.md). The [worksheet cross-reference](replay-two-active-band-clean/WHOLE-INLETS.md) describes the five twelve-to-sixteen-edge applications, not the whole eleven-to-twenty-edge input range.
+
+The 10 December 2026 offline run used the earlier archive with SHA-256 `d5b7e63a6bf13dcfc531eb80a5bcb6feb3be4c323337ba510cffa74fa5db408c`; the recorded output SHA-256 is `5226f73a956fa7ce0c7254b9eb3dad1ce47441a2ae3db3550e7089cec6dc488e`. Both original-source enumerators reproduced all ten frozen receipts and agreed on the labelled source lists, with no surviving source for any of the 17,798 signed supports. These are structural supports, not valuation profiles.
+
+For this edition, follow the [clean archive instructions](replay-two-active-band-clean/README.md). The [repacked archive](replay-two-active-band-clean/two-active-band.tar.xz) has a different outer digest. Its sixteen member payloads are unchanged. The historical result is not a new run of the whole release or a claim about another activity regime.

@@ -1,0 +1,116 @@
+{
+  "a_price_sha256": "0bd3fbcce76f52b0b64ee697dc47c62ef99113344095922b422467567eda3530",
+  "d_price_sha256": "23c5f542de7d3c6da9bf615110c75fa9bb7dd2b4a64e4cd28a44ce410bc2cdea",
+  "disjoint_witness": "same true payer of two opposite disjoint spokes before width dispatch",
+  "no_disjoint_existing_hand_theorem_sha256": "0650da6195b1d4440e2de793cfd36388934602b22522a5ec26386a5f90728463",
+  "rebuilt_integer_cancellations": 2910,
+  "rebuilt_price_deletions": 35321,
+  "rebuilt_price_words": 1815,
+  "recomputed_source_graph": {
+    "A": [
+      [
+        5,
+        120,
+        130,
+        256,
+        30
+      ],
+      [
+        5,
+        120,
+        258,
+        128,
+        30
+      ],
+      [
+        5,
+        312,
+        66,
+        128,
+        120
+      ],
+      [
+        6,
+        120,
+        129,
+        256,
+        30
+      ],
+      [
+        6,
+        120,
+        257,
+        128,
+        30
+      ],
+      [
+        6,
+        312,
+        65,
+        128,
+        120
+      ],
+      [
+        257,
+        60,
+        66,
+        128,
+        30
+      ]
+    ],
+    "D": [
+      [
+        5,
+        10,
+        240,
+        256,
+        30
+      ],
+      [
+        5,
+        10,
+        368,
+        128,
+        120
+      ],
+      [
+        257,
+        6,
+        120,
+        128,
+        30
+      ]
+    ],
+    "labelled": {
+      "w2": {
+        "append_heads": 64350,
+        "cold_exact_triple_bank": 3780,
+        "complete_append": 2145,
+        "free_hub_exit": 195,
+        "physical_inputs": 8820,
+        "signed": 390,
+        "unpaid_exact_bank": 2310
+      },
+      "w3": {
+        "append_heads": 23400,
+        "cold_exact_triple_bank": 1180,
+        "complete_append": 780,
+        "physical_inputs": 5040,
+        "unpaid_exact_bank": 3080
+      },
+      "w4": {
+        "physical_inputs": 3780,
+        "signed_before_role_swap": 360,
+        "unpaid_exact_bank": 3420
+      }
+    }
+  },
+  "roots_recomputed": [
+    7,
+    0,
+    3
+  ],
+  "whole_exterior_triples_cold": true,
+  "whole_worksheet": false,
+  "worksheet": 113
+}

@@ -1,0 +1,43 @@
+PASS: all 25 five-edge physical shapes on at most nine nonisolates generated
+PASS: 13 two-active shapes, 80 author-book orbits
+PASS: all 80 keys equal frozen published ledger, with no omissions or duplicates
+Ledger SHA256: d2712ca79b7dfa68c6a0e58d5fbcc3b208cfadfc1d66d76a4999fab145912599
+Canonical graph | support orbits | explicit prompts 13-25 | prompt-36 complement
+01 14 23 24 34 | 3 | 0 | 3
+01 25 34 35 45 | 1 | 0 | 1
+01 26 36 46 56 | 1 | 0 | 1
+02 03 12 13 23 | 22 | 22 | 0
+02 12 34 35 45 | 1 | 0 | 1
+03 14 23 24 34 | 7 | 7 | 0
+03 15 25 34 45 | 1 | 0 | 1
+04 12 13 24 34 | 1 | 0 | 1
+04 14 23 24 34 | 26 | 13 | 13
+04 14 25 35 45 | 2 | 0 | 2
+04 15 25 35 45 | 3 | 3 | 0
+05 15 25 35 45 | 11 | 6 | 5
+05 15 26 36 46 | 1 | 0 | 1
+Dispatch counts:
+exit: attached-tail-hand: 2
+exit: balanced-adjacent-double-star: 2
+exit: common-payer-nonstar: 2
+exit: detached-four-star-and-edge: 1
+exit: detached-three-and-two-stars: 1
+exit: fork-tail: 1
+exit: full-author-star: 5
+exit: retained-bank-triangle-gate: 3
+exit: same-centre-H5: 11
+exit: square-plus-pendant: 1
+prompt: 13: 1
+prompt: 14: 1
+prompt: 15: 1
+prompt: 16: 3
+prompt: 17: 3
+prompt: 18: 10
+prompt: 19: 2
+prompt: 20: 5
+prompt: 21: 9
+prompt: 22: 13
+prompt: 23: 1
+prompt: 24: 1
+prompt: 25: 1
+PASS: explicit 51 + complement 29 = 80; no source or valuation feasibility inferred

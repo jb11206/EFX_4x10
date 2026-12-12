@@ -1,0 +1,26 @@
+{
+  "G01_original_machine_files_matched": 109,
+  "G06_canonical_plan": "f0eb3f0d85c4890f7ee76377b351d4756afe304aef207ba9f68131504b8ce6e6",
+  "G06_disjoint_intervals": 147,
+  "bytes_reassembled_and_compared_to_the_executed_archives": 62707802,
+  "delivered_archives_rebound": 29,
+  "distribution_crosswalk_sha256": "a998b87df12a1c8662721f38354b922ba91e30fc7a1e046801f35e35bb3dfa27",
+  "full_G01_seven_edge_role_jobs": 19,
+  "graph_statements": 30,
+  "native_machine_files_recursively_scanned": 12547,
+  "negative_controls_stdout_sha256": "b8280dee0502d3506239ea25ef7fe29892af6b5f3118ac45e36f2037d143208b",
+  "original_immutable_physical_census": [
+    148,
+    40,
+    38,
+    8,
+    30
+  ],
+  "reader_tests": [
+    "two independently coded graph catalogues and all 30 physical label transports",
+    "G01 all authenticated from W38; native h2 literal correction reapplied",
+    "G10 and G27 additional independent unmodified native body runs via recomposed distribution",
+    "physical/original-price/catalogue corruptions cleanly rejected"
+  ],
+  "source_table_git_blob": "68ac0328d9811b9a50a153f8b6b624ad7654c461"
+}

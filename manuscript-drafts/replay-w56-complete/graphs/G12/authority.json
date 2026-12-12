@@ -1,0 +1,27 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Adjacent centres, one common leaf, balanced private sides",
+  "id": "G12",
+  "mathematical_archive_sha256": "10fc67137681ed5a468ad1aaf234a8665ddc479ae61d9edf3194f727775be20f",
+  "members_scanned_recursively": 35,
+  "original_upstream_archive_sha256": "2bfca5c88e3e8af8a0f61c6b3b47547d7d61996d27b704153c872754d61dd748",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "5053f4407469f29e10b3dbabfb0cd12e13624eed3321d1a1858cdfbffc22696e"
+    },
+    {
+      "bytes": 82388,
+      "file": "part-001",
+      "sha256": "e5efb2bc7b208aa9ad4c737b47588694d80fd4e8300419f1693ad087480cc1a6"
+    }
+  ],
+  "physical_key": "27 37 48 58 67 68 78",
+  "stdout_sha256": "fc2eb54bbc7c1b61c963002b4612015c8d084d1d7014f646ec0e8a2ad2720b87"
+}

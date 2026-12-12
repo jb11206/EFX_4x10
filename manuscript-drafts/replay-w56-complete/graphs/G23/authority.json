@@ -1,0 +1,24 @@
+{
+  "command_stages": [
+    [
+      "python3",
+      "-I",
+      "-B",
+      "replay.py"
+    ]
+  ],
+  "graph_name": "Five-vertex two-triangle fan",
+  "id": "G23",
+  "mathematical_archive_sha256": "1075517388fe76b0da9aa4539086dc57387d18d8fb82e728d04a217094bc058d",
+  "members_scanned_recursively": 19,
+  "original_upstream_archive_sha256": "9bdac5e2ee16f1fc89c2410c60034bfe97d1a037c30142123eeb483778a0f653",
+  "parts": [
+    {
+      "bytes": 63492,
+      "file": "part-000",
+      "sha256": "1075517388fe76b0da9aa4539086dc57387d18d8fb82e728d04a217094bc058d"
+    }
+  ],
+  "physical_key": "01 02 13 14 23 24 34",
+  "stdout_sha256": "24720e794b58c523fc0a4baf046c01eb77c66a7c61e0651cfb06e2d947d80035"
+}

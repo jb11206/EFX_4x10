@@ -1,0 +1,5 @@
+# The final two height-four author orbits
+
+Run `python3 -ISB replay-w55-h4.py NEW-OUTPUT` with the four-author and membership supplements installed. It runs all six native source kernels, independently regenerates the 13,369 original H4 supports, and gives an original nominee and a simultaneous physical permutation for each. The six kernels cover the entire height without using rank arithmetic. On the earlier four-author plus rank partition, these last two supply exactly 1,346 missing supports.
+
+The new inputs are explicit integer and physical-deletion certificates for actual four-edge authors 43 and 75 (or 99 after relabelling). The accompanying original argument derives each permitted source and branch. The checker independently regenerates all 123 and 227 original layouts and all 462 and 921 shortest offers respectively, without pricing any other agent as W. Each offer is audited against all 69 outside-support clauses and the actual two-claimant disjunction. All individual price JSON and source code are in plain text. This is conditional on the genuine W2/W3 selected-source inlet and proves no other height or whole worksheet by itself.

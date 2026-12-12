@@ -1,0 +1,27 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Square core",
+  "id": "G08",
+  "mathematical_archive_sha256": "73b7457f8ef53064bc09cda096bf16caa61c16aafeab58bbf83fe21543960788",
+  "members_scanned_recursively": 74,
+  "original_upstream_archive_sha256": "1bf2ab76e99844e350b75997b540e1332f0d5e2d620dbb83ae0b56c27dee9247",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "e53c31d248750cc47d8e8a7b166ed2d809dab3bf1701bea0739e23665021471f"
+    },
+    {
+      "bytes": 357032,
+      "file": "part-001",
+      "sha256": "f31adf66c755bd1e55929604a76178dbe319049e6f032f264511eb73ac3eda49"
+    }
+  ],
+  "physical_key": "02 04 13 14 23 24 34",
+  "stdout_sha256": "2da6fe7a6f789c8691fd5e491c82163bab9181aa50da8e8b6f9a6e830d4500a8"
+}

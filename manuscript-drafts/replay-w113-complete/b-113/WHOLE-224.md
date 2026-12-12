@@ -1,0 +1,13 @@
+# Worksheet 113: hot exterior triple, actual centre payer of original width 2/2/4
+
+**Entire stated sector excluded at original prices.** Preserve the genuine marker and labelled U,P,T,z from [SOURCE.md](SOURCE.md). D's independent 315 + 270 admission and 42-to-36 original-offer audit is d-113/B-SOURCE-REFEREE.md, immutable at c23da909c5635a32c431156ab749a354733f477b. No actual exterior triple payer has been identified with the centre buyer or either continuer.
+
+All 12 genuine source charts, representing 585 physical labelled placements, pass [the standalone independent checker](final/check.py). To reproduce in an environment with Python 3 and a C++17 compiler run `python3 -ISB b-113/final/check.py` from the directory above b-113. No optimisation, external price routine, network or historical worksheet bank is needed. The [exact charge and word receipt](final/COLD.json) has SHA256 d624e206890792e996c8062b7458e6a6b53dce12155d6ac59dd2db8b58bb43a6; [manifest](final/manifest.json) SHA256 88f84103960012b1fc5103d82a7af5a25bfd20f5da9450d5db9114125b068f36 binds raw archive SHA256 0515c8fa38c67602c1af3b0b0175ca59855762f9f962786b06aa71f71a66ec0c and 137 portable parts. Every final body reconstructs its exact original values symbolically and checks every genuine strict sign. Source IDs 2,4,7,9,11 pay unconditionally; the remaining seven pay every necessary marked minimum claim up to the exact stabiliser. There are 29 accepted original bodies, 26,954 actual words, 499,113 literal physical deletion comparisons, and 135,319 checked exact signed integer balances. No further original case credit is claimed from those larger counts.
+
+Distinct assistance, counted only inside those same 29 final bodies:
+- E, 0:J130, 1:J130, 1:K130, e-113/assist, f7fbdc430edf02d0a7d1a9f83059fd440b5f250d.
+- F, 3:J66, 3:J130, f-113/assist, e7f178139cc009e9b4a0910c5473a95d7ab54cd7.
+- A, 5:K257, 6:J129, 6:K129, a-113/assist/sealed, 4848e00e807e7a0d6e1e86f49e77a41bceb0c636.
+- C, 10:K130, c-113/assist/COLD-10-2-130.json, native SHA256 dbbbf6cbb4591ea5fd10a864e7d6e2da7595197e1fc9e5b7415041901e879dc3.
+
+The other 20 bodies were produced directly under B. Standard signed ordinary inequalities suffice even at the last two ports; longer exact search at 8:K129 and 10:K130 is only discovery, not a mathematical assumption. F separately checked all 137 manifest addresses/hashes and literal membership in the correct chart and claimant stabilisers. Neither this calculation nor the earlier five-root receipt proves any different centre-payer width, T-cold sector, full original worksheet, or Lean theorem.

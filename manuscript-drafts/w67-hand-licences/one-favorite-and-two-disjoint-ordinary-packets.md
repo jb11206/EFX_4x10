@@ -1,0 +1,41 @@
+# One favorite and the two-way maximin share of seven other goods
+
+**Theorem.** Four agents have finite nonnegative additive valuations on ten physical goods. Choose one agent $W$ and a favorite good $h$ in its row. Let $D$ be its seven most valuable goods other than $h$, with arbitrary choices at ties. If
+$$
+\max_{T\subseteq D}\min\{v_W(T),v_W(D\setminus T)\}\ \le\ v_W(h),
+$$
+then there is a complete EFX allocation. All three other valuations are unrestricted. In particular it suffices that the price of $h$ be at least half the sum of the seven prices in $D$. Another sufficient condition is that $h$ cover the **three** most valuable other goods together at $W$, since one side of any division of seven goods has at most three members.
+
+**One agent with at most four positively valued goods.** If $W$ gives positive value to at most four goods in the entire inventory, at most three positive ordinary goods remain after removing its favorite. Each packet strictly more valuable than the favorite must contain at least two of these. Two disjoint such packets are impossible. Thus the theorem proves complete EFX for this whole family, with arbitrary prices in the other three rows. More generally, if $d_1\ge\cdots\ge d_9$ are its ordinary prices, it suffices that $v_W(h)\ge d_1+d_4+d_5+d_6+d_7$. In any split of its seven dearest ordinary goods one side contains at most one of its three dearest, so its value is at most the displayed sum.
+
+The [six-good theorem](one-favorite-and-the-six-highest-ordinary-prices.md) strengthens this criterion by treating a second singleton in the residual market. The seven-good argument below supplies the shorter proof and the analytical completion of a four-funded start used in both results.
+
+The quantity on the left is $W$'s two-way maximin share on $D$. The hypothesis is equivalent to the absence of two disjoint ordinary packets $S,T$ with $|S|+|T|\le 7$ and **both** prices strictly above $v_W(h)$. To see this, any at most seven goods can be injected into the seven dearest goods so that each price weakly increases, by matching them in descending order. Transfer the two packets by this same injection and allocate any unused goods to either side. The converse follows by taking the two sides of a partition of $D$.
+
+The proof is analytical, including its four-funded part. All comparisons concern actual deletions. Write $f_i=v_i(h)$. First use positive prices with distinct subset sums in each row. The [favorite classification](three-shared-completion.md) covers every case except one shared unique favorite, which must then be $h$.
+
+## From the ordinary division to a full allocation or four funded agents
+
+Give the nine ordinary goods to the other three agents in any [complete three-agent EFX division](../../02-four-agents-nine-goods/03-analytical-bounded-charity/three-agent-lemma.md). If $W$ pays all of its physical deletion prices from $h$, give $W$ bare $h$. Otherwise, choose a head exceeding $f_W$ and an inclusion-minimal subset $S$ of that head still exceeding $f_W$. In particular $|S|=k\ge2$ and every proper subset of $S$ costs at most $f_W$ at $W$. Name the owner of the offending packet $A$, the other two owners $B,C$, and write $Z=G\setminus(S\cup\{h\})$. Both $B$ and $C$ pay $S$ even whole from their old packets. Those two nonempty packets lie in $Z$ and are internally EFX. The [two-agent completion theorem](common-favorite-top-three.md) gives them a complete EFX division of $Z$ retaining both receipts.
+
+On the residual $h+Z$, whose size is $10-k\le8$, temporarily change only the price of $h$ at each outside agent $i$ to
+$$
+F_i=\max\{f_i,v_i(S)\}.
+$$
+The favorite remains strict. Apply the [three-agent capped-receipts theorem for at most eight goods](three-agents-eight-goods-with-capped-initial-receipts.md) with $A$ entering on the favorite and the indicated two-agent division at $B,C$. In its complete EFX division $A$ gets at least $F_A$. Both other agents get at least the smaller of $F_i$ and their receipts on $Z$, hence at least $v_i(S)$. All three packets are nonempty by positivity.
+
+If $h$ is bare, name its holder $H$. The two pure packets divide $9-k$ goods. Each physical head $T$ of either has at most $7-k$ goods, because the opposite pure packet is nonempty and a physical good has been deleted. Every such $T$ costs at most $f_W$, since it is disjoint from the strictly dearer $S$ and $|S|+|T|\le7$.
+* If $F_H=f_H$, give $S$ to $W$ and keep the outside division. The other three pay every head of $S$. Restoring the prices does not lower any receipt, and the outside singleton $h$ exposes no good. Agent $W$ pays every pure head.
+* If $F_H>f_H$, give $S$ to $H$ and bare $h$ to $W$. Agent $H$ replaces its temporary receipt $F_H$ by an equally valuable $S$. It pays all pure heads, and the pure owners still pay $S$ even whole. Agent $W$ pays every pure head as above and every proper subset of $S$ by minimality.
+
+If $h$ has a companion, the two pure owners receive at least their own $F_i$ because a deletion exposes $h$. They are truly funded, meaning that their receipts reach their original $f_i$. These two nonempty packets are contained in $Z$. Every physical head $T$ still has $|T|\le7-k$, using nonemptiness of the other pure packet. Thus $W:S$ pays both pure packets' heads. The two pure owners pay $S$ even whole. The result is three mutually EFX, truly funded ordinary owners. Give the remaining agent bare $h$ at its original value. Whenever the bare owner rejects a physical head, give it its most expensive such head and pass $h$ to the displaced owner. The incoming ordinary recipient now exceeds its original favorite, the two continuing owners already paid its new packet even whole, and the number of assigned ordinary goods decreases. This yields a four-funded partial EFX allocation. [Bare-favorite exchanges](common-favorite-matching.md)
+
+## Analytical completion from four-funded partial EFX
+
+We use the following more general fact. At positive subset-generic prices, suppose a row $W$ has **no** two disjoint ordinary funded packets of sizes two and at most three. Then every common-favorite four-funded partial EFX start on ten goods implies complete EFX.
+
+Put $W$ last in a fixed priority ordering. Take a lexicographic maximum of the four funded receipts in that order, breaking ties by the number of allocated goods. If it is incomplete, the analytical [funded reduction](../continuation-global-frontier.md) and [lists of ordinary funded packets](common-favorite-residual-pairs.md#the-triangles-at-a-funded-maximum) give either the pair-offer triangle or the genuine triangle. In either triangle, each of its three participating agents has two disjoint funded ordinary packets, one a pair and the other a pair or triple. Thus $W$ is the fourth, outside owner $E$. In the genuine triangle the source $S$ precedes $E$, so the [priority corollary](common-favorite-one-rich.md) completes. In the pair-offer triangle the first owner is one of the two requesters $A,B$ or the source. If $A$ or $B$ is first, the [active-first proof](common-favorite-pair-active-first.md) applies since $S$ precedes $E$. If the source is first, use the [source-first exchange](common-favorite-pair-source-first.md). This proves the fact without using the exact terminal certificates.
+
+The maximin-share hypothesis excludes the two funded packets needed at $W$: their combined size is at most five, and at generic prices an ordinary funded packet strictly exceeds the favorite. Consequently the preceding completion applies.
+
+For weak original prices, add $\varepsilon$ to each ordinary price at $W$ and $10\varepsilon$ to the price of $h$. Its favorite is then unique. In every pair of disjoint ordinary packets with total size at most seven, at least one originally cost at most $f_W$. Its first-order gain is at most $7\varepsilon$, smaller than the favorite's gain. Smaller generic perturbations of order $\varepsilon^2$ retain all these strict inequalities. Perturb all other rows freely toward positive generic prices. The noncommon-favorite proof or the common-favorite argument gives complete EFX at every perturbation. One labeled complete allocation recurs along a sequence tending to the original prices. Its weak inequalities after every physical deletion, including a deletion priced at zero, persist in the limit.

@@ -1,0 +1,19 @@
+[
+  [
+    "omitted optional opaque historical attachment",
+    "exact-six-G40-complete-max5/actual-eta-shared-scalar-lean.tgz",
+    "71d3a74d64f6859dc5fa0da300a1ab3b369b8bb1c6e52cfde51610f05b8f4086"
+  ],
+  [
+    "height5 archive with unchanged analytical payloads",
+    "exact-six-G40-whole-graph-join/stages/exact-six-G40-complete-max5.tgz",
+    "e250d65208f6ee6e8d27040d0927ae412a059329e60f705b99c0e9c27fb4c26a",
+    "4765070c078d5e84b558c90fe3992c29cf79d936c1d030396fd5f0c368a94444"
+  ],
+  [
+    "repacked whole analytical proof",
+    "exact-six-G40-whole-graph-join.tgz",
+    "09952b99f19afdee9605b85999b710881f6ba94e9823c1d07c813dcfe17a1c04",
+    "c93a10821acd662153b38226808fd14a9b917217c50147a864d2075cac923159"
+  ]
+]

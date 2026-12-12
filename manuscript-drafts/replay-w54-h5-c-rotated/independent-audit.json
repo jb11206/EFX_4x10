@@ -1,0 +1,6052 @@
+{
+ "component": "W54 / original height five C-rotated bank only",
+ "extra_clean_restoration": {
+  "restored-controls": "ce549a06c268145847cf6bd84d7ef51a71f5dc3e07f1954981860d5ce1fb84f1",
+  "restored-eleven": "a742414cbaefb77b6e251684d477a7922cbd712d06293863e0ea40bcf2110bd3",
+  "restored-five": "836a9674ae5a01e94f46f369e10eb3c46ec517d33d7490ec38e95bf8acd382d5",
+  "restored-map": "1a363dbb134f201e28486231cb1c68f04059bbf5e0029363a54cac9a2b7ad7ee"
+ },
+ "freeze_sha256": "9aa7c60a3bddbc570a73fff88aca7840eb20e69718a78a8988d20974831b4896",
+ "nonempty_f_hall_branches_in_credited_books": 0,
+ "original_exteriors": {
+  "D-C-A2-MID14-REPEAT5-REPLAY.json": {
+   "checker": "verify-original-chart-remainders.py",
+   "physical_original_rows": 5,
+   "proposal_sha256": "17e33e844d128e7256bba1dd67ebf43fa454bdb9bcd9c1960f3a4ca52894507d",
+   "reproduced_sha256": "8cc57ecc6fe68ab844f7932ab184d97a43b8a039868eae64fe71670661c8faad"
+  },
+  "D-C-A3-MID14-TAIL121-FOUR-REPLAY.json": {
+   "checker": "verify-original-chart-remainders.py",
+   "physical_original_rows": 4,
+   "proposal_sha256": "e1c6a1a1e27c270eaa1f2de141a2c1589f0c98420409699820965e2d5e20a603",
+   "reproduced_sha256": "316ab757ddbf22b06b8b16940f77dc2287f6e558f454fde4c4d5b5e3cfba56d1"
+  },
+  "D-C-ACTUAL-DOUBLE-D-SEVEN-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 1,
+   "proposal_sha256": "36be9307911dfdcbb8e6fb7320095f83ab25b3655335f4415288cbc8ae9fb453",
+   "reproduced_sha256": "43ad94996c0eb535cb65eeabcc53371dd26791c74130dc984b98cfa0df86cfe2"
+  },
+  "D-C-AFTER29-FIRST11-OUTER-REPLAY.json": {
+   "checker": "verify-original-chart-remainders.py",
+   "physical_original_rows": 11,
+   "proposal_sha256": "18ccc09f180aba89ff41c8ea7cba5138be70892321ecd439eee82acc52d9645b",
+   "reproduced_sha256": "7abb17d530b46b77917f9f1f9d8c72c4020e9049055cf01ba37996453a2479ff"
+  },
+  "D-C-AFTER29-REST18-OUTER-REPLAY.json": {
+   "checker": "verify-original-chart-remainders.py",
+   "physical_original_rows": 18,
+   "proposal_sha256": "a1119b39380369b9d4fe6f0f2ff1fe3ab0ba1b125a763c94a345c8411b92ad58",
+   "reproduced_sha256": "f2758790eaf44865b283bfb28bddab7524a0282f188f2695770df8a0d5f78f05"
+  },
+  "D-C-COMMONA-FIRST6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "56cbe108355ca9e6ff8e1c52758c703a4930167eb0885d643701a006dee6bcc8",
+   "reproduced_sha256": "032ae3995a5b73a3c95e5f75558aabec4ad625e7bfd348460969fa479363651b"
+  },
+  "D-C-COMMONA-SECOND6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "81704d7ade045541601c13966d2a45de1c7cd631888bb30b404040e8288ecd88",
+   "reproduced_sha256": "9f49be8f72d04bbf04a1572622c8cc2a254985ca5bf88b7ff4e3943b0728047d"
+  },
+  "D-C-COMMONA-THIRD6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "0c72e11169c061f46a85dffcec2ba088d29b305ff1aa134e62565bd48cef9e13",
+   "reproduced_sha256": "7baf85a3a64348120f081eb0a8b570a76f52c2ca59f5e4e725b7db0a65efed2b"
+  },
+  "D-C-COMMONB-NINE-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 9,
+   "proposal_sha256": "818e2f08c3c4fd38205bc7193fd04d2d6ed26d944d3f322b7e1b789ab3f12529",
+   "reproduced_sha256": "39e100f4822989998d590483f788d536dd58b6de577a1f84e778856001744cc9"
+  },
+  "D-C-COMMONC-FIRST5-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 5,
+   "proposal_sha256": "e5dafdf0eb009b9667c34cea49abd280fb096c4516e5fa4cf42f21473842e118",
+   "reproduced_sha256": "ab789b8faccd7c4cc35384f6c2fdf202644f2c3d0b92769942e2bdd48f4aea07"
+  },
+  "D-C-COMMONC-LAST4-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 4,
+   "proposal_sha256": "40c016ff6a1d0b0a5a09218f0c1adf1108c0e4954677e6fe4f77badc390feef2",
+   "reproduced_sha256": "9b7f204b0486c29eddb09bc673b96850a4d2d080a2e0a7abfaee443711c1c57a"
+  },
+  "D-C-COMMONC-MID4-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 4,
+   "proposal_sha256": "bdbfe8ec6a3b7e160ce46796d7702e72090818530694a97cb683132f69f084ac",
+   "reproduced_sha256": "cc23e3d59887bbc255ab4079f9717014b4bcf821aea19222e008b8c358cbf33c"
+  },
+  "D-C-COMMOND-TEN-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 10,
+   "proposal_sha256": "2c27e8e8228206a9fc70f422e8a894707fa8b72483cc11554940782b83ab5e76",
+   "reproduced_sha256": "bc4fa8d41ee8df2f2df348e82d64bf63e671a56f4526832dd9d517c2eac434d1"
+  },
+  "D-C-FIFTH80-FIRST7-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 7,
+   "proposal_sha256": "d455ffa15866218679c2cecbce54389927bb737729c092409fd9b365aad292c9",
+   "reproduced_sha256": "824939faca208b117147b8a889e6ef85382302b771e859071e7d89d99cc0d8db"
+  },
+  "D-C-FOURTH96-D1-SIX-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "17be6c1b3c2cb86ba79c1cd2eb0e5c036c882b80392d683ac8b7a2b0a40b41df",
+   "reproduced_sha256": "5080916f240b929ce1be734ed3477c321a20f93ceccf5332b7bda0f6d41b9983"
+  },
+  "D-C-FOURTH96-FIRST4-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 4,
+   "proposal_sha256": "063c987ac83e27e0dd511929cee466c253b4e26eead31a1a1774ec27f9c1cbff",
+   "reproduced_sha256": "844830c42929f2b339b30c21456f7dbde19ed6fc66d61477a061f620cb0179c0"
+  },
+  "D-C-FOURTH96-MIX35-SIX-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "5b9e7f92ffa88dfdd47b7c24b8bd565128dc712c4bc46473dfe327e6cd57a9c6",
+   "reproduced_sha256": "4c55f1a1689145c4d4dcb573bda032aae1c78ee1508070a7a986afe85ff0ca37"
+  },
+  "D-C-FOURTH96-STOCK112-SEVEN-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 7,
+   "proposal_sha256": "8e5c0136cfff530045f717dfda6d000960eebd0cac7ef411fd309d0721f8aed8",
+   "reproduced_sha256": "a1aada2fc1b4c067cb4f46018e0f9608decbad63436782181bc3bfb967dc2284"
+  },
+  "D-C-FOURTH96-STOCK12-EXPANDED6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "17249944e895f6959f37141460a38542c3a5a6b89a58c7162a064208a6d2106a",
+   "reproduced_sha256": "17273ef66a06d1cff5dd0c03d342fcf4b30dab95377e40442eaa4c7ccf394c65"
+  },
+  "D-C-FOURTH96-STOCK12-SIX-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "fda9d8ffd186f5d8db4e9a6d229bc23878e0cb012c4e1093d0e30887a391745a",
+   "reproduced_sha256": "653bc27c8b8367d82997a62e004a48fd2b82183891292cd0ce2103eb9c971ab3"
+  },
+  "D-C-FOURTH96-STOCK137-SIX-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "43c423991364c84c59107a53fc04fa3cd6b75652c2f01cccea66c5a9e5feab37",
+   "reproduced_sha256": "093c7d12203d8497107e5534c5059a31f91c062bdcda716f2f26e2e993b8aa12"
+  },
+  "D-C-FRESH128-DOUBLE16-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 16,
+   "proposal_sha256": "6334b7abbd1dfd1bf9379d9fb2d2be42769fcf087474b3146e856f5fdf6e21d3",
+   "reproduced_sha256": "e88e1abc93bea1e36829960deb414dda1677b0683d4fdb06dbd0da2f2ffd966b"
+  },
+  "D-C-FRESH128-FIRST10-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 10,
+   "proposal_sha256": "366181cd04138de439831585b98a3ac861f752425a60c0cebaa48c3ee596664a",
+   "reproduced_sha256": "359d79516faa233c080e0b77012408eeeae476b4eed2e164b49da8687bc6be35"
+  },
+  "D-C-FRESH128-NEXT10-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 10,
+   "proposal_sha256": "b9c59e92eb3e5545b57f428b4f122acfc33d0af8b79c354f1e43c5113eccf469",
+   "reproduced_sha256": "502eaee14e6fa8bb8c81253663ac5b51292e8778ab3276860ba6c55e0d14e2aa"
+  },
+  "D-C-FRESH128-QUAD-FIRST8-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 8,
+   "proposal_sha256": "308c9087c98d37155cb9e44c8797924dc768e4c3779a04b1b41efc7f7574f98e",
+   "reproduced_sha256": "208b2243db5bd6b573424ca2af8817f756dabac2ae84a19b86f73a745ed7975f"
+  },
+  "D-C-FRESH128-TRIPLE6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "f6e2527ff33ff3d17741f089e827f5c7308b9222ef8b039e303acb0c34e0b0e7",
+   "reproduced_sha256": "739b69c31b8be3d252f0c0c0d17e2a735dd46431a3b94e9f5406e43ce69a539f"
+  },
+  "D-C-FRESH64-FIRST6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "9f587a8032c0faa028712f4b84823e4fe74164a9bd0caa1e849a70e614961a2b",
+   "reproduced_sha256": "b5d5d11afacf7a34d30498f7d5e2ef3252f06c7848797cf2c6a76acbe75aea76"
+  },
+  "D-C-FRESH64-LAST7-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 7,
+   "proposal_sha256": "ea7ab08cf1da7f3dd6199aedcad29dee6e4ee33410e58dfc8c33aa7b3d6a6e34",
+   "reproduced_sha256": "ff9950d302f22440c143cc1b310a178e9c9df00d313ad2023161867fab06744b"
+  },
+  "D-C-FRESH80-FIRST10-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 10,
+   "proposal_sha256": "798a0d78e1cd53d077bc7caea6d83129a6bb29e5b19647f7bd19fa13ea1d6513",
+   "reproduced_sha256": "64e3972540f031148796f959328e5da95318fbbdd15a149334454e960ecaf17c"
+  },
+  "D-C-FRESH80-NEXT12-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 12,
+   "proposal_sha256": "5f9982492d4be0a89837a4bd11f5742d5a08248b43f84c5605a1d995a9bb8f4a",
+   "reproduced_sha256": "1b24412c3bc5a00feccb44229b3961dd33340c9b1e63d0ffd405b6f213283445"
+  },
+  "D-C-FRESH80-QUAD-FIRST6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "9c784de1847f012d6e2ec7b2cbc533d714f13e1fd90239ca27d95497de90fdb5",
+   "reproduced_sha256": "306342bbaefa071a09e05c748bd26319150b3d6e8fb37edf2f543fb8068b2161"
+  },
+  "D-C-FRESH80-QUAD-LAST6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "b299a8f1216e3b85b60f56497f0df71a48e9761ec1588af7510f81d98f4d7291",
+   "reproduced_sha256": "e3779660a6ee77497aa8c861df9b1b50658790858f954049991143e196eb3a40"
+  },
+  "D-C-FRESH80-TRIPLE6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "2eff2182c6dfc5b0785112da90ec547178a018022e6a6a45a98bb7e2aad4fd66",
+   "reproduced_sha256": "472d4a8172ad60ad25d0276ed14fa8eb84b9bac7bcc755d7146a0bdc9f9f8241"
+  },
+  "D-C-LEGACY-FINALFOUR-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "254a2a4c9703db09cf1f552e29ba3810f2739a91e53fcdacbc84edddfabb56da",
+   "reproduced_sha256": "172f7147e18600a42bedbd369b1842bfa05b01b520cf6fcf75b380b2711ba05a"
+  },
+  "D-C-LEGACY25-FIRST14-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 14,
+   "proposal_sha256": "45c37faf61321ba00319d2125d2b09596720d7abe48006c82d70dc596b9c3a20",
+   "reproduced_sha256": "8ba3b4034973642fa8d9a48f6c94ca368d2b1482b8d6df6fc32348f2a9da654c"
+  },
+  "D-C-LEGACY25-REST11-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 11,
+   "proposal_sha256": "e95cd13cfa19d9c13fa4ef6484cbf338ea3c81d783a4b9d93dbc1c58c2f9afec",
+   "reproduced_sha256": "72ed715cd02384c897bf568ea5758e6fc3e2de535a864cfaec6bd03a4e09ff7b"
+  },
+  "D-C-LEGACY45-FIRST8-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 8,
+   "proposal_sha256": "33faa4b3da0a87b16ab8e219d6234ce2c21c814e7a7dc3a72805995caaf40019",
+   "reproduced_sha256": "f678cb089afcc9b61083980e69eef0e260ae55c830a19082d4c807d033aab46e"
+  },
+  "D-C-LEGACY45-REST10-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 10,
+   "proposal_sha256": "ee1d2af85b595bebc44c0b890b432c23171f5335d66c65309863fb7eb667bece",
+   "reproduced_sha256": "84ff020f5ef39e0b8283cf5d01fe7a03865f4dccd794c33570d85da6e14f2a94"
+  },
+  "D-C-LEGACY5-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 5,
+   "proposal_sha256": "92b860f63ebf51c9d00704f53b72d520b1f1a2c962a84b4c66a1134df12e0e23",
+   "reproduced_sha256": "4b8cd3fb64b338231c7e614ac0652a07a7176ea8e23aaa2f6605fa0c5c046d3d"
+  },
+  "D-C-LEGACY55-FIRST6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "405362c4bfcac37a8bcc123fd98a5cc27c27f3c920111652f3de2cf4409f5969",
+   "reproduced_sha256": "e5fb6eb2a5e0c4fd53dc4a8b719a0ef0d51986d8162deb7ff6dd9fc20fe913b1"
+  },
+  "D-C-LEGACY55-LAST30-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 30,
+   "proposal_sha256": "fafa6ae29f81c75f532695ef9ee8cb111fc45e6e232355945d00181fd3703c94",
+   "reproduced_sha256": "5f6b57371efce5a0396f51feef5047d97e01fab28a11c0ec40fcb065edb660e7"
+  },
+  "D-C-LEGACY55-NEXT19-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 19,
+   "proposal_sha256": "39bb0b35b9fab33a7fbf86bfbefc39ec7286511aa91a8c6c92b69a72418ce4d1",
+   "reproduced_sha256": "1ca59844d030e3bdce163d6c1cc35e3a37a2f89941de2d9437364e2caeac58e9"
+  },
+  "D-C-LEGACY6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "03a735e9b05db4d618876bbeca4780956a88a51e4fbdcb29d4d21fbbc1bcbe99",
+   "reproduced_sha256": "9bad396e1a107c1925572249a447677b440577123b3ea4a877cc82dfea5b49ff"
+  },
+  "D-C-LEGACY7-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 7,
+   "proposal_sha256": "8cfd9dfed5a151fedf94845eae273c00f4d7cb97d72247784ba54d1e2767bb96",
+   "reproduced_sha256": "a3d4aa30c7d6c9f39459200d4720a525aa61b65c1c3148eceff5177fd9a54d43"
+  },
+  "D-C-NEXT128-DOUBLE10-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 10,
+   "proposal_sha256": "b8013f86b626878cfada659c58c70a8391f07c03bb43f17cae51a5afe7a2b26a",
+   "reproduced_sha256": "8023f78c50292740c767fd3b7671051a43f4ad006fed297d2fc9e81801e970b3"
+  },
+  "D-C-NEXT128-SINGLE15-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 15,
+   "proposal_sha256": "c9530635af8f2038f98ba09d19a964c9ccb843fe804224ffffd1df8e752e3474",
+   "reproduced_sha256": "e7876f2c973761ce62a87cdb5055825501ab56c07e25c1fdaa4e3fcdd30775da"
+  },
+  "D-C-SHARED-A1-role13-REPLAY.json": {
+   "checker": "verify-original-chart-remainders.py",
+   "physical_original_rows": 13,
+   "proposal_sha256": "d104f07b23c3f6f954e8b32f69a89afdb7785dae07e903afcb238a4e705fd200",
+   "reproduced_sha256": "964e189ffc04ec9eed2938114212b0df8eec40325d7dd9f432ab24d00aa91a5b"
+  },
+  "D-C-THIRD128-FINAL7-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 7,
+   "proposal_sha256": "634145f84f69a0e2754c0f51ffbac43be484b35347e5ac190f3185628f67d720",
+   "reproduced_sha256": "7e58e633dae4f77ebcfc7abccaca71ffe4c81544f15bc5d0fbaa6ee05afc1ec0"
+  },
+  "D-C-THIRD128-FIRST6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "19625e25bb9fcb327c8af0e8e3f6abdd4a39f26fcd96ff46105fd7c38d4c6fe1",
+   "reproduced_sha256": "76cfbfc7ab1ca593aad5b3610a92e38cfdd58e7d4fec20d4a7287c29303fcb7b"
+  },
+  "D-C-THIRD128-NEXT3-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 3,
+   "proposal_sha256": "1547feff6a90004beb75e9b7307107ad840ef5277fc2aa340cfac3279af5a745",
+   "reproduced_sha256": "126fd50b9568107419dc4bd9f2ccbd091399f0b2f2c653943425e1319c0f2185"
+  },
+  "D-C-THIRD128-PILOT6-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 6,
+   "proposal_sha256": "100a45c4a25f4f10ffd1d013442772e8e2764b4ad80860c19861feaef1801415",
+   "reproduced_sha256": "de40c9e2cb3566f2ae2d7ca2e6993f9f7980b1d3e1e069cad08a9b40203f6f43"
+  },
+  "D-C-THIRD128-QUAD8-OUTER-REPLAY.json": {
+   "checker": "verify-reserved-real-source.py",
+   "physical_original_rows": 8,
+   "proposal_sha256": "20e234a1c7c26d37357a1491d081269f69c75dc1182dca1f04e10dec6e539c7b",
+   "reproduced_sha256": "99e616cb215b9097cc275fe92f05ac68c1e7639179d786e17bf7027f7b6bcc21"
+  }
+ },
+ "original_price_portfolio": {
+  "C-l55FIRST6": {
+   "held": [],
+   "native_price_result": "b6b8af79b5414c339aafe1fe40135e426d377b058a95953351ad9a95aa3e162e",
+   "original_denominator": 420,
+   "original_proof_sha256": "36b7a029e6177d528da4a0ce60c701f5f0d3a93d183899a8eabe06fe9d1c2feb",
+   "original_source_sha256": "e5fb6eb2a5e0c4fd53dc4a8b719a0ef0d51986d8162deb7ff6dd9fc20fe913b1",
+   "originals": [
+    [
+     2,
+     76,
+     109,
+     112
+    ],
+    [
+     2,
+     76,
+     109,
+     120
+    ],
+    [
+     2,
+     76,
+     109,
+     122
+    ],
+    [
+     2,
+     108,
+     109,
+     120
+    ],
+    [
+     2,
+     108,
+     109,
+     122
+    ],
+    [
+     2,
+     109,
+     110,
+     122
+    ]
+   ],
+   "price_checker_sha256": "d834fea3796042f44cc748a905b90299a0e525a6eb584b169cdc88dc9154893b",
+   "proof_source_pin": "4320a6338ee0cc5d90052611d272ea3f1820472d",
+   "selector": "C-l55FIRST6"
+  },
+  "C-l55LAST30": {
+   "held": [],
+   "native_price_result": "b0beff35027b4f5eeaa90f2170dc8a98776d4b43364ec8cee7f6c37aa6e0822c",
+   "original_denominator": 420,
+   "original_proof_sha256": "94760fa31db87dcaced97dc033078489e39e2fcd71c2a5d4293e9a8ed15857c0",
+   "original_source_sha256": "5f6b57371efce5a0396f51feef5047d97e01fab28a11c0ec40fcb065edb660e7",
+   "originals": [
+    [
+     2,
+     14,
+     105,
+     122
+    ],
+    [
+     2,
+     14,
+     107,
+     112
+    ],
+    [
+     2,
+     14,
+     107,
+     120
+    ],
+    [
+     2,
+     14,
+     107,
+     122
+    ],
+    [
+     2,
+     22,
+     40,
+     107
+    ],
+    [
+     2,
+     30,
+     40,
+     107
+    ],
+    [
+     2,
+     30,
+     76,
+     121
+    ],
+    [
+     2,
+     40,
+     94,
+     107
+    ],
+    [
+     2,
+     46,
+     105,
+     122
+    ],
+    [
+     2,
+     46,
+     107,
+     112
+    ],
+    [
+     2,
+     46,
+     107,
+     120
+    ],
+    [
+     2,
+     46,
+     107,
+     122
+    ],
+    [
+     2,
+     62,
+     76,
+     109
+    ],
+    [
+     6,
+     8,
+     107,
+     112
+    ],
+    [
+     6,
+     8,
+     107,
+     120
+    ],
+    [
+     6,
+     8,
+     107,
+     122
+    ],
+    [
+     6,
+     10,
+     105,
+     122
+    ],
+    [
+     6,
+     10,
+     107,
+     112
+    ],
+    [
+     6,
+     10,
+     107,
+     120
+    ],
+    [
+     6,
+     10,
+     107,
+     122
+    ],
+    [
+     6,
+     22,
+     40,
+     121
+    ],
+    [
+     6,
+     22,
+     42,
+     121
+    ],
+    [
+     6,
+     30,
+     40,
+     121
+    ],
+    [
+     6,
+     30,
+     42,
+     121
+    ],
+    [
+     6,
+     33,
+     62,
+     72
+    ],
+    [
+     6,
+     33,
+     62,
+     76
+    ],
+    [
+     6,
+     33,
+     62,
+     108
+    ],
+    [
+     6,
+     40,
+     62,
+     113
+    ],
+    [
+     6,
+     40,
+     62,
+     121
+    ],
+    [
+     8,
+     30,
+     96,
+     121
+    ]
+   ],
+   "price_checker_sha256": "d834fea3796042f44cc748a905b90299a0e525a6eb584b169cdc88dc9154893b",
+   "proof_source_pin": "4320a6338ee0cc5d90052611d272ea3f1820472d",
+   "selector": "C-l55LAST30"
+  },
+  "C-l55NEXT19": {
+   "held": [],
+   "native_price_result": "e536a4295c912a694b1bf3d0e9ae8d42357bb9e9bc5c432d4095952853fc83e4",
+   "original_denominator": 420,
+   "original_proof_sha256": "2db6e2ff108f0d307c5f25f566395baaadebcab463ac5d5a12b513f00a381653",
+   "original_source_sha256": "1ca59844d030e3bdce163d6c1cc35e3a37a2f89941de2d9437364e2caeac58e9",
+   "originals": [
+    [
+     2,
+     41,
+     77,
+     94
+    ],
+    [
+     2,
+     41,
+     94,
+     109
+    ],
+    [
+     2,
+     62,
+     77,
+     109
+    ],
+    [
+     2,
+     76,
+     120,
+     121
+    ],
+    [
+     2,
+     76,
+     121,
+     122
+    ],
+    [
+     2,
+     108,
+     121,
+     122
+    ],
+    [
+     6,
+     8,
+     22,
+     121
+    ],
+    [
+     6,
+     8,
+     30,
+     121
+    ],
+    [
+     6,
+     8,
+     62,
+     113
+    ],
+    [
+     6,
+     8,
+     62,
+     121
+    ],
+    [
+     6,
+     32,
+     107,
+     112
+    ],
+    [
+     6,
+     32,
+     107,
+     120
+    ],
+    [
+     6,
+     32,
+     107,
+     122
+    ],
+    [
+     6,
+     32,
+     109,
+     112
+    ],
+    [
+     6,
+     32,
+     109,
+     120
+    ],
+    [
+     6,
+     34,
+     105,
+     122
+    ],
+    [
+     6,
+     34,
+     107,
+     112
+    ],
+    [
+     6,
+     34,
+     107,
+     120
+    ],
+    [
+     6,
+     34,
+     107,
+     122
+    ]
+   ],
+   "price_checker_sha256": "d834fea3796042f44cc748a905b90299a0e525a6eb584b169cdc88dc9154893b",
+   "proof_source_pin": "4320a6338ee0cc5d90052611d272ea3f1820472d",
+   "selector": "C-l55NEXT19"
+  },
+  "C-legacy11": {
+   "held": [],
+   "native_price_result": "87b5923d9694f3a8c71e3fb1870e360d94b1b03d1a629ad0d97d1b2bdd901da5",
+   "original_denominator": 420,
+   "original_proof_sha256": "4f43c2169335f715778d3edb26250e4b0f9142cb2c3264195a3326019cdbd8cb",
+   "original_source_sha256": "7abb17d530b46b77917f9f1f9d8c72c4020e9049055cf01ba37996453a2479ff",
+   "originals": [
+    [
+     9,
+     14,
+     30,
+     107
+    ],
+    [
+     9,
+     30,
+     46,
+     107
+    ],
+    [
+     9,
+     30,
+     46,
+     109
+    ],
+    [
+     9,
+     30,
+     106,
+     109
+    ],
+    [
+     9,
+     41,
+     62,
+     108
+    ],
+    [
+     9,
+     43,
+     62,
+     108
+    ],
+    [
+     9,
+     43,
+     94,
+     108
+    ],
+    [
+     9,
+     62,
+     105,
+     108
+    ],
+    [
+     9,
+     62,
+     106,
+     109
+    ],
+    [
+     9,
+     62,
+     107,
+     108
+    ],
+    [
+     9,
+     62,
+     108,
+     109
+    ]
+   ],
+   "price_checker_sha256": "1c817d87b8933e7712c81bc967c13ea2f555bcbe57366ebe7520cad5b6c1ef53",
+   "proof_source_pin": "bbe133f2ea1ebfadb60bfc0db94c9ed9ad120fd3",
+   "selector": "C-legacy11"
+  },
+  "C-legacy18": {
+   "held": [],
+   "native_price_result": "1fce1fda2176f1bc322b7a598dddeefd684d2f40863fedf82ea87232f8491905",
+   "original_denominator": 420,
+   "original_proof_sha256": "b146336774c4dc18c4d45817d91303c8e47d6695bfcf7e70f5f096c16cf27405",
+   "original_source_sha256": "f2758790eaf44865b283bfb28bddab7524a0282f188f2695770df8a0d5f78f05",
+   "originals": [
+    [
+     1,
+     43,
+     77,
+     122
+    ],
+    [
+     1,
+     43,
+     107,
+     124
+    ],
+    [
+     1,
+     43,
+     108,
+     121
+    ],
+    [
+     1,
+     43,
+     109,
+     122
+    ],
+    [
+     2,
+     8,
+     76,
+     121
+    ],
+    [
+     8,
+     8,
+     107,
+     124
+    ],
+    [
+     8,
+     10,
+     77,
+     121
+    ],
+    [
+     8,
+     10,
+     109,
+     113
+    ],
+    [
+     8,
+     10,
+     109,
+     121
+    ],
+    [
+     8,
+     32,
+     107,
+     124
+    ],
+    [
+     8,
+     34,
+     76,
+     121
+    ],
+    [
+     8,
+     34,
+     77,
+     121
+    ],
+    [
+     8,
+     40,
+     107,
+     124
+    ],
+    [
+     9,
+     42,
+     97,
+     124
+    ],
+    [
+     10,
+     40,
+     109,
+     121
+    ],
+    [
+     10,
+     104,
+     109,
+     121
+    ],
+    [
+     10,
+     108,
+     109,
+     113
+    ],
+    [
+     10,
+     108,
+     109,
+     121
+    ]
+   ],
+   "price_checker_sha256": "1c817d87b8933e7712c81bc967c13ea2f555bcbe57366ebe7520cad5b6c1ef53",
+   "proof_source_pin": "339109b0d01941ee65f6470f2f5da478b735b047",
+   "selector": "C-legacy18"
+  },
+  "C-role13-two": {
+   "exceptional_native_driver": "replay-role13.py",
+   "held": [],
+   "native_price_result": "550629651d8c44e19cccf6c47505753524ea1c10683ff58a4c691473b9343083",
+   "original_source_sha256": "964e189ffc04ec9eed2938114212b0df8eec40325d7dd9f432ab24d00aa91a5b",
+   "originals": [
+    [
+     10,
+     109,
+     110,
+     112
+    ],
+    [
+     10,
+     109,
+     110,
+     120
+    ]
+   ],
+   "price_checker_sha256": "b6323446707dcb3c41cb1e767454250d5b08c095b1007e883af340a689b1f30a",
+   "selector": "C-role13-two"
+  },
+  "C-rotated-h5-A1-role13-122": {
+   "exceptional_native_driver": "verify-role13.py",
+   "held": [],
+   "native_price_result": "05e3ed7ec641a38d891a0cc3d24f0d4ff807b15a2be00dc98bb6e2f15b048dd3",
+   "original_source_sha256": "964e189ffc04ec9eed2938114212b0df8eec40325d7dd9f432ab24d00aa91a5b",
+   "originals": [
+    [
+     10,
+     109,
+     110,
+     122
+    ]
+   ],
+   "price_checker_sha256": "aea6cfd61bd1f74b0c850df9853d7c757cc9a38776891eef421b67771daf7457",
+   "selector": "C-rotated-h5-A1-role13-122"
+  },
+  "C-rotated-h5-mid14-five": {
+   "exceptional_native_driver": "replay.py",
+   "held": [],
+   "native_price_result": "3cc16ebdc563adc915f93b7d59c4b0a55f5694994e0da370fcb10d51662adbea",
+   "original_source_sha256": "8cc57ecc6fe68ab844f7932ab184d97a43b8a039868eae64fe71670661c8faad",
+   "originals": [
+    [
+     10,
+     14,
+     41,
+     122
+    ],
+    [
+     10,
+     14,
+     43,
+     122
+    ],
+    [
+     10,
+     14,
+     105,
+     122
+    ],
+    [
+     10,
+     14,
+     107,
+     112
+    ],
+    [
+     10,
+     14,
+     107,
+     122
+    ]
+   ],
+   "price_checker_sha256": "400d0c7bbc7511fa4c61dbecce218b50c840d1fe3224981c87ee1cc75e1198c7",
+   "selector": "C-rotated-h5-mid14-five"
+  },
+  "C-tail121": {
+   "exceptional_native_driver": "verify-tail121.py",
+   "held": [],
+   "native_price_result": "4fae9b4541938ba39d38cc061a5f7c92da2f2fd84731d0ab626b3b229dcf9ee6",
+   "original_source_sha256": "316ab757ddbf22b06b8b16940f77dc2287f6e558f454fde4c4d5b5e3cfba56d1",
+   "originals": [
+    [
+     10,
+     14,
+     41,
+     121
+    ],
+    [
+     10,
+     14,
+     43,
+     121
+    ],
+    [
+     10,
+     14,
+     105,
+     121
+    ],
+    [
+     10,
+     14,
+     107,
+     121
+    ]
+   ],
+   "price_checker_sha256": "a8596a1caea9598b5f910ece3a35cd96390986ecde580fd4431bea0e348a083a",
+   "selector": "C-tail121"
+  },
+  "CACTUAL-DOUBLE-D": {
+   "exceptional_native_driver": "verify-double-D.py",
+   "held": [],
+   "native_price_result": "55d24382d2a86848351e945d23835e9a5817c8847faa0dcf51f0187e919ab268",
+   "original_source_sha256": "43ad94996c0eb535cb65eeabcc53371dd26791c74130dc984b98cfa0df86cfe2",
+   "originals": [
+    [
+     8,
+     34,
+     62,
+     105
+    ]
+   ],
+   "price_checker_sha256": "a7b58596818f25f47981f299167b91520efeace5653f2d5385d5b827b0e4952c",
+   "selector": "CACTUAL-DOUBLE-D"
+  },
+  "CCOMMONA-LAST1": {
+   "held": [],
+   "native_price_result": "d5e51462aaef345969b588bcc98fd061df1ba47dd3bf7104951a699ad8013f95",
+   "original_denominator": 420,
+   "original_proof_sha256": "a738fda022aaa01fd7e3e5264f9323f4262040a72e92676f41253575cc102177",
+   "original_source_sha256": "7baf85a3a64348120f081eb0a8b570a76f52c2ca59f5e4e725b7db0a65efed2b",
+   "originals": [
+    [
+     1,
+     41,
+     77,
+     122
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "c02a8c0f5edbfed14cdde11d5668afa14969f614",
+   "selector": "CCOMMONA-LAST1"
+  },
+  "CCOMMONB-NINE": {
+   "held": [],
+   "native_price_result": "8d77a2d18370dbbaf4fea7147574a0c8ec6a58480c6a6d072c6e209e1e39f1df",
+   "original_denominator": 420,
+   "original_proof_sha256": "463768c9e6f47fb44a5c4232f97fbc6c98b793329b8300377826c39b07637a4d",
+   "original_source_sha256": "39e100f4822989998d590483f788d536dd58b6de577a1f84e778856001744cc9",
+   "originals": [
+    [
+     2,
+     14,
+     41,
+     122
+    ],
+    [
+     2,
+     14,
+     43,
+     122
+    ],
+    [
+     2,
+     41,
+     46,
+     122
+    ],
+    [
+     2,
+     43,
+     46,
+     122
+    ],
+    [
+     6,
+     8,
+     43,
+     122
+    ],
+    [
+     6,
+     10,
+     41,
+     122
+    ],
+    [
+     6,
+     10,
+     43,
+     122
+    ],
+    [
+     6,
+     40,
+     41,
+     122
+    ],
+    [
+     6,
+     40,
+     43,
+     122
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "5dd5ea733a1e8594a6680cd9e740aa7a749cf97e",
+   "selector": "CCOMMONB-NINE"
+  },
+  "CCOMMONC-FIRST5": {
+   "held": [],
+   "native_price_result": "ef49fe8f4dc884c6a3ff40c8f8ea492c4016d7ee85d41943c2529e8dfe888c58",
+   "original_denominator": 420,
+   "original_proof_sha256": "c6f2235433945c45c555f8cefceea564325109cfd2a0877573af7769a1b6e3ae",
+   "original_source_sha256": "ab789b8faccd7c4cc35384f6c2fdf202644f2c3d0b92769942e2bdd48f4aea07",
+   "originals": [
+    [
+     6,
+     32,
+     62,
+     97
+    ],
+    [
+     6,
+     40,
+     62,
+     97
+    ],
+    [
+     6,
+     40,
+     94,
+     97
+    ],
+    [
+     6,
+     42,
+     62,
+     97
+    ],
+    [
+     6,
+     42,
+     94,
+     97
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "43600f194a5a0c4ff70b7e729026be7975c0cd5f",
+   "selector": "CCOMMONC-FIRST5"
+  },
+  "CCOMMONC-LAST4": {
+   "held": [],
+   "native_price_result": "cbe10e6a62cab873c98177d44edb3deafc0c0575effef1b516a6ed3f11735d74",
+   "original_denominator": 420,
+   "original_proof_sha256": "20bbddb4fafc0ed6647fb24dd8f45cc2099fea5173c2d823da1fa9d029af3b3b",
+   "original_source_sha256": "9b7f204b0486c29eddb09bc673b96850a4d2d080a2e0a7abfaee443711c1c57a",
+   "originals": [
+    [
+     2,
+     10,
+     76,
+     121
+    ],
+    [
+     2,
+     72,
+     76,
+     121
+    ],
+    [
+     8,
+     34,
+     108,
+     121
+    ],
+    [
+     8,
+     34,
+     110,
+     121
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "43600f194a5a0c4ff70b7e729026be7975c0cd5f",
+   "selector": "CCOMMONC-LAST4"
+  },
+  "CCOMMONC-MID4": {
+   "held": [],
+   "native_price_result": "aa80b36902e778bfea1fe64b28ada08743cfe27455e7ac4b9ba128a9dc96eb44",
+   "original_denominator": 420,
+   "original_proof_sha256": "a2e58922d67699e4abf1f6f4b8a6ca609f8d3b2a17c724e37fc2e8202a1269ba",
+   "original_source_sha256": "cc23e3d59887bbc255ab4079f9717014b4bcf821aea19222e008b8c358cbf33c",
+   "originals": [
+    [
+     2,
+     76,
+     105,
+     122
+    ],
+    [
+     2,
+     76,
+     107,
+     122
+    ],
+    [
+     2,
+     105,
+     108,
+     122
+    ],
+    [
+     2,
+     107,
+     108,
+     122
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "1b6dd298a698538373c643872492fc54df1d7843",
+   "selector": "CCOMMONC-MID4"
+  },
+  "CCOMMOND-FIVE": {
+   "held": [],
+   "native_price_result": "c9ec9537a346b87c70acd8a04f5570286921e2e5b693cd5d23eeca07d6d8a6ec",
+   "original_denominator": 420,
+   "original_proof_sha256": "0083c92aacb190b59c5e43f506909bad71faf3b8bd03aa3e1fc9d2f7982bafe6",
+   "original_source_sha256": "bc4fa8d41ee8df2f2df348e82d64bf63e671a56f4526832dd9d517c2eac434d1",
+   "originals": [
+    [
+     2,
+     73,
+     108,
+     121
+    ],
+    [
+     2,
+     77,
+     108,
+     121
+    ],
+    [
+     6,
+     40,
+     73,
+     124
+    ],
+    [
+     6,
+     40,
+     77,
+     124
+    ],
+    [
+     8,
+     34,
+     110,
+     113
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "2133cf55b6a61f9c1a6286dfa53fe30ad4db328a",
+   "selector": "CCOMMOND-FIVE"
+  },
+  "CCOMMOND-REST5": {
+   "held": [],
+   "native_price_result": "46aae8a8d6e430a9fd188f7d3b56423ed6e88b789688cb145094a79ad8b28be4",
+   "original_denominator": 420,
+   "original_proof_sha256": "df0dd0744422e84055fb1e8eb968cc2d57cabb52d28cdaead012e8621f78f3a5",
+   "original_source_sha256": "bc4fa8d41ee8df2f2df348e82d64bf63e671a56f4526832dd9d517c2eac434d1",
+   "originals": [
+    [
+     1,
+     41,
+     109,
+     122
+    ],
+    [
+     1,
+     43,
+     105,
+     124
+    ],
+    [
+     1,
+     105,
+     107,
+     124
+    ],
+    [
+     1,
+     106,
+     109,
+     121
+    ],
+    [
+     2,
+     30,
+     73,
+     122
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "dec8f5eae325646558e0cb5edb376ff89cfd1748",
+   "selector": "CCOMMOND-REST5"
+  },
+  "CCommonAFIRST6": {
+   "held": [],
+   "native_price_result": "a5308d66c830a4172d1820369e6f8cd69ecf930b9f1b71d354ae0b1fdb17537d",
+   "original_denominator": 420,
+   "original_proof_sha256": "29cb4b2c5ca3dd885c9b2602a8d48c0c9b2ef3c2495b1b5d27e20667a5edbedf",
+   "original_source_sha256": "032ae3995a5b73a3c95e5f75558aabec4ad625e7bfd348460969fa479363651b",
+   "originals": [
+    [
+     2,
+     14,
+     41,
+     121
+    ],
+    [
+     2,
+     14,
+     43,
+     121
+    ],
+    [
+     2,
+     41,
+     46,
+     121
+    ],
+    [
+     2,
+     41,
+     76,
+     121
+    ],
+    [
+     2,
+     41,
+     108,
+     121
+    ],
+    [
+     2,
+     43,
+     46,
+     121
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "061a07435370ced9400363c4a25e1cf7c403564b",
+   "selector": "CCommonAFIRST6"
+  },
+  "CCommonASECOND6": {
+   "held": [],
+   "native_price_result": "897363e3905f0833cef4002781db06bed50d7865965ce837c3deb03c5c530d24",
+   "original_denominator": 420,
+   "original_proof_sha256": "db83e90be8d577a608090656a8c9dd5619659e2c606d9319e5c0a22a2c8588b0",
+   "original_source_sha256": "9f49be8f72d04bbf04a1572622c8cc2a254985ca5bf88b7ff4e3943b0728047d",
+   "originals": [
+    [
+     6,
+     8,
+     43,
+     121
+    ],
+    [
+     6,
+     10,
+     41,
+     121
+    ],
+    [
+     6,
+     10,
+     43,
+     121
+    ],
+    [
+     6,
+     41,
+     42,
+     121
+    ],
+    [
+     6,
+     41,
+     106,
+     121
+    ],
+    [
+     8,
+     14,
+     43,
+     121
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "061a07435370ced9400363c4a25e1cf7c403564b",
+   "selector": "CCommonASECOND6"
+  },
+  "CCommonATHIRD5": {
+   "held": [],
+   "native_price_result": "c24b16ce6ac5b39cd155ce5d85c930c362cf5fa03a5a8c44bb440af8a64fe3d9",
+   "original_denominator": 420,
+   "original_proof_sha256": "ab6949f8a8f918b84d2f1200e48b97bf20866beb73e463c3bc061b61e12c23ab",
+   "original_source_sha256": "7baf85a3a64348120f081eb0a8b570a76f52c2ca59f5e4e725b7db0a65efed2b",
+   "originals": [
+    [
+     6,
+     32,
+     43,
+     121
+    ],
+    [
+     6,
+     34,
+     41,
+     121
+    ],
+    [
+     6,
+     34,
+     43,
+     121
+    ],
+    [
+     6,
+     40,
+     43,
+     121
+    ],
+    [
+     6,
+     42,
+     43,
+     121
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "061a07435370ced9400363c4a25e1cf7c403564b",
+   "selector": "CCommonATHIRD5"
+  },
+  "CFINALFOUR": {
+   "held": [],
+   "native_price_result": "a75bc2d595e1a9a15377d4c266ec7299606197216052ca30d050a1e1c7c6691a",
+   "original_denominator": 420,
+   "original_proof_sha256": "6745503b5caa265422608e757aaf51aaf8e36779e2cc1dcc6ec82a6aad738c49",
+   "original_source_sha256": "172f7147e18600a42bedbd369b1842bfa05b01b520cf6fcf75b380b2711ba05a",
+   "originals": [
+    [
+     2,
+     73,
+     76,
+     121
+    ],
+    [
+     2,
+     76,
+     77,
+     121
+    ],
+    [
+     6,
+     33,
+     62,
+     96
+    ],
+    [
+     8,
+     33,
+     54,
+     110
+    ],
+    [
+     8,
+     34,
+     109,
+     112
+    ],
+    [
+     8,
+     34,
+     109,
+     120
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "0a7542b53fbed99bbfb422bbe8891cee6c020a32",
+   "selector": "CFINALFOUR"
+  },
+  "CFRESH64-FIRST6": {
+   "held": [],
+   "native_price_result": "5892f778558344c3e7c0d79c88f94acfa6a62ac5459463142a6bc06cfb4dd5a1",
+   "original_denominator": 420,
+   "original_proof_sha256": "fab17f6044c7b8195153bcba7b49a7a1fe8b4c73a571e5a283be95a9e9ff1b4a",
+   "original_source_sha256": "b5d5d11afacf7a34d30498f7d5e2ef3252f06c7848797cf2c6a76acbe75aea76",
+   "originals": [
+    [
+     8,
+     41,
+     46,
+     121
+    ],
+    [
+     8,
+     41,
+     50,
+     109
+    ],
+    [
+     8,
+     41,
+     58,
+     109
+    ],
+    [
+     8,
+     41,
+     78,
+     121
+    ],
+    [
+     8,
+     41,
+     109,
+     114
+    ],
+    [
+     8,
+     42,
+     43,
+     124
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "7a2ddb608f74cd96be9c89d37674582ff4c8a30e",
+   "selector": "CFRESH64-FIRST6"
+  },
+  "CFRESH64-LAST7": {
+   "held": [],
+   "native_price_result": "b5585c9ec165a0381af0d348944f3aea5204eda8ea72fe0c524eb413348ab472",
+   "original_denominator": 420,
+   "original_proof_sha256": "3905cc2c4ec816109fa6aba8ebff7531eaf49eeea496f96bcd9d69698301b56b",
+   "original_source_sha256": "ff9950d302f22440c143cc1b310a178e9c9df00d313ad2023161867fab06744b",
+   "originals": [
+    [
+     8,
+     41,
+     46,
+     124
+    ],
+    [
+     8,
+     41,
+     50,
+     124
+    ],
+    [
+     8,
+     41,
+     54,
+     110
+    ],
+    [
+     8,
+     41,
+     58,
+     124
+    ],
+    [
+     8,
+     41,
+     78,
+     124
+    ],
+    [
+     8,
+     41,
+     114,
+     124
+    ],
+    [
+     8,
+     42,
+     77,
+     121
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "fd236bf0c8f0a0fd1e701cb4fcc6d9406eae45dd",
+   "selector": "CFRESH64-LAST7"
+  },
+  "CFRESH80-FIRST10": {
+   "held": [],
+   "native_price_result": "3f7c660e52efd217ef8974fe94b672a8a71cb61a775125df227b304656be6193",
+   "original_denominator": 420,
+   "original_proof_sha256": "1eebf384a39ec491fb916028c595819dcd796f58147f4e4ed3a6be1a98bbe5e8",
+   "original_source_sha256": "64e3972540f031148796f959328e5da95318fbbdd15a149334454e960ecaf17c",
+   "originals": [
+    [
+     8,
+     42,
+     92,
+     109
+    ],
+    [
+     8,
+     42,
+     113,
+     124
+    ],
+    [
+     8,
+     42,
+     116,
+     121
+    ],
+    [
+     8,
+     43,
+     46,
+     122
+    ],
+    [
+     8,
+     43,
+     48,
+     109
+    ],
+    [
+     8,
+     43,
+     48,
+     124
+    ],
+    [
+     8,
+     43,
+     50,
+     110
+    ],
+    [
+     8,
+     43,
+     58,
+     110
+    ],
+    [
+     8,
+     43,
+     80,
+     109
+    ],
+    [
+     8,
+     43,
+     92,
+     121
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "fd236bf0c8f0a0fd1e701cb4fcc6d9406eae45dd",
+   "selector": "CFRESH80-FIRST10"
+  },
+  "CH5-FIFTH80-FIRST7": {
+   "held": [],
+   "native_price_result": "14f58835100996ca64164b78b66eb910888734afbf6911973386717e2c402267",
+   "original_denominator": 420,
+   "original_proof_sha256": "bb37bba05d88a8b17eb82b21b805bcc402ce1057c820f78acc274ea10fb1e94e",
+   "original_source_sha256": "824939faca208b117147b8a889e6ef85382302b771e859071e7d89d99cc0d8db",
+   "originals": [
+    [
+     10,
+     30,
+     109,
+     112
+    ],
+    [
+     10,
+     30,
+     109,
+     120
+    ],
+    [
+     10,
+     30,
+     109,
+     122
+    ],
+    [
+     10,
+     34,
+     76,
+     121
+    ],
+    [
+     10,
+     34,
+     77,
+     122
+    ],
+    [
+     10,
+     34,
+     108,
+     121
+    ],
+    [
+     10,
+     34,
+     109,
+     122
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "566e71c146efb04ff72ec6d5c77738813a32ebf2",
+   "selector": "CH5-FIFTH80-FIRST7"
+  },
+  "CH5-FOURTH96-D1-SIX": {
+   "held": [],
+   "native_price_result": "f72536c99d0b873c85bb554b5b2cf1072269b77427032e0796b04e9b4c6b618a",
+   "original_denominator": 420,
+   "original_proof_sha256": "b6ad916dd0d6d5088f0de9c752dc3ef30f6f4c81616450d21b3b5a65db86a423",
+   "original_source_sha256": "5080916f240b929ce1be734ed3477c321a20f93ceccf5332b7bda0f6d41b9983",
+   "originals": [
+    [
+     10,
+     22,
+     76,
+     109
+    ],
+    [
+     10,
+     22,
+     108,
+     109
+    ],
+    [
+     10,
+     22,
+     109,
+     110
+    ],
+    [
+     10,
+     22,
+     112,
+     121
+    ],
+    [
+     10,
+     22,
+     120,
+     121
+    ],
+    [
+     10,
+     22,
+     121,
+     122
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "e2a5da6d0333fd9c3a06a0985cb7100669cd8115",
+   "selector": "CH5-FOURTH96-D1-SIX"
+  },
+  "CH5-FOURTH96-FIRST4": {
+   "held": [],
+   "native_price_result": "a7afb66d28d21b285aa574b0bfabc4e6ac8e505e9e08b008acc6b31e5a305600",
+   "original_denominator": 420,
+   "original_proof_sha256": "016623be9f396cd0e68ca418c35e0bb93879647073b91699f33385bf7114e8c3",
+   "original_source_sha256": "844830c42929f2b339b30c21456f7dbde19ed6fc66d61477a061f620cb0179c0",
+   "originals": [
+    [
+     10,
+     22,
+     72,
+     121
+    ],
+    [
+     10,
+     22,
+     77,
+     110
+    ],
+    [
+     10,
+     22,
+     77,
+     124
+    ],
+    [
+     10,
+     22,
+     96,
+     109
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "334ca387b1890c75e31ae5f7bca1b8066eede9bb",
+   "selector": "CH5-FOURTH96-FIRST4"
+  },
+  "CH5-FOURTH96-MIX35-SIX": {
+   "held": [],
+   "native_price_result": "17045f0fb1469f6e1147297cae88b55bb4b476c316b03332f7253e29f6e7ea02",
+   "original_denominator": 420,
+   "original_proof_sha256": "dee92a9556bb5950bec8c478f952542785ab920196fa3b2e05d90450f4273dfb",
+   "original_source_sha256": "4c55f1a1689145c4d4dcb573bda032aae1c78ee1508070a7a986afe85ff0ca37",
+   "originals": [
+    [
+     10,
+     30,
+     40,
+     121
+    ],
+    [
+     10,
+     30,
+     42,
+     121
+    ],
+    [
+     10,
+     30,
+     72,
+     121
+    ],
+    [
+     10,
+     30,
+     73,
+     110
+    ],
+    [
+     10,
+     30,
+     77,
+     110
+    ],
+    [
+     10,
+     30,
+     96,
+     109
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "03fd49fe09cdb6495ed69ed977859b4751a97a21",
+   "selector": "CH5-FOURTH96-MIX35-SIX"
+  },
+  "CH5-FOURTH96-STOCK112-SEVEN": {
+   "held": [],
+   "native_price_result": "01fd7a8f7009d6441659f1c3378431ee590c2299c237c56faed1bf4dbbf57014",
+   "original_denominator": 420,
+   "original_proof_sha256": "0ce8d0e61987b9845c41d5f392fbc113ae87d25dadb2047cd31c5933fdda2594",
+   "original_source_sha256": "a1aada2fc1b4c067cb4f46018e0f9608decbad63436782181bc3bfb967dc2284",
+   "originals": [
+    [
+     10,
+     30,
+     41,
+     109
+    ],
+    [
+     10,
+     30,
+     43,
+     107
+    ],
+    [
+     10,
+     30,
+     73,
+     107
+    ],
+    [
+     10,
+     30,
+     77,
+     109
+    ],
+    [
+     10,
+     30,
+     97,
+     107
+    ],
+    [
+     10,
+     30,
+     105,
+     107
+    ],
+    [
+     10,
+     30,
+     105,
+     109
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "e2a5da6d0333fd9c3a06a0985cb7100669cd8115",
+   "selector": "CH5-FOURTH96-STOCK112-SEVEN"
+  },
+  "CH5-FOURTH96-STOCK12-EXPANDED6": {
+   "held": [],
+   "native_price_result": "f737a490d9522cabaee34a2bde605b7b3736c7418773d2b9536a3aed139dd9bd",
+   "original_denominator": 420,
+   "original_proof_sha256": "de61d95c8edbd08e2af9be38b14ecebd37f4936b4976afc901957518eac267fe",
+   "original_source_sha256": "17273ef66a06d1cff5dd0c03d342fcf4b30dab95377e40442eaa4c7ccf394c65",
+   "originals": [
+    [
+     10,
+     22,
+     73,
+     124
+    ],
+    [
+     10,
+     22,
+     77,
+     122
+    ],
+    [
+     10,
+     22,
+     109,
+     112
+    ],
+    [
+     10,
+     22,
+     109,
+     124
+    ],
+    [
+     10,
+     30,
+     107,
+     112
+    ],
+    [
+     10,
+     30,
+     107,
+     120
+    ]
+   ],
+   "price_checker_sha256": "8d0945334ed3ebab81b1b5927992b91cdaa80146492f7aed625fc96d3dfe788c",
+   "proof_source_pin": "566e71c146efb04ff72ec6d5c77738813a32ebf2",
+   "selector": "CH5-FOURTH96-STOCK12-EXPANDED6"
+  },
+  "CH5-FOURTH96-STOCK12-SIX": {
+   "held": [],
+   "native_price_result": "73a5e86124fd422821c983d3501ed10da21951d6eaa211881fb6219f48432da1",
+   "original_denominator": 420,
+   "original_proof_sha256": "557e04563d485982d91aa7613c1c66797ece9e3e6a2f83c0e1bb32f22cf3c191",
+   "original_source_sha256": "653bc27c8b8367d82997a62e004a48fd2b82183891292cd0ce2103eb9c971ab3",
+   "originals": [
+    [
+     10,
+     30,
+     41,
+     122
+    ],
+    [
+     10,
+     30,
+     43,
+     122
+    ],
+    [
+     10,
+     30,
+     73,
+     122
+    ],
+    [
+     10,
+     30,
+     73,
+     124
+    ],
+    [
+     10,
+     30,
+     77,
+     122
+    ],
+    [
+     10,
+     30,
+     77,
+     124
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "e2a5da6d0333fd9c3a06a0985cb7100669cd8115",
+   "selector": "CH5-FOURTH96-STOCK12-SIX"
+  },
+  "CH5-FOURTH96-STOCK137-SIX": {
+   "held": [],
+   "native_price_result": "70e86b414bda556122d0ab78fc3863554d42a1ac455abc6182aa39c0a47f1967",
+   "original_denominator": 420,
+   "original_proof_sha256": "e84e677889d6f54812fb95178dbba0a7d5953ab1b6733b50532d78269ef880a9",
+   "original_source_sha256": "093c7d12203d8497107e5534c5059a31f91c062bdcda716f2f26e2e993b8aa12",
+   "originals": [
+    [
+     10,
+     22,
+     73,
+     107
+    ],
+    [
+     10,
+     22,
+     77,
+     107
+    ],
+    [
+     10,
+     22,
+     77,
+     109
+    ],
+    [
+     10,
+     22,
+     97,
+     107
+    ],
+    [
+     10,
+     22,
+     105,
+     107
+    ],
+    [
+     10,
+     22,
+     105,
+     109
+    ]
+   ],
+   "price_checker_sha256": "8d0945334ed3ebab81b1b5927992b91cdaa80146492f7aed625fc96d3dfe788c",
+   "proof_source_pin": "334ca387b1890c75e31ae5f7bca1b8066eede9bb",
+   "selector": "CH5-FOURTH96-STOCK137-SIX"
+  },
+  "CH5-THIRD128-FINAL7": {
+   "held": [],
+   "native_price_result": "40e5b9f11a437bfd96a45b321d788415f06919776023bf2dcd540e355330f4f9",
+   "original_denominator": 420,
+   "original_proof_sha256": "b213840a231792b8c92bbee4575cb376b48edf23026f9dca3f41462c00aab49d",
+   "original_source_sha256": "7e58e633dae4f77ebcfc7abccaca71ffe4c81544f15bc5d0fbaa6ee05afc1ec0",
+   "originals": [
+    [
+     9,
+     41,
+     110,
+     121
+    ],
+    [
+     9,
+     43,
+     97,
+     124
+    ],
+    [
+     9,
+     43,
+     105,
+     124
+    ],
+    [
+     9,
+     43,
+     108,
+     121
+    ],
+    [
+     9,
+     43,
+     110,
+     121
+    ],
+    [
+     9,
+     97,
+     110,
+     113
+    ],
+    [
+     9,
+     106,
+     109,
+     121
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "1236c8c6a4d394c66ad61e36a54542e607def551",
+   "selector": "CH5-THIRD128-FINAL7"
+  },
+  "CH5-THIRD128-NEXT3": {
+   "held": [],
+   "native_price_result": "a3b41b8503a0ea1c61addc63b56a8ae6db8c11d4bd97133880b5429285bcf07c",
+   "original_denominator": 420,
+   "original_proof_sha256": "7e6d4e88a73298877892bf679399c3989e39574e4149ff4308ab29171c054421",
+   "original_source_sha256": "126fd50b9568107419dc4bd9f2ccbd091399f0b2f2c653943425e1319c0f2185",
+   "originals": [
+    [
+     9,
+     41,
+     109,
+     122
+    ],
+    [
+     9,
+     42,
+     109,
+     122
+    ],
+    [
+     9,
+     42,
+     109,
+     124
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "39049fd40faeacf76cb3b0d4b81b1f646768fc77",
+   "selector": "CH5-THIRD128-NEXT3"
+  },
+  "CH5-THIRD128-PILOT6": {
+   "held": [],
+   "native_price_result": "e8530391d76bdcf0c0adfaa791896b4092e9b4537e85b5913f36ad336ee13815",
+   "original_denominator": 420,
+   "original_proof_sha256": "8035188700d1b877ead75e9c840acc53e3c1916ef7b0e583f950d82bbb526976",
+   "original_source_sha256": "de40c9e2cb3566f2ae2d7ca2e6993f9f7980b1d3e1e069cad08a9b40203f6f43",
+   "originals": [
+    [
+     9,
+     33,
+     109,
+     122
+    ],
+    [
+     9,
+     41,
+     110,
+     113
+    ],
+    [
+     9,
+     42,
+     77,
+     122
+    ],
+    [
+     9,
+     43,
+     109,
+     112
+    ],
+    [
+     10,
+     22,
+     41,
+     109
+    ],
+    [
+     10,
+     22,
+     43,
+     107
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "39049fd40faeacf76cb3b0d4b81b1f646768fc77",
+   "selector": "CH5-THIRD128-PILOT6"
+  },
+  "CH5-THIRD128-QUAD-FIRST7": {
+   "held": [],
+   "native_price_result": "4311444745ff765ae99840b2dc0ee14b0d2cf738b54daf4829f1434b4f6a16d2",
+   "original_denominator": 420,
+   "original_proof_sha256": "e0ac40a539c1d87e356fafa47ff16a2e1c480130bb5c6ecdb7e777ecb43d4cd7",
+   "original_source_sha256": "99e616cb215b9097cc275fe92f05ac68c1e7639179d786e17bf7027f7b6bcc21",
+   "originals": [
+    [
+     9,
+     54,
+     112,
+     122
+    ],
+    [
+     9,
+     54,
+     120,
+     122
+    ],
+    [
+     9,
+     62,
+     112,
+     120
+    ],
+    [
+     9,
+     62,
+     112,
+     122
+    ],
+    [
+     9,
+     62,
+     120,
+     122
+    ],
+    [
+     10,
+     14,
+     41,
+     124
+    ],
+    [
+     10,
+     14,
+     43,
+     124
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "d10a4cb896af1ac57e8a20d7e6c4853ef68ee51f",
+   "selector": "CH5-THIRD128-QUAD-FIRST7"
+  },
+  "CH5-THIRD128-QUAD-LAST1": {
+   "held": [],
+   "native_price_result": "d81a01efbfe96975022f4b9f2831977e33581716356be467b9f45c9f003e1d15",
+   "original_denominator": 420,
+   "original_proof_sha256": "1318fd8b0661861645c2c0295e111ceb66c60e6b1241692d3e062cdb737eff28",
+   "original_source_sha256": "99e616cb215b9097cc275fe92f05ac68c1e7639179d786e17bf7027f7b6bcc21",
+   "originals": [
+    [
+     10,
+     14,
+     107,
+     124
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "d10a4cb896af1ac57e8a20d7e6c4853ef68ee51f",
+   "selector": "CH5-THIRD128-QUAD-LAST1"
+  },
+  "CLEGACY25-FIRST14": {
+   "held": [],
+   "native_price_result": "9c2bcab1ff698c54cfd7902de4e964d11b03310cf39091496713a861af471ba4",
+   "original_denominator": 420,
+   "original_proof_sha256": "af34d6e0507bc0f389278b8f38aa986954cbc8b75dcce6b3ff2a710568422145",
+   "original_source_sha256": "8ba3b4034973642fa8d9a48f6c94ca368d2b1482b8d6df6fc32348f2a9da654c",
+   "originals": [
+    [
+     2,
+     9,
+     30,
+     122
+    ],
+    [
+     2,
+     30,
+     77,
+     122
+    ],
+    [
+     6,
+     22,
+     41,
+     122
+    ],
+    [
+     6,
+     22,
+     43,
+     122
+    ],
+    [
+     6,
+     30,
+     41,
+     122
+    ],
+    [
+     6,
+     30,
+     43,
+     122
+    ],
+    [
+     6,
+     41,
+     62,
+     112
+    ],
+    [
+     6,
+     41,
+     62,
+     120
+    ],
+    [
+     6,
+     41,
+     62,
+     122
+    ],
+    [
+     6,
+     43,
+     62,
+     112
+    ],
+    [
+     6,
+     43,
+     62,
+     120
+    ],
+    [
+     6,
+     43,
+     62,
+     122
+    ],
+    [
+     8,
+     9,
+     30,
+     122
+    ],
+    [
+     8,
+     30,
+     43,
+     122
+    ]
+   ],
+   "price_checker_sha256": "d834fea3796042f44cc748a905b90299a0e525a6eb584b169cdc88dc9154893b",
+   "proof_source_pin": "5ea006b9b9f82b445fbb8d7a5d4ffb7077cb7a7c",
+   "selector": "CLEGACY25-FIRST14"
+  },
+  "CLEGACY25-REST11": {
+   "held": [],
+   "native_price_result": "eef74212ebd390772c29332c68d07d1581ddd5711bffe247f2847fc621f577c4",
+   "original_denominator": 420,
+   "original_proof_sha256": "2ab4b789ac8aae5020298f0395c260e30815ed04a0126709dbde9b8675456a2a",
+   "original_source_sha256": "72ed715cd02384c897bf568ea5758e6fc3e2de535a864cfaec6bd03a4e09ff7b",
+   "originals": [
+    [
+     2,
+     30,
+     108,
+     121
+    ],
+    [
+     2,
+     30,
+     110,
+     113
+    ],
+    [
+     2,
+     30,
+     110,
+     121
+    ],
+    [
+     6,
+     22,
+     104,
+     121
+    ],
+    [
+     6,
+     22,
+     106,
+     121
+    ],
+    [
+     6,
+     22,
+     110,
+     113
+    ],
+    [
+     6,
+     22,
+     110,
+     121
+    ],
+    [
+     6,
+     30,
+     104,
+     121
+    ],
+    [
+     6,
+     30,
+     106,
+     121
+    ],
+    [
+     6,
+     30,
+     110,
+     113
+    ],
+    [
+     6,
+     30,
+     110,
+     121
+    ]
+   ],
+   "price_checker_sha256": "d834fea3796042f44cc748a905b90299a0e525a6eb584b169cdc88dc9154893b",
+   "proof_source_pin": "5ea006b9b9f82b445fbb8d7a5d4ffb7077cb7a7c",
+   "selector": "CLEGACY25-REST11"
+  },
+  "CLEGACY6": {
+   "held": [],
+   "native_price_result": "c059b38d13794295ccbd7bb1518ed98d54be89d92d55394c1a7916b6010b0cd1",
+   "original_denominator": 420,
+   "original_proof_sha256": "a9ab8ea438f59b042ad856724633f0af2e48a7b3fea8eb40a24b81859bce1bee",
+   "original_source_sha256": "9bad396e1a107c1925572249a447677b440577123b3ea4a877cc82dfea5b49ff",
+   "originals": [
+    [
+     6,
+     8,
+     62,
+     109
+    ],
+    [
+     8,
+     10,
+     94,
+     97
+    ],
+    [
+     8,
+     14,
+     62,
+     97
+    ],
+    [
+     8,
+     34,
+     62,
+     73
+    ],
+    [
+     8,
+     34,
+     62,
+     77
+    ],
+    [
+     8,
+     34,
+     62,
+     97
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "3014c98997a3fc426e25eabf5bde6b592b896723",
+   "selector": "CLEGACY6"
+  },
+  "CLEGACY7": {
+   "held": [],
+   "native_price_result": "e723fcc3b0e2ac9e746573a5a0c1bfcf6911215f1b4fe9385bee73538bca0097",
+   "original_denominator": 420,
+   "original_proof_sha256": "837516d1d38fad7ba368b5a93a8e6659122a1e87c8ca4838d9aabb80a922a45f",
+   "original_source_sha256": "a3d4aa30c7d6c9f39459200d4720a525aa61b65c1c3148eceff5177fd9a54d43",
+   "originals": [
+    [
+     2,
+     76,
+     107,
+     112
+    ],
+    [
+     2,
+     76,
+     107,
+     120
+    ],
+    [
+     2,
+     107,
+     108,
+     120
+    ],
+    [
+     6,
+     32,
+     41,
+     122
+    ],
+    [
+     6,
+     32,
+     43,
+     122
+    ],
+    [
+     6,
+     34,
+     41,
+     122
+    ],
+    [
+     6,
+     34,
+     43,
+     122
+    ]
+   ],
+   "price_checker_sha256": "d834fea3796042f44cc748a905b90299a0e525a6eb584b169cdc88dc9154893b",
+   "proof_source_pin": "8fdda6dd2cde465ed6220efd14b2eb564f6cd429",
+   "selector": "CLEGACY7"
+  },
+  "Cf80QUAD-FIRST6": {
+   "held": [],
+   "native_price_result": "1eca26c00842705cd4244509f58d98952272e9413fff4504d14640973d87c3e1",
+   "original_denominator": 420,
+   "original_proof_sha256": "116f1a5fcfa938a6285f18ec4359aef85515392077447ee3d5d1c95a1eb23bbf",
+   "original_source_sha256": "306342bbaefa071a09e05c748bd26319150b3d6e8fb37edf2f543fb8068b2161",
+   "originals": [
+    [
+     8,
+     42,
+     109,
+     113
+    ],
+    [
+     8,
+     42,
+     109,
+     124
+    ],
+    [
+     8,
+     43,
+     46,
+     124
+    ],
+    [
+     8,
+     43,
+     50,
+     124
+    ],
+    [
+     8,
+     43,
+     54,
+     110
+    ],
+    [
+     8,
+     43,
+     58,
+     124
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "13ec832998f1f9a17369384326bda408774e6247",
+   "selector": "Cf80QUAD-FIRST6"
+  },
+  "Cf80QUAD-LAST6": {
+   "exceptional_native_driver": "verify-mixed-exact.py",
+   "held": [],
+   "native_price_result": "0fa81abe5dfca92e56ae7ddc6d859196dcf882f7953be2e03168158f3cf92cea",
+   "original_source_sha256": "e3779660a6ee77497aa8c861df9b1b50658790858f954049991143e196eb3a40",
+   "originals": [
+    [
+     8,
+     43,
+     62,
+     77
+    ],
+    [
+     8,
+     43,
+     62,
+     109
+    ],
+    [
+     8,
+     43,
+     77,
+     122
+    ],
+    [
+     8,
+     43,
+     84,
+     121
+    ],
+    [
+     8,
+     43,
+     94,
+     106
+    ],
+    [
+     8,
+     43,
+     94,
+     109
+    ]
+   ],
+   "price_checker_sha256": "adad91377b56d1d8fdcc855d72154fa41f74f029c21bfece0bfb24480d0f3f72",
+   "selector": "Cf80QUAD-LAST6"
+  },
+  "Cf80TRIPLE6": {
+   "held": [],
+   "native_price_result": "ec84866ae7232329172f17888950859825240c6ea589874eae3cf64bac97dfcb",
+   "original_denominator": 420,
+   "original_proof_sha256": "92898b7c70bdc854264fa4243bcd9263f163b922700b116db885e34c87d2bd69",
+   "original_source_sha256": "472d4a8172ad60ad25d0276ed14fa8eb84b9bac7bcc755d7146a0bdc9f9f8241",
+   "originals": [
+    [
+     8,
+     42,
+     107,
+     124
+    ],
+    [
+     8,
+     42,
+     121,
+     124
+    ],
+    [
+     8,
+     43,
+     46,
+     121
+    ],
+    [
+     8,
+     43,
+     50,
+     109
+    ],
+    [
+     8,
+     43,
+     58,
+     109
+    ],
+    [
+     8,
+     43,
+     106,
+     124
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "13ec832998f1f9a17369384326bda408774e6247",
+   "selector": "Cf80TRIPLE6"
+  },
+  "Cf80next12": {
+   "held": [],
+   "native_price_result": "0e8afc73f5db3ac1b181d232abd1cbaf427cd5b52bf5b1195818bab04812d601",
+   "original_denominator": 420,
+   "original_proof_sha256": "e5ec7f3d3fd07b1259db76b45357ad202d23f9d23105de9b07bd67b8804bddd0",
+   "original_source_sha256": "1b24412c3bc5a00feccb44229b3961dd33340c9b1e63d0ffd405b6f213283445",
+   "originals": [
+    [
+     8,
+     42,
+     94,
+     107
+    ],
+    [
+     8,
+     42,
+     97,
+     124
+    ],
+    [
+     8,
+     43,
+     54,
+     107
+    ],
+    [
+     8,
+     43,
+     62,
+     78
+    ],
+    [
+     8,
+     43,
+     62,
+     97
+    ],
+    [
+     8,
+     43,
+     62,
+     105
+    ],
+    [
+     8,
+     43,
+     62,
+     107
+    ],
+    [
+     8,
+     43,
+     78,
+     94
+    ],
+    [
+     8,
+     43,
+     78,
+     121
+    ],
+    [
+     8,
+     43,
+     86,
+     124
+    ],
+    [
+     8,
+     43,
+     94,
+     105
+    ],
+    [
+     8,
+     43,
+     94,
+     107
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "b9c4eea4ee2c897015b1ff7159b0f53879440d67",
+   "selector": "Cf80next12"
+  },
+  "Cfresh128Double16": {
+   "held": [],
+   "native_price_result": "20aab637cb379946a3d7caaa56324fae102383fe696799f2c8707a2ab58f8f3f",
+   "original_denominator": 420,
+   "original_proof_sha256": "77c576c905d62cc88d2c6ecce1c8c1012bb812265b6e7bb92c1e93e25349702f",
+   "original_source_sha256": "e88e1abc93bea1e36829960deb414dda1677b0683d4fdb06dbd0da2f2ffd966b",
+   "originals": [
+    [
+     8,
+     43,
+     107,
+     124
+    ],
+    [
+     8,
+     43,
+     110,
+     122
+    ],
+    [
+     8,
+     46,
+     62,
+     113
+    ],
+    [
+     8,
+     46,
+     62,
+     121
+    ],
+    [
+     8,
+     46,
+     94,
+     113
+    ],
+    [
+     8,
+     46,
+     94,
+     121
+    ],
+    [
+     8,
+     46,
+     107,
+     112
+    ],
+    [
+     8,
+     46,
+     107,
+     120
+    ],
+    [
+     8,
+     46,
+     107,
+     122
+    ],
+    [
+     8,
+     48,
+     62,
+     105
+    ],
+    [
+     8,
+     48,
+     62,
+     107
+    ],
+    [
+     8,
+     48,
+     62,
+     121
+    ],
+    [
+     8,
+     48,
+     107,
+     124
+    ],
+    [
+     8,
+     54,
+     97,
+     107
+    ],
+    [
+     8,
+     54,
+     105,
+     107
+    ],
+    [
+     8,
+     54,
+     109,
+     122
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "1f8f8039346813389a692609bc53e2aaf144ed2e",
+   "selector": "Cfresh128Double16"
+  },
+  "Cfresh128FIRST10": {
+   "held": [],
+   "native_price_result": "84cf5c353af3acf848eafb0a026240a8346a7a563994761970b34b7a0a2416d0",
+   "original_denominator": 420,
+   "original_proof_sha256": "bd42c2938012aadc56bcb26a1cab7d6080f711b6d31adb6943977f25997296c3",
+   "original_source_sha256": "359d79516faa233c080e0b77012408eeeae476b4eed2e164b49da8687bc6be35",
+   "originals": [
+    [
+     8,
+     43,
+     108,
+     122
+    ],
+    [
+     8,
+     43,
+     110,
+     112
+    ],
+    [
+     8,
+     43,
+     110,
+     120
+    ],
+    [
+     8,
+     46,
+     94,
+     107
+    ],
+    [
+     8,
+     46,
+     109,
+     112
+    ],
+    [
+     8,
+     46,
+     109,
+     120
+    ],
+    [
+     8,
+     46,
+     109,
+     122
+    ],
+    [
+     8,
+     46,
+     109,
+     124
+    ],
+    [
+     8,
+     48,
+     54,
+     109
+    ],
+    [
+     8,
+     48,
+     107,
+     109
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "b9f52f31140dd30317799c8c3c147e5a402d6a66",
+   "selector": "Cfresh128FIRST10"
+  },
+  "Cfresh128NEXT10": {
+   "held": [],
+   "native_price_result": "a13d10da787335bb79f7438aa684e32f739103e249b779f4e72e5ea9a1521af3",
+   "original_denominator": 420,
+   "original_proof_sha256": "5edb9e8ae85868ab18ba730b373367936bcf8f33a430d5154697e806574f8262",
+   "original_source_sha256": "502eaee14e6fa8bb8c81253663ac5b51292e8778ab3276860ba6c55e0d14e2aa",
+   "originals": [
+    [
+     8,
+     50,
+     97,
+     124
+    ],
+    [
+     8,
+     50,
+     107,
+     108
+    ],
+    [
+     8,
+     50,
+     107,
+     110
+    ],
+    [
+     8,
+     50,
+     108,
+     121
+    ],
+    [
+     8,
+     50,
+     113,
+     124
+    ],
+    [
+     8,
+     50,
+     121,
+     124
+    ],
+    [
+     8,
+     58,
+     107,
+     108
+    ],
+    [
+     8,
+     58,
+     107,
+     110
+    ],
+    [
+     8,
+     58,
+     109,
+     113
+    ],
+    [
+     8,
+     58,
+     109,
+     121
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "b9f52f31140dd30317799c8c3c147e5a402d6a66",
+   "selector": "Cfresh128NEXT10"
+  },
+  "Cfresh128Triple6": {
+   "held": [],
+   "native_price_result": "3b9b8ac3526edbe94d6c51b719bec1fab60073b46a7eb1ef15441310887e68a3",
+   "original_denominator": 420,
+   "original_proof_sha256": "db4f72c0eeaa06cae3db2adfb03cf27a34a9a940bae07f8bb6af6e20721a0369",
+   "original_source_sha256": "739b69c31b8be3d252f0c0c0d17e2a735dd46431a3b94e9f5406e43ce69a539f",
+   "originals": [
+    [
+     8,
+     48,
+     54,
+     107
+    ],
+    [
+     8,
+     50,
+     97,
+     109
+    ],
+    [
+     8,
+     50,
+     109,
+     113
+    ],
+    [
+     8,
+     54,
+     96,
+     109
+    ],
+    [
+     8,
+     54,
+     104,
+     109
+    ],
+    [
+     8,
+     58,
+     97,
+     109
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "a783c97c55c466ebad60798fcb485b14a7268cfd",
+   "selector": "Cfresh128Triple6"
+  },
+  "Cfresh128quadfirst5": {
+   "held": [],
+   "native_price_result": "155d240565f792401c96c7171dfff7841c257ce15a6ab6212c55ca76a825ec8e",
+   "original_denominator": 420,
+   "original_proof_sha256": "ec6bed1f4f533a714b2017198e8df1d652f6a02a9885b107aa9e96f9627de9ad",
+   "original_source_sha256": "208b2243db5bd6b573424ca2af8817f756dabac2ae84a19b86f73a745ed7975f",
+   "originals": [
+    [
+     8,
+     43,
+     108,
+     121
+    ],
+    [
+     8,
+     43,
+     110,
+     113
+    ],
+    [
+     8,
+     43,
+     113,
+     124
+    ],
+    [
+     8,
+     43,
+     116,
+     121
+    ],
+    [
+     8,
+     46,
+     62,
+     97
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "5043e4b001a6293f2e966c8ef86b9cb4171c8ce5",
+   "selector": "Cfresh128quadfirst5"
+  },
+  "Cfresh128quadrest3": {
+   "held": [],
+   "native_price_result": "b18bc5fc9c9f2dbadcfd46c8567b2d724abe92dbb746bba69c741c8cb99326ff",
+   "original_denominator": 420,
+   "original_proof_sha256": "03e76f1c39b6790601cd4c7748d8f5daff4529b3cc235e64adfd22a06ec25db4",
+   "original_source_sha256": "208b2243db5bd6b573424ca2af8817f756dabac2ae84a19b86f73a745ed7975f",
+   "originals": [
+    [
+     8,
+     43,
+     109,
+     112
+    ],
+    [
+     8,
+     43,
+     109,
+     120
+    ],
+    [
+     8,
+     46,
+     62,
+     105
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "3569f115774f69a9ae8ab3be9479737eafd70c64",
+   "selector": "Cfresh128quadrest3"
+  },
+  "Clegacy45FIRST8": {
+   "held": [],
+   "native_price_result": "9ce443c063349ce5c03851d14e1027a08018efb6879bf47d38c050181f52b5de",
+   "original_denominator": 420,
+   "original_proof_sha256": "bf67495eb1104372ac369aad72185c1f59b5c0d3d95970009187d1d147a0a86d",
+   "original_source_sha256": "f678cb089afcc9b61083980e69eef0e260ae55c830a19082d4c807d033aab46e",
+   "originals": [
+    [
+     2,
+     43,
+     77,
+     94
+    ],
+    [
+     2,
+     43,
+     94,
+     109
+    ],
+    [
+     2,
+     77,
+     94,
+     105
+    ],
+    [
+     2,
+     77,
+     94,
+     109
+    ],
+    [
+     2,
+     94,
+     105,
+     109
+    ],
+    [
+     2,
+     94,
+     109,
+     109
+    ],
+    [
+     8,
+     22,
+     107,
+     107
+    ],
+    [
+     8,
+     30,
+     107,
+     107
+    ]
+   ],
+   "price_checker_sha256": "d834fea3796042f44cc748a905b90299a0e525a6eb584b169cdc88dc9154893b",
+   "proof_source_pin": "63e7fe746ee344fc34c918e0b858c3f03a915c10",
+   "selector": "Clegacy45FIRST8"
+  },
+  "Clegacy45REST10": {
+   "held": [],
+   "native_price_result": "fdeb7a3f4c076483c401ea559e1178bf943219d2806d5e94a99c08b27f5249f1",
+   "original_denominator": 420,
+   "original_proof_sha256": "74012c44439afc8fd8b96adde863ce4857374557b9fe375c6f0afaf70935793f",
+   "original_source_sha256": "84ff020f5ef39e0b8283cf5d01fe7a03865f4dccd794c33570d85da6e14f2a94",
+   "originals": [
+    [
+     2,
+     22,
+     41,
+     109
+    ],
+    [
+     2,
+     30,
+     41,
+     109
+    ],
+    [
+     2,
+     41,
+     62,
+     77
+    ],
+    [
+     2,
+     41,
+     62,
+     109
+    ],
+    [
+     2,
+     62,
+     77,
+     105
+    ],
+    [
+     2,
+     62,
+     105,
+     109
+    ],
+    [
+     2,
+     62,
+     109,
+     109
+    ],
+    [
+     8,
+     22,
+     43,
+     109
+    ],
+    [
+     8,
+     22,
+     107,
+     109
+    ],
+    [
+     8,
+     30,
+     107,
+     109
+    ]
+   ],
+   "price_checker_sha256": "d834fea3796042f44cc748a905b90299a0e525a6eb584b169cdc88dc9154893b",
+   "proof_source_pin": "63e7fe746ee344fc34c918e0b858c3f03a915c10",
+   "selector": "Clegacy45REST10"
+  },
+  "Clegacy5": {
+   "held": [],
+   "native_price_result": "c15a73cb6206ffdb703ea58e8947536ee1a191478cb939e32deeb4e353461109",
+   "original_denominator": 420,
+   "original_proof_sha256": "563f2c061358ab65e60864128b9e25481ce4e13c9fe8c6dd2cec40698a0e723b",
+   "original_source_sha256": "4b8cd3fb64b338231c7e614ac0652a07a7176ea8e23aaa2f6605fa0c5c046d3d",
+   "originals": [
+    [
+     2,
+     8,
+     94,
+     107
+    ],
+    [
+     2,
+     40,
+     62,
+     107
+    ],
+    [
+     6,
+     8,
+     62,
+     97
+    ],
+    [
+     8,
+     10,
+     110,
+     113
+    ],
+    [
+     8,
+     10,
+     110,
+     121
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "6685493ef885208248ae813cc095988d59d86df2",
+   "selector": "Clegacy5"
+  },
+  "Cnext128double10": {
+   "held": [],
+   "native_price_result": "cab0bd1ba3fb250c08a00912e5c72d07c126fa5384b4af94c766ad2d2a8cf40f",
+   "original_denominator": 420,
+   "original_proof_sha256": "d3b92c097c3c85eb5a2fa73906b40a0ed1170729bf51b2632bfabc250f930e65",
+   "original_source_sha256": "8023f78c50292740c767fd3b7671051a43f4ad006fed297d2fc9e81801e970b3",
+   "originals": [
+    [
+     8,
+     62,
+     97,
+     107
+    ],
+    [
+     8,
+     62,
+     105,
+     107
+    ],
+    [
+     8,
+     62,
+     105,
+     109
+    ],
+    [
+     8,
+     97,
+     106,
+     124
+    ],
+    [
+     8,
+     110,
+     112,
+     113
+    ],
+    [
+     8,
+     110,
+     112,
+     121
+    ],
+    [
+     8,
+     110,
+     113,
+     120
+    ],
+    [
+     8,
+     110,
+     113,
+     121
+    ],
+    [
+     8,
+     110,
+     120,
+     121
+    ],
+    [
+     8,
+     113,
+     122,
+     124
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "ddee5f3a340257c185f6e3f47df6dade929d8a39",
+   "selector": "Cnext128double10"
+  },
+  "Cnext128sing15": {
+   "held": [],
+   "native_price_result": "9d81cb732a17e3583d9db652432116d0016739b814bfb531a5bb9f8c3c7973af",
+   "original_denominator": 420,
+   "original_proof_sha256": "e3080a5804d25a036ed1d3b4ae08cd74b775b27103975c72af04eb41d5c93525",
+   "original_source_sha256": "e7876f2c973761ce62a87cdb5055825501ab56c07e25c1fdaa4e3fcdd30775da",
+   "originals": [
+    [
+     8,
+     97,
+     114,
+     124
+    ],
+    [
+     8,
+     106,
+     113,
+     124
+    ],
+    [
+     8,
+     106,
+     116,
+     121
+    ],
+    [
+     8,
+     113,
+     114,
+     124
+    ],
+    [
+     8,
+     114,
+     121,
+     124
+    ],
+    [
+     9,
+     10,
+     22,
+     107
+    ],
+    [
+     9,
+     10,
+     22,
+     109
+    ],
+    [
+     9,
+     10,
+     30,
+     107
+    ],
+    [
+     9,
+     10,
+     30,
+     109
+    ],
+    [
+     9,
+     10,
+     54,
+     107
+    ],
+    [
+     9,
+     10,
+     62,
+     77
+    ],
+    [
+     9,
+     10,
+     62,
+     97
+    ],
+    [
+     9,
+     10,
+     62,
+     105
+    ],
+    [
+     9,
+     10,
+     62,
+     107
+    ],
+    [
+     9,
+     10,
+     62,
+     109
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "4b1c74a1212ad8479ef3a64d7cae0314cebcce96",
+   "selector": "Cnext128sing15"
+  },
+  "Cthird128first6": {
+   "held": [],
+   "native_price_result": "bf492904270138a7373cfca59cc75ce74b12837f1e0e6dc1b7784d4164e194a9",
+   "original_denominator": 420,
+   "original_proof_sha256": "d5f625d786fcef29e550a466075c598563c0efecab176a734a87510d3f994e3e",
+   "original_source_sha256": "76cfbfc7ab1ca593aad5b3610a92e38cfdd58e7d4fec20d4a7287c29303fcb7b",
+   "originals": [
+    [
+     9,
+     48,
+     54,
+     122
+    ],
+    [
+     9,
+     48,
+     62,
+     122
+    ],
+    [
+     9,
+     50,
+     54,
+     122
+    ],
+    [
+     9,
+     50,
+     62,
+     122
+    ],
+    [
+     9,
+     54,
+     58,
+     122
+    ],
+    [
+     9,
+     58,
+     62,
+     122
+    ]
+   ],
+   "price_checker_sha256": "4ab1add1b1f8546b1fe850fcb6392858e98822ace67b6af95bd10f35806a0c26",
+   "proof_source_pin": "cdde3ed7d028161bdff7299cc315da8afd461467",
+   "selector": "Cthird128first6"
+  }
+ },
+ "original_source_checkers": {
+  "independent older": 5,
+  "reserved": 47
+ },
+ "packed_sha256": "f615c86e36e2a9d5c28ffd791d676df3388d0e8535f57510a8130da094cb086f",
+ "registry_originals": 22360,
+ "regular_selectors": 51,
+ "restored_regular_files": 492,
+ "run_description": "Each of 57 original price selectors and 52 source exteriors was freshly reproduced and byte-compared on the exact supplied materials. The all-selectors wrapper was not used as one uninterrupted run for this audit. The named eleven-original and five-original selectors were additionally rerun from fresh unpacking, as were the matching immutable inputs and the two corruption controls.",
+ "scope": "420 original supports, not a complete height or worksheet",
+ "special_selectors": 6,
+ "visible_original_books": [
+  [
+   1,
+   41,
+   77,
+   122
+  ],
+  [
+   1,
+   41,
+   109,
+   122
+  ],
+  [
+   1,
+   43,
+   77,
+   122
+  ],
+  [
+   1,
+   43,
+   105,
+   124
+  ],
+  [
+   1,
+   43,
+   107,
+   124
+  ],
+  [
+   1,
+   43,
+   108,
+   121
+  ],
+  [
+   1,
+   43,
+   109,
+   122
+  ],
+  [
+   1,
+   105,
+   107,
+   124
+  ],
+  [
+   1,
+   106,
+   109,
+   121
+  ],
+  [
+   2,
+   8,
+   76,
+   121
+  ],
+  [
+   2,
+   8,
+   94,
+   107
+  ],
+  [
+   2,
+   9,
+   30,
+   122
+  ],
+  [
+   2,
+   10,
+   76,
+   121
+  ],
+  [
+   2,
+   14,
+   41,
+   121
+  ],
+  [
+   2,
+   14,
+   41,
+   122
+  ],
+  [
+   2,
+   14,
+   43,
+   121
+  ],
+  [
+   2,
+   14,
+   43,
+   122
+  ],
+  [
+   2,
+   14,
+   105,
+   122
+  ],
+  [
+   2,
+   14,
+   107,
+   112
+  ],
+  [
+   2,
+   14,
+   107,
+   120
+  ],
+  [
+   2,
+   14,
+   107,
+   122
+  ],
+  [
+   2,
+   22,
+   40,
+   107
+  ],
+  [
+   2,
+   22,
+   41,
+   109
+  ],
+  [
+   2,
+   30,
+   40,
+   107
+  ],
+  [
+   2,
+   30,
+   41,
+   109
+  ],
+  [
+   2,
+   30,
+   73,
+   122
+  ],
+  [
+   2,
+   30,
+   76,
+   121
+  ],
+  [
+   2,
+   30,
+   77,
+   122
+  ],
+  [
+   2,
+   30,
+   108,
+   121
+  ],
+  [
+   2,
+   30,
+   110,
+   113
+  ],
+  [
+   2,
+   30,
+   110,
+   121
+  ],
+  [
+   2,
+   40,
+   62,
+   107
+  ],
+  [
+   2,
+   40,
+   94,
+   107
+  ],
+  [
+   2,
+   41,
+   46,
+   121
+  ],
+  [
+   2,
+   41,
+   46,
+   122
+  ],
+  [
+   2,
+   41,
+   62,
+   77
+  ],
+  [
+   2,
+   41,
+   62,
+   109
+  ],
+  [
+   2,
+   41,
+   76,
+   121
+  ],
+  [
+   2,
+   41,
+   77,
+   94
+  ],
+  [
+   2,
+   41,
+   94,
+   109
+  ],
+  [
+   2,
+   41,
+   108,
+   121
+  ],
+  [
+   2,
+   43,
+   46,
+   121
+  ],
+  [
+   2,
+   43,
+   46,
+   122
+  ],
+  [
+   2,
+   43,
+   77,
+   94
+  ],
+  [
+   2,
+   43,
+   94,
+   109
+  ],
+  [
+   2,
+   46,
+   105,
+   122
+  ],
+  [
+   2,
+   46,
+   107,
+   112
+  ],
+  [
+   2,
+   46,
+   107,
+   120
+  ],
+  [
+   2,
+   46,
+   107,
+   122
+  ],
+  [
+   2,
+   62,
+   76,
+   109
+  ],
+  [
+   2,
+   62,
+   77,
+   105
+  ],
+  [
+   2,
+   62,
+   77,
+   109
+  ],
+  [
+   2,
+   62,
+   105,
+   109
+  ],
+  [
+   2,
+   62,
+   109,
+   109
+  ],
+  [
+   2,
+   72,
+   76,
+   121
+  ],
+  [
+   2,
+   73,
+   76,
+   121
+  ],
+  [
+   2,
+   73,
+   108,
+   121
+  ],
+  [
+   2,
+   76,
+   77,
+   121
+  ],
+  [
+   2,
+   76,
+   105,
+   122
+  ],
+  [
+   2,
+   76,
+   107,
+   112
+  ],
+  [
+   2,
+   76,
+   107,
+   120
+  ],
+  [
+   2,
+   76,
+   107,
+   122
+  ],
+  [
+   2,
+   76,
+   109,
+   112
+  ],
+  [
+   2,
+   76,
+   109,
+   120
+  ],
+  [
+   2,
+   76,
+   109,
+   122
+  ],
+  [
+   2,
+   76,
+   120,
+   121
+  ],
+  [
+   2,
+   76,
+   121,
+   122
+  ],
+  [
+   2,
+   77,
+   94,
+   105
+  ],
+  [
+   2,
+   77,
+   94,
+   109
+  ],
+  [
+   2,
+   77,
+   108,
+   121
+  ],
+  [
+   2,
+   94,
+   105,
+   109
+  ],
+  [
+   2,
+   94,
+   109,
+   109
+  ],
+  [
+   2,
+   105,
+   108,
+   122
+  ],
+  [
+   2,
+   107,
+   108,
+   120
+  ],
+  [
+   2,
+   107,
+   108,
+   122
+  ],
+  [
+   2,
+   108,
+   109,
+   120
+  ],
+  [
+   2,
+   108,
+   109,
+   122
+  ],
+  [
+   2,
+   108,
+   121,
+   122
+  ],
+  [
+   2,
+   109,
+   110,
+   122
+  ],
+  [
+   6,
+   8,
+   22,
+   121
+  ],
+  [
+   6,
+   8,
+   30,
+   121
+  ],
+  [
+   6,
+   8,
+   43,
+   121
+  ],
+  [
+   6,
+   8,
+   43,
+   122
+  ],
+  [
+   6,
+   8,
+   62,
+   97
+  ],
+  [
+   6,
+   8,
+   62,
+   109
+  ],
+  [
+   6,
+   8,
+   62,
+   113
+  ],
+  [
+   6,
+   8,
+   62,
+   121
+  ],
+  [
+   6,
+   8,
+   107,
+   112
+  ],
+  [
+   6,
+   8,
+   107,
+   120
+  ],
+  [
+   6,
+   8,
+   107,
+   122
+  ],
+  [
+   6,
+   10,
+   41,
+   121
+  ],
+  [
+   6,
+   10,
+   41,
+   122
+  ],
+  [
+   6,
+   10,
+   43,
+   121
+  ],
+  [
+   6,
+   10,
+   43,
+   122
+  ],
+  [
+   6,
+   10,
+   105,
+   122
+  ],
+  [
+   6,
+   10,
+   107,
+   112
+  ],
+  [
+   6,
+   10,
+   107,
+   120
+  ],
+  [
+   6,
+   10,
+   107,
+   122
+  ],
+  [
+   6,
+   22,
+   40,
+   121
+  ],
+  [
+   6,
+   22,
+   41,
+   122
+  ],
+  [
+   6,
+   22,
+   42,
+   121
+  ],
+  [
+   6,
+   22,
+   43,
+   122
+  ],
+  [
+   6,
+   22,
+   104,
+   121
+  ],
+  [
+   6,
+   22,
+   106,
+   121
+  ],
+  [
+   6,
+   22,
+   110,
+   113
+  ],
+  [
+   6,
+   22,
+   110,
+   121
+  ],
+  [
+   6,
+   30,
+   40,
+   121
+  ],
+  [
+   6,
+   30,
+   41,
+   122
+  ],
+  [
+   6,
+   30,
+   42,
+   121
+  ],
+  [
+   6,
+   30,
+   43,
+   122
+  ],
+  [
+   6,
+   30,
+   104,
+   121
+  ],
+  [
+   6,
+   30,
+   106,
+   121
+  ],
+  [
+   6,
+   30,
+   110,
+   113
+  ],
+  [
+   6,
+   30,
+   110,
+   121
+  ],
+  [
+   6,
+   32,
+   41,
+   122
+  ],
+  [
+   6,
+   32,
+   43,
+   121
+  ],
+  [
+   6,
+   32,
+   43,
+   122
+  ],
+  [
+   6,
+   32,
+   62,
+   97
+  ],
+  [
+   6,
+   32,
+   107,
+   112
+  ],
+  [
+   6,
+   32,
+   107,
+   120
+  ],
+  [
+   6,
+   32,
+   107,
+   122
+  ],
+  [
+   6,
+   32,
+   109,
+   112
+  ],
+  [
+   6,
+   32,
+   109,
+   120
+  ],
+  [
+   6,
+   33,
+   62,
+   72
+  ],
+  [
+   6,
+   33,
+   62,
+   76
+  ],
+  [
+   6,
+   33,
+   62,
+   96
+  ],
+  [
+   6,
+   33,
+   62,
+   108
+  ],
+  [
+   6,
+   34,
+   41,
+   121
+  ],
+  [
+   6,
+   34,
+   41,
+   122
+  ],
+  [
+   6,
+   34,
+   43,
+   121
+  ],
+  [
+   6,
+   34,
+   43,
+   122
+  ],
+  [
+   6,
+   34,
+   105,
+   122
+  ],
+  [
+   6,
+   34,
+   107,
+   112
+  ],
+  [
+   6,
+   34,
+   107,
+   120
+  ],
+  [
+   6,
+   34,
+   107,
+   122
+  ],
+  [
+   6,
+   40,
+   41,
+   122
+  ],
+  [
+   6,
+   40,
+   43,
+   121
+  ],
+  [
+   6,
+   40,
+   43,
+   122
+  ],
+  [
+   6,
+   40,
+   62,
+   97
+  ],
+  [
+   6,
+   40,
+   62,
+   113
+  ],
+  [
+   6,
+   40,
+   62,
+   121
+  ],
+  [
+   6,
+   40,
+   73,
+   124
+  ],
+  [
+   6,
+   40,
+   77,
+   124
+  ],
+  [
+   6,
+   40,
+   94,
+   97
+  ],
+  [
+   6,
+   41,
+   42,
+   121
+  ],
+  [
+   6,
+   41,
+   62,
+   112
+  ],
+  [
+   6,
+   41,
+   62,
+   120
+  ],
+  [
+   6,
+   41,
+   62,
+   122
+  ],
+  [
+   6,
+   41,
+   106,
+   121
+  ],
+  [
+   6,
+   42,
+   43,
+   121
+  ],
+  [
+   6,
+   42,
+   62,
+   97
+  ],
+  [
+   6,
+   42,
+   94,
+   97
+  ],
+  [
+   6,
+   43,
+   62,
+   112
+  ],
+  [
+   6,
+   43,
+   62,
+   120
+  ],
+  [
+   6,
+   43,
+   62,
+   122
+  ],
+  [
+   8,
+   8,
+   107,
+   124
+  ],
+  [
+   8,
+   9,
+   30,
+   122
+  ],
+  [
+   8,
+   10,
+   77,
+   121
+  ],
+  [
+   8,
+   10,
+   94,
+   97
+  ],
+  [
+   8,
+   10,
+   109,
+   113
+  ],
+  [
+   8,
+   10,
+   109,
+   121
+  ],
+  [
+   8,
+   10,
+   110,
+   113
+  ],
+  [
+   8,
+   10,
+   110,
+   121
+  ],
+  [
+   8,
+   14,
+   43,
+   121
+  ],
+  [
+   8,
+   14,
+   62,
+   97
+  ],
+  [
+   8,
+   22,
+   43,
+   109
+  ],
+  [
+   8,
+   22,
+   107,
+   107
+  ],
+  [
+   8,
+   22,
+   107,
+   109
+  ],
+  [
+   8,
+   30,
+   43,
+   122
+  ],
+  [
+   8,
+   30,
+   96,
+   121
+  ],
+  [
+   8,
+   30,
+   107,
+   107
+  ],
+  [
+   8,
+   30,
+   107,
+   109
+  ],
+  [
+   8,
+   32,
+   107,
+   124
+  ],
+  [
+   8,
+   33,
+   54,
+   110
+  ],
+  [
+   8,
+   34,
+   62,
+   73
+  ],
+  [
+   8,
+   34,
+   62,
+   77
+  ],
+  [
+   8,
+   34,
+   62,
+   97
+  ],
+  [
+   8,
+   34,
+   62,
+   105
+  ],
+  [
+   8,
+   34,
+   76,
+   121
+  ],
+  [
+   8,
+   34,
+   77,
+   121
+  ],
+  [
+   8,
+   34,
+   108,
+   121
+  ],
+  [
+   8,
+   34,
+   109,
+   112
+  ],
+  [
+   8,
+   34,
+   109,
+   120
+  ],
+  [
+   8,
+   34,
+   110,
+   113
+  ],
+  [
+   8,
+   34,
+   110,
+   121
+  ],
+  [
+   8,
+   40,
+   107,
+   124
+  ],
+  [
+   8,
+   41,
+   46,
+   121
+  ],
+  [
+   8,
+   41,
+   46,
+   124
+  ],
+  [
+   8,
+   41,
+   50,
+   109
+  ],
+  [
+   8,
+   41,
+   50,
+   124
+  ],
+  [
+   8,
+   41,
+   54,
+   110
+  ],
+  [
+   8,
+   41,
+   58,
+   109
+  ],
+  [
+   8,
+   41,
+   58,
+   124
+  ],
+  [
+   8,
+   41,
+   78,
+   121
+  ],
+  [
+   8,
+   41,
+   78,
+   124
+  ],
+  [
+   8,
+   41,
+   109,
+   114
+  ],
+  [
+   8,
+   41,
+   114,
+   124
+  ],
+  [
+   8,
+   42,
+   43,
+   124
+  ],
+  [
+   8,
+   42,
+   77,
+   121
+  ],
+  [
+   8,
+   42,
+   92,
+   109
+  ],
+  [
+   8,
+   42,
+   94,
+   107
+  ],
+  [
+   8,
+   42,
+   97,
+   124
+  ],
+  [
+   8,
+   42,
+   107,
+   124
+  ],
+  [
+   8,
+   42,
+   109,
+   113
+  ],
+  [
+   8,
+   42,
+   109,
+   124
+  ],
+  [
+   8,
+   42,
+   113,
+   124
+  ],
+  [
+   8,
+   42,
+   116,
+   121
+  ],
+  [
+   8,
+   42,
+   121,
+   124
+  ],
+  [
+   8,
+   43,
+   46,
+   121
+  ],
+  [
+   8,
+   43,
+   46,
+   122
+  ],
+  [
+   8,
+   43,
+   46,
+   124
+  ],
+  [
+   8,
+   43,
+   48,
+   109
+  ],
+  [
+   8,
+   43,
+   48,
+   124
+  ],
+  [
+   8,
+   43,
+   50,
+   109
+  ],
+  [
+   8,
+   43,
+   50,
+   110
+  ],
+  [
+   8,
+   43,
+   50,
+   124
+  ],
+  [
+   8,
+   43,
+   54,
+   107
+  ],
+  [
+   8,
+   43,
+   54,
+   110
+  ],
+  [
+   8,
+   43,
+   58,
+   109
+  ],
+  [
+   8,
+   43,
+   58,
+   110
+  ],
+  [
+   8,
+   43,
+   58,
+   124
+  ],
+  [
+   8,
+   43,
+   62,
+   77
+  ],
+  [
+   8,
+   43,
+   62,
+   78
+  ],
+  [
+   8,
+   43,
+   62,
+   97
+  ],
+  [
+   8,
+   43,
+   62,
+   105
+  ],
+  [
+   8,
+   43,
+   62,
+   107
+  ],
+  [
+   8,
+   43,
+   62,
+   109
+  ],
+  [
+   8,
+   43,
+   77,
+   122
+  ],
+  [
+   8,
+   43,
+   78,
+   94
+  ],
+  [
+   8,
+   43,
+   78,
+   121
+  ],
+  [
+   8,
+   43,
+   80,
+   109
+  ],
+  [
+   8,
+   43,
+   84,
+   121
+  ],
+  [
+   8,
+   43,
+   86,
+   124
+  ],
+  [
+   8,
+   43,
+   92,
+   121
+  ],
+  [
+   8,
+   43,
+   94,
+   105
+  ],
+  [
+   8,
+   43,
+   94,
+   106
+  ],
+  [
+   8,
+   43,
+   94,
+   107
+  ],
+  [
+   8,
+   43,
+   94,
+   109
+  ],
+  [
+   8,
+   43,
+   106,
+   124
+  ],
+  [
+   8,
+   43,
+   107,
+   124
+  ],
+  [
+   8,
+   43,
+   108,
+   121
+  ],
+  [
+   8,
+   43,
+   108,
+   122
+  ],
+  [
+   8,
+   43,
+   109,
+   112
+  ],
+  [
+   8,
+   43,
+   109,
+   120
+  ],
+  [
+   8,
+   43,
+   110,
+   112
+  ],
+  [
+   8,
+   43,
+   110,
+   113
+  ],
+  [
+   8,
+   43,
+   110,
+   120
+  ],
+  [
+   8,
+   43,
+   110,
+   122
+  ],
+  [
+   8,
+   43,
+   113,
+   124
+  ],
+  [
+   8,
+   43,
+   116,
+   121
+  ],
+  [
+   8,
+   46,
+   62,
+   97
+  ],
+  [
+   8,
+   46,
+   62,
+   105
+  ],
+  [
+   8,
+   46,
+   62,
+   113
+  ],
+  [
+   8,
+   46,
+   62,
+   121
+  ],
+  [
+   8,
+   46,
+   94,
+   107
+  ],
+  [
+   8,
+   46,
+   94,
+   113
+  ],
+  [
+   8,
+   46,
+   94,
+   121
+  ],
+  [
+   8,
+   46,
+   107,
+   112
+  ],
+  [
+   8,
+   46,
+   107,
+   120
+  ],
+  [
+   8,
+   46,
+   107,
+   122
+  ],
+  [
+   8,
+   46,
+   109,
+   112
+  ],
+  [
+   8,
+   46,
+   109,
+   120
+  ],
+  [
+   8,
+   46,
+   109,
+   122
+  ],
+  [
+   8,
+   46,
+   109,
+   124
+  ],
+  [
+   8,
+   48,
+   54,
+   107
+  ],
+  [
+   8,
+   48,
+   54,
+   109
+  ],
+  [
+   8,
+   48,
+   62,
+   105
+  ],
+  [
+   8,
+   48,
+   62,
+   107
+  ],
+  [
+   8,
+   48,
+   62,
+   121
+  ],
+  [
+   8,
+   48,
+   107,
+   109
+  ],
+  [
+   8,
+   48,
+   107,
+   124
+  ],
+  [
+   8,
+   50,
+   97,
+   109
+  ],
+  [
+   8,
+   50,
+   97,
+   124
+  ],
+  [
+   8,
+   50,
+   107,
+   108
+  ],
+  [
+   8,
+   50,
+   107,
+   110
+  ],
+  [
+   8,
+   50,
+   108,
+   121
+  ],
+  [
+   8,
+   50,
+   109,
+   113
+  ],
+  [
+   8,
+   50,
+   113,
+   124
+  ],
+  [
+   8,
+   50,
+   121,
+   124
+  ],
+  [
+   8,
+   54,
+   96,
+   109
+  ],
+  [
+   8,
+   54,
+   97,
+   107
+  ],
+  [
+   8,
+   54,
+   104,
+   109
+  ],
+  [
+   8,
+   54,
+   105,
+   107
+  ],
+  [
+   8,
+   54,
+   109,
+   122
+  ],
+  [
+   8,
+   58,
+   97,
+   109
+  ],
+  [
+   8,
+   58,
+   107,
+   108
+  ],
+  [
+   8,
+   58,
+   107,
+   110
+  ],
+  [
+   8,
+   58,
+   109,
+   113
+  ],
+  [
+   8,
+   58,
+   109,
+   121
+  ],
+  [
+   8,
+   62,
+   97,
+   107
+  ],
+  [
+   8,
+   62,
+   105,
+   107
+  ],
+  [
+   8,
+   62,
+   105,
+   109
+  ],
+  [
+   8,
+   97,
+   106,
+   124
+  ],
+  [
+   8,
+   97,
+   114,
+   124
+  ],
+  [
+   8,
+   106,
+   113,
+   124
+  ],
+  [
+   8,
+   106,
+   116,
+   121
+  ],
+  [
+   8,
+   110,
+   112,
+   113
+  ],
+  [
+   8,
+   110,
+   112,
+   121
+  ],
+  [
+   8,
+   110,
+   113,
+   120
+  ],
+  [
+   8,
+   110,
+   113,
+   121
+  ],
+  [
+   8,
+   110,
+   120,
+   121
+  ],
+  [
+   8,
+   113,
+   114,
+   124
+  ],
+  [
+   8,
+   113,
+   122,
+   124
+  ],
+  [
+   8,
+   114,
+   121,
+   124
+  ],
+  [
+   9,
+   10,
+   22,
+   107
+  ],
+  [
+   9,
+   10,
+   22,
+   109
+  ],
+  [
+   9,
+   10,
+   30,
+   107
+  ],
+  [
+   9,
+   10,
+   30,
+   109
+  ],
+  [
+   9,
+   10,
+   54,
+   107
+  ],
+  [
+   9,
+   10,
+   62,
+   77
+  ],
+  [
+   9,
+   10,
+   62,
+   97
+  ],
+  [
+   9,
+   10,
+   62,
+   105
+  ],
+  [
+   9,
+   10,
+   62,
+   107
+  ],
+  [
+   9,
+   10,
+   62,
+   109
+  ],
+  [
+   9,
+   14,
+   30,
+   107
+  ],
+  [
+   9,
+   30,
+   46,
+   107
+  ],
+  [
+   9,
+   30,
+   46,
+   109
+  ],
+  [
+   9,
+   30,
+   106,
+   109
+  ],
+  [
+   9,
+   33,
+   109,
+   122
+  ],
+  [
+   9,
+   41,
+   62,
+   108
+  ],
+  [
+   9,
+   41,
+   109,
+   122
+  ],
+  [
+   9,
+   41,
+   110,
+   113
+  ],
+  [
+   9,
+   41,
+   110,
+   121
+  ],
+  [
+   9,
+   42,
+   77,
+   122
+  ],
+  [
+   9,
+   42,
+   97,
+   124
+  ],
+  [
+   9,
+   42,
+   109,
+   122
+  ],
+  [
+   9,
+   42,
+   109,
+   124
+  ],
+  [
+   9,
+   43,
+   62,
+   108
+  ],
+  [
+   9,
+   43,
+   94,
+   108
+  ],
+  [
+   9,
+   43,
+   97,
+   124
+  ],
+  [
+   9,
+   43,
+   105,
+   124
+  ],
+  [
+   9,
+   43,
+   108,
+   121
+  ],
+  [
+   9,
+   43,
+   109,
+   112
+  ],
+  [
+   9,
+   43,
+   110,
+   121
+  ],
+  [
+   9,
+   48,
+   54,
+   122
+  ],
+  [
+   9,
+   48,
+   62,
+   122
+  ],
+  [
+   9,
+   50,
+   54,
+   122
+  ],
+  [
+   9,
+   50,
+   62,
+   122
+  ],
+  [
+   9,
+   54,
+   58,
+   122
+  ],
+  [
+   9,
+   54,
+   112,
+   122
+  ],
+  [
+   9,
+   54,
+   120,
+   122
+  ],
+  [
+   9,
+   58,
+   62,
+   122
+  ],
+  [
+   9,
+   62,
+   105,
+   108
+  ],
+  [
+   9,
+   62,
+   106,
+   109
+  ],
+  [
+   9,
+   62,
+   107,
+   108
+  ],
+  [
+   9,
+   62,
+   108,
+   109
+  ],
+  [
+   9,
+   62,
+   112,
+   120
+  ],
+  [
+   9,
+   62,
+   112,
+   122
+  ],
+  [
+   9,
+   62,
+   120,
+   122
+  ],
+  [
+   9,
+   97,
+   110,
+   113
+  ],
+  [
+   9,
+   106,
+   109,
+   121
+  ],
+  [
+   10,
+   14,
+   41,
+   121
+  ],
+  [
+   10,
+   14,
+   41,
+   122
+  ],
+  [
+   10,
+   14,
+   41,
+   124
+  ],
+  [
+   10,
+   14,
+   43,
+   121
+  ],
+  [
+   10,
+   14,
+   43,
+   122
+  ],
+  [
+   10,
+   14,
+   43,
+   124
+  ],
+  [
+   10,
+   14,
+   105,
+   121
+  ],
+  [
+   10,
+   14,
+   105,
+   122
+  ],
+  [
+   10,
+   14,
+   107,
+   112
+  ],
+  [
+   10,
+   14,
+   107,
+   121
+  ],
+  [
+   10,
+   14,
+   107,
+   122
+  ],
+  [
+   10,
+   14,
+   107,
+   124
+  ],
+  [
+   10,
+   22,
+   41,
+   109
+  ],
+  [
+   10,
+   22,
+   43,
+   107
+  ],
+  [
+   10,
+   22,
+   72,
+   121
+  ],
+  [
+   10,
+   22,
+   73,
+   107
+  ],
+  [
+   10,
+   22,
+   73,
+   124
+  ],
+  [
+   10,
+   22,
+   76,
+   109
+  ],
+  [
+   10,
+   22,
+   77,
+   107
+  ],
+  [
+   10,
+   22,
+   77,
+   109
+  ],
+  [
+   10,
+   22,
+   77,
+   110
+  ],
+  [
+   10,
+   22,
+   77,
+   122
+  ],
+  [
+   10,
+   22,
+   77,
+   124
+  ],
+  [
+   10,
+   22,
+   96,
+   109
+  ],
+  [
+   10,
+   22,
+   97,
+   107
+  ],
+  [
+   10,
+   22,
+   105,
+   107
+  ],
+  [
+   10,
+   22,
+   105,
+   109
+  ],
+  [
+   10,
+   22,
+   108,
+   109
+  ],
+  [
+   10,
+   22,
+   109,
+   110
+  ],
+  [
+   10,
+   22,
+   109,
+   112
+  ],
+  [
+   10,
+   22,
+   109,
+   124
+  ],
+  [
+   10,
+   22,
+   112,
+   121
+  ],
+  [
+   10,
+   22,
+   120,
+   121
+  ],
+  [
+   10,
+   22,
+   121,
+   122
+  ],
+  [
+   10,
+   30,
+   40,
+   121
+  ],
+  [
+   10,
+   30,
+   41,
+   109
+  ],
+  [
+   10,
+   30,
+   41,
+   122
+  ],
+  [
+   10,
+   30,
+   42,
+   121
+  ],
+  [
+   10,
+   30,
+   43,
+   107
+  ],
+  [
+   10,
+   30,
+   43,
+   122
+  ],
+  [
+   10,
+   30,
+   72,
+   121
+  ],
+  [
+   10,
+   30,
+   73,
+   107
+  ],
+  [
+   10,
+   30,
+   73,
+   110
+  ],
+  [
+   10,
+   30,
+   73,
+   122
+  ],
+  [
+   10,
+   30,
+   73,
+   124
+  ],
+  [
+   10,
+   30,
+   77,
+   109
+  ],
+  [
+   10,
+   30,
+   77,
+   110
+  ],
+  [
+   10,
+   30,
+   77,
+   122
+  ],
+  [
+   10,
+   30,
+   77,
+   124
+  ],
+  [
+   10,
+   30,
+   96,
+   109
+  ],
+  [
+   10,
+   30,
+   97,
+   107
+  ],
+  [
+   10,
+   30,
+   105,
+   107
+  ],
+  [
+   10,
+   30,
+   105,
+   109
+  ],
+  [
+   10,
+   30,
+   107,
+   112
+  ],
+  [
+   10,
+   30,
+   107,
+   120
+  ],
+  [
+   10,
+   30,
+   109,
+   112
+  ],
+  [
+   10,
+   30,
+   109,
+   120
+  ],
+  [
+   10,
+   30,
+   109,
+   122
+  ],
+  [
+   10,
+   34,
+   76,
+   121
+  ],
+  [
+   10,
+   34,
+   77,
+   122
+  ],
+  [
+   10,
+   34,
+   108,
+   121
+  ],
+  [
+   10,
+   34,
+   109,
+   122
+  ],
+  [
+   10,
+   40,
+   109,
+   121
+  ],
+  [
+   10,
+   104,
+   109,
+   121
+  ],
+  [
+   10,
+   108,
+   109,
+   113
+  ],
+  [
+   10,
+   108,
+   109,
+   121
+  ],
+  [
+   10,
+   109,
+   110,
+   112
+  ],
+  [
+   10,
+   109,
+   110,
+   120
+  ],
+  [
+   10,
+   109,
+   110,
+   122
+  ]
+ ]
+}

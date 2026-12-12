@@ -1,0 +1,243 @@
+"""Same-price rooted old-source cold closure; all new markers use ordinary-room comparisons plus bare repair."""
+from collections import Counter,defaultdict
+from functools import lru_cache
+from itertools import combinations,permutations
+
+def keep_role_masks(B,before):
+    """For each old card, return sharpened exact labelled viable mask."""
+    A=tuple(range(4))
+    N=len(B.ROSTERS)
+    ORD=B.ORD
+    U=(1<<ORD.bit_count())-1
+    assert U==ORD
+    KEYS=tuple(sorted(B.UN))
+    P=tuple((a,b,a|b) for a,b in combinations(KEYS,2) if not a&b)
+    ALL=tuple(range(ORD+1))
+    SIZES=tuple(tuple(q for q in ALL if q.bit_count()==k) for k in range(10))
+    HEADS=tuple(tuple(B.heads(q)) if q else () for q in ALL)
+    Z={z for a,b,z in P}
+    TAILS={z:tuple(q for q in ALL if q.bit_count()>=2 and not q&z) for z in Z}
+    room2=SIZES[2]
+    actoropts=tuple(tuple((i,s,t,6-i-s-t)
+                    for i,s,t in permutations(A,3) if a>>s&1 and b>>t&1)
+                    for a,b in ((a,b)for a in range(16)for b in range(16)))
+
+    def bits(m):
+        while m:
+            a=m&-m;m^=a;yield a
+
+    @lru_cache(maxsize=None)
+    def rank(row):
+        lo={a:a for a in SIZES[1]}
+        for a,b in permutations(SIZES[1],2):
+            if any((a|c)in row and (b|c)not in row for c in SIZES[1] if c not in (a,b)):
+                lo[a]|=b
+        for c in SIZES[1]:
+            for a in SIZES[1]:
+               if lo[a]&c:lo[a]|=lo[c]
+        assert not any(lo[a]&b and lo[b]&a for a,b in combinations(SIZES[1],2))
+        return tuple(lo[a] for a in SIZES[1]),tuple(sum(a for a in SIZES[1]if lo[a]&b)for b in SIZES[1])
+
+    @lru_cache(maxsize=12000)
+    def embed(hi,small,big):
+        if small&big==small:return True
+        if small.bit_count()>big.bit_count():return False
+        b=small&-small
+        return any(embed(hi,small^b,big^a)for a in bits(big&hi[b.bit_length()-1]))
+
+    @lru_cache(maxsize=8000)
+    def bankcap(hi,bank):
+        # All larger packets fail rank injection into a two-good physical bank.
+        return frozenset(q for q in room2 if embed(hi,q,bank))
+
+    @lru_cache(maxsize=6000)
+    def downclose(lo,seed):
+        seen=set(seed)
+        Q=list(seed)
+        while Q:
+            hi=Q.pop()
+            for b in bits(hi):
+                for x in bits(lo[b.bit_length()-1]&~hi):
+                    v=(hi^b)|x
+                    if v not in seen:
+                        seen.add(v);Q.append(v)
+        return frozenset(seen)
+
+    @lru_cache(maxsize=6000)
+    def all_down(order,Q):
+        seen=1<<Q
+        todo=[Q]
+        while todo:
+            q=todo.pop()
+            for a in bits(q):
+                tail=q^a
+                b=1<<tail
+                if not seen&b:seen|=b;todo.append(tail)
+                for u in bits(order[a.bit_length()-1]&~q):
+                    r=tail|u
+                    b=1<<r
+                    if not seen&b:seen|=b;todo.append(r)
+        return seen
+
+    cards=tuple(B.CARDS)
+    masks=tuple(before(q) for q in cards)
+    from array import array
+    role_code = "B" if len(cards)<=256 else "H"
+    ROLES=[array(role_code)for _ in range(N)]
+    for t,m in enumerate(masks):
+        for a,n in enumerate(m.to_bytes((N+7)//8,'little')):
+            for b in bits(n):ROLES[8*a+b.bit_length()-1].append(t)
+    delbits=[bytearray((N+7)//8)for _ in cards]
+    C=Counter()
+    for ix,book in enumerate(B.ROSTERS):
+        if not ROLES[ix]:continue
+        C['typed rosters']+=1
+        rows=(B.HOT,*book)
+        LO,HI=map(tuple,zip(*(rank(row)for row in rows)))
+        sponsors={p:sum(1<<i for i,row in enumerate(rows)if p in row)for p in room2}
+        possible=defaultdict(list)
+        for a,b,z in P:
+            ops=actoropts[16*sponsors[a]+sponsors[b]]
+            if ops:
+                banks=tuple((i,s,t,l,bankcap(HI[s],a),bankcap(HI[t],b))for i,s,t,l in ops)
+                for q in TAILS[z]:possible[q].extend(banks)
+        cold=[0]*len(ALL)
+        for q in SIZES[0]+SIZES[1]:cold[q]=15
+        for q in room2:cold[q]=15^sponsors[q]
+        eta_fits=[q for q in room2 if any(not i for i,*_ in possible[q])]
+        for k in (3,4,5):
+            direct=[[]for _ in A]
+            for q in SIZES[k]:
+                checked=0
+                for i,s,t,l,c1,c2 in possible[q]:
+                    if checked>>i&1:continue
+                    if all((cold[h]>>s&1 or h in c1)and (cold[h]>>t&1 or h in c2)
+                           for h in HEADS[q]):
+                        checked|=1<<i
+                        direct[i].append(q)
+                        if i==0:eta_fits.append(q)
+            for i in A:
+                for q in downclose(LO[i],tuple(direct[i])):cold[q]|=1<<i
+        @lru_cache(maxsize=None)
+        def can(U):
+            return any(q!=U and embed(HI[0],U,q)for q in eta_fits)
+        @lru_cache(maxsize=None)
+        def inherited(row,H,old):
+            return any(embed(HI[row],H,A)for Q in old for A in HEADS[Q])
+        @lru_cache(maxsize=None)
+        def hybrid(U,J,K):
+            for kept,other,old,switch in ((J,K,1,2),(K,J,2,1)):
+                if kept.bit_count()<=2:continue
+                for owner in (3,switch):
+                    for bank in rows[owner]:
+                        if kept&bank:continue
+                        # If old bare switches, its true old h automatically
+                        # bought all physical heads of kept at these prices.
+                        keep_cash=owner==3 or embed(HI[owner],other,bank)
+                        if not keep_cash and any(not(cold[h]>>owner&1 or embed(HI[owner],h,bank))
+                                            for h in HEADS[kept]):continue
+                        available=ORD^kept^bank
+                        if not embed(HI[0],U,available):continue
+                        t=available
+                        while t:
+                            if t!=U and t.bit_count()>=U.bit_count() and embed(HI[0],U,t):
+                                if all((cold[h]>>old&1 or embed(HI[old],h,kept)
+                                        or inherited(old,h,(U,other)))and
+                                       (cold[h]>>owner&1 or embed(HI[owner],h,bank)
+                                        or keep_cash and inherited(owner,h,(U,kept,other) if owner==3 else (U,kept)))
+                                       for h in HEADS[t]):
+                                    return True
+                            t=(t-1)&available
+            return False
+        @lru_cache(maxsize=1)
+        def fixed_floor():
+            R=[0]*4
+            for i in A:
+                for q in ALL:
+                    if cold[q]>>i&1:R[i]|=all_down(LO[i],q)
+            return tuple(R)
+        real_pair_cash=tuple(sum(1<<p for p in r) for r in rows)
+        def rooted(U,J,K):
+            old=(U,J,K,0)
+            warm=(real_pair_cash[0],real_pair_cash[1]|1<<J,real_pair_cash[2]|1<<K,real_pair_cash[3])
+            C0=list(fixed_floor())
+            for q in (U,*HEADS[J],*HEADS[K]):C0[0]|=all_down(LO[0],q)
+            for q in (*HEADS[U],*HEADS[J],*HEADS[K]):C0[3]|=all_down(LO[3],q)
+            if any(a&b for a,b in zip(C0,warm)):return 'old literal head floor contradiction'
+            def can_pay(i,Z,h):
+                return bool(C0[i]>>h&1 or embed(HI[i],h,Z)
+                    or i in (1,2)and embed(HI[i],old[i],Z)
+                    and inherited(i,h,tuple(old[a]for a in range(3)if a!=i)))
+            def ordinary(q,i,owners,skip_receiver):
+                rooms=((i,q),*owners)
+                return all(can_pay(s,L,h)for s,L in rooms if not(skip_receiver and s==i)
+                           for t,T in rooms if t!=s for h in HEADS[T])
+            def packets(M):
+                q=M
+                while q:
+                    if q.bit_count()>=2:yield q
+                    q=(q-1)&M
+            routes=[]
+            for T in packets(ORD^J^K):
+                for i in (0,3):routes.append((i,T,((1,J),(2,K))))
+            for D,kept in ((J,1),(K,2)):
+                if D.bit_count()==2:continue
+                for k in A:
+                    if k==kept:continue
+                    for P in rows[k]:
+                        if P&D:continue
+                        for q in packets(ORD^D^P):
+                            for i in A:
+                                if i not in (kept,k):routes.append((i,q,((kept,D),(k,P))))
+            # Strict monotone least fixed point. Cross-width newly certified
+            # heads are used only after being established, never as assumptions.
+            change=True
+            while change:
+                change=False
+                for i,q,owners in routes:
+                    if C0[i]>>q&1:continue
+                    if ordinary(q,i,owners,False):
+                        C0[i]|=all_down(LO[i],q)
+                        if C0[i]&warm[i]:return 'rooted marker contradiction'
+                        change=True
+            # The real designated W already buys all literal retained old
+            # continuers' heads and every atom. On a strict true improvement,
+            # its own outgoing comparisons require no marker-only assumption.
+            for i,q,owners in routes:
+                if i or q==U or not embed(HI[0],U,q):continue
+                if ordinary(q,0,owners,True):return 'rooted strict eta improvement'
+            # A context-free two-pair diagram may become usable for W only
+            # after already certified anchored marker comparisons.
+            for q,R0 in possible.items():
+                if q==U or not embed(HI[0],U,q):continue
+                for i,s,t,l,c1,c2 in R0:
+                    if i:continue
+                    if all((C0[s]>>h&1 or h in c1)and(C0[t]>>h&1 or h in c2)
+                           for h in HEADS[q]):return 'rooted strict eta improvement'
+            return None
+        for j in ROLES[ix]:
+            U,J,K,_=cards[j]
+            C['typed before']+=1
+            if cold[J]&2 or cold[K]&4:
+                C['removed: old true funded room cold']+=1
+            else:
+                S=ORD^J^K
+                if all((cold[h]&2 or embed(HI[1],h,J) or inherited(1,h,(U,K)))and
+                       (cold[h]&4 or embed(HI[2],h,K) or inherited(2,h,(U,J))) for h in HEADS[S]):
+                    C['removed: true literal append']+=1
+                elif can(U):
+                    C['removed: true eta stock/complete']+=1
+                elif hybrid(U,J,K):
+                    C['removed: keep one actual old wide continuer']+=1
+                else:
+                    stop=rooted(U,J,K)
+                    if not stop:
+                        C['kept']+=1
+                        continue
+                    C[stop]+=1
+            delbits[j][ix//8]|=1<<(ix%8)
+        if ix and ix%4096==0: print("Ranked verified roster prefix",ix,flush=True)
+    result=tuple(m & ~int.from_bytes(b,"little") for m,b in zip(masks,delbits))
+    assert sum(m.bit_count()for m in result)==C['kept']
+    return result,dict(C)
+

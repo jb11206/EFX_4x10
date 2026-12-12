@@ -1,0 +1,73 @@
+{
+  "archive_sha256": [
+    "046736e7ff63c36765ebcdba3ca36e07e7d79f3ed8442ef84ee1aa2cecd5e79b",
+    "76c8c7f34ad7d7bf9a6b0165de7bb8fc4af23f25b965ea5d319b2d98269600d1"
+  ],
+  "complete_rooted_replay": {
+    "cancellations": 125492,
+    "charts": 525,
+    "rup": 207849
+  },
+  "log_sha256": [
+    "da1fd8a4ddb03c9737a99f5f36171322e1a538094fd741eb633cc46b2e1cac75",
+    "74f590a73b4b2c3f244e29858d35fc532cbf1087ac54dbbea6dfa4c5de43ad97"
+  ],
+  "necessary_rooted": {
+    "cancellations": 125478,
+    "charts": 521,
+    "rup": 207572
+  },
+  "rooted_tapes": {
+    "rooted11-tight-exact.tar.xz": [
+      382,
+      66104,
+      115191
+    ],
+    "rooted12-13-centred-tight-exact.tar.xz": [
+      87,
+      28600,
+      48193
+    ],
+    "rooted12-lower-split-tight-exact.tar.xz": [
+      24,
+      921,
+      3236
+    ],
+    "rooted12-mixed-qpool-exact.tar.xz": [
+      1,
+      910,
+      1211
+    ],
+    "rooted12-three-lower-split-all-exact.tar.xz": [
+      11,
+      5402,
+      7362
+    ],
+    "rooted13-two-hole-qpool-exact.tar.xz": [
+      1,
+      645,
+      824
+    ],
+    "rooted13-whole-miss-tight-exact.tar.xz": [
+      8,
+      6373,
+      8873
+    ],
+    "rooted14-15-tight-exact.tar.xz": [
+      11,
+      16537,
+      22959
+    ]
+  },
+  "scope": "Numerical replay only; mathematical source licences and theorem joins are separate.",
+  "shifted_first_clique": {
+    "cancellations": 9962,
+    "charts": 5,
+    "rup": 15413
+  },
+  "superseded_splitw2": {
+    "cancellations": 14,
+    "charts": 4,
+    "rup": 277
+  }
+}

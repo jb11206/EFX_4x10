@@ -1,0 +1,65 @@
+{
+  "archive": "PRO087-COMPLETE-TERMINALS.tgz",
+  "archive_bytes": 1560389,
+  "archive_sha256": "4d68d62f8a423614c3dc161fcb4144d283fb10100629c0e07bbe2a1a8d74c062",
+  "complete_original_leaf": true,
+  "file_count": 145,
+  "parts": [
+    {
+      "bytes": 180000,
+      "file": "PRO087-COMPLETE-TERMINALS.tgz.part-000",
+      "git_blob_sha": "1c6ce9240cda6852497e4011e1d747a20a75786f",
+      "sha256": "e6ae64f69e060cd2e797743b2ec1c461cb041acf81b7eab43216706a01052dae"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-COMPLETE-TERMINALS.tgz.part-001",
+      "git_blob_sha": "f5c892b8e44e8f66fb6ae272980744d5c5ab7aeb",
+      "sha256": "f8d9371362722fe4cd1651d809bb6def6aac96d425fda0e7f1b8593e4dda98bd"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-COMPLETE-TERMINALS.tgz.part-002",
+      "git_blob_sha": "ed39e96f3f6e6b7ca1cc3b3fbeb26a9419718fb2",
+      "sha256": "188e52490ee2621b59c191a1593d04eb2cdb4487fa0a9f317f8b4b17a4b94af9"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-COMPLETE-TERMINALS.tgz.part-003",
+      "git_blob_sha": "fe71035fb9bdd7344d7fbc4fc6b63c3119385228",
+      "sha256": "59910cc347179db82bd7dcc5963c1c44228732bc7ae115179b8b99b8ce3dc2d4"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-COMPLETE-TERMINALS.tgz.part-004",
+      "git_blob_sha": "38adfca44bf4bd05470f38cc66ec960f610a3432",
+      "sha256": "dd522f9251b408801b064ddbc6826f1baa4336cd0e6df1d4c9f14f3907f8419b"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-COMPLETE-TERMINALS.tgz.part-005",
+      "git_blob_sha": "c3d8c37f6f86acbdcd34f8e59e746b5062f68de7",
+      "sha256": "298632cc520fe0972fd385ce812169c1ab477c197c61478ad339cb755feea1af"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-COMPLETE-TERMINALS.tgz.part-006",
+      "git_blob_sha": "c1ad7db8dc68a531273c9461a6f1a8fb0f131e5a",
+      "sha256": "783ae7e84de804bcda4a3598bf140fe593532fce40f38c719d399dcdc1645066"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-COMPLETE-TERMINALS.tgz.part-007",
+      "git_blob_sha": "c930fabbc6c8d3cf0f599d5e50d73f9ea555f09e",
+      "sha256": "72a50b518e8800a9ee4c1d9e1f4906801bdf266e22b51bfb5074f9fe515fb671"
+    },
+    {
+      "bytes": 120389,
+      "file": "PRO087-COMPLETE-TERMINALS.tgz.part-008",
+      "git_blob_sha": "74cff1e2a0dc44b166a026c9b90e0d4b8871e6f8",
+      "sha256": "37874368f1256ec030e16960d540c2ba49900b1ea1e3f61997574d8832d60788"
+    }
+  ],
+  "reassembly": "Concatenate these binary parts in listed order, verify archive_sha256, and extract the gzip tar archive.",
+  "schema": 1
+}

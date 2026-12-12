@@ -1,0 +1,32 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Paw bridged to a wedge",
+  "id": "G28",
+  "mathematical_archive_sha256": "42d9f4afafb40c1f91593760fab699bc7c51ee87d6c950a261562aafbdf18cd9",
+  "members_scanned_recursively": 643,
+  "original_upstream_archive_sha256": "ebd23a4444fd2c239ca556e5995ca8f21afe10f2769e4d64963442ef3ea40d15",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "6e2600000137f21e64ebe89798e2d358fcb41323708175f65c783399c41c7561"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-001",
+      "sha256": "f6e8cfe06725b0ce6f6dd898cd1273163e8eed93e818f61b702765cafe4764ea"
+    },
+    {
+      "bytes": 742953,
+      "file": "part-002",
+      "sha256": "83133fbe8fab6198b32e98b181b1812b5976555f9ac1958492ebbf96d06ebbc4"
+    }
+  ],
+  "physical_key": "04 14 25 35 36 46 56",
+  "stdout_sha256": "c7b88cf0b2077aeb9ca08074ce2acaf8db40528e8f22813865db6fbc1cc00009"
+}

@@ -1,0 +1,47 @@
+{
+  "command_stages": [
+    [
+      "sh",
+      "replay.sh"
+    ],
+    [
+      "python3",
+      "-I",
+      "-B",
+      "-S",
+      "@reader/g06-support.py",
+      ".",
+      "@tmp",
+      "all"
+    ]
+  ],
+  "graph_name": "Adjacent centres with three common leaves",
+  "id": "G06",
+  "mathematical_archive_sha256": "c3a5d08d9bea4b07d42a517ec0b195d3baff91fd83a623805411741bdfc575be",
+  "members_scanned_recursively": 174,
+  "original_upstream_archive_sha256": "c3a5d08d9bea4b07d42a517ec0b195d3baff91fd83a623805411741bdfc575be",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "16073c16abb78609827466627e1efde6cf99ab1e3e01d1778a6149117b5c27a2"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-001",
+      "sha256": "5c54dcdd55d5bbb7d280607da50a227d16fce9dc6c142de66c2963892606cc00"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-002",
+      "sha256": "15a9af9c1740e66b0e96ca496e0f8f98d8ac7fd9055ff838fae543a97cb337bb"
+    },
+    {
+      "bytes": 574732,
+      "file": "part-003",
+      "sha256": "fa692f86182c9e4acdf10d1bfe8ac51a4e0fb596c31e30ee0ab62f2b9ea2c690"
+    }
+  ],
+  "physical_key": "03 04 13 14 23 24 34",
+  "stdout_sha256": "911d14115328a2e33c1ef7b5495323db823a6177e9e9120cf18931a5f8edca80"
+}

@@ -1,0 +1,116 @@
+{
+  "bytes": 8368568,
+  "file": "W54-h5-F-rotated-reader.tar.xz",
+  "original_keys": 264,
+  "parts": [
+    {
+      "bytes": 480000,
+      "i": 0,
+      "name": "000.b64",
+      "sha256": "ae1982a70f64e72b17e176138bd621aaf8620d0f780f9d5ef04c5160ec7de040"
+    },
+    {
+      "bytes": 480000,
+      "i": 1,
+      "name": "001.b64",
+      "sha256": "1cdf15b4c3569ae35d8c6d9f66bb81ddba6f12f6b17842402feea6c8fde7697c"
+    },
+    {
+      "bytes": 480000,
+      "i": 2,
+      "name": "002.b64",
+      "sha256": "48c58330e2cb4fa9bc15f45655bd923175b671bdd405c14f06edeed35f4abecb"
+    },
+    {
+      "bytes": 480000,
+      "i": 3,
+      "name": "003.b64",
+      "sha256": "6743d61e2d74639b2ecc865cf1ede0ec9d13d6d67ff11de4f0e4df6d9b2e57ca"
+    },
+    {
+      "bytes": 480000,
+      "i": 4,
+      "name": "004.b64",
+      "sha256": "e431b7672dabcf710ed30aa41677cf0c99421320a29d128b4bae181bb60d1143"
+    },
+    {
+      "bytes": 480000,
+      "i": 5,
+      "name": "005.b64",
+      "sha256": "dd49282706148aee74767e1d12a5faab74993c1698bd3799cc7cf34d58c57c7c"
+    },
+    {
+      "bytes": 480000,
+      "i": 6,
+      "name": "006.b64",
+      "sha256": "47e0303ab180500fd7be3abd28b24801aaa2dbee5578311ce580d59c3d59dd66"
+    },
+    {
+      "bytes": 480000,
+      "i": 7,
+      "name": "007.b64",
+      "sha256": "6c7553bc6bd0b3ff68aaee8dd4518265d744edcd691cb4c6ebb1c4d06fe69932"
+    },
+    {
+      "bytes": 480000,
+      "i": 8,
+      "name": "008.b64",
+      "sha256": "0ad911d6c4637ba26933becd1aaacd9a0457de09ba9206a9167a14d813fe77e2"
+    },
+    {
+      "bytes": 480000,
+      "i": 9,
+      "name": "009.b64",
+      "sha256": "5c46a13b7d10933d32973442563f5ad003719c06653e20a50cfa4150ecd41ad9"
+    },
+    {
+      "bytes": 480000,
+      "i": 10,
+      "name": "010.b64",
+      "sha256": "272da0abb8b1960c1bdf8fed95d96e9cf55572203e9631dd3aa96ee97ae35bc6"
+    },
+    {
+      "bytes": 480000,
+      "i": 11,
+      "name": "011.b64",
+      "sha256": "67229d1fc84e643d0cab63b2c30f2cde4a4770cef026a3730b62964417c772a8"
+    },
+    {
+      "bytes": 480000,
+      "i": 12,
+      "name": "012.b64",
+      "sha256": "9846e02c04b7d08b8b8dd9c7bee5e7523c47438825bade683fa15199252fe55d"
+    },
+    {
+      "bytes": 480000,
+      "i": 13,
+      "name": "013.b64",
+      "sha256": "3c965e99c5902fbe900d385c0858803604f1ac1977604c89b8bc6fd37a71f2ed"
+    },
+    {
+      "bytes": 480000,
+      "i": 14,
+      "name": "014.b64",
+      "sha256": "98d6125831168b7cd2f1da54589e637594221e184fb61f879b57465ddd68b7d2"
+    },
+    {
+      "bytes": 480000,
+      "i": 15,
+      "name": "015.b64",
+      "sha256": "608fb146249966abd02a8367a4c6133f4b7b34bc85e3ac9315732e40748e284e"
+    },
+    {
+      "bytes": 480000,
+      "i": 16,
+      "name": "016.b64",
+      "sha256": "1717a5f1f29b14f72c9586318b7750f438de71b722f1b2485eb8f67ccdf4c667"
+    },
+    {
+      "bytes": 208568,
+      "i": 17,
+      "name": "017.b64",
+      "sha256": "b04bd092b73e33473b6b602d851a34ce2ae734be02b8f00f4dd340b03dd1913a"
+    }
+  ],
+  "sha256": "63d21f240e3838cff764a8a0d24458b27ef7daea188fd4fbbac0669e363479a4"
+}

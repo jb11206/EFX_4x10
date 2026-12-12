@@ -1,0 +1,7 @@
+# Standalone Worksheet 55 original-price audit
+
+From the root of this distribution run `python3 -ISB replay-w55-whole.py NEW-OUTPUT` (Python 3.12 or newer, a local C++17 compiler and xz with multithread stream support). The destination must be new and outside the distribution. No network access, online service, optional discovery solver, Lean or prior private repository is needed.
+
+All 113 inherited membership inputs are ordinary inspectable files. Their canonical container is `manuscript-drafts/replay-w55-whole/membership-readable-inputs.tar.xz` (SHA-256 cc26e96fa72a645dd49106b3cc32ff163d15dac01ef234e68e5ba51072cf8f1f). The local reader restores the previous transport only, inserting two unchanged directory headers and re-encoding the exact already-inspectable gzip JSON as one Base64 line. The reconstructed historical stream must match SHA-256 dfc44b691762f113ea9aca3fb5428a4c32db8db2ca1ded6d54c9d56119f63484 before any original program uses it. The mathematical inputs, fixed native verifiers and their expected digests are unchanged.
+
+The cold result is `NEW-OUTPUT/summary.json`. The full original key and native-proof ledger is `NEW-OUTPUT/native-results/all-84920-original-keys-and-licences.json`. The native commands and their arguments, including actual source prices and physical deletions, are described in the component READMEs. The whole-W55 conclusion is conditional on the W2/W3 source reduction described in `manuscript-drafts/replay-w55-whole/README.md`, and it is not the unrestricted four-agent theorem.

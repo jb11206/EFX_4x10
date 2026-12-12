@@ -1,0 +1,136 @@
+{
+  "diamond_assigned_to_other_worksheets": 191,
+  "diamond_matched_originals": 2218,
+  "diamond_partition": [
+    {
+      "keys": 577,
+      "role": "all-ready historical",
+      "sha256_sorted_physical_keys": "460f4bf5a21b46f5137333e3623ca616777a791f64e189f572d9a2996cd057d1"
+    },
+    {
+      "keys": 631,
+      "role": "marked designated",
+      "sha256_sorted_physical_keys": "c00d21d87ed754b86c45482c665077ed0d3764ffcc9981207de24f6059e4584f"
+    },
+    {
+      "keys": 7,
+      "role": "earlier seven",
+      "sha256_sorted_physical_keys": "f604c14de9b9b5ff936596a89ba0fca16c73bdbb459daea44f2fbb7eaf043f25"
+    },
+    {
+      "keys": 330,
+      "role": "pure-four 330",
+      "sha256_sorted_physical_keys": "14e14e4cdd3ac5db7367d7f3b72dda290f208361914cf268fd2425a7ae2cf6af"
+    },
+    {
+      "keys": 627,
+      "role": "extra true full nominee",
+      "sha256_sorted_physical_keys": "7485bb8cc3cdb32b7866489c9c521ca7d6d941772c3bfa89f22611aeb93d5379"
+    },
+    {
+      "keys": 30,
+      "role": "double/no-full",
+      "sha256_sorted_physical_keys": "fd21d72e79f941790b77fdde432edd6e1e0e37ee106ec63bfe002e4d7ce4ce59"
+    },
+    {
+      "keys": 14,
+      "role": "double/one-full",
+      "sha256_sorted_physical_keys": "3740a8ebf71c5f9c688778385c31e874f72bd12c0564447daf6c24c371d50585"
+    },
+    {
+      "keys": 2,
+      "role": "double/two-full",
+      "sha256_sorted_physical_keys": "b7f676f77e858d2fa47f636630ad12faf7a7966d06ef480913eee2c21e4e7a2d"
+    }
+  ],
+  "diamond_total": 2411,
+  "earlier_outputs": {
+    "results/W36/summary.json": "27e23bd5e86ab45fe77e8ba42f8cf64709ea315c64b48271c0d215fd927c0399",
+    "results/double/original-key-sets.json": "432ff998dd47b99f6f9a510115c780fcba96ddc92e41a4571a09d382a12c7180",
+    "results/double/summary.json": "b57cb663e37b8cbd1196348cd81bcc495b56c64d3f10f17d0dd1c6533713815b",
+    "results/exchange/original-key-sets.json": "19d39df8bbefc76768520d38add4e1153348c2589063c0ab1f1ae761ed59c5f5",
+    "results/exchange/summary.json": "aeff1a7ea4afabfa23e5f29975d9c1b261cb640731000692749a22ba941cad57",
+    "results/geometry/outputs.json": "1f7244ad1012001432546ab5aeb344b22800d909c04cd3395c9d9f6081871902",
+    "results/geometry/shapes.json": "971473de1c48132ddd2d9fdb0de23403ff7e08e4a91f4f2ce84f35f517ebe7e3",
+    "results/joined/early/summary.json": "5a3c6dd1f03360bda17b4ea64a7d29dffc4fb03b9f03f263153c3910aa709312",
+    "results/joined/late/original-key-sets.json": "ddcbcfa4097483a231814022afd611de8a2cae5a241f04f030c8e88b9867719b",
+    "results/joined/late/summary.json": "62ac9dd63b0806e85ee5ceb63585a465f96e407258665e535f37bd18cd84b301",
+    "results/joined/native/dispatch/original-key-sets.json": "e85d7b1920dbb287db5e991a237b6aa23092863779f17058cccdb5b854c9b935",
+    "results/joined/native/dispatch/summary.json": "c506c9b3dcdddffd4fdc510cb1da88ac65eea02f86ac8b49b7aa3fd302fabc15",
+    "results/joined/native/original-key-sets.json": "6e46daabaed53b2c6b8ff8531051b3cd9dfd9b573b31cfc748d13bc73b3d1ace",
+    "results/joined/native/summary.json": "cb5255897fbf7c36d04128c3adb658b3e6c81517d74c8440f7d4ca97ba155eb4",
+    "results/joined/original-key-sets.json": "59b125d7cea1c9a9cb535548c5e433ac681fab5cd987096ed633c322ad9bbc32",
+    "results/joined/repaired/summary.json": "fe66dac9fd18315ebb6be5aa5ab38221c0af1a08f9c4bec7cc071765fc387479",
+    "results/joined/summary.json": "ec574bb552bc1d50ea430d8cd96c6012a0ff917c86ee2a5257dfb2b64a2ede8c",
+    "results/two/original-key-sets.json": "f0e993893faa8c466ed2fe5ea2f9627acc526fe610e78975fead0783c04ecf2e",
+    "results/two/summary.json": "49aa97ed534c37477d3b9d404bcb2a7e68aea0047c21a690462de1eefaba4285"
+  },
+  "geometries": 15,
+  "geometry_suite_outputs": 13,
+  "independent_joined_predecessor": {
+    "earliest": {
+      "count": 303,
+      "physical_keys_sha256": "1a64e383fd87cb3d9c0348323de2ad1ced7d190acab8815a0d88086ffed4907a"
+    },
+    "final_three": {
+      "count": 3,
+      "physical_keys_sha256": "28728083c66bdc7d0a6cfe4eb277714330c36134e4af3bb1eda382feaff2bef8"
+    },
+    "native_hands": {
+      "count": 36,
+      "physical_keys_sha256": "48abce12fc55d0b1f694356d0e46892c9aa0a7eaf9fe4751ab6bab2598f3978d"
+    },
+    "preceding": {
+      "count": 60,
+      "physical_keys_sha256": "9f3e07e28559519c5543d38001a852d82fef67f84a5ba6b0cb53304e43d59c79"
+    },
+    "rank_shift": {
+      "count": 130,
+      "physical_keys_sha256": "d20d996e15beac9602adabeb27544d621b89a1750d9e9b5dda4510a48aa80a66"
+    },
+    "roles": {
+      "count": 3,
+      "physical_keys_sha256": "09f9d8fbe7ea09b1c093c49261cd9530a5779948a6e7331be90102e5d146c853"
+    },
+    "subsequent": {
+      "count": 27,
+      "physical_keys_sha256": "0831462a2c5fd7a4f03487cb9b701ae636688872d754d0b2eff70dab7e450c3f"
+    }
+  },
+  "new_W36_native_run_claimed": false,
+  "source_equivalence_verifies_prior_result_not_how_a_new_reader_runs": true,
+  "two_active_originals": {
+    "elsewhere": 51,
+    "here": 29,
+    "total": 80
+  },
+  "two_unmatched_hand_originals": [
+    [
+      0,
+      1,
+      1,
+      31
+    ],
+    [
+      1,
+      1,
+      1,
+      31
+    ]
+  ],
+  "type": "Previously earned conditional W36 result; not a new run",
+  "unrestricted_EFX_conclusion": false,
+  "whole_earlier_run": {
+    "exited_successfully": true,
+    "historical_workspaces_masked": true,
+    "mathematical_output": {
+      "bytes": 807,
+      "git_blob": "b2b85dc454153fe9246ffe31fb62f3bdd85b781d",
+      "sha256": "27e23bd5e86ab45fe77e8ba42f8cf64709ea315c64b48271c0d215fd927c0399"
+    },
+    "network_denied": true,
+    "original_execution_record_sha256": "e347052b59eff342d2de4ad280aa112b71672437d9e36d442eb41aabb04c32d0",
+    "source_read_only": true
+  },
+  "worksheet_numbers_outside_this_case_are_not_proved_here": true
+}

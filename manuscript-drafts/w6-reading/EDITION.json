@@ -1,0 +1,544 @@
+{
+  "checks_this_edition": {
+    "all_input_manifests_and_ordinary_paths_checked": true,
+    "expanded_complement_links": 227,
+    "expanded_star_links": 26,
+    "native_complement_merges": 0,
+    "price_replay": false
+  },
+  "complement": {
+    "archive_sha256": "bda66083945db5561948fec3bd7769607054c58b1523cacbb2fb879fb46d6938",
+    "historical_archive_sha256": "8e5e11027460d1f232ee8250538af9cc5815336bba6d7921f2bcf1dc8f647111",
+    "manifest_rebindings": [
+      {
+        "documentation_path": "0016/PRO06-0016-STAR-TRIANGLE-CLOSED-20261206/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md",
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "manifest": "0016/PRO06-0016-STAR-TRIANGLE-CLOSED-20261206/SHA256SUMS-0016",
+        "reading_sha256": "069d84513bdaf67b40a43ce6622c2c81058e9d01c89bb51594c61f636d488a26"
+      },
+      {
+        "documentation_path": "0035/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md",
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "manifest": "0035/SHA256SUMS-0035-STAR",
+        "reading_sha256": "b51d8a863db2ac397b85bff46e52718a0092d83956818f56fd2b9282492ea89c"
+      },
+      {
+        "documentation_path": "final-p4-pair/p4-0124-0126-complete/p4-0124-0126-complete/README.md",
+        "historical_sha256": "abe83323f7b2240255c28f91068d8c73f954fd5eb2964d1eb3b2e6ae3011beba",
+        "manifest": "final-p4-pair/p4-0124-0126-complete/p4-0124-0126-complete/SHA256SUMS",
+        "reading_sha256": "d727875ba6461a11adc71d03b33f93d90a4db50fc35fbc52f593828f5a1967dc"
+      },
+      {
+        "documentation_path": "fork-last-0134/terminal-proof/terminal-proof/README.md",
+        "historical_sha256": "541a75855598c56cb6d1fe6f9817383dd077e3d42f01a584d49c3720172ab852",
+        "manifest": "fork-last-0134/terminal-proof/terminal-proof/SHA256SUMS",
+        "reading_sha256": "f2d491476c1bb499d306b3afbd5e2b228386a8fb789f756b67e70b9a00732661"
+      },
+      {
+        "documentation_path": "fork/PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206/PRO06-EXACT-THREE-FORK-WHOLE-JOIN.md",
+        "historical_sha256": "2828bfb99c3b731321185b97be66025afe891904937a664306ed10f3f7667bb2",
+        "manifest": "fork/PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206/SHA256SUMS-FORK-WHOLE",
+        "reading_sha256": "d8f1e53c80826c545ad264a9c27c20326276d595e71d4c9b20059b791a921927"
+      },
+      {
+        "documentation_path": "fork/PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206/PRO06-FORK-0034-CLOSED.md",
+        "historical_sha256": "bceaa42a2c14bed18946ab5e0483324c18bec1f8627147a45fe6af9c27183397",
+        "manifest": "fork/PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206/SHA256SUMS-FORK-WHOLE",
+        "reading_sha256": "9a890d0731906053335df576638a636c7d6dc681563bf66fd44774318e4cca75"
+      },
+      {
+        "documentation_path": "p4-0236-complete/p4-0236-complete/p4-0236-complete/README.md",
+        "historical_sha256": "a300fe774a3a1369fad591fe7f611a4895f37b1e1cc3ca759952efcb2aec7498",
+        "manifest": "p4-0236-complete/p4-0236-complete/p4-0236-complete/SHA256SUMS",
+        "reading_sha256": "0454575c07b3d85df4dd740d487f26ef38e71f001ae0d382af39b4555ef57093"
+      },
+      {
+        "documentation_path": "p4-single-sponsor-three-closed/p4-three-charts/p4-1224-complete/README.md",
+        "historical_sha256": "ee076cc6c0f09d9d0526da40bde5da0f3489083374ab2e74c95bd94c2c71940f",
+        "manifest": "p4-single-sponsor-three-closed/p4-three-charts/p4-1224-complete/SHA256SUMS",
+        "reading_sha256": "51112b3c2e05234f9be093c05564b5d25bf2b291a2c35d30ab40fc2c8871cf14"
+      },
+      {
+        "documentation_path": "p4-single-sponsor-three-closed/p4-three-charts/p4-1226-complete/README.md",
+        "historical_sha256": "06f8132073503a75d3db0df9287e90ea23df1714a28119f2d6e6559f8f82b8f9",
+        "manifest": "p4-single-sponsor-three-closed/p4-three-charts/p4-1226-complete/SHA256SUMS",
+        "reading_sha256": "4e9f524a4ee49a82ff83c64905222dd1be3c0811f24e47a6c90c4f6bd82e1246"
+      },
+      {
+        "documentation_path": "p4-single-sponsor-three-closed/p4-three-charts/p4-2236-complete/README.md",
+        "historical_sha256": "fc593c7895e43c0d270f272916c1186be778aeb18ad231ff4ca86cc8be90698a",
+        "manifest": "p4-single-sponsor-three-closed/p4-three-charts/p4-2236-complete/SHA256SUMS",
+        "reading_sha256": "6bf3f34fc6898665ce7c1b816f6b913efd3798212ac57a19d20040806ca4a82e"
+      },
+      {
+        "documentation_path": "p42/p4-two-active-complete/p4-two-active-complete/README.md",
+        "historical_sha256": "e944b60a3821f280bdc29f493a4c6cb970c07e9ab7193867ba6740736574b2df",
+        "manifest": "p42/p4-two-active-complete/p4-two-active-complete/SHA256SUMS",
+        "reading_sha256": "7b20c580088289267c763047b4b1a2704f64ecebcdd96fc7f0eda0ecaf17ec47"
+      },
+      {
+        "documentation_path": "tri/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL.md",
+        "historical_sha256": "2e987e01d1cb660aae140a014d9ddc365871a9f6b19a493b7800d93d27b3d7ab",
+        "manifest": "tri/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206/SHA256SUMS",
+        "reading_sha256": "91ffa4715068f5ab2e459c0a4c43e20ad995577545126b527d04f3b4a2aeb649"
+      },
+      {
+        "documentation_path": "tri/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md",
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "manifest": "tri/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206/SHA256SUMS",
+        "reading_sha256": "069d84513bdaf67b40a43ce6622c2c81058e9d01c89bb51594c61f636d488a26"
+      },
+      {
+        "documentation_path": "tri/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL.md",
+        "historical_sha256": "2e987e01d1cb660aae140a014d9ddc365871a9f6b19a493b7800d93d27b3d7ab",
+        "manifest": "tri/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206/SHA256SUMS",
+        "reading_sha256": "91ffa4715068f5ab2e459c0a4c43e20ad995577545126b527d04f3b4a2aeb649"
+      },
+      {
+        "documentation_path": "tri/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md",
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "manifest": "tri/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206/SHA256SUMS",
+        "reading_sha256": "069d84513bdaf67b40a43ce6622c2c81058e9d01c89bb51594c61f636d488a26"
+      },
+      {
+        "documentation_path": "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/PRO06-EXACT-THREE-TRIANGLE-WHOLE-JOIN.md",
+        "historical_sha256": "eeb29fc20b18c7933aa251e0fcd72dc95dd4c18757a45e0d66c6b182e5da6b19",
+        "manifest": "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/SHA256SUMS-WHOLE-SOLE",
+        "reading_sha256": "858609d8cbcec406e62f7b46f2da74a722cc6068a0fb9444616c60d2fad54a26"
+      },
+      {
+        "documentation_path": "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/PRO06-TRIANGLE-SOLE-PAYERS-ORIGINAL-SOURCE.md",
+        "historical_sha256": "20675ff7c605ccf28d6aae5778613a6bbaa6f3d83d6b55c4b64a30ed5e307eeb",
+        "manifest": "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/SHA256SUMS-WHOLE-SOLE",
+        "reading_sha256": "1a5e7e7b7c86c2faf7e8f1c2968530d773bf1c1d5350b61bf749b9eb7a214924"
+      },
+      {
+        "documentation_path": "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md",
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "manifest": "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/SHA256SUMS-WHOLE-SOLE",
+        "reading_sha256": "069d84513bdaf67b40a43ce6622c2c81058e9d01c89bb51594c61f636d488a26"
+      }
+    ],
+    "manifest_rows": 1701,
+    "new_count": 1812,
+    "new_distinct_bodies": 1533,
+    "old_count": 1806,
+    "old_distinct_bodies": 1526,
+    "parts": {
+      "w6.part000": "f061b6a7f2bda3a9535eee51769bbc861ac7ee5a6daa4acef9848c7d95b13340",
+      "w6.part001": "6c3f8794013553eb3942f0403e9bd5b80d326cb8e7bf5cc865426b04b0fc518c",
+      "w6.part002": "bd7dc2d8382cefb42ae9932f9954df5e058ceec4aabb117d9755e0e9f2524b5f",
+      "w6.part003": "5d46da460ff33e1c4374e3d2c964d30b8a4bded770723726270573c82add2edf",
+      "w6.part004": "a51e39f873aaed2019d7294f4eeee84c2dbcba5abf6c5491e9e94759abe1a7b3",
+      "w6.part005": "a4092f5e74f8cfa8e0fb5ad30dd107eec7b188b9523d3c1443ab63be0812abae",
+      "w6.part006": "ec121f73493b3884198977380fa55af7a553dd08a3d1e911267db43a26d376b5",
+      "w6.part007": "1a9a439ae00b5333f33291685632c5d4b5a67fd6bd03109da271adf77be1ccba",
+      "w6.part008": "48c647bca8f6c300e0e479370ae2e8fca91dda449a13dca5f220040144e10161",
+      "w6.part009": "6cff1e847ae84a2f5e22e0d3ef02333b87f6c8960c0e369b2a35d455c22e2ada",
+      "w6.part010": "a91482e497055cae4509be05194014c7fdd7215436355511c8612614a224a72b",
+      "w6.part011": "77a85e1c1565ba879ca7faa600220e157d4251ed0b010880206cd3b498fc7096",
+      "w6.part012": "6f498db7a1aac3ab141e12d95aa493c6846be96f8e3ec6da297609a2d700cf5f",
+      "w6.part013": "ac55fb80fb82f1935a9d3537e9ad4534dd0ce44a58ff5ff991af885f3a45a362",
+      "w6.part014": "6a25ae05c00a97accee9d2f9d94ffbe82ccaa95205385e1900397b9ff72812af",
+      "w6.part015": "5ff26dbf48e6d21d3ee05c8531960431cd8782e54cacbf54c6f75babbc72cda0",
+      "w6.part016": "347e2db1faf46659c4f1a57724e803bb9830cf08fdeecbdb3891ff225ef9125a",
+      "w6.part017": "c1630fd5b44c106e6283acb7fbc8cc6d05cd5da1883748a5ac17f44f9828c9b2",
+      "w6.part018": "3877c0351779e4b9bbc6a64516922c75125c012eea06948b41404e2898656f91",
+      "w6.part019": "96449934c2d69d1349ebff4fef5121f15bb69027e5c7e85e65262059c3990b0a",
+      "w6.part020": "a0dcd805927dd64790eb210cba5dff014bd2a53fb4b1f299829b35e081e53e04",
+      "w6.part021": "50450b8d84b43976e79b5cd40dba2af2b9fd0349fbb1d42d678abd67bcb1a899",
+      "w6.part022": "c4b39df8f32ead7248faeee2ad0940d79ed813ad29e3722f62812b48a09c4674",
+      "w6.part023": "69ca39a77862bb93964b97894e9e9e5ff8780b3d33566c7628fb900d1126574b",
+      "w6.part024": "89754253b1bcef312e287894ab4d0128bcaafd101ec8b9b9339d5a4eb34c8455",
+      "w6.part025": "8cb333a6145fd8602d5f2935269124056e147667570c779342427e2aa17eb5fa",
+      "w6.part026": "3893a43639f31bf1ed37ac5b9ec9b04e155dba5c0cb7a4f11dbcfb3316074240",
+      "w6.part027": "48593880d0aa1f58063b84fa8914b1003224f08e9b03307ff9418704843e0535",
+      "w6.part028": "ec4f37dee167b206c64fc7f87d2761620a66c953a2f710609c01b13a4996890f",
+      "w6.part029": "1ee1c09694850bfe3b683a87c2e62729f66ffd1fcf85e0d1a189114775ae7c16",
+      "w6.part030": "1e822ba6a201f415b2aa82bfe3002d0e26391317ad3a12d7352ec0bb0f59f7ab",
+      "w6.part031": "f5a1a81bc81781e0bc5f5a50739d27fa20eab0c05bd803b4d5116ccf39646cb0"
+    },
+    "references": {
+      "0016/PRO06-0016-STAR-TRIANGLE-CLOSED-20261206/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md": {
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "reading_sha256": "069d84513bdaf67b40a43ce6622c2c81058e9d01c89bb51594c61f636d488a26"
+      },
+      "0016/PRO06-0016-STAR-TRIANGLE-CLOSED-20261206/SHA256SUMS-0016": {
+        "historical_sha256": "7deaaabf095522905948a3e6c5d2f8f572d933f01132f80f892994f4aaaa593c",
+        "reading_sha256": "d534aa644fb1d7dbc1f1b327788562420a3c6025bde7a2e92ba79e17574257d9"
+      },
+      "0016/README.md": {
+        "historical_sha256": "2818359bf1162b4a22d434847db810ea96c7412c5149129c6b417cf6325250cb",
+        "reading_sha256": "848884b9d6a63ee3f40b2c05fb15e84fdb85835bb9261b334e11232e4307feac"
+      },
+      "0035/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md": {
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "reading_sha256": "b51d8a863db2ac397b85bff46e52718a0092d83956818f56fd2b9282492ea89c"
+      },
+      "0035/SHA256SUMS-0035-STAR": {
+        "historical_sha256": "8dc6fae997b9c5563e494f858192968a7765eda43af96c69cf2bc94d36fc2e61",
+        "reading_sha256": "22ab7a7239605831b7fa0b6ef82ecdb43334fd819b0172e1c04cd3dd8c8f8e73"
+      },
+      "README.md": {
+        "historical_sha256": null,
+        "reading_sha256": "ddd057c703c32ea5f8ba1680877bf72fc050cb337d0d9cf0dfc84e07232f5da5"
+      },
+      "exclusive-adjacent-key/README.md": {
+        "historical_sha256": "acd836450c7818b5042e7f0de0553755acc9856ffd0f4b46ebee9b63dd02cf99",
+        "reading_sha256": "a8620f89e909c85475a8d0d9dc963c0c5018b0bc9e62682b3b7b4987d3b98b23"
+      },
+      "exclusive-adjacent-key/exclusive-adjacent-key/exclusive-adjacent-key/README.md": {
+        "historical_sha256": "86235ad297018b3eb1d5e40e6f103b440cd341d00b11598caee28bde338075c0",
+        "reading_sha256": "0e9918cbdb774ca79f28642f7b60a344337bce71e1d74875ac87d579e349a003"
+      },
+      "final-p4-pair/README.md": {
+        "historical_sha256": "e75535bd86fd7b66c8d5368e8d600966b7e6b04edfbd78e5a131289cc6444fe9",
+        "reading_sha256": "b848f5af7c5e9a9a119241da72472966338fef503c782d357f06c258d71ad0d1"
+      },
+      "final-p4-pair/p4-0124-0126-complete/p4-0124-0126-complete/README.md": {
+        "historical_sha256": "abe83323f7b2240255c28f91068d8c73f954fd5eb2964d1eb3b2e6ae3011beba",
+        "reading_sha256": "d727875ba6461a11adc71d03b33f93d90a4db50fc35fbc52f593828f5a1967dc"
+      },
+      "final-p4-pair/p4-0124-0126-complete/p4-0124-0126-complete/SHA256SUMS": {
+        "historical_sha256": "849049cf566b08ffe9b86109a098d107e2ef5fb813139205c477d173a42dca07",
+        "reading_sha256": "dd72701ce30eedf27193783ad68661e8504acdec60159c743d56644a839262f7"
+      },
+      "fork-last-0134/README.md": {
+        "historical_sha256": "b578b1d9dbf25ae5311e8a289f47ee474ce2e433ea8fff81b2927703206aa7f7",
+        "reading_sha256": "d8e18d947888c50eafd7951abb63ec7657df835ab2a1c4faa8251823fbfbf2ae"
+      },
+      "fork-last-0134/terminal-proof/terminal-proof/README.md": {
+        "historical_sha256": "541a75855598c56cb6d1fe6f9817383dd077e3d42f01a584d49c3720172ab852",
+        "reading_sha256": "f2d491476c1bb499d306b3afbd5e2b228386a8fb789f756b67e70b9a00732661"
+      },
+      "fork-last-0134/terminal-proof/terminal-proof/SHA256SUMS": {
+        "historical_sha256": "e17ac2604a9db23dceaafa2132d5c725614257b0437b76946c332d962c77c0ff",
+        "reading_sha256": "2f642b64d286af86fee111c4488328e84c08e116daad9a6cf18b3baa60b2a055"
+      },
+      "fork/FORK_0034_FOUR_SHAPES.md": {
+        "historical_sha256": "f6a50f13c05b5ab11631aa489fa46714c91b093a6a87904aceb98cbf1f6193a8",
+        "reading_sha256": "457091d1e753b6e85ac945e191fb49246c8a966a09032eba2f98979a9e1775bd"
+      },
+      "fork/FORK_SOURCE_AUDIT.md": {
+        "historical_sha256": "21417fb885c79cb949352b061ae9eedda5ab8e95955a7c8ba823bfedfd0b836a",
+        "reading_sha256": "366e15bf51a0c0f1570fcec640df4367221426a326c49c92e49cd5a95b8a91b0"
+      },
+      "fork/PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206/PRO06-EXACT-THREE-FORK-WHOLE-JOIN.md": {
+        "historical_sha256": "2828bfb99c3b731321185b97be66025afe891904937a664306ed10f3f7667bb2",
+        "reading_sha256": "d8f1e53c80826c545ad264a9c27c20326276d595e71d4c9b20059b791a921927"
+      },
+      "fork/PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206/PRO06-FORK-0034-CLOSED.md": {
+        "historical_sha256": "bceaa42a2c14bed18946ab5e0483324c18bec1f8627147a45fe6af9c27183397",
+        "reading_sha256": "9a890d0731906053335df576638a636c7d6dc681563bf66fd44774318e4cca75"
+      },
+      "fork/PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206/SHA256SUMS-FORK-WHOLE": {
+        "historical_sha256": "35b7dd627768a745308b46567867785e2a4d132de34b6817dcf15b38116c42c1",
+        "reading_sha256": "4a74a63f9f545784666c2826deef5e91eef132f5b5c031caeaa84b27329d14ad"
+      },
+      "fork/README.md": {
+        "historical_sha256": "c88ea93f53441aad20dff44e725e169975a45f59d8c95d2b4cfad1095dc429ad",
+        "reading_sha256": "c16442636141596dee3f26b50ea32df66113f884f6b060288e7809789b612445"
+      },
+      "licences/PRO05-PRIVATE-ADJACENT-TRUE-WIDTH-FOUR.md": {
+        "historical_sha256": null,
+        "reading_sha256": "a4595a2d79fb5d983270feff072e138a85db5fd655d861d76e23bf9ff0ee1ebe"
+      },
+      "licences/PRO05-PRIVATE-ADJACENT-TWO-TRUE-TRIPOD-SOURCES.md": {
+        "historical_sha256": null,
+        "reading_sha256": "171c3d5dae7700923c0568a97915509bb0f21ada24c1da11d558f4016202ec6f"
+      },
+      "licences/PRO05-PRIVATE-ADJACENT-WIDTH-FOUR-TO-BANKS.md": {
+        "historical_sha256": null,
+        "reading_sha256": "06ff5c38399ba296a04134afadf533f84460d38dc3bbba415d490e96575cb6a3"
+      },
+      "licences/common-favorite-top-three.md": {
+        "historical_sha256": null,
+        "reading_sha256": "b4c5bbad6d53d901337e610d393e5f387384abd71759a23e60d52dfb6e6ffacc"
+      },
+      "licences/whole-floor-divider-README.md": {
+        "historical_sha256": null,
+        "reading_sha256": "745c763d88bb1578cc7231d8ff1164ca4f6627d384f091d3e552ab0264e68343"
+      },
+      "p4-0236-complete/README.md": {
+        "historical_sha256": "6e0f44f53bddae823abba6aba6e17cdef3aeb453b3936f8b97519f31d09d7f1a",
+        "reading_sha256": "de2713cbaddc1a43f8cc8dbf827f77cfc90c101d2d90589f3cdfeaf35444a0ff"
+      },
+      "p4-0236-complete/p4-0236-complete/p4-0236-complete/README.md": {
+        "historical_sha256": "a300fe774a3a1369fad591fe7f611a4895f37b1e1cc3ca759952efcb2aec7498",
+        "reading_sha256": "0454575c07b3d85df4dd740d487f26ef38e71f001ae0d382af39b4555ef57093"
+      },
+      "p4-0236-complete/p4-0236-complete/p4-0236-complete/SHA256SUMS": {
+        "historical_sha256": "9b2c49d2e339ed5fce5168f7a2b918a9f0f3f380f115ad769ef4cc886a6145c6",
+        "reading_sha256": "9f231d70f048bb6b518da6684559457e67cd509c58e0aaeb2d2818a77451cdc4"
+      },
+      "p4-1166-complete/README.md": {
+        "historical_sha256": "0b4ff64af1e906d50ebf57ad7f7c6c8407cf1589e3b971fde1e649aa43c736e3",
+        "reading_sha256": "2dd6635b28055ac49f30a49f110b5b09d83b6700dcf0d31b329db6511787b7ad"
+      },
+      "p4-1166-complete/p4-1166-complete/p4-1166-complete/README.md": {
+        "historical_sha256": "00b751c6934a2f094460b0042e4db151b8ffa966c1427ea9987d5f4a23cba142",
+        "reading_sha256": "d2f84615733003780d41db12f89dc3e8340daacfc1d1698012b63b230dae58d2"
+      },
+      "p4-both-covered-anchors/README.md": {
+        "historical_sha256": "cfad393ff5d1cd1c611c6a1624d29ae634e13e39c9497a38d71dd69cc6428452",
+        "reading_sha256": "031b834d65a2edae786b116e75b1406210d365beb9f973d53cd2a34fff6174df"
+      },
+      "p4-both-covered-anchors/p4-both-covered-anchors/p4-both-covered-anchors/README.md": {
+        "historical_sha256": "ae44234b4dc6da72bed8236a2659f93e50c31b39193c8ecc1a2100f7cf0b4bb8",
+        "reading_sha256": "00c66e17c4a9578b91104a86d39c2b64f249a03b18ebc0350140e63deb155f9a"
+      },
+      "p4-one-covered-anchor/README.md": {
+        "historical_sha256": "0f3efb0fb54efe80ccefa090c2317c30fcaae5a7f7cb5c0d94d52279c6a4c017",
+        "reading_sha256": "9344a15f601c069b40646cdfbe24ac40faf543b90f80160fb5b1c71dbfe4230a"
+      },
+      "p4-one-covered-anchor/p4-one-covered-anchor/p4-one-covered-anchor/README.md": {
+        "historical_sha256": "59a9f1c47904c34317adc00073288c8dc4fe98e974ef62b20e4f5d453b245f29",
+        "reading_sha256": "8ba6d83fc46e53f36f34e3692d91d53d34cc2aff2923d04c27264546988018d4"
+      },
+      "p4-shared-ends/README.md": {
+        "historical_sha256": "8bd5c909ca62153b5c773b202c2d75e046b6464de009eda7588c5b46ee0b2911",
+        "reading_sha256": "5af61051294c2797600b571805a31fe9b578dc9c8b5a2b06d376c1198f25e64d"
+      },
+      "p4-shared-ends/p4-shared-ends/p4-shared-ends/README.md": {
+        "historical_sha256": "a9cee88c6f8f3d8ab2b6e2d995f96d2b3571bfe2d1cdf1747a2946dcd2dadd04",
+        "reading_sha256": "730b4fa7a5bda55dd0dcb4f04403293d890b6cdb78cbdcf7b561589511c471d8"
+      },
+      "p4-single-sponsor-three-closed/README.md": {
+        "historical_sha256": "3b9872bf711393d8fcd13e8a88dcf4e87544def0a771edad2736d01077dbd8ec",
+        "reading_sha256": "d21deb69f6375bbfec689c1046d622aa5ac0c9d124f4f8b61a333e241eefad56"
+      },
+      "p4-single-sponsor-three-closed/p4-three-charts/p4-1224-complete/README.md": {
+        "historical_sha256": "ee076cc6c0f09d9d0526da40bde5da0f3489083374ab2e74c95bd94c2c71940f",
+        "reading_sha256": "51112b3c2e05234f9be093c05564b5d25bf2b291a2c35d30ab40fc2c8871cf14"
+      },
+      "p4-single-sponsor-three-closed/p4-three-charts/p4-1224-complete/SHA256SUMS": {
+        "historical_sha256": "1f0039d71f7c18ef7747a44a825e2ca072aec04b744723c02ecbb96b77eb9669",
+        "reading_sha256": "319f4f3c291ab064f285310c2014304fe83c0119a844dccdb9d041f00b4d3b35"
+      },
+      "p4-single-sponsor-three-closed/p4-three-charts/p4-1226-complete/README.md": {
+        "historical_sha256": "06f8132073503a75d3db0df9287e90ea23df1714a28119f2d6e6559f8f82b8f9",
+        "reading_sha256": "4e9f524a4ee49a82ff83c64905222dd1be3c0811f24e47a6c90c4f6bd82e1246"
+      },
+      "p4-single-sponsor-three-closed/p4-three-charts/p4-1226-complete/SHA256SUMS": {
+        "historical_sha256": "679651ea6829abbfaddd39adaffc10ffcac101f3390d99a01d76a287a6c7079d",
+        "reading_sha256": "66132a53707d69265b94be4ec9d03ca79945610e2c3555cb2db9730fbbe8893c"
+      },
+      "p4-single-sponsor-three-closed/p4-three-charts/p4-2236-complete/README.md": {
+        "historical_sha256": "fc593c7895e43c0d270f272916c1186be778aeb18ad231ff4ca86cc8be90698a",
+        "reading_sha256": "6bf3f34fc6898665ce7c1b816f6b913efd3798212ac57a19d20040806ca4a82e"
+      },
+      "p4-single-sponsor-three-closed/p4-three-charts/p4-2236-complete/SHA256SUMS": {
+        "historical_sha256": "47aedd2001ea87fc2b737057c90d6a2aa259f41cc1bfdcbc44c5cbe625021654",
+        "reading_sha256": "d138ec19d218daf72fefbc8d82642ebb4b6f676e1096897dd073ea688c435cc5"
+      },
+      "p4-single-sponsor-three-closed/p4-three-charts/p4-sole-right-reserve/README.md": {
+        "historical_sha256": "057a28cae66cb3977b3447939f1bf76ddbe56066e6444c5d4b0a6ee17a7a8612",
+        "reading_sha256": "856ecc2cf95dfccb95cf28dfe773992f369abb16a35c42a92cb7544817bc09b9"
+      },
+      "p4/README.md": {
+        "historical_sha256": "f5dd5c9b1354df488f786a69ebb301707fba04be2d16213c599b1809a7312341",
+        "reading_sha256": "1f4518b3e99623098bf0fd1923ba6a0e1c5aa2cae0300c077926ab78259ebd3e"
+      },
+      "p42/README.md": {
+        "historical_sha256": "0b1866318871ad3b990897a285ba30bfd42a967df95bf9a44e86f40f25a19752",
+        "reading_sha256": "e46fbc10c530c7d0d0391d4a62cb7c5227a2b4d0c671c24c0f8457f81751e180"
+      },
+      "p42/p4-two-active-complete/p4-two-active-complete/README.md": {
+        "historical_sha256": "e944b60a3821f280bdc29f493a4c6cb970c07e9ab7193867ba6740736574b2df",
+        "reading_sha256": "7b20c580088289267c763047b4b1a2704f64ecebcdd96fc7f0eda0ecaf17ec47"
+      },
+      "p42/p4-two-active-complete/p4-two-active-complete/SHA256SUMS": {
+        "historical_sha256": "094796df541b67f1b1500bef1dc5b5c325abdf67f0d5a563148ff51d5b6d61d1",
+        "reading_sha256": "1a10f2ab2327bd746cb6408ecd295d6dd6297e91d3e52d2eb396cd29a585ff41"
+      },
+      "shared-sole-pair/README.md": {
+        "historical_sha256": "40f04e5deb4a91052309cca7403282c8a641d6babc9d19ba648353e8526e63a0",
+        "reading_sha256": "467c4848dfaebea5532f0034c97559672029e0abfd8c5ca9f2743bb506cb7b61"
+      },
+      "shared-sole-pair/shared-sole-pair-completion/shared-sole-pair-completion/README.md": {
+        "historical_sha256": "2df8f9f5eec7019bd60e25b6341bdfa5d0a899e06dce5162a39b678731736d23",
+        "reading_sha256": "39e5abbc41d2de67b75c8b74ce23228c6b095ce30696f10d0807ea22e8eb47af"
+      },
+      "star/3355-LOCAL-REDUCTIONS.md": {
+        "historical_sha256": "8f7de9a38d1c8595de6329f7219e9c1e7ccd3286207e5a91c2fb7cd3b444e56d",
+        "reading_sha256": "6cb1e8bdeb17e40a038fd814c80c9f2c57bc727e89d4851549336bbf5598ed4d"
+      },
+      "star/INLET-PROOF.md": {
+        "historical_sha256": "492dbade8ad1eee4abdbed30fcbf1e77b6e74d97a199694663259cd30d40239c",
+        "reading_sha256": "f482a103617a74c967da0f4ea0fa4402d995f411b1fcd3a2563553559a6b42e1"
+      },
+      "star/INTERSECTING-EXTENSION.md": {
+        "historical_sha256": "87736710d4631eaea1a2519376bd851093cce376247ec71d60eee353133c4e52",
+        "reading_sha256": "aede7f101c6acfc8932dd29e3d8cf08b3b0fb4973a8e08c8ecc2543913f98b34"
+      },
+      "star/PRO06-EXACT-THREE-STAR-EXCHANGE-BANK-13-BOOKS.md": {
+        "historical_sha256": "ca67d556b6db3df29ec50ccf5843fafcbd59df6a7673377c2cdd90770b13db60",
+        "reading_sha256": "9acd5f5cfae30d3a04d9e4170ff082551e57c2e053fd4a2197d1b9f86b500982"
+      },
+      "star/README.md": {
+        "historical_sha256": "e318dcf9c763ef23d1f8a43d26745c037c4093a43812f7879c3341ef776af723",
+        "reading_sha256": "6099253883b4c4b953ea8d673a2ee810078771236da9ed4dce474b7c0d5d1d51"
+      },
+      "star/SPLIT-POOL-LEMMA.md": {
+        "historical_sha256": "bb74906819ad09afc4eac3c6a8d292151a02dcb272774c71714e9171ea0c200b",
+        "reading_sha256": "8eb930af6ab284c1107c568b36ed3e2e406bcdc11d896667d9ce0e2e61345bee"
+      },
+      "star/exact-eight-flexible-bank-pair-cold-hand.md": {
+        "historical_sha256": "dc7fdbe4d1fd6f684d1b110182d3687bdd5078a699bc827df8c8e92f27635484",
+        "reading_sha256": "509ad38653fc67a833dc66e7248fae015a33ab71394072ebf82d4b1249e2d5cb"
+      },
+      "tri/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md": {
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "reading_sha256": "069d84513bdaf67b40a43ce6622c2c81058e9d01c89bb51594c61f636d488a26"
+      },
+      "tri/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL.md": {
+        "historical_sha256": "2e987e01d1cb660aae140a014d9ddc365871a9f6b19a493b7800d93d27b3d7ab",
+        "reading_sha256": "91ffa4715068f5ab2e459c0a4c43e20ad995577545126b527d04f3b4a2aeb649"
+      },
+      "tri/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206/SHA256SUMS": {
+        "historical_sha256": "24b5dbb76c4a96d24c2d71688e6c74b02601827acd0da1d194c4fbb00327747d",
+        "reading_sha256": "90dc58a3fb3bdb5a07480367766bd209e1eec76ad378738a87e91bdb1a1d7399"
+      },
+      "tri/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md": {
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "reading_sha256": "069d84513bdaf67b40a43ce6622c2c81058e9d01c89bb51594c61f636d488a26"
+      },
+      "tri/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL.md": {
+        "historical_sha256": "2e987e01d1cb660aae140a014d9ddc365871a9f6b19a493b7800d93d27b3d7ab",
+        "reading_sha256": "91ffa4715068f5ab2e459c0a4c43e20ad995577545126b527d04f3b4a2aeb649"
+      },
+      "tri/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206/SHA256SUMS": {
+        "historical_sha256": "77abb50c0e9bb61f0752b2779fdb2d32441465e551d765e0980d51aef2bca277",
+        "reading_sha256": "a03068c9c4da7ea42a0e38669dba9f538209d084607127593bb28d1ae5b18104"
+      },
+      "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md": {
+        "historical_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+        "reading_sha256": "069d84513bdaf67b40a43ce6622c2c81058e9d01c89bb51594c61f636d488a26"
+      },
+      "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/PRO06-EXACT-THREE-TRIANGLE-WHOLE-JOIN.md": {
+        "historical_sha256": "eeb29fc20b18c7933aa251e0fcd72dc95dd4c18757a45e0d66c6b182e5da6b19",
+        "reading_sha256": "858609d8cbcec406e62f7b46f2da74a722cc6068a0fb9444616c60d2fad54a26"
+      },
+      "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/PRO06-TRIANGLE-SOLE-PAYERS-ORIGINAL-SOURCE.md": {
+        "historical_sha256": "20675ff7c605ccf28d6aae5778613a6bbaa6f3d83d6b55c4b64a30ed5e307eeb",
+        "reading_sha256": "1a5e7e7b7c86c2faf7e8f1c2968530d773bf1c1d5350b61bf749b9eb7a214924"
+      },
+      "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/SHA256SUMS-WHOLE-SOLE": {
+        "historical_sha256": "3d3bd560f17ef2e8d255c679897e7121ef08d2c85c95c1eb977aa9d9c6f87ddd",
+        "reading_sha256": "6fbea66ed794a74eba4d36b083ae4af1f373394ddd1eed04780bcd2fc423dfc3"
+      },
+      "tri/README.md": {
+        "historical_sha256": "fd8b8201f8df920bd33faa60f7930ff024ef6de65c6645f9e6cf4f4e9d76410f",
+        "reading_sha256": "fa6d69d80694313d096c801326397cb2a9f0b671e0636d0cb44a379cc388b82e"
+      },
+      "two-covered-path-keys/README.md": {
+        "historical_sha256": "177e958ba47d968a53e9fb82badb133b4dbe9cc2772d842867ff026fbaebb38a",
+        "reading_sha256": "7d391ff02035b4f6f9d7d91ffdfd32e220a5c05ebe42507d33b45958d421c5d4"
+      },
+      "two-covered-path-keys/two-covered-path-keys/two-covered-path-keys/README.md": {
+        "historical_sha256": "c6f943d1ca35a4df659735fadbdd9cc1c3179aba7b56cd1c3f4aa182d8a60348",
+        "reading_sha256": "bf5519b2b09b5abfe7b4ed2167d56a86e4af7df602d9ea2498f69bb0b4379bed"
+      },
+      "two-singleton-spokes/README.md": {
+        "historical_sha256": "37fccfb66f74e5d195cdb0c0c741dfece1f38e8058647f3602bfceaff145b27a",
+        "reading_sha256": "b87086ab7ff18800c8d59a4add19eca6146d595ae11a1b26c54858a4c5b5ceaf"
+      },
+      "two-singleton-spokes/two-singleton-spokes/two-singleton-spokes/README.md": {
+        "historical_sha256": "29929429c260ed845f6feb8bd5e119b5104d11ba32ca55df8d17d7d6da2f16ca",
+        "reading_sha256": "e305884c57bb0420099ec453cef5014f4468d38d491d0daebdb2635c4df1aa12"
+      },
+      "two-sole-pair-sponsors/README.md": {
+        "historical_sha256": "5f2fede817d3a260ffc4e7e0f9f7017a1b16f0390891f275461577c6e675d451",
+        "reading_sha256": "f66f46bccb9d928369cd8c66c25c6c38c1eeef9cc5770052ebaa5b56e801f5d8"
+      },
+      "two-sole-pair-sponsors/two-sole-pair-sponsors/two-sole-pair-sponsors/README.md": {
+        "historical_sha256": "efd758ee0cc74ef2ea4df374aea2fdc7a1e9419e9ecd11c903bdb5dfe680e902",
+        "reading_sha256": "4dcecb3348c97072f1f96f3a6aafa5044ca29df3b0af8283aead009db937d69a"
+      }
+    }
+  },
+  "historical_record": "../w6-scientific-custody/W6-READER-CUSTODY.json",
+  "outer_helpers": {
+    "replay-w6-complement.py": {
+      "historical_sha256": "78d791225030455af47288b2adb1dbe5666d8badfa61f165c8b04a4ed13e143b",
+      "reading_sha256": "84da43a7d36eb34fa38d884e6f7e81ec7d4d1fe421870b097a244f4ed65f2e09"
+    },
+    "replay-w6-star-residual.py": {
+      "historical_sha256": "9fe3825e2aa1ceba5912ee0a4352064fef4259398d99acd4cebe2721c2666f78",
+      "reading_sha256": "77a4614508e55838994f13e98ece89ce76bba6b4e2ba344ff0f89906c5330cc9"
+    }
+  },
+  "preserved": {
+    "historical_complement_price_outputs": 16,
+    "illustrative": 15,
+    "old_reader_custody_sha256": "821f81f78fcf7557b5a089ce53b3626ac94f926212877f05a16e9edf8b4f8e26",
+    "physical_input_change": false,
+    "residual_comparison_outputs": 5,
+    "residual_nested_files": 77,
+    "residual_original_archives": 5,
+    "residual_original_charts": 49,
+    "structural": 3,
+    "unchanged_active_complement_checker_sha256": "d4658da663c82ca6c3c438828c1aeb441ba6551282a4dc3a6edef7e3df2cec3a"
+  },
+  "qualification": "The historical record describes the older data carriers. This edition replaces only references, printed navigation, editorial material, checksum rows for edited documents and three outer driver pins. The two scoped hand documents retain the actual two-agent lemma and the divider proof. Original copies within the five residual price archives are historical, not the active route for references.",
+  "scope": "Worksheet 6 at the actual W2/W3 inlet. Source comparison and navigation only. No new numerical replay or formal verification.",
+  "shared_hand_changes": {
+    "common-favorite-top-three.md": {
+      "historical_sha256": "f8ed465ac2243a9b7c7e563d710eff3b2e57b52d1faeb107a610c90186649616",
+      "reading_sha256": "b4c5bbad6d53d901337e610d393e5f387384abd71759a23e60d52dfb6e6ffacc"
+    },
+    "whole-floor-divider-README.md": {
+      "historical_sha256": "e95ad2f83223fbeb21808110461f121d7f7ecdf5c39525cb2fedb495d709c372",
+      "reading_sha256": "745c763d88bb1578cc7231d8ff1164ca4f6627d384f091d3e552ab0264e68343"
+    }
+  },
+  "star": {
+    "archive_sha256": "02bb29ba4b236b392e92ed5c2331246a231e60cbaf11bdc27e623d011115e6a0",
+    "files_map_sha256": "449a203bc8b756e2160e53de9e8292fca2ff55c01dc4f761a58e05b3d3f2ef02",
+    "historical_archive_sha256": "4e5b42a6e9773a54fefb543c2ae712237e866c5d2982dcc2393ab20220b21278",
+    "historical_map_sha256": "a7ff8910ea56651c271a74c15384527272a7b42a4848cba11928eacc02160c06",
+    "new_count": 20,
+    "old_count": 18,
+    "original_book_hashes": {
+      "PRO06-0124-ORIGINAL-WHOLE-20261206.tgz": "eb078c78c12460f47bfdb4d0fd2441ef600e5a6faa233f8aec051362e8a27994",
+      "PRO06-0125-ORIGINAL-WHOLE-20261206.tgz": "e6fd0953655250735497bf4c0a2daf2b83d2afffba3c8aafb663b6091af514a5",
+      "PRO06-0135-1135-ORIGINAL-WHOLE-20261206.tgz": "4b79e8f81abfdc49812fe1f17eb59c65e5f4369d1d73be5d589de9c8c7dd6cd8",
+      "PRO06-1124-ORIGINAL-WHOLE-20261206.tgz": "4fdbf3b92a723aca9ca3dcccae774661c8d5ea27a49dfeb7562ccbca7e30a99c",
+      "PRO06-1125-ORIGINAL-WHOLE-20261206.tgz": "15e1d35048351b4cb201a6c1a0bcb9783b0372961aaf2ef71873d21b525fe654"
+    },
+    "references": {
+      "PRO06-1124-ORIGINAL-WHOLE.md": {
+        "historical_sha256": "8299036c1e1e2454bcce467da8fdfbb6016f61c6edc40d0bfae5994b6d9239dc",
+        "reading_sha256": "f4f68c7281d48407cfaf3f60a446d454f4574d7844e982d6a919704a3b95f9f5"
+      },
+      "PRO06-1125-ORIGINAL-WHOLE.md": {
+        "historical_sha256": "ec91cf0761ccdf73debbc37349a628a901c40dfc13149587d15b90374126860b",
+        "reading_sha256": "11efbd47cb71e7bffce8607ac602f80bbbfdcb930cca1cb2516b13611e23775c"
+      },
+      "PRO06-EXACT-THREE-STAR-0124-CLOSED.md": {
+        "historical_sha256": "be1c011ab03b932a206a99589b33301054d8a2db081593ed298be151e6e5d7f2",
+        "reading_sha256": "7f4968cf1af339bdc0cce2c4276ff6c6b8af05f6b9256226179f1dbdbe995a23"
+      },
+      "PRO06-EXACT-THREE-STAR-0135-1135-CLOSED.md": {
+        "historical_sha256": "06fa307cb007a629c55f6a742918a2c8d4439bd91e45eba7fd801270f57fa4b9",
+        "reading_sha256": "5fdf76d77c5c163414da3df96c6e67b2235a70564bb21ba4dc3815ceb9785332"
+      },
+      "PRO06-EXACT-THREE-STAR-EXCHANGE-BANK-13-BOOKS.md": {
+        "historical_sha256": "ca67d556b6db3df29ec50ccf5843fafcbd59df6a7673377c2cdd90770b13db60",
+        "reading_sha256": "9acd5f5cfae30d3a04d9e4170ff082551e57c2e053fd4a2197d1b9f86b500982"
+      },
+      "PRO06-EXACT-THREE-STAR-EXCLUSIVE-FOUNDERS-TWO-HALVES.md": {
+        "historical_sha256": null,
+        "reading_sha256": "67320f2d0da9a84914b41e6ddf17d8921b618571a1230d9025a5359de3d73e5c"
+      },
+      "README.md": {
+        "historical_sha256": "e318dcf9c763ef23d1f8a43d26745c037c4093a43812f7879c3341ef776af723",
+        "reading_sha256": "43f51f278f4faadc043ef2068e9fb53ce7ee9a6dc788d43f2620d9bd23a112de"
+      },
+      "W6-SINGLE-BANK-SCOPE.md": {
+        "historical_sha256": null,
+        "reading_sha256": "3c1d17d6f9904de0461ceef1c5a9cacc9d225a3c0052fa160eb34ea6b8c93e85"
+      }
+    }
+  }
+}

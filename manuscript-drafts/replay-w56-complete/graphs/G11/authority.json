@@ -1,0 +1,22 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Detached-centre graph",
+  "id": "G11",
+  "mathematical_archive_sha256": "78a0cb398d377b553a5c8eb2095b0c81df8d2e8226891c915e462ee47f48fe5a",
+  "members_scanned_recursively": 170,
+  "original_upstream_archive_sha256": "eefdb8b53a84b20efe9a625ac54825a8ce3d62c8eb9809e489fdac3dadebc626",
+  "parts": [
+    {
+      "bytes": 874881,
+      "file": "part-000",
+      "sha256": "78a0cb398d377b553a5c8eb2095b0c81df8d2e8226891c915e462ee47f48fe5a"
+    }
+  ],
+  "physical_key": "01 26 35 36 45 46 56",
+  "stdout_sha256": "bc67fd27e726301c5ec8c63e481c70e572a783e95cfb0d446a34b53e45dfcd02"
+}

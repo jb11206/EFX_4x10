@@ -1,0 +1,107 @@
+{
+  "archive_bytes": 3415364,
+  "archive_filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz",
+  "archive_sha256": "d48d6aa073bf643a35794d9e6bb1a2c0122cc6221ce951ee6bb102455a8d7c5e",
+  "frozen_file_bytes": 14595407,
+  "frozen_files": 135,
+  "inner_directory": "pro079-final-original-leaf",
+  "parts": [
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-00",
+      "git_blob_sha1": "3e7fafbb4bf3593485adb96ac063e2174000d574",
+      "sha256": "927c440b4e4a032cc808ccc154a52cb829520d905ab3ac162f467ff3608b76e6"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-01",
+      "git_blob_sha1": "65a9ac24736630f0f260994a91bd13bc74102dce",
+      "sha256": "63c82e0ef271b15f81a939a9b4794a477267f8ebca8945a9090f6c9c37a52b49"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-02",
+      "git_blob_sha1": "70a7c148821f620f578bf60d6f82abe724f8e47a",
+      "sha256": "3e0decabec1fbe567fe83a48c15d2901b98c8ea9c84b80c28fd47f8d8ae536bc"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-03",
+      "git_blob_sha1": "a0405f4f696de1595c63247e11a4cc56c65a5ba2",
+      "sha256": "9a15b766cf9feff53d1714567127c183578b0f4774d88dec50ac70741fa062a5"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-04",
+      "git_blob_sha1": "5a113d8938218cff2f7e103529b0a6c1a7251600",
+      "sha256": "7dbc2a0f3e62a7c05232d53c7a7b0ef6cc928bd43212558dbabf2f41fbb498f6"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-05",
+      "git_blob_sha1": "5795548fab7c5008f8942137f90a02980d96a0f2",
+      "sha256": "741826dd1f62eba9944900c29550106655578130a42a82fec7788b1b7b6a4b4e"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-06",
+      "git_blob_sha1": "cff65c839e9d139fdbe008bdd4671a6ce40187db",
+      "sha256": "cc44fce501282cff5658ee82ba83de21337ae30e278acd30456b391919719a88"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-07",
+      "git_blob_sha1": "04a5b28b13bb1e60e77d549306c8b430d928051e",
+      "sha256": "86bebe542c5b2d0256076fb85f1a59543efbc08be1119963865264304ca63a88"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-08",
+      "git_blob_sha1": "6f0b8621a7a2fc104091cc868142d145d7aeb98b",
+      "sha256": "68a856833f67be3cf29274b58c139d542a55f164254d4603a98d003fea2391dd"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-09",
+      "git_blob_sha1": "18923c38a4c3910e23cf22946f491cc2816ecf18",
+      "sha256": "01664c01e268e6f747b6b37bf279c403d58be02fdcbce09deb71ddfc8571f279"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-10",
+      "git_blob_sha1": "af427ac5d89fb3d8e7ee83d17870b80f7d98010a",
+      "sha256": "33027d8e208f2a8bb0f221504e6557270143df8b09e8d61cc21391879cec1325"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-11",
+      "git_blob_sha1": "5f2fc9ddfcd67bc7243fe0444d847a92deaf82f4",
+      "sha256": "267856376919f44f8c9cf85dbae24c48e768449dd6f08aadf3486e6fd9a250de"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-12",
+      "git_blob_sha1": "ebf8651d8361b99abebd2f1f0c6b010ee01adf50",
+      "sha256": "2d9c81392df6fea6f92b78f82139729846f675c2e300960169c9c1af9bd6f177"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-13",
+      "git_blob_sha1": "c534af68820b3f0bec0b6e691740ed1d90f79da8",
+      "sha256": "28d7f1acacb6983d4c68e63bd1c56c81e4072e85195bd5fa1932bc7be067c0b6"
+    },
+    {
+      "bytes": 216000,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-14",
+      "git_blob_sha1": "ef55d420d675a532b829a255d8a338a9dfa48325",
+      "sha256": "5beff7498fd0526e58d0c05d879b6d444d2937cc2752d9903e30171ea7fb7fec"
+    },
+    {
+      "bytes": 175364,
+      "filename": "PRO79-FINAL-ORIGINAL-LEAF.tar.xz.part-15",
+      "git_blob_sha1": "761c0ff14d556f262fa79685290f92717ac6668a",
+      "sha256": "6f933ecbb77923f62d59e98467e9fa5070e875659ff4294a9091915142244a91"
+    }
+  ],
+  "source_manifest_sha256": "019cdcfa2819aab99adde7c76691edfc203256917ab93a7d0269de1017b12c39"
+}

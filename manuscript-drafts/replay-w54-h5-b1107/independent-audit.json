@@ -1,0 +1,3201 @@
+{
+ "clean_restoration_checks": {
+  "controls": "938ce8a074747ff1b69e1b0f85a436ca72d6bc19c76a3df36d5156b6c6d5a819",
+  "restored-controls": "807b559630fe0b3c5fd486ba98227c5942cbe78721ad775323ccc5fbc8b21cb5",
+  "restored-signed": "89faa9885e3a082dab6336d0213374674e689f01d6ea7fa9bdd257e503a6e962"
+ },
+ "component": "W54 H5 B1107, 142 original books; not a whole height or worksheet",
+ "distinct_original_books": [
+  [
+   2,
+   6,
+   42,
+   121
+  ],
+  [
+   2,
+   8,
+   110,
+   113
+  ],
+  [
+   2,
+   10,
+   110,
+   113
+  ],
+  [
+   2,
+   14,
+   42,
+   121
+  ],
+  [
+   2,
+   22,
+   42,
+   107
+  ],
+  [
+   2,
+   30,
+   42,
+   107
+  ],
+  [
+   2,
+   30,
+   42,
+   121
+  ],
+  [
+   2,
+   72,
+   110,
+   113
+  ],
+  [
+   2,
+   73,
+   110,
+   113
+  ],
+  [
+   2,
+   76,
+   109,
+   113
+  ],
+  [
+   2,
+   77,
+   110,
+   113
+  ],
+  [
+   2,
+   77,
+   121,
+   122
+  ],
+  [
+   2,
+   105,
+   110,
+   122
+  ],
+  [
+   2,
+   107,
+   110,
+   122
+  ],
+  [
+   6,
+   32,
+   42,
+   121
+  ],
+  [
+   6,
+   40,
+   42,
+   121
+  ],
+  [
+   8,
+   22,
+   42,
+   121
+  ],
+  [
+   8,
+   22,
+   104,
+   107
+  ],
+  [
+   8,
+   22,
+   107,
+   124
+  ],
+  [
+   8,
+   22,
+   110,
+   113
+  ],
+  [
+   8,
+   22,
+   121,
+   122
+  ],
+  [
+   8,
+   30,
+   104,
+   107
+  ],
+  [
+   8,
+   30,
+   106,
+   107
+  ],
+  [
+   8,
+   40,
+   110,
+   113
+  ],
+  [
+   8,
+   41,
+   110,
+   113
+  ],
+  [
+   8,
+   41,
+   110,
+   122
+  ],
+  [
+   8,
+   41,
+   110,
+   124
+  ],
+  [
+   8,
+   42,
+   110,
+   113
+  ],
+  [
+   8,
+   43,
+   104,
+   124
+  ],
+  [
+   8,
+   43,
+   108,
+   124
+  ],
+  [
+   8,
+   43,
+   109,
+   113
+  ],
+  [
+   8,
+   43,
+   109,
+   124
+  ],
+  [
+   8,
+   43,
+   110,
+   124
+  ],
+  [
+   8,
+   43,
+   121,
+   124
+  ],
+  [
+   8,
+   46,
+   107,
+   124
+  ],
+  [
+   8,
+   54,
+   110,
+   113
+  ],
+  [
+   8,
+   54,
+   121,
+   122
+  ],
+  [
+   8,
+   62,
+   110,
+   113
+  ],
+  [
+   8,
+   62,
+   121,
+   122
+  ],
+  [
+   8,
+   96,
+   107,
+   124
+  ],
+  [
+   8,
+   96,
+   110,
+   113
+  ],
+  [
+   8,
+   97,
+   107,
+   124
+  ],
+  [
+   8,
+   97,
+   110,
+   122
+  ],
+  [
+   8,
+   104,
+   107,
+   124
+  ],
+  [
+   8,
+   104,
+   110,
+   113
+  ],
+  [
+   8,
+   105,
+   106,
+   124
+  ],
+  [
+   8,
+   105,
+   107,
+   124
+  ],
+  [
+   8,
+   105,
+   110,
+   112
+  ],
+  [
+   8,
+   105,
+   110,
+   113
+  ],
+  [
+   8,
+   105,
+   110,
+   120
+  ],
+  [
+   8,
+   105,
+   110,
+   122
+  ],
+  [
+   8,
+   106,
+   110,
+   113
+  ],
+  [
+   8,
+   107,
+   110,
+   113
+  ],
+  [
+   8,
+   107,
+   110,
+   122
+  ],
+  [
+   8,
+   107,
+   110,
+   124
+  ],
+  [
+   8,
+   107,
+   121,
+   124
+  ],
+  [
+   8,
+   110,
+   121,
+   122
+  ],
+  [
+   9,
+   22,
+   42,
+   122
+  ],
+  [
+   9,
+   43,
+   109,
+   113
+  ],
+  [
+   9,
+   43,
+   121,
+   124
+  ],
+  [
+   9,
+   97,
+   107,
+   124
+  ],
+  [
+   9,
+   105,
+   107,
+   124
+  ],
+  [
+   9,
+   105,
+   110,
+   113
+  ],
+  [
+   9,
+   107,
+   121,
+   124
+  ],
+  [
+   10,
+   14,
+   42,
+   121
+  ],
+  [
+   10,
+   22,
+   42,
+   107
+  ],
+  [
+   10,
+   22,
+   42,
+   121
+  ],
+  [
+   10,
+   22,
+   107,
+   124
+  ],
+  [
+   10,
+   22,
+   110,
+   113
+  ],
+  [
+   10,
+   22,
+   110,
+   121
+  ],
+  [
+   10,
+   22,
+   121,
+   124
+  ],
+  [
+   10,
+   30,
+   42,
+   107
+  ],
+  [
+   10,
+   30,
+   107,
+   124
+  ],
+  [
+   10,
+   40,
+   110,
+   113
+  ],
+  [
+   10,
+   40,
+   110,
+   121
+  ],
+  [
+   10,
+   42,
+   110,
+   113
+  ],
+  [
+   10,
+   42,
+   110,
+   121
+  ],
+  [
+   10,
+   62,
+   106,
+   107
+  ],
+  [
+   10,
+   104,
+   110,
+   113
+  ],
+  [
+   10,
+   104,
+   110,
+   121
+  ],
+  [
+   10,
+   105,
+   110,
+   113
+  ],
+  [
+   10,
+   105,
+   110,
+   121
+  ],
+  [
+   10,
+   106,
+   110,
+   113
+  ],
+  [
+   10,
+   106,
+   110,
+   121
+  ],
+  [
+   10,
+   107,
+   110,
+   113
+  ],
+  [
+   10,
+   107,
+   110,
+   121
+  ],
+  [
+   10,
+   109,
+   110,
+   113
+  ],
+  [
+   10,
+   109,
+   110,
+   121
+  ],
+  [
+   22,
+   40,
+   42,
+   109
+  ],
+  [
+   22,
+   40,
+   106,
+   107
+  ],
+  [
+   22,
+   41,
+   104,
+   124
+  ],
+  [
+   22,
+   42,
+   104,
+   107
+  ],
+  [
+   22,
+   42,
+   106,
+   107
+  ],
+  [
+   22,
+   104,
+   106,
+   107
+  ],
+  [
+   22,
+   104,
+   107,
+   124
+  ],
+  [
+   22,
+   105,
+   106,
+   124
+  ],
+  [
+   30,
+   40,
+   42,
+   121
+  ],
+  [
+   30,
+   40,
+   104,
+   107
+  ],
+  [
+   30,
+   40,
+   106,
+   107
+  ],
+  [
+   30,
+   42,
+   104,
+   107
+  ],
+  [
+   30,
+   42,
+   106,
+   107
+  ],
+  [
+   30,
+   96,
+   104,
+   107
+  ],
+  [
+   30,
+   96,
+   106,
+   107
+  ],
+  [
+   30,
+   104,
+   106,
+   107
+  ],
+  [
+   41,
+   62,
+   110,
+   122
+  ],
+  [
+   41,
+   76,
+   110,
+   113
+  ],
+  [
+   41,
+   76,
+   110,
+   121
+  ],
+  [
+   41,
+   77,
+   107,
+   124
+  ],
+  [
+   41,
+   77,
+   110,
+   121
+  ],
+  [
+   41,
+   77,
+   121,
+   122
+  ],
+  [
+   41,
+   94,
+   104,
+   124
+  ],
+  [
+   41,
+   104,
+   110,
+   124
+  ],
+  [
+   41,
+   107,
+   109,
+   124
+  ],
+  [
+   41,
+   108,
+   110,
+   121
+  ],
+  [
+   41,
+   109,
+   110,
+   121
+  ],
+  [
+   42,
+   62,
+   104,
+   107
+  ],
+  [
+   42,
+   62,
+   106,
+   107
+  ],
+  [
+   42,
+   77,
+   109,
+   113
+  ],
+  [
+   42,
+   77,
+   121,
+   122
+  ],
+  [
+   42,
+   94,
+   106,
+   107
+  ],
+  [
+   42,
+   105,
+   107,
+   124
+  ],
+  [
+   42,
+   105,
+   109,
+   124
+  ],
+  [
+   43,
+   77,
+   107,
+   124
+  ],
+  [
+   43,
+   92,
+   109,
+   124
+  ],
+  [
+   43,
+   92,
+   121,
+   124
+  ],
+  [
+   43,
+   104,
+   108,
+   124
+  ],
+  [
+   43,
+   105,
+   107,
+   124
+  ],
+  [
+   43,
+   105,
+   108,
+   124
+  ],
+  [
+   43,
+   105,
+   109,
+   124
+  ],
+  [
+   43,
+   107,
+   109,
+   124
+  ],
+  [
+   43,
+   108,
+   109,
+   124
+  ],
+  [
+   43,
+   108,
+   121,
+   124
+  ],
+  [
+   43,
+   109,
+   121,
+   124
+  ],
+  [
+   62,
+   104,
+   106,
+   107
+  ],
+  [
+   62,
+   105,
+   110,
+   122
+  ],
+  [
+   62,
+   107,
+   110,
+   122
+  ],
+  [
+   104,
+   105,
+   107,
+   124
+  ],
+  [
+   104,
+   105,
+   110,
+   122
+  ],
+  [
+   104,
+   107,
+   110,
+   124
+  ],
+  [
+   105,
+   106,
+   110,
+   124
+  ],
+  [
+   105,
+   107,
+   110,
+   124
+  ],
+  [
+   106,
+   107,
+   110,
+   124
+  ]
+ ],
+ "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+ "native_price_modes": {
+  "dual": 29,
+  "four": 1,
+  "mixed": 21,
+  "single": 10
+ },
+ "native_supplemental_signed_raw_outputs": {
+  "B227-SIGNED-0123-REPLAY.json": {
+   "original_signed_charts": 12,
+   "sha256": "3dfd08eb696f9dfd3c197039e83c4bf82294a4475009a6248e21846a62998869"
+  },
+  "B228-SIGNED-01-REPLAY.json": {
+   "original_signed_charts": 6,
+   "sha256": "43d4045601837abf352cb3d29fd5f60620cf1106ddcc56a470066f7345544cf8"
+  },
+  "B228-SIGNED-01246-REPLAY.json": {
+   "original_signed_charts": 11,
+   "sha256": "94dd7ab526933cb6e2cb9293b243d768e4a0cbc9b56bb7d2400328e2fe399595"
+  },
+  "B229-SIGNED-012-REPLAY.json": {
+   "original_signed_charts": 3,
+   "sha256": "2053f035c1ff7bb8a2c07abe9bf2b499b26e89c6598c31c5c27baf87414016e1"
+  }
+ },
+ "original_chart_incidences": 3346,
+ "original_price_receipts": {
+  "B1107-B217a": {
+   "actual_exterior_hashes": {
+    "D-B217-15-OUTER-REPLAY.json": "e3a522807d4af87d7755407020bc15e7ac67850f83f59868a8efccabf0fb0baa"
+   },
+   "archive_sha256": "81f0d20042e8d19b796fd2ab21b129cc980ce6cd7241e38e778629fe13582c62",
+   "authority": "B1107-B217a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "db55834043a726a632d3b6a5a80bcf839fb0c78a",
+   "historical_authority_sha256": "c88b9dce80ff82b5437ae580fa404bf32f4551a55ad6644dc4ba7c42660f557a",
+   "historical_price_frontier": "f850f87ae00b77542becdee29c064e6f4a2761d44aada0b203a164b4f383ae2a",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "3143fe9a0443d1253ccc7302f749e1cfd5d1aaaf9b55a0634bc965d8c39ef27f",
+   "native_script_sha256": "ed06aa11ca87b1f4d38b62e0260d7c052c3257cbfadd0b0d86454eb6c9a64496",
+   "originals": [
+    [
+     2,
+     77,
+     121,
+     122
+    ],
+    [
+     8,
+     110,
+     121,
+     122
+    ],
+    [
+     10,
+     22,
+     121,
+     124
+    ],
+    [
+     43,
+     92,
+     121,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 30
+  },
+  "B1107-B217b": {
+   "actual_exterior_hashes": {
+    "D-B217-15-OUTER-REPLAY.json": "e3a522807d4af87d7755407020bc15e7ac67850f83f59868a8efccabf0fb0baa",
+    "D-B217-ALT11-OUTER-REPLAY.json": "de2141eaf80e8efe6d8fb48d2dc99dfc8a24be1b4d274747bfd13a609e2d8dd0"
+   },
+   "archive_sha256": "dff959aa38a7fd6df52fec7533c7de3b1cac64f293e11dff274440da2a226d16",
+   "authority": "B1107-B217b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "1ada8f1222c36f4e3f15c1d3b79e28734355777c",
+   "historical_authority_sha256": "e1b1b420508e5607ad982a6266672533c7ba361a19832f11a6ed951d4630158d",
+   "historical_price_frontier": "f850f87ae00b77542becdee29c064e6f4a2761d44aada0b203a164b4f383ae2a",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "2c3b2e12b78c341a372e3a57db3e7e5db994c63b22aba6a5271ee38fae8e1f8c",
+   "native_script_sha256": "34e06c58a4f5a4223b482d55f01586cbe5f6b34f5cc608ab1cc1a35d29d96074",
+   "originals": [
+    [
+     8,
+     22,
+     121,
+     122
+    ],
+    [
+     8,
+     43,
+     121,
+     124
+    ],
+    [
+     8,
+     54,
+     121,
+     122
+    ],
+    [
+     8,
+     62,
+     121,
+     122
+    ],
+    [
+     42,
+     77,
+     121,
+     122
+    ],
+    [
+     43,
+     108,
+     121,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 166
+  },
+  "B1107-B217c": {
+   "actual_exterior_hashes": {
+    "D-B217-15-OUTER-REPLAY.json": "e3a522807d4af87d7755407020bc15e7ac67850f83f59868a8efccabf0fb0baa",
+    "D-B217-ALT11-OUTER-REPLAY.json": "de2141eaf80e8efe6d8fb48d2dc99dfc8a24be1b4d274747bfd13a609e2d8dd0"
+   },
+   "archive_sha256": "dc6d074c6c3475b0aeb746a0f497102e889f768b7bcda6c7e15881ec5035502e",
+   "authority": "B1107-B217c",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "1e1dfe5ce44661a34767abf4cc8db7999dd4775b",
+   "historical_authority_sha256": "432f50b4bee2f8ce51fb982a5d12ba0a5a01302be2b3816302522cacaa4c0bf3",
+   "historical_price_frontier": "f850f87ae00b77542becdee29c064e6f4a2761d44aada0b203a164b4f383ae2a",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "77988d23e5a12c3da4a1d9adcc5eea78d7f8e3e779630ee427dde3a57ddca19b",
+   "native_script_sha256": "9b69691652b44b74961ac350e22e3d09d22216ecf7552db465f4cf9170ccc662",
+   "originals": [
+    [
+     8,
+     107,
+     121,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 18
+  },
+  "B1107-B217d": {
+   "actual_exterior_hashes": {
+    "D-B217-15-OUTER-REPLAY.json": "e3a522807d4af87d7755407020bc15e7ac67850f83f59868a8efccabf0fb0baa",
+    "D-B217-THIRD-OUTER-REPLAY.json": "c740b5842aec0ecb5c2c4af02f3b717f6db0ecbaae5f52350f0c5e525087e005"
+   },
+   "archive_sha256": "096b6a5abb08d9186fc1bb4f63eb276f4dc832de8056770b08507d10880c3477",
+   "authority": "B1107-B217d",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "560b378c55efc30517f86c49165b7a12f4582be2",
+   "historical_authority_sha256": "187ed84203c43cfcc373201629fb064a5d9c85061d8858f3c9a885cc2a64d50f",
+   "historical_price_frontier": "f850f87ae00b77542becdee29c064e6f4a2761d44aada0b203a164b4f383ae2a",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "187ed84203c43cfcc373201629fb064a5d9c85061d8858f3c9a885cc2a64d50f",
+   "native_script_sha256": "19f97f63e429923b65b64fb02f2e59eeb3532306341b7bad7755e679d9d5d0c3",
+   "originals": [
+    [
+     9,
+     43,
+     121,
+     124
+    ],
+    [
+     9,
+     107,
+     121,
+     124
+    ],
+    [
+     41,
+     77,
+     121,
+     122
+    ]
+   ],
+   "pricable_original_chart_incidences": 55
+  },
+  "B1107-B217e": {
+   "actual_exterior_hashes": {
+    "D-B217-15-OUTER-REPLAY.json": "e3a522807d4af87d7755407020bc15e7ac67850f83f59868a8efccabf0fb0baa",
+    "D-B217-ALT11-OUTER-REPLAY.json": "de2141eaf80e8efe6d8fb48d2dc99dfc8a24be1b4d274747bfd13a609e2d8dd0",
+    "D-B217-FOURTH-OUTER-REPLAY.json": "95712366341af3632f84b6015b6bceecd49436ec92c6ff16869361885f34eef3",
+    "D-B217-THIRD-OUTER-REPLAY.json": "c740b5842aec0ecb5c2c4af02f3b717f6db0ecbaae5f52350f0c5e525087e005"
+   },
+   "archive_sha256": "62411f524f1254dc53545ed89335b319e2fc7fb9e62a35a9203c998232144491",
+   "authority": "B1107-B217e",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "560b378c55efc30517f86c49165b7a12f4582be2",
+   "historical_authority_sha256": "b090692721e4eb118cbb8a2ab7d104e3ebac812bd6788e823354c072321da5dc",
+   "historical_price_frontier": "f850f87ae00b77542becdee29c064e6f4a2761d44aada0b203a164b4f383ae2a",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "b090692721e4eb118cbb8a2ab7d104e3ebac812bd6788e823354c072321da5dc",
+   "native_script_sha256": "ea48bcbcc316caf20a9d8380ecad8ae4f2c6ebf918966776dbfde16dc27fd287",
+   "originals": [
+    [
+     43,
+     109,
+     121,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 70
+  },
+  "B1107-B218a": {
+   "actual_exterior_hashes": {
+    "D-B218-TWELVE-OUTER-REPLAY.json": "3c54bcfa04c09d04111d824c6333a98088a44cbd5b56385af2774a8668b1b1e3"
+   },
+   "archive_sha256": "94640c1deae9dac8fdb45775ec6080fe09cab2b7f09bc6d9d12a5d4d95d771d4",
+   "authority": "B1107-B218a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "482c60f65905c34c70ca0d069ad74882c1fa5c7e",
+   "historical_authority_sha256": "42987e6851b90a7250f224216eb6749d6856e97965acc1411b138ba8e634d1f3",
+   "historical_price_frontier": "440fc81328ca5b6a052cee4bac7113203379fb538e9830448036f9a61b6b30ef",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "42987e6851b90a7250f224216eb6749d6856e97965acc1411b138ba8e634d1f3",
+   "native_script_sha256": "b33caba45ac09b0c9687bea96e8ed108b2210f5527b85a27cc3c43dc807befb8",
+   "originals": [
+    [
+     42,
+     94,
+     106,
+     107
+    ]
+   ],
+   "pricable_original_chart_incidences": 11
+  },
+  "B1107-B218b": {
+   "actual_exterior_hashes": {
+    "D-B218-ALT11-OUTER-REPLAY.json": "ad0eb4d0b755d50822976c14f8db808a9fc75c1f47634f92cc1c9d75d48abc61",
+    "D-B218-TWELVE-OUTER-REPLAY.json": "3c54bcfa04c09d04111d824c6333a98088a44cbd5b56385af2774a8668b1b1e3"
+   },
+   "archive_sha256": "f0aaf02bc7c683d7a8f8d5f773b68054d00437127b04f30e0ef0c1d598729e34",
+   "authority": "B1107-B218b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "05089fdbc4321bcb5bea8d7480e564d082ca07e4",
+   "historical_authority_sha256": "1b7f1757cbb4c4e0876bc94ce6fa34f70f9cccef772cd5c28fbd37fd3807da89",
+   "historical_price_frontier": "440fc81328ca5b6a052cee4bac7113203379fb538e9830448036f9a61b6b30ef",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "1b7f1757cbb4c4e0876bc94ce6fa34f70f9cccef772cd5c28fbd37fd3807da89",
+   "native_script_sha256": "2fbe6cc8b1979d1f3448e24b2085d490ae8b5bf46d2fd05e9ff84d80ed515d8d",
+   "originals": [
+    [
+     8,
+     30,
+     106,
+     107
+    ],
+    [
+     10,
+     62,
+     106,
+     107
+    ],
+    [
+     22,
+     40,
+     106,
+     107
+    ],
+    [
+     22,
+     42,
+     106,
+     107
+    ],
+    [
+     30,
+     40,
+     106,
+     107
+    ],
+    [
+     30,
+     42,
+     106,
+     107
+    ],
+    [
+     30,
+     96,
+     106,
+     107
+    ],
+    [
+     42,
+     62,
+     106,
+     107
+    ]
+   ],
+   "pricable_original_chart_incidences": 301
+  },
+  "B1107-B218c": {
+   "actual_exterior_hashes": {
+    "D-B218-ALT11-OUTER-REPLAY.json": "ad0eb4d0b755d50822976c14f8db808a9fc75c1f47634f92cc1c9d75d48abc61",
+    "D-B218-TWELVE-OUTER-REPLAY.json": "3c54bcfa04c09d04111d824c6333a98088a44cbd5b56385af2774a8668b1b1e3"
+   },
+   "archive_sha256": "003e085c7206780602d09767a4c6a4830b1cd59ca5774cdc737aa33b81047cd8",
+   "authority": "B1107-B218c",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "05089fdbc4321bcb5bea8d7480e564d082ca07e4",
+   "historical_authority_sha256": "9126ad182161f0e909949be47cd97005ce08bee132db5a86e121c2771e22fe09",
+   "historical_price_frontier": "440fc81328ca5b6a052cee4bac7113203379fb538e9830448036f9a61b6b30ef",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "9126ad182161f0e909949be47cd97005ce08bee132db5a86e121c2771e22fe09",
+   "native_script_sha256": "b61041906e3a1be16a343cf05bea36787fcd887d992da835eaa9995fde9db07b",
+   "originals": [
+    [
+     22,
+     104,
+     106,
+     107
+    ],
+    [
+     30,
+     104,
+     106,
+     107
+    ],
+    [
+     62,
+     104,
+     106,
+     107
+    ]
+   ],
+   "pricable_original_chart_incidences": 160
+  },
+  "B1107-B219a": {
+   "actual_exterior_hashes": {
+    "D-B219-ALT7-OUTER-REPLAY.json": "24b69398e1921d4273f36c7b35b905f4133ec520146e38ac6f831433aec2d28c",
+    "D-B219-SEVEN-OUTER-REPLAY.json": "da18729ff3ac4d1eb3df0efadac6c594d89530b9c540290ef8fb56ac02162162"
+   },
+   "archive_sha256": "a9f38299049721be2ba9e4aa428e53beab812adb120a7b27673ce25b25988500",
+   "authority": "B1107-B219a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "1d494d5266ee23d4ef58c00b02b93c5d7a3aa8e8",
+   "historical_authority_sha256": "1fb1af1447a60b66fa6b18319a1553f1b498e2c1ae43cc88ff9d9e6cc5cea896",
+   "historical_price_frontier": "62cdd65dce7e8890ed8fae2acc9194a88b522712b091b1a4f2662c6f3d585d7b",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "1fb1af1447a60b66fa6b18319a1553f1b498e2c1ae43cc88ff9d9e6cc5cea896",
+   "native_script_sha256": "9df439f355e1812c140a50f4a1b90972ac7e6cd2b2cf5c5d66a0a814a4461745",
+   "originals": [
+    [
+     8,
+     22,
+     104,
+     107
+    ],
+    [
+     8,
+     30,
+     104,
+     107
+    ],
+    [
+     22,
+     42,
+     104,
+     107
+    ],
+    [
+     30,
+     40,
+     104,
+     107
+    ],
+    [
+     30,
+     42,
+     104,
+     107
+    ],
+    [
+     30,
+     96,
+     104,
+     107
+    ],
+    [
+     42,
+     62,
+     104,
+     107
+    ]
+   ],
+   "pricable_original_chart_incidences": 299
+  },
+  "B1107-B220a": {
+   "actual_exterior_hashes": {
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f"
+   },
+   "archive_sha256": "9e852075ef6f2f44397651c84cddcde5ef852b2bac882baa939834c30a81e266",
+   "authority": "B1107-B220a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "ee5395b92398c628c3a5e06768797613a1fa2bc0",
+   "historical_authority_sha256": "b5174378a31f8b5236b73c36ec1bc40eab2bbf3fd4dcde43ced3b4f0cd5ba759",
+   "historical_price_frontier": "c48e89ae0976406ba68e95593927782824bd250bd2741eb729eba7355a9ba29b",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "b5174378a31f8b5236b73c36ec1bc40eab2bbf3fd4dcde43ced3b4f0cd5ba759",
+   "native_script_sha256": "cfdc040931ac30d8b4a53cfadd43e331bab0268f24aae179b877e93527c8d80a",
+   "originals": [
+    [
+     8,
+     22,
+     107,
+     124
+    ],
+    [
+     8,
+     46,
+     107,
+     124
+    ],
+    [
+     10,
+     22,
+     107,
+     124
+    ],
+    [
+     10,
+     30,
+     107,
+     124
+    ],
+    [
+     22,
+     104,
+     107,
+     124
+    ],
+    [
+     43,
+     77,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 59
+  },
+  "B1107-B220b": {
+   "actual_exterior_hashes": {
+    "D-B220-ALT10-OUTER-REPLAY.json": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f"
+   },
+   "archive_sha256": "ef1b09de9385826312668156cf4f21641ac1c93a7468f8e0296e99bac70506e9",
+   "authority": "B1107-B220b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "f916e903dd18f6decedc8f5d01d557d6e9ac68d0",
+   "historical_authority_sha256": "ee038d27e3eb07316b7d9b72178b2583261c4aec63b2f78590c2911b39e3ff03",
+   "historical_price_frontier": "c48e89ae0976406ba68e95593927782824bd250bd2741eb729eba7355a9ba29b",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "ee038d27e3eb07316b7d9b72178b2583261c4aec63b2f78590c2911b39e3ff03",
+   "native_script_sha256": "49fd6180dc11e35afeabfe2faee59b2f6de0ff34e917820c8ea9ac30b6ea3ee5",
+   "originals": [
+    [
+     9,
+     97,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 11
+  },
+  "B1107-B220c": {
+   "actual_exterior_hashes": {
+    "D-B220-ALT10-OUTER-REPLAY.json": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f"
+   },
+   "archive_sha256": "b2941eb9b0e7d7c1526cce87180ff62f6008c010425e1d618d6443eb854a93d4",
+   "authority": "B1107-B220c",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "4733a7d3b8dc77555f027975811285853a8ad184",
+   "historical_authority_sha256": "44a1c51ca30fef9b2dfafd899ff50ba534757e7b97edd81e867d41eafedd9c86",
+   "historical_price_frontier": "c48e89ae0976406ba68e95593927782824bd250bd2741eb729eba7355a9ba29b",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "44a1c51ca30fef9b2dfafd899ff50ba534757e7b97edd81e867d41eafedd9c86",
+   "native_script_sha256": "35308bfcd833fd750cc29df9772c634dc5a3a0e042573784658a2f55237dfeb0",
+   "originals": [
+    [
+     43,
+     105,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 28
+  },
+  "B1107-B220d": {
+   "actual_exterior_hashes": {
+    "D-B220-ALT10-OUTER-REPLAY.json": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f",
+    "D-B220-THIRD8-OUTER-REPLAY.json": "3ecede379e7cd17f86bd63e443048cd06a7a4423b3fff5d9cc4b53d91c64b68e"
+   },
+   "archive_sha256": "c2ed1b4725ef4d6f90ecb051d83988519e6394859ec6a2dcd074982c78c10268",
+   "authority": "B1107-B220d",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "1a6b723580c9d84caee4af40ac7ff3d93efaa900",
+   "historical_authority_sha256": "b06329a90fafc9bbdf22717b37794b229533975132f24f448333b53e80b431ec",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "b06329a90fafc9bbdf22717b37794b229533975132f24f448333b53e80b431ec",
+   "native_script_sha256": "fcb473b5fc3c23e5bda098f214e0e2383924cd2f98fd266356853ff4f80dd4d0",
+   "originals": [
+    [
+     41,
+     77,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 29
+  },
+  "B1107-B220e": {
+   "actual_exterior_hashes": {
+    "D-B220-TWO-FOURTH-OUTER-REPLAY.json": "b1a2ceae995a26a063a2ffaa99fc65af1153b12e8d278872ab6ae5875f6f10bf"
+   },
+   "archive_sha256": "aee93dcd56dd70982786f8cdced135da8273a03661eefabdb04501d66e887ac1",
+   "authority": "B1107-B220e",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "d83a0559dc65770add38bf6c6d50bbc43896a3a2",
+   "historical_authority_sha256": "969b9726d9f2192b1e89a3313abcaef9d7186af6e272de46f466bd2ad0739de7",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "969b9726d9f2192b1e89a3313abcaef9d7186af6e272de46f466bd2ad0739de7",
+   "native_script_sha256": "7d260bd1a4f9b5f9904a2048989a9b570d8a189ccd28f9db9705f1cb497baf62",
+   "originals": [
+    [
+     9,
+     105,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 6
+  },
+  "B1107-B220f": {
+   "actual_exterior_hashes": {
+    "D-B220-ALT10-OUTER-REPLAY.json": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f",
+    "D-B220-THIRD8-OUTER-REPLAY.json": "3ecede379e7cd17f86bd63e443048cd06a7a4423b3fff5d9cc4b53d91c64b68e"
+   },
+   "archive_sha256": "a9a6eb5b42056d63830e4e62f4aa37f32bcffa163badd1196700cd53a78db561",
+   "authority": "B1107-B220f",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "4733a7d3b8dc77555f027975811285853a8ad184",
+   "historical_authority_sha256": "a6448fba0fc167a0f6dceea1385756d7641f4a5c53cbf5b69557f80802188819",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "a6448fba0fc167a0f6dceea1385756d7641f4a5c53cbf5b69557f80802188819",
+   "native_script_sha256": "d142543b4d32772c3d519c308a99c69b5f893cf320cd85cd00d49dbbc4f8db69",
+   "originals": [
+    [
+     8,
+     97,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 43
+  },
+  "B1107-B220g": {
+   "actual_exterior_hashes": {
+    "D-B220-ALT10-OUTER-REPLAY.json": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f"
+   },
+   "archive_sha256": "b2ad7ae2a36e8fa5fc4db244519630b2c096437c1197313c438c2ceafdd0346e",
+   "authority": "B1107-B220g",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "0ee2ba121db8271dd33a2dc9782092cc1a8e25d0",
+   "historical_authority_sha256": "dc602e62f60b35fb3a5bfe61562f44dac1ceeb6c3d3decc347c140811db8c3b8",
+   "historical_price_frontier": "c48e89ae0976406ba68e95593927782824bd250bd2741eb729eba7355a9ba29b",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "dc602e62f60b35fb3a5bfe61562f44dac1ceeb6c3d3decc347c140811db8c3b8",
+   "native_script_sha256": "cf60b65c5c14c7d4a65b1ee8d1459f4acf523fe1789740f0c6dd195cf267cd1f",
+   "originals": [
+    [
+     8,
+     96,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 39
+  },
+  "B1107-B220h": {
+   "actual_exterior_hashes": {
+    "D-B220-ALT10-OUTER-REPLAY.json": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f",
+    "D-B220-THIRD8-OUTER-REPLAY.json": "3ecede379e7cd17f86bd63e443048cd06a7a4423b3fff5d9cc4b53d91c64b68e",
+    "D-B220-TWO-FOURTH-OUTER-REPLAY.json": "b1a2ceae995a26a063a2ffaa99fc65af1153b12e8d278872ab6ae5875f6f10bf"
+   },
+   "archive_sha256": "f5ec9a0d85b24fe776c256a4c48bbf030d61c2a583ac2dad0d019248fdc9c786",
+   "authority": "B1107-B220h",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "9c73187e8e2899f86f2ac7667a563e5e73a8cb33",
+   "historical_authority_sha256": "79776ae20e75eb47c1d8b6523469d72482d6951c128a9768d9bab41b1e86936d",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "79776ae20e75eb47c1d8b6523469d72482d6951c128a9768d9bab41b1e86936d",
+   "native_script_sha256": "04a36c815677db14766216bfdde810012bf0896915ef8a2ed9a8d48090453d94",
+   "originals": [
+    [
+     42,
+     105,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 52
+  },
+  "B1107-B220i": {
+   "actual_exterior_hashes": {
+    "D-B220-ALT10-OUTER-REPLAY.json": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f"
+   },
+   "archive_sha256": "c29007bec8e35e29f7b02dfe0a0445972d25da44340e8d853104fde54ddd4e1f",
+   "authority": "B1107-B220i",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "3574116eb60fec42ecdda801339d5ad11bc90904",
+   "historical_authority_sha256": "3cf8dcd4068a1989c525f0d2027a43fcff7de1670143d5cb384449b4a8800744",
+   "historical_price_frontier": "c48e89ae0976406ba68e95593927782824bd250bd2741eb729eba7355a9ba29b",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "3cf8dcd4068a1989c525f0d2027a43fcff7de1670143d5cb384449b4a8800744",
+   "native_script_sha256": "65d883de8f66c1e9bd7f3eea4744bdc691cae17035b586ffaa4cda40c0f7007a",
+   "originals": [
+    [
+     8,
+     104,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 51
+  },
+  "B1107-B220j": {
+   "actual_exterior_hashes": {
+    "D-B220-ALT10-OUTER-REPLAY.json": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f",
+    "D-B220-THIRD8-OUTER-REPLAY.json": "3ecede379e7cd17f86bd63e443048cd06a7a4423b3fff5d9cc4b53d91c64b68e"
+   },
+   "archive_sha256": "b3989e56f1bc9eacabd9f334a3073096a764f2c0bafed50edffa98e549a21ed5",
+   "authority": "B1107-B220j",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "10842c7ff1203df32779728dd286174fac89b3ae",
+   "historical_authority_sha256": "3193c022c21f670b2bfb1a5c0b1a9aa9244e0c9bd476102890a1706330c0b236",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "3193c022c21f670b2bfb1a5c0b1a9aa9244e0c9bd476102890a1706330c0b236",
+   "native_script_sha256": "e2dba77dbde57f04bd056e9d61cc769945b3d49c52186c73562b437d43e1c935",
+   "originals": [
+    [
+     8,
+     105,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 52
+  },
+  "B1107-B220k": {
+   "actual_exterior_hashes": {
+    "D-B220-ALT10-OUTER-REPLAY.json": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+    "D-B220-SIXTEEN-OUTER-REPLAY.json": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f"
+   },
+   "archive_sha256": "0bd2dd64b62e83b3f840888bbb7ae95de57a94fc644f7649a7616fb17b12d121",
+   "authority": "B1107-B220k",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "3574116eb60fec42ecdda801339d5ad11bc90904",
+   "historical_authority_sha256": "d1615fdb82e675d195b810bf3516bd2e7f94c349efcc9855f2d4de7f7588a0b5",
+   "historical_price_frontier": "c48e89ae0976406ba68e95593927782824bd250bd2741eb729eba7355a9ba29b",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "d1615fdb82e675d195b810bf3516bd2e7f94c349efcc9855f2d4de7f7588a0b5",
+   "native_script_sha256": "8dbfcec6535666151bc269394fb09e0c937f4499838e7608f53880642c7bed1b",
+   "originals": [
+    [
+     104,
+     105,
+     107,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 25
+  },
+  "B1107-B221a": {
+   "actual_exterior_hashes": {
+    "D-B221-TWELVE-OUTER-REPLAY.json": "845035f94320bcfdff2dbcfce846754f5dc3c0d6d68b2597b7cf445e6e6be6fc"
+   },
+   "archive_sha256": "a535c3ec1a8f334281ccedbc2ceef98326d3f1fc3e05d122d47b661ce4f695e1",
+   "authority": "B1107-B221a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "8da1fa19b326e1d6ad3e15b1eb010cc4db453004",
+   "historical_authority_sha256": "fc5b035816e4415cfa7901dc9f6a0a21049fa64ab611a2e675da8aeb47dd377f",
+   "historical_price_frontier": "64f7cc7d7464a9ab94b20886cd9f208c368ef083db030f60014b166e1d01e591",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "fc5b035816e4415cfa7901dc9f6a0a21049fa64ab611a2e675da8aeb47dd377f",
+   "native_script_sha256": "dfaa3f71ba31c4f2eca96e4d2d3547b962c66e900568bc101fe500ecb7e788ba",
+   "originals": [
+    [
+     2,
+     8,
+     110,
+     113
+    ],
+    [
+     2,
+     10,
+     110,
+     113
+    ],
+    [
+     2,
+     73,
+     110,
+     113
+    ],
+    [
+     2,
+     77,
+     110,
+     113
+    ],
+    [
+     8,
+     22,
+     110,
+     113
+    ],
+    [
+     8,
+     41,
+     110,
+     113
+    ],
+    [
+     8,
+     42,
+     110,
+     113
+    ],
+    [
+     8,
+     54,
+     110,
+     113
+    ],
+    [
+     8,
+     62,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 72
+  },
+  "B1107-B221b": {
+   "actual_exterior_hashes": {
+    "D-B221-ALT3-OUTER-REPLAY.json": "1ae402f27fda2d7fe22f052e9b1b7f7bd2f27b672237b60f8bdfeae3c1b0b8c6",
+    "D-B221-TWELVE-OUTER-REPLAY.json": "845035f94320bcfdff2dbcfce846754f5dc3c0d6d68b2597b7cf445e6e6be6fc"
+   },
+   "archive_sha256": "e7ca31f444f2a5e0e5355fe37cf95976f239033b43d2f545fa1734c9c0a0647a",
+   "authority": "B1107-B221b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "4837dadbcd85b16d60ec067c6b8f9820f8b836fc",
+   "historical_authority_sha256": "4f12fbed4c2d484e15f1187edab0c756af9f9ad4ed2b147d755cf3db22715c74",
+   "historical_price_frontier": "64f7cc7d7464a9ab94b20886cd9f208c368ef083db030f60014b166e1d01e591",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "4f12fbed4c2d484e15f1187edab0c756af9f9ad4ed2b147d755cf3db22715c74",
+   "native_script_sha256": "00e520ff4ca19c78e1419291269efd9646a5ab116e3aacfccb2a6ee6c1bf3778",
+   "originals": [
+    [
+     8,
+     96,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 34
+  },
+  "B1107-B221c": {
+   "actual_exterior_hashes": {
+    "D-B221-ALT3-OUTER-REPLAY.json": "1ae402f27fda2d7fe22f052e9b1b7f7bd2f27b672237b60f8bdfeae3c1b0b8c6",
+    "D-B221-TWELVE-OUTER-REPLAY.json": "845035f94320bcfdff2dbcfce846754f5dc3c0d6d68b2597b7cf445e6e6be6fc"
+   },
+   "archive_sha256": "76e6f824cedb08fcced5eac22239e80bccbebc211afbefd4ebee4f218b815097",
+   "authority": "B1107-B221c",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "4cc3e7da510c34c19510874f4a1d2c3ba7547e02",
+   "historical_authority_sha256": "77cf2c1de743715ffec8443a275390cc9af13931c6c26f7b5b1e1d6c7649388d",
+   "historical_price_frontier": "64f7cc7d7464a9ab94b20886cd9f208c368ef083db030f60014b166e1d01e591",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "77cf2c1de743715ffec8443a275390cc9af13931c6c26f7b5b1e1d6c7649388d",
+   "native_script_sha256": "bd52efcfbe9256209afbc8b8c9e26be40f9e395698a6736bb58d9f1c3e594dfe",
+   "originals": [
+    [
+     8,
+     40,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 62
+  },
+  "B1107-B221d": {
+   "actual_exterior_hashes": {
+    "D-B221-ALT3-OUTER-REPLAY.json": "1ae402f27fda2d7fe22f052e9b1b7f7bd2f27b672237b60f8bdfeae3c1b0b8c6",
+    "D-B221-TWELVE-OUTER-REPLAY.json": "845035f94320bcfdff2dbcfce846754f5dc3c0d6d68b2597b7cf445e6e6be6fc"
+   },
+   "archive_sha256": "62f44bcc7580e08bd2f8a782c6f14752c1fb6de70f3d5c239d961db6121e5563",
+   "authority": "B1107-B221d",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "58c311bda2ecfb66b46cb4f75850ba271d83c496",
+   "historical_authority_sha256": "caae8e89aac51afa88554ee0d08e711b5d9bc08d4fd2119fe927f59ce41916e7",
+   "historical_price_frontier": "64f7cc7d7464a9ab94b20886cd9f208c368ef083db030f60014b166e1d01e591",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "caae8e89aac51afa88554ee0d08e711b5d9bc08d4fd2119fe927f59ce41916e7",
+   "native_script_sha256": "bead7bc9248d226c0ed64a7ce4f3fd771d1bf40aa3b635d3944ec1352ea825f6",
+   "originals": [
+    [
+     2,
+     72,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 57
+  },
+  "B1107-B222a": {
+   "actual_exterior_hashes": {
+    "D-B222-PRIMARY14-OUTER-REPLAY.json": "0ceeea2e3b5384d444a887c327c4ca5e60aaa74d7b4e0feae9cc321cdfa8bf0a"
+   },
+   "archive_sha256": "155918169b104b569c84e5b851828a3fdc6703b89ab466b0a88da9f97305e670",
+   "authority": "B1107-B222a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "8307d86fd1f51744f17e73174aa97f9c30317d63",
+   "historical_authority_sha256": "fe258f590e398d29f82fdb768e3471db2b79ccc7c0c65d83adc2d51c2087d509",
+   "historical_price_frontier": "7c9250a8aa90b1142e3850e6ee1984e6eee6c9912102b30fdf4e7d3c88dd4629",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "fe258f590e398d29f82fdb768e3471db2b79ccc7c0c65d83adc2d51c2087d509",
+   "native_script_sha256": "e652270bffca7c00493a63faf718402ac651af2020b22ecf50d9d7a7f7fba143",
+   "originals": [
+    [
+     8,
+     105,
+     110,
+     113
+    ],
+    [
+     10,
+     22,
+     110,
+     113
+    ],
+    [
+     10,
+     40,
+     110,
+     113
+    ],
+    [
+     10,
+     42,
+     110,
+     113
+    ],
+    [
+     10,
+     105,
+     110,
+     113
+    ],
+    [
+     10,
+     109,
+     110,
+     113
+    ],
+    [
+     41,
+     76,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 63
+  },
+  "B1107-B222b": {
+   "actual_exterior_hashes": {
+    "D-B222-ALT7-OUTER-REPLAY.json": "7a892061249b01dd1298d2ade7f93290dcc5dd02864d7d65dea5367d5edbc349",
+    "D-B222-PRIMARY14-OUTER-REPLAY.json": "0ceeea2e3b5384d444a887c327c4ca5e60aaa74d7b4e0feae9cc321cdfa8bf0a"
+   },
+   "archive_sha256": "d9c23ff1f39639c15f6dab2603065d47f18ba86985c13dc743476bb8db5908b9",
+   "authority": "B1107-B222b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "39a56edb81284c94625a66bf480facac248aff38",
+   "historical_authority_sha256": "ff064b93f75da38f1c1d5c671729b2800357dc9ae2225a6164d903b148ccc9ad",
+   "historical_price_frontier": "7c9250a8aa90b1142e3850e6ee1984e6eee6c9912102b30fdf4e7d3c88dd4629",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "ff064b93f75da38f1c1d5c671729b2800357dc9ae2225a6164d903b148ccc9ad",
+   "native_script_sha256": "5bd7e7a6a390ff62dfffd73172931fa085503627ec07772616c9e274979b7b9c",
+   "originals": [
+    [
+     8,
+     107,
+     110,
+     113
+    ],
+    [
+     9,
+     105,
+     110,
+     113
+    ],
+    [
+     10,
+     107,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 52
+  },
+  "B1107-B222c": {
+   "actual_exterior_hashes": {
+    "D-B222-ALT7-OUTER-REPLAY.json": "7a892061249b01dd1298d2ade7f93290dcc5dd02864d7d65dea5367d5edbc349",
+    "D-B222-PRIMARY14-OUTER-REPLAY.json": "0ceeea2e3b5384d444a887c327c4ca5e60aaa74d7b4e0feae9cc321cdfa8bf0a"
+   },
+   "archive_sha256": "2e111c524a7f53265ad60321066e44b8d7964b5aa0fe4443accf9e57a658c366",
+   "authority": "B1107-B222c",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "e346f3dff18ef8516ee918725c33008a8a3fef9c",
+   "historical_authority_sha256": "32e6e020a6ef99dbd00e530e070e341e794c09627a0e5e6cf38d3296373e6f05",
+   "historical_price_frontier": "7c9250a8aa90b1142e3850e6ee1984e6eee6c9912102b30fdf4e7d3c88dd4629",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "32e6e020a6ef99dbd00e530e070e341e794c09627a0e5e6cf38d3296373e6f05",
+   "native_script_sha256": "c4e10d41a748a50ba3a3d4bd39c6de519e69cede703499aeff1922f6d56e2021",
+   "originals": [
+    [
+     8,
+     106,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 71
+  },
+  "B1107-B222d": {
+   "actual_exterior_hashes": {
+    "D-B222-ALT7-OUTER-REPLAY.json": "7a892061249b01dd1298d2ade7f93290dcc5dd02864d7d65dea5367d5edbc349",
+    "D-B222-PRIMARY14-OUTER-REPLAY.json": "0ceeea2e3b5384d444a887c327c4ca5e60aaa74d7b4e0feae9cc321cdfa8bf0a"
+   },
+   "archive_sha256": "5d4acf471b26a6b685bde9ce8499e5ab68caf6af7986e2c0ec4dad73a70f1d85",
+   "authority": "B1107-B222d",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "5bafca0e59cf5e2188c61c01391dc1f5632e5a89",
+   "historical_authority_sha256": "20e786719b206ba418415d4cc47780582af0f74dadd1568245f325b75e6f10af",
+   "historical_price_frontier": "7c9250a8aa90b1142e3850e6ee1984e6eee6c9912102b30fdf4e7d3c88dd4629",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "20e786719b206ba418415d4cc47780582af0f74dadd1568245f325b75e6f10af",
+   "native_script_sha256": "b5637012ad432c7bbfb3ebf0ef3a96d3ec4a78ce0845618cdebd13f1c65deccd",
+   "originals": [
+    [
+     10,
+     104,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 73
+  },
+  "B1107-B222e": {
+   "actual_exterior_hashes": {
+    "D-B222-ALT7-OUTER-REPLAY.json": "7a892061249b01dd1298d2ade7f93290dcc5dd02864d7d65dea5367d5edbc349",
+    "D-B222-PRIMARY14-OUTER-REPLAY.json": "0ceeea2e3b5384d444a887c327c4ca5e60aaa74d7b4e0feae9cc321cdfa8bf0a"
+   },
+   "archive_sha256": "15a07c287df04f638aca4c967213319d8ece5a135ba6fcf693ca53ed85a6b369",
+   "authority": "B1107-B222e",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "e346f3dff18ef8516ee918725c33008a8a3fef9c",
+   "historical_authority_sha256": "f26280de7e1e676050808024caac7a90407c2bc9abbf8185ce30f29bf0476140",
+   "historical_price_frontier": "7c9250a8aa90b1142e3850e6ee1984e6eee6c9912102b30fdf4e7d3c88dd4629",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "f26280de7e1e676050808024caac7a90407c2bc9abbf8185ce30f29bf0476140",
+   "native_script_sha256": "e751e3de0173374c8b0f23b0d3f82287e32c55ef242803c877f1a78c510bff62",
+   "originals": [
+    [
+     10,
+     106,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 93
+  },
+  "B1107-B222f": {
+   "actual_exterior_hashes": {
+    "D-B222-ALT7-OUTER-REPLAY.json": "7a892061249b01dd1298d2ade7f93290dcc5dd02864d7d65dea5367d5edbc349",
+    "D-B222-PRIMARY14-OUTER-REPLAY.json": "0ceeea2e3b5384d444a887c327c4ca5e60aaa74d7b4e0feae9cc321cdfa8bf0a"
+   },
+   "archive_sha256": "ebc0c5cc993705553d769c99c12638c1da52c981a11bdb3d87a69744618a59de",
+   "authority": "B1107-B222f",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "e346f3dff18ef8516ee918725c33008a8a3fef9c",
+   "historical_authority_sha256": "abcca599e3e67742a6c00cb47a938cb8356fe844dcafae23cb164b0a68af5eb4",
+   "historical_price_frontier": "7c9250a8aa90b1142e3850e6ee1984e6eee6c9912102b30fdf4e7d3c88dd4629",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "abcca599e3e67742a6c00cb47a938cb8356fe844dcafae23cb164b0a68af5eb4",
+   "native_script_sha256": "16128998ff66102c9fd218e0a29471ff1cfcc005b1789412671377f7c3390110",
+   "originals": [
+    [
+     8,
+     104,
+     110,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 66
+  },
+  "B1107-B223a": {
+   "actual_exterior_hashes": {
+    "D-B223-PRIMARY12-OUTER-REPLAY.json": "5a21f6928fda609ee73802bdadd6513785b9e92e6f2a7fb373af069668af02ba"
+   },
+   "archive_sha256": "545f2e80346cd078802ff5ba7337708ffb667e337ce7159ce33f6ef95a754357",
+   "authority": "B1107-B223a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "646b59139952dcefa3f49b0d43f2f501b6fda2a2",
+   "historical_authority_sha256": "5b32cecaf5716ee522e6ecee590ef755b52d15010d0733548950f71b82cb9749",
+   "historical_price_frontier": "e33e4b925530b05f23b2898804fb9e5f79b9bb4a8d9ad8becf846e7d255a66a4",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "5b32cecaf5716ee522e6ecee590ef755b52d15010d0733548950f71b82cb9749",
+   "native_script_sha256": "e97c5adca53f262e2a56154d11dfcd0f0dcf05b2a0614ec1c1fecca2854b68a7",
+   "originals": [
+    [
+     10,
+     22,
+     110,
+     121
+    ],
+    [
+     10,
+     105,
+     110,
+     121
+    ],
+    [
+     10,
+     109,
+     110,
+     121
+    ],
+    [
+     41,
+     76,
+     110,
+     121
+    ],
+    [
+     41,
+     108,
+     110,
+     121
+    ]
+   ],
+   "pricable_original_chart_incidences": 42
+  },
+  "B1107-B223b": {
+   "actual_exterior_hashes": {
+    "D-B223-ALT7-OUTER-REPLAY.json": "15c69918af2abd14daa47b05c598f4f02291558dca2cd3fb4aadc0dbdfb6cc0b",
+    "D-B223-PRIMARY12-OUTER-REPLAY.json": "5a21f6928fda609ee73802bdadd6513785b9e92e6f2a7fb373af069668af02ba"
+   },
+   "archive_sha256": "aa859a117f007b3b380073e4d05d765c7558c3c7261a301f208ca9d234c30b66",
+   "authority": "B1107-B223b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "b177696166812d260866430f187420791238d1f4",
+   "historical_authority_sha256": "f7d968bb12f59f45958d97c27e4792127e7a65d7947fdba761573e485d67edd8",
+   "historical_price_frontier": "e33e4b925530b05f23b2898804fb9e5f79b9bb4a8d9ad8becf846e7d255a66a4",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "f7d968bb12f59f45958d97c27e4792127e7a65d7947fdba761573e485d67edd8",
+   "native_script_sha256": "2ab328c4e169b99b676a27fb40a5453db30a88cd187df9dcec9dff0e17215a04",
+   "originals": [
+    [
+     10,
+     40,
+     110,
+     121
+    ],
+    [
+     10,
+     107,
+     110,
+     121
+    ],
+    [
+     41,
+     77,
+     110,
+     121
+    ]
+   ],
+   "pricable_original_chart_incidences": 107
+  },
+  "B1107-B223c": {
+   "actual_exterior_hashes": {
+    "D-B223-ALT7-OUTER-REPLAY.json": "15c69918af2abd14daa47b05c598f4f02291558dca2cd3fb4aadc0dbdfb6cc0b",
+    "D-B223-PRIMARY12-OUTER-REPLAY.json": "5a21f6928fda609ee73802bdadd6513785b9e92e6f2a7fb373af069668af02ba"
+   },
+   "archive_sha256": "37c17a8afa5d931aca9d25524223b592a4b7ce30be2845fa460683b4561ae3da",
+   "authority": "B1107-B223c",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "e3d9d2e1d0795da713aa9be1f92e945f29e0ad00",
+   "historical_authority_sha256": "1d70b75f6b121b6750c0c44b8d6a08c05f112acd1b3b51855e44ada2f4a4d1d3",
+   "historical_price_frontier": "e33e4b925530b05f23b2898804fb9e5f79b9bb4a8d9ad8becf846e7d255a66a4",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "1d70b75f6b121b6750c0c44b8d6a08c05f112acd1b3b51855e44ada2f4a4d1d3",
+   "native_script_sha256": "5e446b980f95d44aee7f2c4162363435cf3e2d39ee65de8bfc9a2fac28aa0892",
+   "originals": [
+    [
+     41,
+     109,
+     110,
+     121
+    ]
+   ],
+   "pricable_original_chart_incidences": 23
+  },
+  "B1107-B223d": {
+   "actual_exterior_hashes": {
+    "D-B223-ALT7-OUTER-REPLAY.json": "15c69918af2abd14daa47b05c598f4f02291558dca2cd3fb4aadc0dbdfb6cc0b",
+    "D-B223-PRIMARY12-OUTER-REPLAY.json": "5a21f6928fda609ee73802bdadd6513785b9e92e6f2a7fb373af069668af02ba"
+   },
+   "archive_sha256": "f0c899d12d554ea2df8e32d518c9382e97e9016b6b3d98be5e51fda621a2b3e8",
+   "authority": "B1107-B223d",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "e3d9d2e1d0795da713aa9be1f92e945f29e0ad00",
+   "historical_authority_sha256": "ef2d5dcec09e72e305dcb302da4300c233dc39d227caec66cc9f5feace567cdb",
+   "historical_price_frontier": "e33e4b925530b05f23b2898804fb9e5f79b9bb4a8d9ad8becf846e7d255a66a4",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "ef2d5dcec09e72e305dcb302da4300c233dc39d227caec66cc9f5feace567cdb",
+   "native_script_sha256": "a1b46c94fb3d4e05071be2446fc9e01a94aacd5c525f2ce155c920fc4669a093",
+   "originals": [
+    [
+     10,
+     42,
+     110,
+     121
+    ]
+   ],
+   "pricable_original_chart_incidences": 95
+  },
+  "B1107-B223e": {
+   "actual_exterior_hashes": {
+    "D-B223-ALT7-OUTER-REPLAY.json": "15c69918af2abd14daa47b05c598f4f02291558dca2cd3fb4aadc0dbdfb6cc0b",
+    "D-B223-PRIMARY12-OUTER-REPLAY.json": "5a21f6928fda609ee73802bdadd6513785b9e92e6f2a7fb373af069668af02ba"
+   },
+   "archive_sha256": "f8443d927199f496a998c316a3ae4f6f3132f1038efe93d22de616d34d099ede",
+   "authority": "B1107-B223e",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "799a572d77752b17b0bf2e927274cc19f1de3faf",
+   "historical_authority_sha256": "1cf03df8291e55286f9527b4199bfa2d479b6f52ef430670425c812a217ccee9",
+   "historical_price_frontier": "e33e4b925530b05f23b2898804fb9e5f79b9bb4a8d9ad8becf846e7d255a66a4",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "1cf03df8291e55286f9527b4199bfa2d479b6f52ef430670425c812a217ccee9",
+   "native_script_sha256": "76cff403ce1cc0ad4dbfd7c613733426d2712890f766239b69f33ed8703bf25d",
+   "originals": [
+    [
+     10,
+     104,
+     110,
+     121
+    ]
+   ],
+   "pricable_original_chart_incidences": 78
+  },
+  "B1107-B223f": {
+   "actual_exterior_hashes": {
+    "D-B223-ALT7-OUTER-REPLAY.json": "15c69918af2abd14daa47b05c598f4f02291558dca2cd3fb4aadc0dbdfb6cc0b",
+    "D-B223-PRIMARY12-OUTER-REPLAY.json": "5a21f6928fda609ee73802bdadd6513785b9e92e6f2a7fb373af069668af02ba"
+   },
+   "archive_sha256": "e4b2aeb37f0735950961c80230d6531eb5609ea601bef78d983217bd6b0e3c85",
+   "authority": "B1107-B223f",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "4aaabc1cc817aa56341bb2a9eb37c0e2b148fcb0",
+   "historical_authority_sha256": "5db5e262c6b346048213c7256bfd552aad96efd5a6ce9d7ce8966887574ec49b",
+   "historical_price_frontier": "e33e4b925530b05f23b2898804fb9e5f79b9bb4a8d9ad8becf846e7d255a66a4",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "5db5e262c6b346048213c7256bfd552aad96efd5a6ce9d7ce8966887574ec49b",
+   "native_script_sha256": "4632597895892c485c43f0b8f765846f65675205df5d47c3094a0cdadf5f1407",
+   "originals": [
+    [
+     10,
+     106,
+     110,
+     121
+    ]
+   ],
+   "pricable_original_chart_incidences": 98
+  },
+  "B1107-B224a": {
+   "actual_exterior_hashes": {
+    "D-B224-PRIMARY10-OUTER-REPLAY.json": "00febd9ac1223a8ba57b40f5a8080efb7611e3b1bb0ec92a5a210433da28015f"
+   },
+   "archive_sha256": "3778d24ffa453d4acce3269ef8d1ed9f6952b1f0601eb4539d672d13121e48a2",
+   "authority": "B1107-B224a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "70b444052cb14da2a167be7ac0cff79ce79468c2",
+   "historical_authority_sha256": "9c252d9643c9b37a759e1453ab36176ad120dbfb356f860952997a8ae6fddb62",
+   "historical_price_frontier": "ca4763f22f507bb749531146e19abe6adf60f5a56b110aa1b32ed15f8e8437cc",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "9c252d9643c9b37a759e1453ab36176ad120dbfb356f860952997a8ae6fddb62",
+   "native_script_sha256": "387d984fe99cc3c8a63b12586b10b410f5003a15dbdaf9041e3805474dcf272c",
+   "originals": [
+    [
+     2,
+     105,
+     110,
+     122
+    ],
+    [
+     2,
+     107,
+     110,
+     122
+    ],
+    [
+     8,
+     105,
+     110,
+     122
+    ],
+    [
+     8,
+     107,
+     110,
+     122
+    ],
+    [
+     41,
+     62,
+     110,
+     122
+    ],
+    [
+     62,
+     105,
+     110,
+     122
+    ],
+    [
+     62,
+     107,
+     110,
+     122
+    ],
+    [
+     104,
+     105,
+     110,
+     122
+    ]
+   ],
+   "pricable_original_chart_incidences": 76
+  },
+  "B1107-B224b": {
+   "actual_exterior_hashes": {
+    "D-B224-ALT2-OUTER-REPLAY.json": "565b927dc896e547163cd0ecb061e52da88ef71e8a786e43264db7ebe6b8f4a7",
+    "D-B224-PRIMARY10-OUTER-REPLAY.json": "00febd9ac1223a8ba57b40f5a8080efb7611e3b1bb0ec92a5a210433da28015f"
+   },
+   "archive_sha256": "0929da9f23fa22c7616900703ebbbba476cb8d701ad1ebfc3e6b6d710f9d03ba",
+   "authority": "B1107-B224b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "17c598f1ce383f616663eb0e7b4bd6b005e92368",
+   "historical_authority_sha256": "cece0858259f7065ce4164e188763d4ea9856ee5028852512960644109e883f7",
+   "historical_price_frontier": "ca4763f22f507bb749531146e19abe6adf60f5a56b110aa1b32ed15f8e8437cc",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "cece0858259f7065ce4164e188763d4ea9856ee5028852512960644109e883f7",
+   "native_script_sha256": "67387649d977edfc907b1f766993f5c7f2183fce1b0c1fc5615f6ad48cbecfc7",
+   "originals": [
+    [
+     8,
+     97,
+     110,
+     122
+    ]
+   ],
+   "pricable_original_chart_incidences": 16
+  },
+  "B1107-B224c": {
+   "actual_exterior_hashes": {
+    "D-B224-PRIMARY10-OUTER-REPLAY.json": "00febd9ac1223a8ba57b40f5a8080efb7611e3b1bb0ec92a5a210433da28015f",
+    "D-B224-THIRD1-OUTER-REPLAY.json": "f19a1b38096164f77d6488e820c81b6a27bfd337a483175236605d2ee7fe5ad7"
+   },
+   "archive_sha256": "16d979fd4da82af3c2be4491dd8d28e0ff17ece8e10040990343fbe83d3316f6",
+   "authority": "B1107-B224c",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "03a8d5a18747f896cfa8492c713f3c699adf357d",
+   "historical_authority_sha256": "6790e43d0faaf7186010336c7aa43b48d57e30d1d81fa6150bc887aa0acfd44e",
+   "historical_price_frontier": "ca4763f22f507bb749531146e19abe6adf60f5a56b110aa1b32ed15f8e8437cc",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "6790e43d0faaf7186010336c7aa43b48d57e30d1d81fa6150bc887aa0acfd44e",
+   "native_script_sha256": "3a41071751e2c181a6e863a1b0334f6c5116ef6f9b61c0027c702484e0c6e3b9",
+   "originals": [
+    [
+     8,
+     41,
+     110,
+     122
+    ]
+   ],
+   "pricable_original_chart_incidences": 26
+  },
+  "B1107-B225a": {
+   "actual_exterior_hashes": {
+    "D-B225-FIRST8-OUTER-REPLAY.json": "65a4e66c5e2a971dc242813c206f657b824b7aa4d1feaf0828fd8d3bc2cd5be4"
+   },
+   "archive_sha256": "3da7a6a31f9b0c43b4373c0e628948f24ab714dfea85a017df011717ca0a17a1",
+   "authority": "B1107-B225a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "8fc108bd65823422a92f72c36442d3cabace0ba9",
+   "historical_authority_sha256": "cd1302fc89d36f4d08ed8d349105be36bbb477236e08f0c6ee189e0e685e94f2",
+   "historical_price_frontier": "20bfdb13f8152b208f0fcd9485712cc49e959fe4b8f3bd0256d36803450edf26",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "cd1302fc89d36f4d08ed8d349105be36bbb477236e08f0c6ee189e0e685e94f2",
+   "native_script_sha256": "da0eea5c10988dfe0faa16654b130be6fa6d3b0acf46651c76cc5fda1108c122",
+   "originals": [
+    [
+     8,
+     43,
+     110,
+     124
+    ],
+    [
+     8,
+     107,
+     110,
+     124
+    ],
+    [
+     104,
+     107,
+     110,
+     124
+    ],
+    [
+     105,
+     106,
+     110,
+     124
+    ],
+    [
+     106,
+     107,
+     110,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 34
+  },
+  "B1107-B225b": {
+   "actual_exterior_hashes": {
+    "D-B225-ALT3-OUTER-REPLAY.json": "a3d56363f5f08ad7ea7cf3e834b90ac55185338a5f08eb1d079ad38a1524a25f",
+    "D-B225-FIRST8-OUTER-REPLAY.json": "65a4e66c5e2a971dc242813c206f657b824b7aa4d1feaf0828fd8d3bc2cd5be4"
+   },
+   "archive_sha256": "0e009db8c459f91ecdfd35192a7333127b217a28f811a61952aded148c80b4c7",
+   "authority": "B1107-B225b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "510c6ee1f01e3b9dcefaa5656da4763da5e7ca5b",
+   "historical_authority_sha256": "1d4c4488f0e6342f3013d6a43882225e3466100afbc32d5f70523196484b0a8a",
+   "historical_price_frontier": "20bfdb13f8152b208f0fcd9485712cc49e959fe4b8f3bd0256d36803450edf26",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "1d4c4488f0e6342f3013d6a43882225e3466100afbc32d5f70523196484b0a8a",
+   "native_script_sha256": "bf522cfbc2e0001849e18eb5698e7695b63af94641d1fe63e2563a6c7f6bc3c1",
+   "originals": [
+    [
+     8,
+     41,
+     110,
+     124
+    ],
+    [
+     41,
+     104,
+     110,
+     124
+    ],
+    [
+     105,
+     107,
+     110,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 48
+  },
+  "B1107-B226a": {
+   "actual_exterior_hashes": {
+    "D-B226-FIRST9-OUTER-REPLAY.json": "82ee14ca6f5648658c53fe1d68ec3b7bbbd082d589f9dbfa8861e86430292b68"
+   },
+   "archive_sha256": "fbbe25fda53282b17304c6f5ace74d7d56ccd7c759eab288b26ef0d20b01eb02",
+   "authority": "B1107-B226a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "4f0a22dcb3b3bdccb05ce9c93d46ef52091931bf",
+   "historical_authority_sha256": "df13e8a19b262a5447096012df2568d6d6a6ee1b780eaa199c63d9de16ae8335",
+   "historical_price_frontier": "29eeef471de74e102182553f300d6e5a987c84b36a2b2365741343b863b76c63",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "df13e8a19b262a5447096012df2568d6d6a6ee1b780eaa199c63d9de16ae8335",
+   "native_script_sha256": "88b22f8fbe3dddc1f8367a0ea2d287457876da0b0b62e31d5463273b84ace8b7",
+   "originals": [
+    [
+     8,
+     105,
+     110,
+     112
+    ],
+    [
+     8,
+     105,
+     110,
+     120
+    ],
+    [
+     43,
+     92,
+     109,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 24
+  },
+  "B1107-B226b": {
+   "actual_exterior_hashes": {
+    "D-B226-ALT6-OUTER-REPLAY.json": "e6afffe4e6339e4090c8ddc9312a2eec74d6986a3b9f7ad6751f28e4ce8ec67c",
+    "D-B226-FIRST9-OUTER-REPLAY.json": "82ee14ca6f5648658c53fe1d68ec3b7bbbd082d589f9dbfa8861e86430292b68"
+   },
+   "archive_sha256": "33936c8a31801084c6bb4d2e01742531ec01fadcec54d7dd60adf8bc719954be",
+   "authority": "B1107-B226b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "a8f1b897274a90c93e270ac2b9c90d4a3c79cf55",
+   "historical_authority_sha256": "cf5be5ae20ccd2bf1e0d49628ec27fde428d63cdf439b12f038fb061a803a3ea",
+   "historical_price_frontier": "29eeef471de74e102182553f300d6e5a987c84b36a2b2365741343b863b76c63",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "cf5be5ae20ccd2bf1e0d49628ec27fde428d63cdf439b12f038fb061a803a3ea",
+   "native_script_sha256": "5593ce66bc9b686993a9084337bec61ce76e3e8aadfb4f64078269cefed9d1f6",
+   "originals": [
+    [
+     8,
+     43,
+     109,
+     124
+    ],
+    [
+     43,
+     108,
+     109,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 39
+  },
+  "B1107-B226c": {
+   "actual_exterior_hashes": {
+    "D-B226-THIRD4-OUTER-REPLAY.json": "f9b0442191ed734b9eee87de6d6cbb51155b7ed547c6586907767ff6610404d4"
+   },
+   "archive_sha256": "5c398c75418ef4451bb9da18626918d3e681e97f8f54de7d8857ce3513b7fa20",
+   "authority": "B1107-B226c",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "747b02ab457697b3c21a46e827f53062673eb8f1",
+   "historical_authority_sha256": "4c9299542450c234e2ac8b21fb0bd900bed254070a5f4b6a7997dce4a849d5bb",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "4c9299542450c234e2ac8b21fb0bd900bed254070a5f4b6a7997dce4a849d5bb",
+   "native_script_sha256": "bf8eaaf4602bc4a8d0891404d879f9180409727b1b8425402e9685e55bd4be5b",
+   "originals": [
+    [
+     43,
+     105,
+     109,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 16
+  },
+  "B1107-B226d": {
+   "actual_exterior_hashes": {
+    "D-B226-ALT6-OUTER-REPLAY.json": "e6afffe4e6339e4090c8ddc9312a2eec74d6986a3b9f7ad6751f28e4ce8ec67c",
+    "D-B226-FIRST9-OUTER-REPLAY.json": "82ee14ca6f5648658c53fe1d68ec3b7bbbd082d589f9dbfa8861e86430292b68",
+    "D-B226-THIRD4-OUTER-REPLAY.json": "f9b0442191ed734b9eee87de6d6cbb51155b7ed547c6586907767ff6610404d4"
+   },
+   "archive_sha256": "f1a78d87498dd869a9bd0622130ac7ef2de906b4509d51042f04d6042bd7cd1b",
+   "authority": "B1107-B226d",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "2e8021ed5ba3eddd94ad5fcb672faccdf2ccff84",
+   "historical_authority_sha256": "5a6b5a294342b42ccd7331d8bc8886df0a89409be718b5c301228e5e949a367b",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "5a6b5a294342b42ccd7331d8bc8886df0a89409be718b5c301228e5e949a367b",
+   "native_script_sha256": "92544d8697cd6e14d0ef41b9781af1b29844317d66277ad9573ca476eb7eca9a",
+   "originals": [
+    [
+     41,
+     107,
+     109,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 39
+  },
+  "B1107-B226e": {
+   "actual_exterior_hashes": {
+    "D-B226-ALT6-OUTER-REPLAY.json": "e6afffe4e6339e4090c8ddc9312a2eec74d6986a3b9f7ad6751f28e4ce8ec67c",
+    "D-B226-FIRST9-OUTER-REPLAY.json": "82ee14ca6f5648658c53fe1d68ec3b7bbbd082d589f9dbfa8861e86430292b68",
+    "D-B226-THIRD4-OUTER-REPLAY.json": "f9b0442191ed734b9eee87de6d6cbb51155b7ed547c6586907767ff6610404d4"
+   },
+   "archive_sha256": "2eab552c0dfe59c6f7f4753590817ed2f18919b785d379a1875a96dc776e4503",
+   "authority": "B1107-B226e",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "f6695f06898311a8282093c36d7f46e22f408da5",
+   "historical_authority_sha256": "c8e676a191e1a644b57d4fac78ef3858accca78ca59d11b12a4aefbdc11a3e75",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "c8e676a191e1a644b57d4fac78ef3858accca78ca59d11b12a4aefbdc11a3e75",
+   "native_script_sha256": "26b1c3a028cd4d2c871c95cd7f9b4e6eebf9798092597907fc980ef4193d4534",
+   "originals": [
+    [
+     42,
+     105,
+     109,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 34
+  },
+  "B1107-B226f": {
+   "actual_exterior_hashes": {
+    "D-B226-ALT6-OUTER-REPLAY.json": "e6afffe4e6339e4090c8ddc9312a2eec74d6986a3b9f7ad6751f28e4ce8ec67c",
+    "D-B226-FIRST9-OUTER-REPLAY.json": "82ee14ca6f5648658c53fe1d68ec3b7bbbd082d589f9dbfa8861e86430292b68",
+    "D-B226-THIRD4-OUTER-REPLAY.json": "f9b0442191ed734b9eee87de6d6cbb51155b7ed547c6586907767ff6610404d4"
+   },
+   "archive_sha256": "d638949913757e4c95b44bbdad00bd8c5ac52e4637d61c59f8034f403b9b2a27",
+   "authority": "B1107-B226f",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "f9bc6f19889eeb8f900609dc688b2dbd49c6bb49",
+   "historical_authority_sha256": "60aba31d794769c10409590a2c6d7f7e8f16e991e0f787015d7c9a126550e2c5",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "60aba31d794769c10409590a2c6d7f7e8f16e991e0f787015d7c9a126550e2c5",
+   "native_script_sha256": "f2c6abd434faaffd9cd9030e959e04b4c056a73d5e45e5381d640ed4352368f5",
+   "originals": [
+    [
+     43,
+     107,
+     109,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 44
+  },
+  "B1107-B227a": {
+   "actual_exterior_hashes": {
+    "recovered-exteriors/B227-secondary/FULL-UNRESERVED-EXTERIOR.json": "ece225de1385ebc7e09eae89558ea48ab55da97258ac3ae676668ed82f2905c7"
+   },
+   "archive_sha256": "1c8678e3bda64292d4050b99f501b9826c21abbf423b03247db4496ab20da590",
+   "authority": "B1107-B227a",
+   "bank": "b-1107",
+   "external_signed_input": [
+    "B227-SIGNED-0123-REPLAY.json",
+    "d968219975d4ca172ca0cd55da2683f4fad237dc",
+    "3dfd08eb696f9dfd3c197039e83c4bf82294a4475009a6248e21846a62998869"
+   ],
+   "held": [],
+   "historical_authority_pin": "71051ae343e2ee1fdeb77fc2f59ef38afe9dc4b8",
+   "historical_authority_sha256": "320e57a902f892b65cb0c5968effdfef18676d25798cbde969900dcab7d6285d",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "320e57a902f892b65cb0c5968effdfef18676d25798cbde969900dcab7d6285d",
+   "native_script_sha256": "75206e3d9841907f1b8e0b5fbe28188d57e4f31b905c9207fadbbb31084b7b82",
+   "originals": [
+    [
+     8,
+     43,
+     104,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 33
+  },
+  "B1107-B227b": {
+   "actual_exterior_hashes": {
+    "recovered-exteriors/B227-primary/FULL-UNRESERVED-EXTERIOR.json": "84ac2505259df2b0d2db8d63a81ed2efc79824d1cc102eecbebba8e63b9a1af8"
+   },
+   "archive_sha256": "e89b4a18baeef0bc64f1af0cef2acb03c6a621d1171889c957f334b302a33b00",
+   "authority": "B1107-B227b",
+   "bank": "b-1107",
+   "external_signed_input": [
+    "B227-SIGNED-0123-REPLAY.json",
+    "d968219975d4ca172ca0cd55da2683f4fad237dc",
+    "3dfd08eb696f9dfd3c197039e83c4bf82294a4475009a6248e21846a62998869"
+   ],
+   "held": [],
+   "historical_authority_pin": "71051ae343e2ee1fdeb77fc2f59ef38afe9dc4b8",
+   "historical_authority_sha256": "b43478a6776c47d11b8ad34097353e2ccd904ecc4f3a9f95bf9d80af3a095b2c",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "b43478a6776c47d11b8ad34097353e2ccd904ecc4f3a9f95bf9d80af3a095b2c",
+   "native_script_sha256": "28f10ea9d6a507dc2add4549a40ecb59fed4f1a2042d7286730d750d5035c324",
+   "originals": [
+    [
+     8,
+     43,
+     108,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 20
+  },
+  "B1107-B227c": {
+   "actual_exterior_hashes": {
+    "recovered-exteriors/B227-primary/FULL-UNRESERVED-EXTERIOR.json": "84ac2505259df2b0d2db8d63a81ed2efc79824d1cc102eecbebba8e63b9a1af8"
+   },
+   "archive_sha256": "7422abbf88e8292427e2375110cadeab0819a6ea21408f35346566a6972c74b0",
+   "authority": "B1107-B227c",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "9d952e70b6c8195ac6ae05b2641fe47abb23f02d",
+   "historical_authority_sha256": "efef792dcad8f0b3a37d4fdf7b2e4260023ec05dedcf2ca8ff3d5b69423f7281",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "efef792dcad8f0b3a37d4fdf7b2e4260023ec05dedcf2ca8ff3d5b69423f7281",
+   "native_script_sha256": "2d3d71ebbc7e88a479cedb41790bcab5a9bb6333fb6db45c9ceda4637aaef7f4",
+   "originals": [
+    [
+     8,
+     105,
+     106,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 7
+  },
+  "B1107-B227d": {
+   "actual_exterior_hashes": {
+    "recovered-exteriors/B227-primary/FULL-UNRESERVED-EXTERIOR.json": "84ac2505259df2b0d2db8d63a81ed2efc79824d1cc102eecbebba8e63b9a1af8"
+   },
+   "archive_sha256": "ecd7743faef394de85af81886e12e829016922db007f2f7aa162ff3204d26a51",
+   "authority": "B1107-B227d",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "80645d8766296187004811ebd72bd1a924471444",
+   "historical_authority_sha256": "86f7f2bf500302798dcce23f9be5368a09107ca26d21797f6e6910006c096e17",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "86f7f2bf500302798dcce23f9be5368a09107ca26d21797f6e6910006c096e17",
+   "native_script_sha256": "216a3c32af1316d76b1e5fd207afaf1cbbae5b150da40fca28402fc9be23ba45",
+   "originals": [
+    [
+     22,
+     41,
+     104,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 14
+  },
+  "B1107-B227e": {
+   "actual_exterior_hashes": {
+    "recovered-exteriors/B227-primary/FULL-UNRESERVED-EXTERIOR.json": "84ac2505259df2b0d2db8d63a81ed2efc79824d1cc102eecbebba8e63b9a1af8"
+   },
+   "archive_sha256": "75258bbaf208e342e6b743f0d697670baab6ee22593048765c05e1db7786fe70",
+   "authority": "B1107-B227e",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "9d952e70b6c8195ac6ae05b2641fe47abb23f02d",
+   "historical_authority_sha256": "4d32ab3eb0254b30d44b70c43f7a08833d3886b4825823d9c35c69bfff89fbf3",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "4d32ab3eb0254b30d44b70c43f7a08833d3886b4825823d9c35c69bfff89fbf3",
+   "native_script_sha256": "aedba3c185f959ffc00feebb210f06a8c626346cc8b2057fb0b34d8d6c06625f",
+   "originals": [
+    [
+     22,
+     105,
+     106,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 15
+  },
+  "B1107-B227f": {
+   "actual_exterior_hashes": {
+    "recovered-exteriors/B227-primary/FULL-UNRESERVED-EXTERIOR.json": "84ac2505259df2b0d2db8d63a81ed2efc79824d1cc102eecbebba8e63b9a1af8"
+   },
+   "archive_sha256": "0238fe485882434e3d283a4686fb2535a5dc5efcdb416e52c8e3634e5d4333d8",
+   "authority": "B1107-B227f",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "80645d8766296187004811ebd72bd1a924471444",
+   "historical_authority_sha256": "55503fafd15225fe9d1ca1632abee5682def25bada76f4e37922b95be08ab794",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "55503fafd15225fe9d1ca1632abee5682def25bada76f4e37922b95be08ab794",
+   "native_script_sha256": "7b4170c8d6cd0854799479c4c25f711bde255bddff5b31e02ad334bf08397ae8",
+   "originals": [
+    [
+     41,
+     94,
+     104,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 8
+  },
+  "B1107-B227g": {
+   "actual_exterior_hashes": {
+    "recovered-exteriors/B227-primary/FULL-UNRESERVED-EXTERIOR.json": "84ac2505259df2b0d2db8d63a81ed2efc79824d1cc102eecbebba8e63b9a1af8"
+   },
+   "archive_sha256": "dbabbe67dd74d801398e2b3d21c0dfd8e24df192d850bc69afa66ea397e9ae8a",
+   "authority": "B1107-B227g",
+   "bank": "b-1107",
+   "external_signed_input": [
+    "B227-SIGNED-0123-REPLAY.json",
+    "d968219975d4ca172ca0cd55da2683f4fad237dc",
+    "3dfd08eb696f9dfd3c197039e83c4bf82294a4475009a6248e21846a62998869"
+   ],
+   "held": [],
+   "historical_authority_pin": "71051ae343e2ee1fdeb77fc2f59ef38afe9dc4b8",
+   "historical_authority_sha256": "c9f390a4a3aed22352e594b7af43ae1be22d9d80a802a7efb6afdc53d9eb7f9c",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "c9f390a4a3aed22352e594b7af43ae1be22d9d80a802a7efb6afdc53d9eb7f9c",
+   "native_script_sha256": "933fb16edd57a4014c0069bfc887a7fc0a2e29e41244f02953995206f85090eb",
+   "originals": [
+    [
+     43,
+     104,
+     108,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 30
+  },
+  "B1107-B227h": {
+   "actual_exterior_hashes": {
+    "recovered-exteriors/B227-primary/FULL-UNRESERVED-EXTERIOR.json": "84ac2505259df2b0d2db8d63a81ed2efc79824d1cc102eecbebba8e63b9a1af8"
+   },
+   "archive_sha256": "4c606d1414aa434f20b24e16a1e8e24562be24e70f233583d90d670a778d561a",
+   "authority": "B1107-B227h",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "80645d8766296187004811ebd72bd1a924471444",
+   "historical_authority_sha256": "583f1fef506f9bfff46a40580b1c6c8fd769fb78f0482cba02116e696b6c43f7",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "583f1fef506f9bfff46a40580b1c6c8fd769fb78f0482cba02116e696b6c43f7",
+   "native_script_sha256": "c687441a16a981b8930cb6062a926b912c06995b63053cbab1df11b59b48a6b3",
+   "originals": [
+    [
+     43,
+     105,
+     108,
+     124
+    ]
+   ],
+   "pricable_original_chart_incidences": 11
+  },
+  "B1107-B228a": {
+   "actual_exterior_hashes": {
+    "B228-ORIGINAL-MARKER-EXTERIOR.json": "e60095f23ef8a1d64d35358895a5d9f17947a01eaa708de6557f285abcc260a3"
+   },
+   "archive_sha256": "3d7de7cf40579ef015bfb2a274dc85878a6268e0b49a9edf345a1584f7f95465",
+   "authority": "B1107-B228a",
+   "bank": "b-1107",
+   "external_signed_input": [
+    "B228-SIGNED-01246-REPLAY.json",
+    "af01f4b7727252cfa517f25a656129b7bdfbaa60",
+    "94dd7ab526933cb6e2cb9293b243d768e4a0cbc9b56bb7d2400328e2fe399595"
+   ],
+   "held": [],
+   "historical_authority_pin": "57c7b818c74402cb721a71381f7c11c01bc9bb1c",
+   "historical_authority_sha256": "fa5c484b7e9bd0bd385225bdd8b364da2d7b1a194a15973232312f0b32a015ff",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "fa5c484b7e9bd0bd385225bdd8b364da2d7b1a194a15973232312f0b32a015ff",
+   "native_script_sha256": "b5707b5083bd950500a1f478a295bd734b68543c153b3d53af7e352e087c318f",
+   "originals": [
+    [
+     8,
+     43,
+     109,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 5
+  },
+  "B1107-B228b": {
+   "actual_exterior_hashes": {
+    "B228-ORIGINAL-MARKER-EXTERIOR.json": "e60095f23ef8a1d64d35358895a5d9f17947a01eaa708de6557f285abcc260a3"
+   },
+   "archive_sha256": "30eaba33613a728c599b506f11ac15952d531f8a483feb2f0037bfcf1b6dcd77",
+   "authority": "B1107-B228b",
+   "bank": "b-1107",
+   "external_signed_input": [
+    "B228-SIGNED-01246-REPLAY.json",
+    "af01f4b7727252cfa517f25a656129b7bdfbaa60",
+    "94dd7ab526933cb6e2cb9293b243d768e4a0cbc9b56bb7d2400328e2fe399595"
+   ],
+   "held": [],
+   "historical_authority_pin": "57c7b818c74402cb721a71381f7c11c01bc9bb1c",
+   "historical_authority_sha256": "96686228a4eb832d202ef60dc7da387335078d0541c3cd99340068acef390b74",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "96686228a4eb832d202ef60dc7da387335078d0541c3cd99340068acef390b74",
+   "native_script_sha256": "288536e0f853b9c64411590dd30f4d8dfdba127079341e51bca13e0d81a23891",
+   "originals": [
+    [
+     9,
+     43,
+     109,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 5
+  },
+  "B1107-B228c": {
+   "actual_exterior_hashes": {
+    "B228-ORIGINAL-MARKER-EXTERIOR.json": "e60095f23ef8a1d64d35358895a5d9f17947a01eaa708de6557f285abcc260a3"
+   },
+   "archive_sha256": "9cdea5b2d108b22e00d5409710fdf8734ead2eeb26a7302bad159a5fd63811c6",
+   "authority": "B1107-B228c",
+   "bank": "b-1107",
+   "external_signed_input": [
+    "B228-SIGNED-01-REPLAY.json",
+    "3c5e3e7eac1eb04947a6956d4c341c4182f15ff7",
+    "43d4045601837abf352cb3d29fd5f60620cf1106ddcc56a470066f7345544cf8"
+   ],
+   "held": [],
+   "historical_authority_pin": "5da29bf864c9dea7c65ab2c5542502147da03fa3",
+   "historical_authority_sha256": "e0835c9b6c2f7e6c6fb87638cdf32890866d315f34b0536ba78d9bb24d407168",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "e0835c9b6c2f7e6c6fb87638cdf32890866d315f34b0536ba78d9bb24d407168",
+   "native_script_sha256": "4f52f2135960b88f11f27f2e6b4724e414157f9f9590e00cb40c44cda0e6aaa4",
+   "originals": [
+    [
+     42,
+     77,
+     109,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 3
+  },
+  "B1107-B229": {
+   "actual_exterior_hashes": {
+    "B229-ORIGINAL-MARKER-EXTERIOR.json": "a90031cde332d5c263dde75ccecc1bf19b346b5adca08c146e597a339fd15da1"
+   },
+   "archive_sha256": "785834da002ba8217a5bb5d6a1d2720cc1bd581c3ca1bc1e30224b3635fe43ed",
+   "authority": "B1107-B229",
+   "bank": "b-1107",
+   "external_signed_input": [
+    "B229-SIGNED-012-REPLAY.json",
+    "c96e1ffa78089117540b81b9aabe4a4cc0ab646f",
+    "2053f035c1ff7bb8a2c07abe9bf2b499b26e89c6598c31c5c27baf87414016e1"
+   ],
+   "held": [],
+   "historical_authority_pin": "76ea71599392731678afe56ad05c42ac66b21f28",
+   "historical_authority_sha256": "7153f6fb8d68311bb6b05f8062d58670fdab04c7e817c6ff9b32c394f790c4fc",
+   "historical_price_frontier": null,
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "7153f6fb8d68311bb6b05f8062d58670fdab04c7e817c6ff9b32c394f790c4fc",
+   "native_script_sha256": "725411673d4dd6e216ce4beda06eedd58fa81962875b594e40e48667a91652cc",
+   "originals": [
+    [
+     2,
+     76,
+     109,
+     113
+    ]
+   ],
+   "pricable_original_chart_incidences": 3
+  },
+  "B216a": {
+   "actual_exterior_hashes": {
+    "D-B216-15-OUTER-REPLAY.json": "0170db6426f32e3a4821c50f452de736eec5e8d924d5eae321721562e0286e0d"
+   },
+   "archive_sha256": "dd1505cb03c4a37c221bdefcd3828cbf9fa9e8a835a1d86ea2a99b46c8044ecf",
+   "authority": "B216a",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "b85dbd91a130bc14af83a40d256adc13078debfa",
+   "historical_authority_sha256": "ae5af6a71b359227386e54734b98c61d1c87c30f9762cae0da2eda78ace96e19",
+   "historical_price_frontier": "df9e210fc1a085951d0856748f8a44c44167c6dbd90b937eaba6c3866f2d2a92",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "ae5af6a71b359227386e54734b98c61d1c87c30f9762cae0da2eda78ace96e19",
+   "native_script_sha256": "0877e4c8415ac1ebbb899a6b5265f4a4dab6266d72d77f4df5c0765a55a154f5",
+   "originals": [
+    [
+     2,
+     6,
+     42,
+     121
+    ],
+    [
+     2,
+     14,
+     42,
+     121
+    ],
+    [
+     2,
+     30,
+     42,
+     121
+    ],
+    [
+     6,
+     32,
+     42,
+     121
+    ],
+    [
+     6,
+     40,
+     42,
+     121
+    ],
+    [
+     9,
+     22,
+     42,
+     122
+    ],
+    [
+     10,
+     14,
+     42,
+     121
+    ],
+    [
+     10,
+     22,
+     42,
+     121
+    ],
+    [
+     30,
+     40,
+     42,
+     121
+    ]
+   ],
+   "pricable_original_chart_incidences": 62
+  },
+  "B216b": {
+   "actual_exterior_hashes": {
+    "D-B216-15-OUTER-REPLAY.json": "0170db6426f32e3a4821c50f452de736eec5e8d924d5eae321721562e0286e0d",
+    "D-B216-ALT6-OUTER-REPLAY.json": "b90600ef11dc6eafe80dd937adbbbd1d4b3ff6edf952b7e38767e8e739e6edde"
+   },
+   "archive_sha256": "eb14221ad095ffbcfce9c436769f336890f8873eac7b3fcdc75402474bb62268",
+   "authority": "B216b",
+   "bank": "b-1107",
+   "external_signed_input": null,
+   "held": [],
+   "historical_authority_pin": "0426bd66fdbc141c710bf4955caeb3bc126c8029",
+   "historical_authority_sha256": "e2809b28fee7430392911a95c2bca0fd8f6ce323e8bd306ecf7a71f4fd36822f",
+   "historical_price_frontier": "df9e210fc1a085951d0856748f8a44c44167c6dbd90b937eaba6c3866f2d2a92",
+   "immutable_residual": "645113c2f2f17b1514b16b97f89ffebbdae0d5c6dc72469fa7c254bc3ac38927",
+   "native_price_sha256": "e2809b28fee7430392911a95c2bca0fd8f6ce323e8bd306ecf7a71f4fd36822f",
+   "native_script_sha256": "32ec95ebe62c5e05dc364615dc4697e25cb35c19650291db0ef1fb00b6966b36",
+   "originals": [
+    [
+     2,
+     22,
+     42,
+     107
+    ],
+    [
+     2,
+     30,
+     42,
+     107
+    ],
+    [
+     8,
+     22,
+     42,
+     121
+    ],
+    [
+     10,
+     22,
+     42,
+     107
+    ],
+    [
+     10,
+     30,
+     42,
+     107
+    ],
+    [
+     22,
+     40,
+     42,
+     109
+    ]
+   ],
+   "pricable_original_chart_incidences": 143
+  }
+ },
+ "packed_sha256": "ba1f23b062520592bd16fed3ba7fc0a4c2701841fe20b9433ed3fa3b754918c6",
+ "physical_sources": {
+  "B228-ORIGINAL-MARKER-EXTERIOR.json": {
+   "method": "primitive marker",
+   "originals": 3,
+   "receipt_sha256": "e60095f23ef8a1d64d35358895a5d9f17947a01eaa708de6557f285abcc260a3"
+  },
+  "B229-ORIGINAL-MARKER-EXTERIOR.json": {
+   "method": "primitive marker",
+   "originals": 1,
+   "receipt_sha256": "a90031cde332d5c263dde75ccecc1bf19b346b5adca08c146e597a339fd15da1"
+  },
+  "D-B216-15-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "4174245e9a4fc6ae52ec3563eeab3a9d3a7828faab23b07a3941b1085deafcb7",
+   "originals": 15,
+   "receipt_sha256": "0170db6426f32e3a4821c50f452de736eec5e8d924d5eae321721562e0286e0d",
+   "scope_sha256": "582db494746b88e792481a0785b21341071530d9e3b8e09231f71c8eb7d0048b"
+  },
+  "D-B216-ALT6-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "7b7e38becae11eda2541490911cf148e5449ad75647197c9f45b0f4fa304ea90",
+   "originals": 6,
+   "receipt_sha256": "b90600ef11dc6eafe80dd937adbbbd1d4b3ff6edf952b7e38767e8e739e6edde",
+   "scope_sha256": "c68b1cdda3a79ba79587e2f803c47fc39224bd536d53c2b539d94a02a16fc4f9"
+  },
+  "D-B217-15-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "5ad384de20cc761a2fc70d56b526ab980d88ef1c6a2f62665eb9c39967d21328",
+   "originals": 15,
+   "receipt_sha256": "e3a522807d4af87d7755407020bc15e7ac67850f83f59868a8efccabf0fb0baa",
+   "scope_sha256": "5ac61c68ae02a8d3c1811d218d6b1d0f2a6cc62155f25048296cde4e84e9563d"
+  },
+  "D-B217-ALT11-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "1e8e75a37961c296156e5a5f5bd6992bfb1c6481148a276c485b4509c4ca43a4",
+   "originals": 11,
+   "receipt_sha256": "de2141eaf80e8efe6d8fb48d2dc99dfc8a24be1b4d274747bfd13a609e2d8dd0",
+   "scope_sha256": "ee46698e509b360441e74005b1eb82b6c706c454706894cdc42f850b64ebca0f"
+  },
+  "D-B217-FOURTH-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "e7fbb9085d2281892e41fffacb884412ce9d2e9a27ebb523b5e98cb9d297dabf",
+   "originals": 1,
+   "receipt_sha256": "95712366341af3632f84b6015b6bceecd49436ec92c6ff16869361885f34eef3",
+   "scope_sha256": "e86d63707d11d2552b0e7a6eca604baf407278cabf7098a4a2ad3e3b65a751f8"
+  },
+  "D-B217-THIRD-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "b881868bbb25480e153d60e1bbd96360ee5dde2d17c1e0cbb239ec08bc989bd8",
+   "originals": 4,
+   "receipt_sha256": "c740b5842aec0ecb5c2c4af02f3b717f6db0ecbaae5f52350f0c5e525087e005",
+   "scope_sha256": "e0b85998738c6e315242702d23e0e84e117fcb67d4dcd0960eb4d1bbf22c41cc"
+  },
+  "D-B218-ALT11-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "b08bf3dee367b49eec3fa2323dbee8c1f867066907064cb43233a087b03048fc",
+   "originals": 11,
+   "receipt_sha256": "ad0eb4d0b755d50822976c14f8db808a9fc75c1f47634f92cc1c9d75d48abc61",
+   "scope_sha256": "707535ff1d6b61800ba2bab058eb3bc35c3687604542662c176d9053e337e424"
+  },
+  "D-B218-TWELVE-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "b122c8a08bbae9c13b93b3f185e01b515eb9f576109a7478c651253cf3b6ce23",
+   "originals": 12,
+   "receipt_sha256": "3c54bcfa04c09d04111d824c6333a98088a44cbd5b56385af2774a8668b1b1e3",
+   "scope_sha256": "ca378087971aa63b44ed90478bd9c7e8eecc0dbe1085cedd1a218827ce1bb5f9"
+  },
+  "D-B219-ALT7-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "614c2faad6a2c074d4fd41a485da6dac2616c8bfbce47aaf850797f562dfd4d2",
+   "originals": 7,
+   "receipt_sha256": "24b69398e1921d4273f36c7b35b905f4133ec520146e38ac6f831433aec2d28c",
+   "scope_sha256": "c2b6657e8489d13f8f91738d79f9689bc32336c19aa3e61bc1dd5b3a483e6ada"
+  },
+  "D-B219-SEVEN-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "1b86ef4b9891db2b7fbd4e8107e0f02db8c551b44cde4a40ca9c573a6c6694a7",
+   "originals": 7,
+   "receipt_sha256": "da18729ff3ac4d1eb3df0efadac6c594d89530b9c540290ef8fb56ac02162162",
+   "scope_sha256": "d84cc2e255c54b01e77412f08479dd9c0686438abb97a36f42bba21711fd9bb4"
+  },
+  "D-B220-ALT10-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "3977d8e396761568a5ed59c2c6eb0fce6a0ca03250c1ec226dea1bd09384219d",
+   "originals": 10,
+   "receipt_sha256": "e84099a5388cfa771255b76bd56c236ddd827aabfc8ee726aaa286b423dbbac5",
+   "scope_sha256": "447839de98707e29ece14abfefb0e08d1b65229369e51209d26ab8811fbbc650"
+  },
+  "D-B220-SIXTEEN-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "abd10020369d5f2bb4173f9a7c20ac3d5f7b989a70a620d51cad13545d930c90",
+   "originals": 16,
+   "receipt_sha256": "adf888458552ac16155ee61dde17c4038ef78d4422371fa4753bf185cacb281f",
+   "scope_sha256": "b88fc3f418e2e7f505a623999fa5afd5110d0db8c2e54d3499ae7b810fcb8129"
+  },
+  "D-B220-THIRD8-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "8ad0e77bfd757e935e1d7b1da1a0817ed3ab7587ffc03695b7748d80a4195153",
+   "originals": 8,
+   "receipt_sha256": "3ecede379e7cd17f86bd63e443048cd06a7a4423b3fff5d9cc4b53d91c64b68e",
+   "scope_sha256": "a15ae2c2ded9bf7455634f77d7539c3a90cb3710cb3ec67accb7310f3a820607"
+  },
+  "D-B220-TWO-FOURTH-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "3babd7024e78dde8f427bcae0eb3a4413ee1a1f515e1f90d9983c21433670533",
+   "originals": 2,
+   "receipt_sha256": "b1a2ceae995a26a063a2ffaa99fc65af1153b12e8d278872ab6ae5875f6f10bf",
+   "scope_sha256": "a015b2a4478649949f39c3460bfb3bc8a538980ef5dd05624078ac6c984d0ade"
+  },
+  "D-B221-ALT3-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "a1677f8b212b9a366bca0c89420e2bec803973259b167d0d3b902213b4b4c176",
+   "originals": 3,
+   "receipt_sha256": "1ae402f27fda2d7fe22f052e9b1b7f7bd2f27b672237b60f8bdfeae3c1b0b8c6",
+   "scope_sha256": "badea898fca5c891305952c3faed76982151e24bf841de077a57a57de1fa366c"
+  },
+  "D-B221-TWELVE-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "e35267988e870ca57ec6625a1db37aab02a0756212d6fb1a8a7102ff508664b7",
+   "originals": 12,
+   "receipt_sha256": "845035f94320bcfdff2dbcfce846754f5dc3c0d6d68b2597b7cf445e6e6be6fc",
+   "scope_sha256": "7a1529abdbade63310d2e8bfc34c238313468fc39ffff219a9068e44ac584530"
+  },
+  "D-B222-ALT7-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "8b4af150c13a9d12b8af8b5411c5502d26baf741ac0925bb7e8ba79f8b9121bd",
+   "originals": 7,
+   "receipt_sha256": "7a892061249b01dd1298d2ade7f93290dcc5dd02864d7d65dea5367d5edbc349",
+   "scope_sha256": "022a58218a2c6675871c68b641ecc870ff20427e518fec4aecdc2e7f19c3c6e9"
+  },
+  "D-B222-PRIMARY14-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "e46a05e1778d234aa109ceffe7b39c1627cbc1c2f36d25eaab9ef827e4fda307",
+   "originals": 14,
+   "receipt_sha256": "0ceeea2e3b5384d444a887c327c4ca5e60aaa74d7b4e0feae9cc321cdfa8bf0a",
+   "scope_sha256": "cc01570cb0988929b0203d68326bee01dbfd9be4dd23fb8c1ab329d76c7a88fd"
+  },
+  "D-B223-ALT7-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "afb7c80cc0c55b8e6b733a2380e3eb85b493f5e761deded13037536bdf036236",
+   "originals": 7,
+   "receipt_sha256": "15c69918af2abd14daa47b05c598f4f02291558dca2cd3fb4aadc0dbdfb6cc0b",
+   "scope_sha256": "617fa0896384459286ce8b5758b821c71f8f8a30fb08b2f6f3d60b24cad8a233"
+  },
+  "D-B223-PRIMARY12-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "2cf3f7829837bc277fe4a1ec7736c1ab92bc72e2472d66501528d48dd588f9b5",
+   "originals": 12,
+   "receipt_sha256": "5a21f6928fda609ee73802bdadd6513785b9e92e6f2a7fb373af069668af02ba",
+   "scope_sha256": "a99e19d4e74a84d7fee6affe7a3d3850f37afb440fb60bc50063a8986e483392"
+  },
+  "D-B224-ALT2-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "96edc66fb35a227f0daa00b80813a9ef2c10c835fef34131cac89af3b64b9593",
+   "originals": 2,
+   "receipt_sha256": "565b927dc896e547163cd0ecb061e52da88ef71e8a786e43264db7ebe6b8f4a7",
+   "scope_sha256": "eb52f4bf505029ca007dccaed178c348823120b15df010bdb267a702a093a948"
+  },
+  "D-B224-PRIMARY10-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "a19f9ee12c18a6fc85d0de53c6260a233e0c1cb77e745a344906a3e946aeede2",
+   "originals": 10,
+   "receipt_sha256": "00febd9ac1223a8ba57b40f5a8080efb7611e3b1bb0ec92a5a210433da28015f",
+   "scope_sha256": "d3ee91abf939ce3c1ef7a2a7158bf11c9c9815adf8c0534a7a8115dcdd818397"
+  },
+  "D-B224-THIRD1-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "4f822e017bef3060464548de0c4125061fd807e8e162b0c6b41f451fabcd994b",
+   "originals": 1,
+   "receipt_sha256": "f19a1b38096164f77d6488e820c81b6a27bfd337a483175236605d2ee7fe5ad7",
+   "scope_sha256": "5d36bd07af68671b0dbf99eba350b75a653734873057bb1436787644087f82ef"
+  },
+  "D-B225-ALT3-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "97f34388f93a5b71d125b55f50f8457bcd34f0e0f3f5e09bd918295609fdc994",
+   "originals": 3,
+   "receipt_sha256": "a3d56363f5f08ad7ea7cf3e834b90ac55185338a5f08eb1d079ad38a1524a25f",
+   "scope_sha256": "15b15d9f9f8e5e0077c07448f17186499e5bc93f5e128a978e1ed7fa1699bc8b"
+  },
+  "D-B225-FIRST8-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "ec28a52b0ddcb1408a1befd6f0397d71106b29cc4219f091bacb98cc3ac80d70",
+   "originals": 8,
+   "receipt_sha256": "65a4e66c5e2a971dc242813c206f657b824b7aa4d1feaf0828fd8d3bc2cd5be4",
+   "scope_sha256": "9cda1218e6766603a4a420c1394923093c3e3fdcdc173235e57bbf3a733f7ac9"
+  },
+  "D-B226-ALT6-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "3668f0040cc334e83a047a8b2f599d097b56d25df6d0598ebb80504dc8f57c6b",
+   "originals": 6,
+   "receipt_sha256": "e6afffe4e6339e4090c8ddc9312a2eec74d6986a3b9f7ad6751f28e4ce8ec67c",
+   "scope_sha256": "3680abfa50525888fb771ac552383bf098ecb0a8f2fb6d5025f0a044c09e747a"
+  },
+  "D-B226-FIRST9-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "2c4ee8a8b2d07f38d55a82098d40c63ddec66eb7f1ed30990863cd5876bb8c20",
+   "originals": 9,
+   "receipt_sha256": "82ee14ca6f5648658c53fe1d68ec3b7bbbd082d589f9dbfa8861e86430292b68",
+   "scope_sha256": "fff2f74ae51242a30f11fe992c741af6e22114c1214ffe6e81e5240305ac1b8e"
+  },
+  "D-B226-THIRD4-OUTER-REPLAY.json": {
+   "method": "direct",
+   "original_proposal_sha256": "4432272b4d4299974522209982f461e7f4b2d805289b983a35b4ddcc93cde0ab",
+   "originals": 4,
+   "receipt_sha256": "f9b0442191ed734b9eee87de6d6cbb51155b7ed547c6586907767ff6610404d4",
+   "scope_sha256": "1957347652d645552d1f110be3c0451323b3dee71d2b93d57442e8e128a034e0"
+  },
+  "recovered-exteriors/B227-primary/FULL-UNRESERVED-EXTERIOR.json": {
+   "method": "recovered",
+   "original_proposal_sha256": "8b3f02b2cead371cd858b15f689491c5ad5401d5b068af16ab9bded4a84fe618",
+   "originals": 8,
+   "receipt_sha256": "84ac2505259df2b0d2db8d63a81ed2efc79824d1cc102eecbebba8e63b9a1af8",
+   "scope_sha256": "570aa673db5485262933c8fff3ba9ad93b2198c12cd5c07d39b900bacc5b0904"
+  },
+  "recovered-exteriors/B227-secondary/FULL-UNRESERVED-EXTERIOR.json": {
+   "method": "recovered",
+   "original_proposal_sha256": "0ad6e63c74b345ba54a40c55a3515e65cdcb78ab289c493a154323811e972f49",
+   "originals": 8,
+   "receipt_sha256": "ece225de1385ebc7e09eae89558ea48ab55da97258ac3ae676668ed82f2905c7",
+   "scope_sha256": "21ec8be92e955347026d74d13ef5c0abf50b2f7ccd62e780f4bb98aa95238fe7"
+  }
+ },
+ "regular_reader_files": 539,
+ "run_description": "Every native original price and physical exterior reran and was compared byte for byte with its immutable historical receipt. All four signed-chart supplemental inlets independently reproduced their exact original inequalities and RUP receipts. The check was segmented; the recovered source/signed/native B227a and two substantive original corruption checks were separately tried from a fresh reader restoration. Previously saved PASS records alone were never counted as evidence."
+}

@@ -1,0 +1,28 @@
+{
+  "archive_sha256": "2c2abf2f246fba03f4e7d222784eaa50f39ccfd0532866a99bb28c6340bcbfe0",
+  "canonical_assignment": {
+    "disjoint_union": 68,
+    "four_active_w35": 34,
+    "three_active_w34": 34
+  },
+  "release_ready": false,
+  "role_incidences": {
+    "W34": {
+      "bc": 260,
+      "da": 390,
+      "dc": 52
+    },
+    "W35": {
+      "bc": 88,
+      "da": 64
+    }
+  },
+  "scope": "W34 and W35 finite domain, physical-role and shared price terminals at the stated mathematical inlets; no fresh Lean or unrestricted proof",
+  "shared_price_check": {
+    "complete_words": 302,
+    "four_funded_partial_words": 26,
+    "integer_cancellations": 1966,
+    "physical_deletion_heads": 9762,
+    "rup_steps": 2813
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Path plus diamond",
+  "id": "G26",
+  "mathematical_archive_sha256": "6c6031de103a970bffa7dd7b34c680089520b82f6d5b5fe375e7ff4cf5276147",
+  "members_scanned_recursively": 175,
+  "original_upstream_archive_sha256": "533c71faea471a2f27b2559ac7c6a162649b35aa39416e5e60d9e8bf9dba7ce9",
+  "parts": [
+    {
+      "bytes": 999311,
+      "file": "part-000",
+      "sha256": "6c6031de103a970bffa7dd7b34c680089520b82f6d5b5fe375e7ff4cf5276147"
+    }
+  ],
+  "physical_key": "02 12 35 36 45 46 56",
+  "stdout_sha256": "64b2d6a4048074de2fbe4ee275b1141005a26523c0ca18575401bc6601909372"
+}

@@ -1,0 +1,40 @@
+# Saturated original side branch: refunding additional actual append vetoes
+
+Use the genuine B-labelled eligible maximum in the two-hub sole-bx rack. Here we may **choose it Pareto saturated** at the same actual price: maximise the sum of all four labelled utilities over the finite attaining η fibre. Any Pareto improvement keeping B pure is still eligible (other rows remain actually funded), and if B rises it contradicts η, while if B remains at η this contradicts the tie-break. If B came to contain h or fund at its own marker it would already give four funded. The existing actual source theorem's proof uses exactly this choice before its one-free bound (SourceSwitch.choose_saturated_eta followed by OneFreeEta.no_two_free_actual_eta), so one may choose a simultaneously saturated and one-free witness for B at the original marker. We use genuine positive subset-generic prices and no-complete/no-four-funded. No premise identifies this B witness with a separate D witness.
+
+The remaining B old exact p-room has K:p+s, with B also actually paying it and s a physical special. The actual bare row is H and the other original ordinary room at A. All improvements and vouchers below use actual literal deletion.
+
+## 1. q in the true wide old A-room: no B counterappend veto
+
+Use the proven side entrance: A's old room is exactly Q={q,a,b}; U=W∪{g} is width four, all nonhub and has at most one special. Both K/H B-append counterers refund with T at that row and B:p+s or B:h, retaining the actual appropriate old rooms. Thus choose A's maximum-price triple T⊂U, with A(T)>A(Q), and call n the one actual omitted atom (A(n)≤A(z) for each z∈U).
+
+For any z∈{a,b,n}, q+z really pays at A alone. A K/H payer would give that row q+z, B:p+s, A:T and the remaining row bare h. A B payer would give B q+z, keep K:p+s, A:T, H:h. Those boards are disjoint, and the only non-atomic heads are globally cold nonhub pairs inside T. Hence legality of the actual graph yields A:q+z.
+
+In particular A(q+g)≥A(q+n) is genuinely funded. Moving A to q+g while B keeps W is a permitted eligible partial: A now sees only cold nonhub pair heads in W and atomic or empty other heads; other observers see only atomic A heads. Therefore
+  A(q+g) ≤ A(Q) < A(T).
+Otherwise only A would increase, contradicting real source saturation. This also covers g=n. It repairs the previously open high A(q+n) head.
+
+Now append g to the old Q. If B vetoes any actual head T₀ (a triple), replace g in T₀ by n if it overlaps T, doing nothing if they are disjoint. The replacement weakly raises B because g is B-minimum in U (an improving old-B triple exchange is eligible with all new pair heads globally cold). The resulting J is disjoint from T and B(J)>η. Use B:J, A:T, K:p+s, H:h. B buys A's pair heads from its old bound on all U pairs, buys atomic K heads and the empty h head. Every head of J without q is pair-cold. Its heads q+a,q+b, when present, are old Q heads at K,H, and at A are covered by A(T)>A(Q). Its only possible new head q+n is cold at K,H and is covered at A by the displayed saturation bound. The whole proposed board is literal EFX, contradicting η. Thus no genuine B counter survives.
+
+## 2. External K/H counter to the same wide-q append
+
+Any outsider K/H who can actually pay q+g gives a four-funded refund. If g∉T, use A:T, that outsider:q+g, B:p+s, and the remaining row h. If g∈T, then W=(T∖{g})∪{n} and
+  A(W)=A(T)−A(g)+A(n)>A(q+n),
+because A(T)>A(q)+A(a)+A(b) and A(g)≤A(a)+A(b) by the saturation bound. Hence in this second case use A:W (now genuinely funded), that outsider:q+g, B:p+s and the remaining row bare h. Heads are once more marker-cheap nonhub pairs or atoms/empty. So q+g is actually cold at both K and H, and it is also B-cold (if its B value exceeded η then a physical appended triple head containing it would be a B veto, already excluded).
+
+If an actual K/H counter head T₀ is nonhub, it must be {a,b,g}. If n≠g give A:q+n and the actual counterer:T₀, together with B:p+s and the remaining h. If n=g, give A:T and the actual counterer:T₀, with B:p+s and the remaining h. Both constructions are disjoint and every head is globally marker-cheap or atomic. Thus external counters must contain q, and actually have the form q+u+g for one u∈{a,b}; the other old atom is v. Q itself cannot be its vetoed head because each outsider is cold on the old whole Q (if an outsider pays Q, it can take Q while A:T and B:p+s, and q+a,q+b are outside-A cold; A covers Q even whole). Hence the vetoer strictly prefers g to the displaced v. If g=n, give the actual counterer T₀, A:T, B:p+s, remaining h: all T₀ heads are B/other-bystander cold by the above and A buys them from A(T)>A(Q)≥A(q+g). If g∈T and that vetoer weakly prefers n to g, replace g by n in its funded trio, keep A:T, B:p+s, remaining h. It is disjoint and A pays the new q+n head. Therefore a surviving external counter requires g∈T and the vetoer strictly prefers g to both n and the displaced v.
+
+It remains to pay the counterer's true trio T₀ with A:W. There is a second, stronger saturation step. For each v∈{a,b}, let u be the other old nonhub atom. Replacing v by the physical free g in A's room is EFX if it increases A: the new trio q+u+g has only the literal heads q+u, q+g and u+g. K and H buy all three at their original funded floors (the first two are proved outside-A cold, the last is globally nonhub-cold). B buys every such pair because all actual triple heads of Q∪{g} are B-priced at most η by the previous no-B-veto result, and every pair in those four goods extends to one of those triples. A, if it gains, keeps all its other actual outgoing guards. Hence actual Pareto saturation forces A(g)≤A(v) for **each** v=a,b.
+
+We are in g∈T, so true W is still (T∖{g})∪{n}. Then
+  A(W)=A(T)−A(g)+A(n)>A(q)+A(a)+A(b)−A(g)+A(n)
+       ≥ A(q)+max{A(a),A(b)}.
+In particular A(W) buys q+u and q+g, since A(g)≤both old nonhub prices; it buys u+g from its funded floor as a cold pair. Now give the actual counterer its funded T₀, A:W, B:p+s, and the remaining row bare h. These rooms are disjoint. A pays all T₀ heads by this inequality; B and the remaining bare row pay them by the established outside-A coldness; the A trio W itself has only globally cold pair heads, and all other heads are atomic/empty. This is the forbidden four-funded literal partial. Thus the **entire** wide old q-room case is excluded at a genuinely Pareto-saturated B-labelled one-free source.
+
+## 3. q in the true width-three B-pool: the omitted n cannot be free
+
+Use the established width-three side entrance: old A's P is a nonhub four-room; there is a paid actual counter R=q+t⊂U with A(R)>A(P); n is the one omitted good. Every triple in P∪{n} is cold at B,K,H by the genuine disjoint vouchers proved in the side checkpoint. If n=g, any A-invoice on a new head of a four-set J⊆P∪{g} asks A for a nonhub triple S with A(S)>A(R)>A(P). But A could simply take S, keeping original B W, K:p+s,H:h. This only improves A and introduces globally cold pair heads, so it contradicts saturation.
+
+Now append the actual g to old A. If no counter, this is complete. At a K/H counter of a four-head J, give that row J, A:R, B:p+s and the remaining row h. At a B counter, give B:J, A:R, keep K:p+s,H:h. All boards are disjoint since g=n∉R, and their only nontrivial heads are the triples in J: K/H pay them from the proved cold licence; B in the first board is funded and uses the same licence, while in the second board B sees only atomic/empty others; A buys them by the preceding saturation argument. Hence all counters are impossible and in a genuinely surviving width-three q-pool the omitted n is held in B's physical old room.
+
+If n is held and the actual free g is the nonhub atom in R, a remaining high n+u+v A-invoice likewise forces A(n)>A(g): if opposite, replace n by actual free g in that trio and let A take it, preserving the old B,K,H rooms and strictly improving A. When g=q that replacement would require a distinct head check, which is not asserted here. No claim has been made to close width four or all width-three q-pool sources.

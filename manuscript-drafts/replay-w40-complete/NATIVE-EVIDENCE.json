@@ -1,0 +1,87 @@
+{
+  "authorities": {
+    "G05": {
+      "exact_archive_sha256": "ba510594ee17c6361c2a2b0abc84c61566300ec97fac8d2d02ef3059500f128a",
+      "rebound_native_regular_file_entries": 638,
+      "second_distribution_run_stdout_identical": true,
+      "whole_original_run_stdout_sha256": "2cbd40e6180e266fa83813df73a2261a5eeb647208c72af5b3107043dcde1488"
+    },
+    "G17": {
+      "exact_archive_sha256": "037c1464803bb9d7cc3ab0fc76ed1f76300cea47c75af135ab0f3598e014c014",
+      "rebound_native_regular_file_entries": 6,
+      "second_distribution_run_stdout_identical": true,
+      "whole_original_run_stdout_sha256": "bdfbe5684f66ef8da159f4396fe0558daaddff9b828005f3fbcf8adad1793d25"
+    },
+    "G20": {
+      "exact_archive_sha256": "f684df225d5861e66d7f42129efcba9975de61c95279c74a57b5f0d098e3732f",
+      "rebound_native_regular_file_entries": 1911,
+      "second_distribution_run_stdout_identical": true,
+      "whole_original_run_stdout_sha256": "91fc8214b4c2b60cb3f767c710d5443aad59291f633106848b19cc21643090aa"
+    },
+    "G37": {
+      "exact_archive_sha256": "b464dd54fa0ccad04d866af250968536ff9715d9cf3d111e4ce2fc9a688df17f",
+      "rebound_native_regular_file_entries": 7,
+      "whole_original_run_stdout_sha256": "0f976968c36b22892cd4bebb9ed20a2d64037f2cceebde2bd43bd5e29aa2232d"
+    },
+    "G38": {
+      "exact_archive_sha256": "3535504c10e11ce884426b1c2584d4920deb1cdd8641faf1791835e4a7d8beba",
+      "rebound_native_regular_file_entries": 14,
+      "whole_original_run_stdout_sha256": "d2909898235d53b91073264cc61fd2b679598ac2db70e266a19cedf660310c08"
+    },
+    "G39": {
+      "exact_archive_sha256": "036f100930e0e1c86908bfed7ed806241c7b08d5782e973d2ccd8ac806df4ad5",
+      "rebound_native_regular_file_entries": 4564,
+      "whole_original_run_stdout_sha256": "87fa2a9b235c348484d5f12de517957631effc71690b6963607ab88cbdb0429e"
+    },
+    "G40": {
+      "exact_mathematical_archive_sha256": "c93a10821acd662153b38226808fd14a9b917217c50147a864d2075cac923159",
+      "final_native_successor_map_stdout_sha256": "5d09ab93c48006b536b6f9b3e7ebe33fe8d80113644c846b19b6d4608d16e691",
+      "six_original_entries": [
+        {
+          "stage": "exact-six-G40-complete-max5",
+          "stdout_sha256": "81c9ff4e5399522069508477fc7553632f1e40cac687b9d81bc6d146c2b7edfc"
+        },
+        {
+          "stage": "exact-six-G40-complete-max2",
+          "stdout_sha256": "a2b673228a0ec4de9679a19744466d9a701f0c8479133a81b1cb1a9c52280123"
+        },
+        {
+          "stage": "exact-six-G40-all-actual-pure4",
+          "stdout_sha256": "9c9eac6aa2a7cad8f17347e3b506096d7f3b6128fd68bc11f69a9393b94f160e"
+        },
+        {
+          "stage": "exact-six-G40-all-actual-pure3",
+          "stdout_sha256": "d70429258c5e47cc20f6939e70a683a5abe734365031880d5795ed3fe587c72c"
+        },
+        {
+          "stage": "exact-six-G40-complete-actual-mixed4",
+          "stdout_sha256": "51e53dceb3320d895310acf28947326599b13f6697e77c3f8676149bde3bb36f"
+        },
+        {
+          "stage": "exact-six-G40-complete-actual-mixed3",
+          "stdout_sha256": "046a8041ac10c2dc5c07e53b5cb5bdca9cec898b098bbe66acd8625813338308"
+        }
+      ]
+    },
+    "G50": {
+      "exact_archive_sha256": "4bfc25c846f6d8ce91b80bf35d2582909b08d2936c9c6e4ea22c6b0d6627e38e",
+      "rebound_native_regular_file_entries": 521,
+      "second_distribution_run_stdout_identical": true,
+      "whole_original_run_stdout_sha256": "6ec1c7f272c18520b8a4de69f87ac748d743a1538492d4ad983ff25c25b484be"
+    },
+    "G53": {
+      "exact_archive_sha256": "8a2a056072b1d409ca3912aceedfd326d4fc751e1e3bb5567ab44c7eac5375f9",
+      "rebound_native_regular_file_entries": 2692,
+      "second_distribution_run_stdout_identical": true,
+      "whole_original_run_stdout_sha256": "829e8e9b22522e3aa7ac88d667ab99b9669efdfcbb58eb438c4dac0ba3bc08d6"
+    },
+    "G56": {
+      "exact_archive_sha256": "95e80be01db9fc30436b5574c3e8d2c0217441b8bcf57ac8bf789d13042c4d7b",
+      "rebound_native_regular_file_entries": 952,
+      "second_distribution_run_stdout_identical": true,
+      "whole_original_run_stdout_sha256": "4f0c881eed904f5cb2d015f81d9d250c2da0179450d8bcd53d234f85f1a85176"
+    }
+  },
+  "scope": "Original 63-shape census, exactly 11 cover descriptions and 10 shape keys, unchanged original inputs, six G40 stage entrypoints and final three 524-entry joins. Segmented cold replay.",
+  "w40_native_source_ledger": "cf3d789ff5da0964d560459a68523e26cfada737791514b3ee4f5248c06ccfda"
+}

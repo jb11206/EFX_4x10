@@ -1,0 +1,2 @@
+actual blocked incidence partition: {'bc': 348, 'dc': 52, 'da': 454} all 68 whole canonical residuals
+PASS: each physical rank incidence dispatched through an actual diamond automorphism, with all exact cone inequalities checked.

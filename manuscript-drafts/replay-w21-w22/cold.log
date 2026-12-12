@@ -1,0 +1,11 @@
+README.md: OK
+check.py: OK
+hand/FLEXIBLE.md: OK
+evidence/diamond-two-active-shared-bank.tgz: OK
+evidence/diamond-two-active-slots-hand.tgz: OK
+evidence/diamond-two-active-width-four-extension.tgz: OK
+evidence/diamond-two-active-width-three-final.tgz: OK
+Network controls active: new sockets denied. Only the extracted candidate follows.
+W21 8 matched personal books, width four / width three: 56 0 ; unmatched: 1
+W22 13 matched personal books, width four / width three: 122 34 ; unmatched: 0
+All historical price tapes and exact new worksheet router passed.

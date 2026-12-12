@@ -1,0 +1,41 @@
+{
+  "worksheet": 113,
+  "verified_original_residual_sectors": 6,
+  "lean": false,
+  "exact_fourteen_remaining": 114,
+  "receipts": {
+    "A": {
+      "sources": 7,
+      "labelled": 390,
+      "commit": "e56a83a04d2f80bfabbb617d1903cb06a18c53d9"
+    },
+    "B": {
+      "sources": 12,
+      "labelled": 585,
+      "commit": "35b8f845c25eb61b2f670fe152cb3ea5fef8ea82"
+    },
+    "C": {
+      "sources": 14,
+      "labelled": 1260,
+      "commit": "5cbb67b7a4ee6b4476a4559e882b6a3a101f72fb"
+    },
+    "D": {
+      "sources": 3,
+      "labelled": 180,
+      "ordered_by_bank_hub": true,
+      "commit": "6d4dda1474acab2e181bc49834e65a00b4624e83"
+    },
+    "E": {
+      "sources": 22,
+      "existing_hand": 3,
+      "new_native": 19,
+      "labelled": 1960,
+      "commit": "4c13412e9dd38a0b319097df1ff4556bbc6fe8bd"
+    },
+    "F": {
+      "sources": 3,
+      "labelled": 360,
+      "commit": "cce4e78043cba877f3f83904180baa52ab615375"
+    }
+  }
+}

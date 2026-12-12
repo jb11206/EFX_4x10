@@ -1,0 +1,7 @@
+# Worksheet 54: F0752 original height-five component
+
+On Linux run `python3 -I -S -B replay.py`. This reader checks 150 original height-five support four-tuples under 29 immutable native authority scopes, not a whole height or worksheet. No Lean, solver, network, precomputed verdict, private checkout or GitHub Actions are required.
+
+`--only F0752-scope-roster-pen43-fourteen-final` rechecks an original fourteen-book pilot; `--only F0752-min40-finalrepeat` rechecks the repeated-mask original separately. `--check-bindings` checks only the original census and the immutable case assignment. `--controls` verifies rejection of a double physical owner and of a wrong positive integer price bill in a genuine original chart proof.
+
+In the 28 common packet forms every price and physical input has a pinned Git object ID and SHA-256. The reader starts from an isolated reconstruction and discards old proof verdicts, reproduces the complete original marker census, verifies the signed original price words and propositional contradiction for each group, then regenerates each assigned actual target at that target's labelled prices and checks every physical deletion. The complete native book join must reproduce its pinned historical output byte-for-byte. Only the 150 originally assigned keys are counted; neither donors nor generic transfer shapes increase the count. The separate repeated-mask archive has its own native full physical-and-price reader.

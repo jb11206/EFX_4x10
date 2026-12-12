@@ -1,0 +1,159 @@
+{
+  "changed_objects": [
+    {
+      "earlier": {
+        "git": "907a6c4364660722455ebdb88d4efe59b54b07c3",
+        "mode": "100644",
+        "sha256": "c4aec410b5aec48da9fb6a214e7c0a2af8bd35778dbe3f2a4b07286cd57c4655",
+        "size": 145461
+      },
+      "meaning": "Shared physical inputs (no scientific byte change).",
+      "path": "01-funded-receipts-extension/cases/05/one-indispensable-diamond/one-indispensable-replay.tgz",
+      "selected": {
+        "git": "942a6160e2a81cebc8efd529ff1b176634ec159d",
+        "mode": "100644",
+        "sha256": "2c2abf2f246fba03f4e7d222784eaa50f39ccfd0532866a99bb28c6340bcbfe0",
+        "size": 147899
+      }
+    },
+    {
+      "earlier": {
+        "git": "1e8ff5ad8887b2c5b0f0c8b3448466d4a8a8b770",
+        "mode": "100644",
+        "sha256": "d81e62225fae0c4fb352225f2a5ac88acd3d8ee1781af08d56a48e18a9d75220",
+        "size": 3261
+      },
+      "meaning": "Parent reader: admits the new exchange package digest. Order, commands, returned results and final predicate are unchanged.",
+      "path": "manuscript-drafts/replay-w36-complete/replay-w36.py",
+      "selected": {
+        "git": "a0a010ed62d07127ec5baae56645d010c24f5542",
+        "mode": "100644",
+        "sha256": "585b93aa424e9944852ed1b3c3f835de969adb8881afab2a48296bca22e3281f",
+        "size": 3261
+      }
+    },
+    {
+      "earlier": {
+        "git": "a07f52c31d417f4a67ad331eefdf5c44f99e8310",
+        "mode": "100644",
+        "sha256": "b473bf1a71c1aec447574834bc7781e8b3532b38c7980eca39f513a8d6c54d65",
+        "size": 5353
+      },
+      "meaning": "External source roster: one Git blob identity changed in the same 34 entries.",
+      "path": "manuscript-drafts/replay-w36-complete/required-existing.json",
+      "selected": {
+        "git": "87fcc76655cecc30148f1537205e7f9460cbb3d2",
+        "mode": "100644",
+        "sha256": "b30b8f5130bf27364047390c59f8d5bb9ff6d13e6bccac8b363a976a19799c91",
+        "size": 5353
+      }
+    },
+    {
+      "earlier": {
+        "git": "9d4beec3016c6dee7ead084249967036c81a4543",
+        "mode": "100644",
+        "sha256": "52ef96193cc4817fbe4ccb77eef6c76282b60e138095cc59e74b3117429afad1",
+        "size": 6176
+      },
+      "meaning": "Exchange package: the code admits the new shared input identity. No scientific change; the code checksum changes accordingly.",
+      "path": "manuscript-drafts/replay-w36-complete/w36-exchange-closure.tar.xz",
+      "selected": {
+        "git": "bbd289c8f5bc2ffb1b0887af0a5593c8e6d08715",
+        "mode": "100644",
+        "sha256": "b11ebaa257d0942675e829f41b35f5ec7692675f587d6f1d38545fa65d891674",
+        "size": 6196
+      }
+    }
+  ],
+  "external_roster": {
+    "all_paths_modes_object_types_positions_unchanged": true,
+    "byte_identical_entries": 33,
+    "entries": 34,
+    "one_rebound_path": "01-funded-receipts-extension/cases/05/one-indispensable-diamond/one-indispensable-replay.tgz"
+  },
+  "fresh_selected_reader_execution": false,
+  "geometry": {
+    "already_citation_normalised_in_earlier_success": 4,
+    "archives": 38,
+    "byte_identical_between_these_W36_editions": 38,
+    "original_bank_members": 34
+  },
+  "mathematical_case": "fixed marked-obstruction and selected-source hypotheses, exactly five actual paid ordinary pairs",
+  "permission_to_publish_or_post": false,
+  "shared_source_package": {
+    "changed_or_added_documentary_or_checksum_members_old_new": {
+      "one-indispensable-complete/README.md": [
+        "f3e31bc7b2a365646e8fd99bc1a7fd02f10c8d7200568e8c6473a857a6114497",
+        "2c18996430b4c9a31ed227e1ec62b08a67678c7597d246f42465b466321abced"
+      ],
+      "one-indispensable-complete/SHA256SUMS": [
+        "b06c30f9f689b3e93393bbc874d71c60cdd890f0481789b0dc7ec90ff14e062c",
+        "daf8abe366061c20911895ab2a8916affd738d21cdc63a89c7116486321c43fd"
+      ],
+      "reader-references/matched-versus-unmatched.md": [
+        "972ab0aa45f8d5e5e8bc89362d3b4cd8ed36fc270aaa94028007788e1475b016",
+        "6bf34837f209133bd1de0d69ea860048a3ab2db66dccf4e4e146328fb83c066b"
+      ],
+      "remaining-weak-issuer/README.md": [
+        "6fa21d7274bcf220617cb5390152235b73a84161be5dac12043c8765f3f6d544",
+        "1445d50e1dacb84fbe0a9367ba91a35429389699d61f9f5448e3e90474696e9e"
+      ],
+      "three-author-one-opposite/README.md": [
+        "ed39c638eea7199ff8c19664c1da06ed7373b876ada7e744471b190e83d0a7b6",
+        "3ddfa9b66d5721949937bf7a9717dbfee7aa7de3eaab99089a41fc21fb5333c0"
+      ],
+      "whole-diamond-ledger/README.md": [
+        null,
+        "fcb9cf919b6f34678c8c2c0bead77c7e0cb66fb1c86d10b2eed914033795db69"
+      ]
+    },
+    "earlier_regular_files": 50,
+    "edited_prose": "Two link labels spell out that a ledger is a dated excerpt; a hand page changes “author data” to “authorship information”. Matching/nonmatching source links are clarified and their historical-only character stated. An excerpt for browsing is added. No numerical or stock hypothesis changes.",
+    "identical_computational_files_and_previous_text_summaries": {
+      "all-ready-designated-exchange/check.py": "a4a97071ebc4ffab93d0b6b0664ce3d9f86c5129171cfd335f121b2016758c31",
+      "all-ready-designated-exchange/replay.txt": "0de976c5465a9701b8d50bfe003f73b9d51703d28d1a6f8fac973b305516adb8",
+      "entrances/audited-ledger-754.json": "6ee6e698e487546d03e90cde00723480f3a4124a33d3979d009977c00f0051a6",
+      "entrances/check.py": "9c38baaca6d4a554e20587fe2450b3bd4f8ed3f2bbb1564876450216a123fb15",
+      "entrances/replay.txt": "14e7e40d1f050d03f3a8a56253fd5e2260c8d5a9c53c8df7b2032acc7ad01dc9",
+      "majority-live-reserve/check.py": "73a70593397f7abea253e423221f43e2699802adcd42876ba6b2b92722f070d0",
+      "majority-live-reserve/replay.txt": "da7c1353a7899cd4445c50fe89780eb3a39aa32ea00bd6747c6422c3c5f788eb",
+      "one-indispensable-complete/bc/baseproof.py": "f6585685b8e3f02b53793bac063badcc52649d02f7d34b61488b1f61e358b047",
+      "one-indispensable-complete/bc/certificate.json": "26b4afe14e720bdcffbb7ad51faaece5c591f18c277d632023b5f070700e6b66",
+      "one-indispensable-complete/bc/words.json": "7dd3eef000e630fe899c7b86269a9c5043da407e0170a6afec4dea9dd9cf64a1",
+      "one-indispensable-complete/check_prices.py": "502d9abc91764f5bdf3a6ed52571f5063659d0857340cc22b732a10bea427e9c",
+      "one-indispensable-complete/check_roles.py": "d7ac48524cd3e8fe48ca678fb2ce35d11c79a6b9f6c9dcf9af4471049ea1a6d4",
+      "one-indispensable-complete/da/baseproof.py": "3962d821d9b194878c4ce59afcb93c324a72e3ceb218d8c4d70cc1308694c729",
+      "one-indispensable-complete/da/certificate.json": "0a0ebe0a90a92d141d3d9ff170635cb7cd780e02eb75843b7c0b801eeda9a239",
+      "one-indispensable-complete/da/words.json": "89658094187c64512d5463062ba2a0e5d52a68fccbdfebc980d00e04ef416456",
+      "one-indispensable-complete/dc/baseproof.py": "09ed21294471a63c6a86638bca375c0f4062480c060f86ec4c9af4a1757dbf17",
+      "one-indispensable-complete/dc/certificate.json": "9da4ddd8f2aceab348a3114dba8b922eee01181983d64538bad57f493906a5c2",
+      "one-indispensable-complete/dc/words.json": "345876627d85e09dabe8d13adc4eeb98faab6e7db518f47024764cb00cf427e6",
+      "one-indispensable-complete/replay.txt": "468ff4a9301ee9860f27a3ac8f28708f4bacebc592ddb9210423e9b914170e5a",
+      "reader-references/audited-754.json": "6ee6e698e487546d03e90cde00723480f3a4124a33d3979d009977c00f0051a6",
+      "remaining-weak-issuer/check.py": "ed015e49bc610145a6a5140a5b1bf7cd7d45e03ce2c87a212f7d79bfd743de17",
+      "remaining-weak-issuer/replay.txt": "babed8d13c5864052593f42b68152573d46f4c0de77a1d95253887d9044b2031",
+      "three-author-one-opposite/physical_check.py": "a2027c054f412b5093072b7313930ea75ad652b3ca5c5a424c14f064cf45e1a9",
+      "three-author-one-opposite/replay.txt": "1fd7fcb2cc73611ee29670941100bca21a7279742c5e655deae6eeb717afddb4",
+      "true-marked-exchange/check.py": "c363aec1fcb59240acbf9c822ca861143849b415cd221e5845b84b29f8498e84",
+      "true-marked-exchange/independent.py": "ae0c65879910f6ec87d8ad47b5538afc624effd221599d56686f0279f3065369",
+      "true-marked-exchange/replay.txt": "35d6e1b7ceed63b8c8216425cb9d9d7bc3409f328b0e96b64664a5784a0b90b1",
+      "two-author-central/check.py": "08b44a4d001a2f318046da2dc175217f4b48bccaa407e94eefdee4dd88d9376f",
+      "two-author-central/replay.txt": "0e4687debb1b3d1e21b9a9945116608bf3de50ebd362a19509c2227e3aed8639",
+      "two-author-cross/check.py": "f9287bfbbcfbf3bcc19543217a7b110f78d77d253e9f5a570cdda260e1dfa245",
+      "two-author-cross/replay.txt": "2483ebb0fb36fa7f30b82cc6fa176c38a54ec66cc37858328fb4a8f297d7a57e",
+      "two-pure-fours/check.py": "243dac7be4da40eff65477da9888968375c1fb7005d02ef3c216f0e07aa1f109",
+      "two-pure-fours/replay.txt": "0248cfeefa5936d503041ee9f9b6e0c1f34ed4aacb51edb8d161ddb32c2363ef"
+    },
+    "one_non_mathematical_checksum_update": "one-indispensable-complete/SHA256SUMS covers the altered display label inside its README; other chart locks did not change.",
+    "selected_regular_files": 51
+  },
+  "source_rosters": {
+    "earlier": "c07f69a3dd0c4a2f107051e78b860196961de4a0f915cde6a90fea60e5298786",
+    "new_total_file_bytes": 119006360,
+    "path_count": 206,
+    "same_mode_and_bytes": 202,
+    "selected": "52c37eb31500eefefe0e307289044d521014e493f31f19a8f51e89d9a397cde4",
+    "unchanged_path_map_content_digest": "ee517101e7476b8cdc0e7f2abaec1f33410f3d3af66307c3164f4f016b24010d"
+  },
+  "type": "W36 conditional scientific-result equivalence; not a new execution"
+}

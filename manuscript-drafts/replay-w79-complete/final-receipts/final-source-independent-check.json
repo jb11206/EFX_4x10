@@ -1,0 +1,414 @@
+{
+  "books_closed": 11,
+  "cases": [
+    {
+      "certificates_sha256": "d3b37ec5dc68a43d23c500057087311af0e00d992b40ac96806d6ed02ee925f2",
+      "mark": 0,
+      "orbit_size": 2,
+      "orientation": 1,
+      "raw_record": 1466,
+      "result_sha256": "137aefe2abbf8dbbea3af4b9f1daf322b68607824a6ce329d7e0a1610a7946e2",
+      "stats": {
+        "available_exact_rational_receipts": 721,
+        "context_checked_receipt_uses": 1010,
+        "derived_eligible_maximum": 40,
+        "derived_inactive_stock_cold": 72,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 316,
+        "physical_literal_comparisons": 1860,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "7dac5c7dad4e88b5555c16c860831f55863e3900194fd5e312efa5279cebdf15",
+      "mark": 2,
+      "orbit_size": 2,
+      "orientation": 1,
+      "raw_record": 1466,
+      "result_sha256": "d6b02896eff180495e2e3b8214e3b0f946d2460f529c31242c8dbfb4313127f2",
+      "stats": {
+        "available_exact_rational_receipts": 659,
+        "context_checked_receipt_uses": 977,
+        "derived_eligible_maximum": 40,
+        "derived_inactive_stock_cold": 73,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 312,
+        "physical_literal_comparisons": 1858,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "0b88fb9b2c5a139e92f025604907785bfe26ce308b877e2b4b011a5a3ceeb89b",
+      "mark": 0,
+      "orbit_size": 3,
+      "orientation": 1,
+      "raw_record": 1668,
+      "result_sha256": "c896f884e7f1acf83aff34ac664056094435c9ff8bb40fba524bfe7eb1fdf36b",
+      "stats": {
+        "available_exact_rational_receipts": 748,
+        "context_checked_receipt_uses": 733,
+        "derived_eligible_maximum": 27,
+        "derived_inactive_stock_cold": 57,
+        "distinct_referenced_receipts": 234,
+        "physical_literal_comparisons": 1305,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "2c5bb84d1fa97e9f744150bd82c0803b8ab4a09ea4e68a3579784074c4f54e96",
+      "mark": 0,
+      "orbit_size": 3,
+      "orientation": 1,
+      "raw_record": 1765,
+      "result_sha256": "44f584fddb8a611184534cf9f4c0db2521e32cb37e6e302d2bc011583e9dc844",
+      "stats": {
+        "available_exact_rational_receipts": 723,
+        "context_checked_receipt_uses": 733,
+        "derived_eligible_maximum": 27,
+        "derived_inactive_stock_cold": 57,
+        "distinct_referenced_receipts": 234,
+        "physical_literal_comparisons": 1305,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "6635460f5e054d2646bfec5367adbc099ac3165e2584de9da9c108d1ca71255e",
+      "mark": 0,
+      "orbit_size": 2,
+      "orientation": 1,
+      "raw_record": 1838,
+      "result_sha256": "afc91c703a81a5383e4cdf9b6e670f27c9409ea399bfe5112197ae37df088902",
+      "stats": {
+        "available_exact_rational_receipts": 732,
+        "context_checked_receipt_uses": 946,
+        "derived_eligible_maximum": 32,
+        "derived_inactive_stock_cold": 72,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 275,
+        "physical_literal_comparisons": 1626,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "0409a6de6c38c1a3df3f306d954b5af1b8cdc5caa16def98c84ecfc88a6c0fa6",
+      "mark": 2,
+      "orbit_size": 2,
+      "orientation": 1,
+      "raw_record": 1838,
+      "result_sha256": "1d6c3e4b763d9ee210129203df48512e18a46e8b9bfa78ca2be3ec80f71bcdff",
+      "stats": {
+        "available_exact_rational_receipts": 662,
+        "context_checked_receipt_uses": 904,
+        "derived_eligible_maximum": 31,
+        "derived_inactive_stock_cold": 73,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 272,
+        "physical_literal_comparisons": 1600,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "e05899342395bdc8cd2928a04f4ed0453a1fa6c5bab7e543fafbd174c8175aab",
+      "mark": 0,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2258,
+      "result_sha256": "36a8de5a5cf5cb78e111c5b907706d8e1c90dc01cc41a35944e262737bfa5e9d",
+      "stats": {
+        "available_exact_rational_receipts": 683,
+        "context_checked_receipt_uses": 805,
+        "derived_active_stock_cold": 4,
+        "derived_eligible_maximum": 20,
+        "derived_inactive_stock_cold": 68,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 230,
+        "physical_literal_comparisons": 1367,
+        "terminal_complete_literal_append": 1
+      },
+      "terminal": "complete_literal_append",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "934655883658136be50faced1abd6dd92b2a8fbf6ab39f6819be506d6881d8b5",
+      "mark": 1,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2258,
+      "result_sha256": "d24a76daff681d0df6c1e0228709630fafd2e0f0daff4604b7e625aba98f138a",
+      "stats": {
+        "available_exact_rational_receipts": 833,
+        "context_checked_receipt_uses": 717,
+        "derived_active_stock_cold": 3,
+        "derived_eligible_maximum": 13,
+        "derived_inactive_stock_cold": 65,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 205,
+        "physical_literal_comparisons": 1124,
+        "terminal_complete_literal_recut": 1
+      },
+      "terminal": "complete_literal_recut",
+      "version": 8
+    },
+    {
+      "certificates_sha256": "a92558d13976aaac419109be987437ff4e2707a5b4506358abb0d0d0a97d15c2",
+      "mark": 0,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2354,
+      "result_sha256": "e8fae54519a2fc36c68935155bc77f74d4f2e49d4fd067b3ae30befa30b627a9",
+      "stats": {
+        "available_exact_rational_receipts": 743,
+        "context_checked_receipt_uses": 638,
+        "derived_active_stock_cold": 7,
+        "derived_eligible_maximum": 19,
+        "derived_inactive_stock_cold": 54,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 216,
+        "physical_literal_comparisons": 1245,
+        "terminal_narrow_old_bank_keeper_head_theorem": 1
+      },
+      "terminal": "narrow_old_bank_keeper_head_theorem",
+      "version": 8
+    },
+    {
+      "certificates_sha256": "c0471ceb78dc67e12696f8a5ca3eb3333cbd4c2f687364ccd6dd70ab1d5f89ec",
+      "mark": 0,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2356,
+      "result_sha256": "0d28d069d81f789eddd8bf19fef4ac98e9eb69bd32c475f70f4a827a936b366a",
+      "stats": {
+        "available_exact_rational_receipts": 751,
+        "context_checked_receipt_uses": 804,
+        "derived_active_stock_cold": 3,
+        "derived_eligible_maximum": 20,
+        "derived_inactive_stock_cold": 68,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 230,
+        "physical_literal_comparisons": 1340,
+        "terminal_complete_literal_append": 1
+      },
+      "terminal": "complete_literal_append",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "685115df48154c5b3b906c226f196d4b4d90b9a1e506637a0692850c49d72c5b",
+      "mark": 1,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2356,
+      "result_sha256": "a07d1e134dd06ba2a4b0ddade309b04a7cb7260a469032b78abd9f1a15b41b5f",
+      "stats": {
+        "available_exact_rational_receipts": 793,
+        "context_checked_receipt_uses": 865,
+        "derived_eligible_maximum": 20,
+        "derived_inactive_stock_cold": 70,
+        "derived_paired_owner_exchange": 5,
+        "distinct_referenced_receipts": 250,
+        "physical_literal_comparisons": 1258,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "54ae61a82663b76b3678649f1dd2e2337d8013f0f8e8158721e7ef8dfba2aaf4",
+      "mark": 0,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2380,
+      "result_sha256": "9c5f4445d8543e3d279352f5baf9ecf46c458b46921afec96e1136134abdd3c8",
+      "stats": {
+        "available_exact_rational_receipts": 724,
+        "context_checked_receipt_uses": 805,
+        "derived_active_stock_cold": 4,
+        "derived_eligible_maximum": 20,
+        "derived_inactive_stock_cold": 68,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 230,
+        "physical_literal_comparisons": 1367,
+        "terminal_complete_literal_append": 1
+      },
+      "terminal": "complete_literal_append",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "76b2a973cfd2a3b74108aa054a1216d7cfa9cfe79b7e76b34d8e90d2dffb0af1",
+      "mark": 1,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2380,
+      "result_sha256": "9ac121e9a9815f5df7138f53fabc3c4a0711f46bb084effad98e34d82d7313d4",
+      "stats": {
+        "available_exact_rational_receipts": 743,
+        "context_checked_receipt_uses": 790,
+        "derived_eligible_maximum": 20,
+        "derived_inactive_stock_cold": 68,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 235,
+        "physical_literal_comparisons": 1238,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "ea06f97093fcc9db3cf24a50f1e660415c0ae21acae719c1405b570c089d536c",
+      "mark": 0,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2607,
+      "result_sha256": "33f882d03d2d9f241b6628310a688058d0d87a7bc80ba2a7a43fe57bc6c07a13",
+      "stats": {
+        "available_exact_rational_receipts": 761,
+        "context_checked_receipt_uses": 625,
+        "derived_active_stock_cold": 12,
+        "derived_eligible_maximum": 18,
+        "derived_inactive_stock_cold": 54,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 207,
+        "physical_literal_comparisons": 1350,
+        "terminal_narrow_old_bank_keeper_head_theorem": 1
+      },
+      "terminal": "narrow_old_bank_keeper_head_theorem",
+      "version": 8
+    },
+    {
+      "certificates_sha256": "711a8c6341020198906e2e12910b59fd8dc68fbca482a2e0da2d515d1602454e",
+      "mark": 1,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2607,
+      "result_sha256": "b03612af3339fe5c95a297ccb0758005a46c305c5794429345a00f26825be9fa",
+      "stats": {
+        "available_exact_rational_receipts": 764,
+        "context_checked_receipt_uses": 638,
+        "derived_active_stock_cold": 15,
+        "derived_eligible_maximum": 19,
+        "derived_inactive_stock_cold": 54,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 216,
+        "physical_literal_comparisons": 1461,
+        "terminal_narrow_old_bank_keeper_head_theorem": 1
+      },
+      "terminal": "narrow_old_bank_keeper_head_theorem",
+      "version": 8
+    },
+    {
+      "certificates_sha256": "a584bc67c2c9b768110e2eccfa2be18b9c98473ed8da351727c1a29c23994c32",
+      "mark": 0,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2613,
+      "result_sha256": "354932abf86df53a30aef540a898609f7406ae88389d9c78f0a3e01fc9d964e0",
+      "stats": {
+        "available_exact_rational_receipts": 768,
+        "context_checked_receipt_uses": 806,
+        "derived_active_stock_cold": 5,
+        "derived_eligible_maximum": 20,
+        "derived_inactive_stock_cold": 68,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 230,
+        "physical_literal_comparisons": 1394,
+        "terminal_complete_literal_append": 1
+      },
+      "terminal": "complete_literal_append",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "a1f487107a16785ffefe97010370b565de8b87248a97d52743d9d3eae6565dbf",
+      "mark": 1,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2613,
+      "result_sha256": "bd585b296e462df6126e0b45e72e33e9c6715d2ac46745e1d8f69a94641d8cb8",
+      "stats": {
+        "available_exact_rational_receipts": 774,
+        "context_checked_receipt_uses": 790,
+        "derived_eligible_maximum": 20,
+        "derived_inactive_stock_cold": 68,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 236,
+        "physical_literal_comparisons": 1238,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "542f5f89bba5ddd1018e6c81e55d5235ccf17d334adeae5a057a3781d9fbba0b",
+      "mark": 0,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2686,
+      "result_sha256": "03739cdf1b474daee88a079eef88079ce60e26267a0b67778f68dbd2924af7b1",
+      "stats": {
+        "available_exact_rational_receipts": 665,
+        "context_checked_receipt_uses": 929,
+        "derived_eligible_maximum": 29,
+        "derived_inactive_stock_cold": 74,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 272,
+        "physical_literal_comparisons": 1547,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    },
+    {
+      "certificates_sha256": "3cd67744f39c34ae97fc69ea968f1e6fbce96cf910fbef6acf57ad546bed3053",
+      "mark": 2,
+      "orbit_size": 2,
+      "orientation": 0,
+      "raw_record": 2686,
+      "result_sha256": "9378847dbd797772e1d5408e80340d2286273b8cf6808c5591db8036da38653d",
+      "stats": {
+        "available_exact_rational_receipts": 699,
+        "context_checked_receipt_uses": 951,
+        "derived_eligible_maximum": 32,
+        "derived_inactive_stock_cold": 75,
+        "derived_paired_owner_exchange": 4,
+        "distinct_referenced_receipts": 294,
+        "physical_literal_comparisons": 1647,
+        "terminal_exact_row_contradiction": 1
+      },
+      "terminal": "exact_row_contradiction",
+      "version": 7
+    }
+  ],
+  "full_marked_sources_covered": 40,
+  "input_sha256": "6f122c2c857a3c6cd417a8063bb9ab57bdbc392600c08d400ccc3978f1fc5f86",
+  "numerical_or_producer_modules_imported": false,
+  "orbits_sha256": "9071130ccf6aef5f1a7fcc2f709fe5b180ba75a6f351f9c79651ba9f01f83845",
+  "representatives_closed": 19,
+  "stats": {
+    "available_exact_rational_receipts": 13946,
+    "context_checked_receipt_uses": 15466,
+    "derived_active_stock_cold": 53,
+    "derived_eligible_maximum": 467,
+    "derived_inactive_stock_cold": 1258,
+    "derived_paired_owner_exchange": 69,
+    "distinct_referenced_receipts": 4694,
+    "physical_literal_comparisons": 27130,
+    "terminal_complete_literal_append": 4,
+    "terminal_complete_literal_recut": 1,
+    "terminal_exact_row_contradiction": 11,
+    "terminal_narrow_old_bank_keeper_head_theorem": 3
+  },
+  "status": "INDEPENDENT_FINAL_SOURCE_CERTIFICATES_PASSED",
+  "stock_ledger_uncompressed_sha256": "9bb4e1dfc4c7f91aee3bc07be1e501288bdbf97928809870e8dc6dab70a70eb6",
+  "v7_representatives": 15,
+  "v8_representatives": 4
+}

@@ -1,0 +1,618 @@
+{
+  "archive_members": [
+    {
+      "files": 40,
+      "original_sha256": "33dcb57698c0f9f5d67dc1fa1109a040af310117cc726b3fd8d2407b14aa6104",
+      "path": "I23-N",
+      "reader_sha256": "8a7a3f845434e97ad1ece35bd02643a3e384de0dd992f2f125bfdf7e4c202c90"
+    },
+    {
+      "files": 32,
+      "original_sha256": "a0e4b9fc01b4f9f3b547310ffce01e79da49a8d1b2883b68472dd4e2d84ab1f6",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b003-whole.tgz!exact-seven-shared-three-b003-whole/shared-three-source-atlas.tgz",
+      "reader_sha256": "33dbb814b67b1839ad29b94bc3f897815d2d055d1747f87dbf5bfd2c8e952b59"
+    },
+    {
+      "files": 567,
+      "original_sha256": "05c1040018e287bfd5568d17a76ea82f15a5be8845af6af4564f37d3a47e6463",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b003-whole.tgz",
+      "reader_sha256": "a290db67d295791cba1c7a09ba81a3359beff2bac204ff921bfcb55d29c85adf"
+    },
+    {
+      "files": 32,
+      "original_sha256": "a0e4b9fc01b4f9f3b547310ffce01e79da49a8d1b2883b68472dd4e2d84ab1f6",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b007-whole.tgz!exact-seven-shared-three-b007-whole/shared-three-source-atlas.tgz",
+      "reader_sha256": "33dbb814b67b1839ad29b94bc3f897815d2d055d1747f87dbf5bfd2c8e952b59"
+    },
+    {
+      "files": 258,
+      "original_sha256": "9e805b551cf24d8e8a55fd50a8059ca7c9041b2335b78e10db0ecf1379dfd9e4",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b007-whole.tgz",
+      "reader_sha256": "0675e8030a69a88cf5a71cd332569205936971eaf31c0c178491b4fc5bdb21fc"
+    },
+    {
+      "files": 32,
+      "original_sha256": "a0e4b9fc01b4f9f3b547310ffce01e79da49a8d1b2883b68472dd4e2d84ab1f6",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b017-whole.tgz!exact-seven-shared-three-b017-whole/shared-three-source-atlas.tgz",
+      "reader_sha256": "33dbb814b67b1839ad29b94bc3f897815d2d055d1747f87dbf5bfd2c8e952b59"
+    },
+    {
+      "files": 489,
+      "original_sha256": "f16a5517d08813d4bb5fc8aa5f2c3236eef345a453783320fe62e383b1bd876a",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b017-whole.tgz",
+      "reader_sha256": "536b6e7dbe88bd0391e52406103eae2d54d7c79223104ed706ab9693736f6975"
+    },
+    {
+      "files": 32,
+      "original_sha256": "a0e4b9fc01b4f9f3b547310ffce01e79da49a8d1b2883b68472dd4e2d84ab1f6",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b056-whole.tgz!exact-seven-shared-three-b056-whole/shared-three-source-atlas.tgz",
+      "reader_sha256": "33dbb814b67b1839ad29b94bc3f897815d2d055d1747f87dbf5bfd2c8e952b59"
+    },
+    {
+      "files": 342,
+      "original_sha256": "9cd8e74a6e7c7f47e340c80be4babde645ec0d6a27f2e2a144ffed00cce2451c",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b056-whole.tgz",
+      "reader_sha256": "a6ce6ef34c01e7d2366d2696ece6913234bdf31ae61f7dbd6973b6614c68d040"
+    },
+    {
+      "files": 32,
+      "original_sha256": "a0e4b9fc01b4f9f3b547310ffce01e79da49a8d1b2883b68472dd4e2d84ab1f6",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b112-whole.tgz!exact-seven-shared-three-b112-whole/shared-three-source-atlas.tgz",
+      "reader_sha256": "33dbb814b67b1839ad29b94bc3f897815d2d055d1747f87dbf5bfd2c8e952b59"
+    },
+    {
+      "files": 198,
+      "original_sha256": "550e2851b9952a63830a84d6c7a6d80bbc4ccbf5080f63e6004ba6e1c53f4b44",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b112-whole.tgz",
+      "reader_sha256": "c5f085606a32c9898d31292a8f91e666d2745fc2c7cecd75038d481b4cfde1b9"
+    },
+    {
+      "files": 32,
+      "original_sha256": "a0e4b9fc01b4f9f3b547310ffce01e79da49a8d1b2883b68472dd4e2d84ab1f6",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b120-whole.tgz!exact-seven-shared-three-b120-whole/shared-three-source-atlas.tgz",
+      "reader_sha256": "33dbb814b67b1839ad29b94bc3f897815d2d055d1747f87dbf5bfd2c8e952b59"
+    },
+    {
+      "files": 243,
+      "original_sha256": "763e59e54f18af8bdea10779c5caec1787c31cbbbb09435693e2ca279176537e",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b120-whole.tgz",
+      "reader_sha256": "b452f3eca90dcb42c7d0218f2c6d0f79f69ec3a163c1e6e05c67ce5c40ff0a13"
+    },
+    {
+      "files": 32,
+      "original_sha256": "a0e4b9fc01b4f9f3b547310ffce01e79da49a8d1b2883b68472dd4e2d84ab1f6",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/shared-three-source-atlas.tgz",
+      "reader_sha256": "33dbb814b67b1839ad29b94bc3f897815d2d055d1747f87dbf5bfd2c8e952b59"
+    },
+    {
+      "files": 11,
+      "original_sha256": "e30347513571c7a5531ea74dc61ec0a833aaa96b949409a93bbf4def1e941f23",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz",
+      "reader_sha256": "1ac4975525934c98b9b5dda1f0dae7197cf2e7d410ed40ebc55cdb373ee06983"
+    },
+    {
+      "files": 1,
+      "original_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+      "path": "I01",
+      "reader_sha256": "edf358aa3de0a2d26dd3f2306c47e195b1a442c28929d7e8d01498bcafd887c3"
+    },
+    {
+      "files": 179,
+      "original_sha256": "ef4c280b33d4e3c2a65378bed3a486ef0ce13316b6bd07e3ed1eb7921dd13df4",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b006-whole.tgz",
+      "reader_sha256": "33c162cd51a9f23385f6930c132b5d577cf81c76de0ec43526569740212f76ce"
+    },
+    {
+      "files": 254,
+      "original_sha256": "3f14879aa6a9e6f297525f0607d66c2a7645a6b9fd584add27cecf871519a0ed",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b014-whole.tgz",
+      "reader_sha256": "533ff9345ef08263b3a4de009a5892a04cf35b18ead66f2257b04c109feff94d"
+    },
+    {
+      "files": 206,
+      "original_sha256": "3fed1f987aa3fe4b64c5c00acde890b194aabc1ee8efb156d6b935596c7546ff",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b030-whole.tgz",
+      "reader_sha256": "57af17d7781896d7f7c466a262a9e79a8d1c3480347311e2dbda93143164055c"
+    },
+    {
+      "files": 113,
+      "original_sha256": "1d31bab9a1422272d076a7bec21ab310a208f522aa3a09a1a856f4567dbecf3a",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b062-whole.tgz",
+      "reader_sha256": "fd1835d52baedf818222b314a132312903c0b42ea8e9e564b4b3cc79f739f3a1"
+    },
+    {
+      "files": 47,
+      "original_sha256": "2e5ddbbe838ad555f45ffa147af65b07d5b01881101d72d45a78b7e8f81f4862",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b126-whole.tgz",
+      "reader_sha256": "83cda6c7a3bcae19b17df6782857c4fd4a6b0716325fb3cacabe23f1263edde8"
+    },
+    {
+      "files": 15,
+      "original_sha256": "4c1eeec3699a9b1f54bcf98231999c03693fb67a3e1e1e10f254a02e6ae61097",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz",
+      "reader_sha256": "de9780fb05caf0ad40e1e80b055c4d73f2e08f3fde55535452805a7109071ed8"
+    },
+    {
+      "files": 61,
+      "original_sha256": "1113561d5dafc678a57d076f431aefce75023db864ef368228ffca43f39f35e3",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b003-whole.tgz",
+      "reader_sha256": "9ac525519b76fda8741ebba8d3e6641318b0d8c32c60dc8d21e78d5d81a47188"
+    },
+    {
+      "files": 461,
+      "original_sha256": "881495b7bdf9a959c940afa531bb3c38668070a4b6c6d5272d06bdedf618cbd7",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b028-whole.tgz",
+      "reader_sha256": "836235b233a6bd84521d05016e15f4e987ac2a3b54a54ff154dd1c8df7838ec8"
+    },
+    {
+      "files": 275,
+      "original_sha256": "3ae7a46c8994c28c51062777d0b45ec50a093cc021a7c61a8b782505a74c8ef4",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b060-whole.tgz",
+      "reader_sha256": "c6f2fbba3e814f39c550f50317640060ef782f4046bae5f43dfe450ebf2f7dfa"
+    },
+    {
+      "files": 86,
+      "original_sha256": "2c5630ffda137cdb2c585ff5394b575006c24e155eda9791a1dd4fcd824ca079",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b124-whole.tgz",
+      "reader_sha256": "9e56f2fea59c2b5d997579b75203face54129aaf5f248a471b8b7e0d959d2842"
+    },
+    {
+      "files": 14,
+      "original_sha256": "094575df32a6cd1fd623ef75be740c279b2aaa5f4f9d1794f6015b8120ce92f9",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz",
+      "reader_sha256": "27e5e45e6a07909b9663b33c5d8f5a71b250612c04f4a99700d178ccfc49e865"
+    },
+    {
+      "files": 219,
+      "original_sha256": "9e38b84f544020220c7a5fd58527f5fd9dabf22cc6e9438ebda8d38c26f16a33",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b003-whole.tgz",
+      "reader_sha256": "df6a03e65cdd5107b63b816574202beb60b30c3830b9ec85991f311b536038e0"
+    },
+    {
+      "files": 60,
+      "original_sha256": "7197ffae5b2030dfbb91e46872061c9f8e37b5fd21a4589fdd103919309a3c9d",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b007-whole.tgz",
+      "reader_sha256": "267b134d0cd7ec4be9a5a9c392f94965bacc9dbc47b25cd9b1819b937175a286"
+    },
+    {
+      "files": 213,
+      "original_sha256": "7372924330ce6000f40f2e24615b5186fd466be5dc8257d6f91164ff4751cde8",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b056-whole.tgz",
+      "reader_sha256": "5043aa8659759dcb3d65481ee005990e8dd7d0115c98107df2e6ff1d363edd30"
+    },
+    {
+      "files": 114,
+      "original_sha256": "b0265f8ec100147d89abc20bfeff09b91ec5c6e8913468faf4d5841be9c022a9",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b120-whole.tgz",
+      "reader_sha256": "1450496e7f87cf7eb2cadb836b3d2ef35addc1ae2eca96ea5fbe54d7a3ceba18"
+    },
+    {
+      "files": 11,
+      "original_sha256": "57f09001b6440835eca18c724ec91736a2c83fe4fe8b8b4a071b435506ad9eca",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz",
+      "reader_sha256": "a9089061c538bc1d7450ed5bc22d57c8aaed8e85bc2bcc5590d200c92ec4cc35"
+    },
+    {
+      "files": 5,
+      "original_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+      "path": "D",
+      "reader_sha256": "b24a6e2d22bd4d3c8f8893f492b1d7e054f3b2f94c12b4a50d198c78ef932985"
+    }
+  ],
+  "edits": [
+    {
+      "change": "citation: five supplied library files",
+      "original_sha256": "f79e3917834cbbf35ef0fb779309870d30c85983e52510649a345b556df7a444",
+      "path": "I23-N!single/exact-seven-independent-four-three-one-common-complete-original-physical-graph-join-2026-12-05.md",
+      "reader_sha256": "14049d7fab86ebafb2790b3748b867b72a3b2ef4e33fb981f92858e396c7fba9"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "acac248b078446c3277ab5e1b41e43f67084c7faca64c33a7e6affd046b107c9",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b003-whole.tgz!exact-seven-shared-three-b003-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SOURCE-LICENCES.md",
+      "reader_sha256": "7c729dedb2d4214404284937459155d113a96cb36e10117d2744171894f3a838"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "b10705234267fcba38035f722b6b61bfd3ea607b3110a47fdae7565d442bd72a",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b003-whole.tgz!exact-seven-shared-three-b003-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SHA256SUMS",
+      "reader_sha256": "891d7880755313f5d4692df4ee0df7975439c54f644d1d399b31df6718ffe5a9"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "38d43653710bd0369d1656fd70fff9469bfa12cfc50ba61279ea142dc8edc0d5",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b003-whole.tgz!exact-seven-shared-three-b003-whole/SHA256SUMS",
+      "reader_sha256": "757abe0edbeca9b3fb60227cc2300bb82aa92b5d2496ec8a3754dec342c18a83"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "acac248b078446c3277ab5e1b41e43f67084c7faca64c33a7e6affd046b107c9",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b007-whole.tgz!exact-seven-shared-three-b007-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SOURCE-LICENCES.md",
+      "reader_sha256": "7c729dedb2d4214404284937459155d113a96cb36e10117d2744171894f3a838"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "b10705234267fcba38035f722b6b61bfd3ea607b3110a47fdae7565d442bd72a",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b007-whole.tgz!exact-seven-shared-three-b007-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SHA256SUMS",
+      "reader_sha256": "891d7880755313f5d4692df4ee0df7975439c54f644d1d399b31df6718ffe5a9"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "0ef5d68ba98861d2305deea25959e35fbf63619dfcabee1c8b98b8a6cf50de5e",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b007-whole.tgz!exact-seven-shared-three-b007-whole/SHA256SUMS",
+      "reader_sha256": "f47d367654523e090bfa96d2607f138b9b88b3ab7a4ca9a51fe6ed6cd9e5c0bc"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "acac248b078446c3277ab5e1b41e43f67084c7faca64c33a7e6affd046b107c9",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b017-whole.tgz!exact-seven-shared-three-b017-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SOURCE-LICENCES.md",
+      "reader_sha256": "7c729dedb2d4214404284937459155d113a96cb36e10117d2744171894f3a838"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "b10705234267fcba38035f722b6b61bfd3ea607b3110a47fdae7565d442bd72a",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b017-whole.tgz!exact-seven-shared-three-b017-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SHA256SUMS",
+      "reader_sha256": "891d7880755313f5d4692df4ee0df7975439c54f644d1d399b31df6718ffe5a9"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "15705caf60bb148925ed7f4c99f3d68d1355d078c852068c0bc44ed13190a674",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b017-whole.tgz!exact-seven-shared-three-b017-whole/SHA256SUMS",
+      "reader_sha256": "e1e99d41542f67fac7aca263f6e737d6bcfe74ac0b0ac456b5cbd1a97538dfd1"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "acac248b078446c3277ab5e1b41e43f67084c7faca64c33a7e6affd046b107c9",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b056-whole.tgz!exact-seven-shared-three-b056-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SOURCE-LICENCES.md",
+      "reader_sha256": "7c729dedb2d4214404284937459155d113a96cb36e10117d2744171894f3a838"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "b10705234267fcba38035f722b6b61bfd3ea607b3110a47fdae7565d442bd72a",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b056-whole.tgz!exact-seven-shared-three-b056-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SHA256SUMS",
+      "reader_sha256": "891d7880755313f5d4692df4ee0df7975439c54f644d1d399b31df6718ffe5a9"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "61ee34f015bc4336c5b5a6ec8de6c9ccf0a670400b3e518e021fab0f460698f9",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b056-whole.tgz!exact-seven-shared-three-b056-whole/SHA256SUMS",
+      "reader_sha256": "60869c862d5f5b8b6a9e43fe51325aff203591fadefda9b564e4c1e6a1678c9e"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "acac248b078446c3277ab5e1b41e43f67084c7faca64c33a7e6affd046b107c9",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b112-whole.tgz!exact-seven-shared-three-b112-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SOURCE-LICENCES.md",
+      "reader_sha256": "7c729dedb2d4214404284937459155d113a96cb36e10117d2744171894f3a838"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "b10705234267fcba38035f722b6b61bfd3ea607b3110a47fdae7565d442bd72a",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b112-whole.tgz!exact-seven-shared-three-b112-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SHA256SUMS",
+      "reader_sha256": "891d7880755313f5d4692df4ee0df7975439c54f644d1d399b31df6718ffe5a9"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "319475996d7426b76adbd914a64c309e54b97f1ae6b1a47b96c0294e2244e624",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b112-whole.tgz!exact-seven-shared-three-b112-whole/SHA256SUMS",
+      "reader_sha256": "0ae8f30bb76cd5a50e46989e8864ab8268286263c7f401e1d723520c0959d7d5"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "acac248b078446c3277ab5e1b41e43f67084c7faca64c33a7e6affd046b107c9",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b120-whole.tgz!exact-seven-shared-three-b120-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SOURCE-LICENCES.md",
+      "reader_sha256": "7c729dedb2d4214404284937459155d113a96cb36e10117d2744171894f3a838"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "b10705234267fcba38035f722b6b61bfd3ea607b3110a47fdae7565d442bd72a",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b120-whole.tgz!exact-seven-shared-three-b120-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SHA256SUMS",
+      "reader_sha256": "891d7880755313f5d4692df4ee0df7975439c54f644d1d399b31df6718ffe5a9"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "9467c77a2915d9a7451cf2e8b8fefaca07d837d94f6105a3fcabab2d24e2f6d2",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/exact-seven-shared-three-b120-whole.tgz!exact-seven-shared-three-b120-whole/SHA256SUMS",
+      "reader_sha256": "2179375c2ac7ff8d2209dd9b1c8885082a710d24a5e66232a5b81ceafcc93e0c"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "acac248b078446c3277ab5e1b41e43f67084c7faca64c33a7e6affd046b107c9",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SOURCE-LICENCES.md",
+      "reader_sha256": "7c729dedb2d4214404284937459155d113a96cb36e10117d2744171894f3a838"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "b10705234267fcba38035f722b6b61bfd3ea607b3110a47fdae7565d442bd72a",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/shared-three-source-atlas.tgz!shared-three-source-atlas/SHA256SUMS",
+      "reader_sha256": "891d7880755313f5d4692df4ee0df7975439c54f644d1d399b31df6718ffe5a9"
+    },
+    {
+      "change": "SHA-256 literal only: shared atlas",
+      "original_sha256": "3226c6ad0bf51156938f026cf3464af47b7e534184cca5d7642f7d7b7534659e",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/replay.py",
+      "reader_sha256": "6d1c32856c2f60d489bf2ce76632be9526a3b51c61594cf13e3b20584c373efa"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "aa3fde600325fe23181a8c30a318f080a9500f03f3d9f60230a2f6b839a7a4fe",
+      "path": "I01!export/stages/exact-seven-connected-shared-three-whole.tgz!exact-seven-connected-shared-three-whole/SHA256SUMS",
+      "reader_sha256": "c3883c44e019e128b0a4ecf9cc85891027f590244f06684e7a1917e6efb80e51"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b006-whole.tgz!exact-seven-pair-star6-b006-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "c0381dfa7167c19bd5e132e6cdda49e3d682caf7c0bc7e9fc5d2ae9bd019fcd1",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b006-whole.tgz!exact-seven-pair-star6-b006-whole/SHA256SUMS",
+      "reader_sha256": "3b1e926a36113eb96b105c52eb2648b4607e1b9842982020e2f627f70e406e78"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b014-whole.tgz!exact-seven-pair-star6-b014-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "5919284145e46f987f53e9144b81ac19b2c3c49ebc095e20db62604fdde4f865",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b014-whole.tgz!exact-seven-pair-star6-b014-whole/SHA256SUMS",
+      "reader_sha256": "b76cb4c74aa85c6100b1e7ef8bd0f1bbe3f373d40c03cb619b1f5c6ba7c8215f"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b030-whole.tgz!exact-seven-pair-star6-b030-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "92d4dcfed56ea1e8940811afc4d83eb94a0577394daf3f8fdd45c5e38f6dbf5a",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b030-whole.tgz!exact-seven-pair-star6-b030-whole/SHA256SUMS",
+      "reader_sha256": "b9bc348534ed7ca4c982d58745c226c0e3a2da4bb40597099310978a6cc91544"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b062-whole.tgz!exact-seven-pair-star6-b062-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "aca8882ed0c49316a15418fba15e0de4f2d8b045ad7696a61ebe2b3f735c39ba",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b062-whole.tgz!exact-seven-pair-star6-b062-whole/SHA256SUMS",
+      "reader_sha256": "b15b55b608fd7c4893bf4a8b7f6b222b1d03fae7ad29b9793c581c99f84b2217"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b126-whole.tgz!exact-seven-pair-star6-b126-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "c51be28dbbabf9c89a24be55f8d019d918f19d80b1e03f91d01039d16d37060f",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/exact-seven-pair-star6-b126-whole.tgz!exact-seven-pair-star6-b126-whole/SHA256SUMS",
+      "reader_sha256": "dd7079781de2e17537b207cb4ffd92dc62e9b77652488d20cc5b522e65e0f57d"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "4c21ca0a997344c2831b88ff8e7452d9ae9bddd9892fdf0bf9b29762317d911c",
+      "path": "D!stages/exact-seven-pair-star6-whole.tgz!exact-seven-pair-star6-whole/SHA256SUMS",
+      "reader_sha256": "1a4c63229a805e0ebd13ff7fcceae8a299e98723ebae1c1dffba72ee319e53ea"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b003-whole.tgz!exact-seven-path3-star5-b003-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "d57d78aae29ff981d46a8b4f43bc0e0582dbc9995d9fa5cc92b794f6aca7f4f5",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b003-whole.tgz!exact-seven-path3-star5-b003-whole/SHA256SUMS",
+      "reader_sha256": "e6d1dd9702c2f60fab310aa3fbc19becd501e6b85c9811a2c2fac88689d6c5be"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b028-whole.tgz!exact-seven-path3-star5-b028-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "afac95ec215908e4bb54dceade7cef83e6c16a9fc682f08147e89ddb85eb8322",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b028-whole.tgz!exact-seven-path3-star5-b028-whole/SHA256SUMS",
+      "reader_sha256": "a2a6e3e7d82d0f10f8779508097f8f38ebd3a3f99cf9099fb147e476d1f7f2ff"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b060-whole.tgz!exact-seven-path3-star5-b060-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "62ac4d25d9a2894023fff94bc6a33fbac3b4197e50aeaff72ec2742a79fed87d",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b060-whole.tgz!exact-seven-path3-star5-b060-whole/SHA256SUMS",
+      "reader_sha256": "729b5ae5f97905db8730f74023ad87e72b5f9fe707f1c7ff9f16ba5e8d7a1dc2"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b124-whole.tgz!exact-seven-path3-star5-b124-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "976c021660d0d98955d480a83f8164a127d3c84175f7a37b8778b1c62f869004",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/exact-seven-path3-star5-b124-whole.tgz!exact-seven-path3-star5-b124-whole/SHA256SUMS",
+      "reader_sha256": "f50ea15d85a57c33fb76fade20949aaa57262dbd034f837bc1c373401760a92c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "fb70f8eca361ee2373d7891099970538920af17bcf6d357a446b4aa55434cd8c",
+      "path": "D!stages/exact-seven-path3-star5-whole.tgz!exact-seven-path3-star5-whole/SHA256SUMS",
+      "reader_sha256": "3fc950136ad1ca19e9db0929cda1730f46ab9d4ca0f9d6921498ba497b957061"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b003-whole.tgz!exact-seven-star3-star4-b003-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "7d6699d46688a22aec8cbf462c72b9ef07780d282e25bb8af1410af021031efc",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b003-whole.tgz!exact-seven-star3-star4-b003-whole/SHA256SUMS",
+      "reader_sha256": "4f43e384f147e7eb605b323ccd064ec940875225dd234181dc836862670a827a"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b007-whole.tgz!exact-seven-star3-star4-b007-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "ef9e07f5c31d2b4ee22b39a935a94fc5eb5af6e6117674cc614359c9a91d719c",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b007-whole.tgz!exact-seven-star3-star4-b007-whole/SHA256SUMS",
+      "reader_sha256": "3fba2f721db105c0a842d79167b25ea3221a92792211871cb71acc629e3d4c35"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b056-whole.tgz!exact-seven-star3-star4-b056-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "fe394bc5e13247f8b422cc67ac4b61a857939fc67570cff843023ac799f300bd",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b056-whole.tgz!exact-seven-star3-star4-b056-whole/SHA256SUMS",
+      "reader_sha256": "89a7ac37b9ec4728a889ac5dc006f446943b810e2eca294e53599a55773cd1a3"
+    },
+    {
+      "change": "citation: W3",
+      "original_sha256": "5068afdee859ac1f1cd0c9c305b673f945a2ade9f52f51f0b183f4cf5c7b74b2",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b120-whole.tgz!exact-seven-star3-star4-b120-whole/SOURCE-LICENCES.md",
+      "reader_sha256": "7902dcfcab3106a1c9c75e245f165bfa2c3b18b8a6fabd063ce58f2cd7de965c"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "4666a568c3ff8dbcac05bbf6abcdb1f22bd2aa51d3fa591e22613362316a5e9b",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/exact-seven-star3-star4-b120-whole.tgz!exact-seven-star3-star4-b120-whole/SHA256SUMS",
+      "reader_sha256": "f62726b13f61d329f4a75bfa07d4ee297e98914a88a5384f441713661c9f8422"
+    },
+    {
+      "change": "SHA-256 manifest only",
+      "original_sha256": "eb8e6fea6fea29d4b15413814966326fe37c6b5e66e212c5ed9fa383185ee1ee",
+      "path": "D!stages/exact-seven-star3-star4-whole-v2.tgz!exact-seven-star3-star4-whole-v2/SHA256SUMS",
+      "reader_sha256": "6efaa967407c41226a5a7e6878e91efd1ebbbac36fd419a251a8b0aad1a7df32"
+    },
+    {
+      "change": "SHA-256 column only: stages",
+      "original_sha256": "872f94e79ea1ae9f5bd54f54e7cc9d2f87c751de2388165d8acddfabba2c7107",
+      "path": "D!star-rows.tsv",
+      "reader_sha256": "2066523dac951ca12b280ec4e5d906fcf86978ad4c3565e47939bffd3167d73e"
+    }
+  ],
+  "graphs": {
+    "A15": {
+      "keys": [
+        "06 17 27 37 47 57 67"
+      ],
+      "name": "A15.tar.xz",
+      "original_bytes": 2744540,
+      "original_sha256": "22b65e29b2dbac9428a8acc40cf0e5774a19335e4bd658a69cd35b7cdb42a7ea",
+      "part_count": 12,
+      "reader_bytes": 2744540,
+      "reader_sha256": "22b65e29b2dbac9428a8acc40cf0e5774a19335e4bd658a69cd35b7cdb42a7ea"
+    },
+    "A24": {
+      "keys": [
+        "06 16 27 37 47 57 67"
+      ],
+      "name": "A24.tar.xz",
+      "original_bytes": 1275708,
+      "original_sha256": "ae6edae92d2e3ee074a46821fe0dca23b622e83b4ec98b4581e786342c0368d4",
+      "part_count": 6,
+      "reader_bytes": 1275708,
+      "reader_sha256": "ae6edae92d2e3ee074a46821fe0dca23b622e83b4ec98b4581e786342c0368d4"
+    },
+    "A33": {
+      "keys": [
+        "01 02 03 04 15 16 17"
+      ],
+      "name": "A33.tar.xz",
+      "original_bytes": 179012,
+      "original_sha256": "7723ef3539b666711993190451a6a4acce52f5f44c37aed339534d0d1cbfd067",
+      "part_count": 1,
+      "reader_bytes": 179012,
+      "reader_sha256": "7723ef3539b666711993190451a6a4acce52f5f44c37aed339534d0d1cbfd067"
+    },
+    "D": {
+      "keys": [
+        "01 28 38 48 58 68 78",
+        "02 12 38 48 58 68 78",
+        "03 13 23 48 58 68 78"
+      ],
+      "name": "D-outer.tar.xz",
+      "original_bytes": 10341504,
+      "original_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+      "part_count": 54,
+      "reader_bytes": 4902380,
+      "reader_sha256": "b24a6e2d22bd4d3c8f8893f492b1d7e054f3b2f94c12b4a50d198c78ef932985"
+    },
+    "I01": {
+      "keys": [
+        "05 14 15 24 25 34 35"
+      ],
+      "name": "I01-outer.tar.xz",
+      "original_bytes": 13961552,
+      "original_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+      "part_count": 63,
+      "reader_bytes": 4830724,
+      "reader_sha256": "edf358aa3de0a2d26dd3f2306c47e195b1a442c28929d7e8d01498bcafd887c3"
+    },
+    "I12": {
+      "keys": [
+        "05 16 26 35 36 45 46"
+      ],
+      "name": "I12.tgz",
+      "original_bytes": 1019848,
+      "original_sha256": "d3877ce08ab4df889ada13ec1e8751131f922789a47f1705ae4ff1656306694c",
+      "part_count": 4,
+      "reader_bytes": 1019848,
+      "reader_sha256": "d3877ce08ab4df889ada13ec1e8751131f922789a47f1705ae4ff1656306694c"
+    },
+    "I14": {
+      "keys": [
+        "05 17 27 37 47 56 67"
+      ],
+      "name": "I14.tgz",
+      "original_bytes": 2072950,
+      "original_sha256": "fd2b487a4ad144c87a32dcc1f6ac3cd3720677828e69517f3b01f99d28799ce4",
+      "part_count": 7,
+      "reader_bytes": 2072950,
+      "reader_sha256": "fd2b487a4ad144c87a32dcc1f6ac3cd3720677828e69517f3b01f99d28799ce4"
+    },
+    "I23-N": {
+      "keys": [
+        "06 16 27 37 47 56 57",
+        "06 16 26 34 35 46 56"
+      ],
+      "name": "I23-N.tar.xz",
+      "original_bytes": 317608,
+      "original_sha256": "33dcb57698c0f9f5d67dc1fa1109a040af310117cc726b3fd8d2407b14aa6104",
+      "part_count": 2,
+      "reader_bytes": 296812,
+      "reader_sha256": "8a7a3f845434e97ad1ece35bd02643a3e384de0dd992f2f125bfdf7e4c202c90"
+    }
+  },
+  "scope": "W50. File identities only, not a fresh run. The D and I01 containers retain exactly the members selected by the original replay code. The five-point shared library in I23-N is present in the same archive. Compressed containers are listed separately from their contents; ! separates archive levels.",
+  "selected_bodies": 5327,
+  "unchanged_bodies": 5274
+}

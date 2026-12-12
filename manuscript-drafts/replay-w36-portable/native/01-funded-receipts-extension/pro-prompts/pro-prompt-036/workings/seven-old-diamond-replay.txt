@@ -1,0 +1,63 @@
+exact-diamond-22920-v1: exit 0
+cold source clauses 243 owner words 192 integer 1166 RUP 1399
+aa-pure source clauses 243 owner words 272 integer 1260 RUP 1665
+aa-marked source clauses 244 owner words 256 integer 952 RUP 1127
+ac-pure source clauses 243 owner words 256 integer 1526 RUP 1868
+ac-marked source clauses 243 owner words 240 integer 2121 RUP 2628
+cc-pure source clauses 243 owner words 320 integer 2760 RUP 3851
+cc-marked source clauses 243 owner words 304 integer 1346 RUP 1614
+
+exact-diamond-23920-complete-v1: exit 0
+cold source clauses 243 owner words 240 integer 80 RUP 91
+a-pure source clauses 242 owner words 224 integer 1194 RUP 1484
+a-marked source clauses 243 owner words 256 integer 769 RUP 1010
+c-pure source clauses 243 owner words 240 integer 699 RUP 838
+c-marked source clauses 245 owner words 256 integer 1520 RUP 1914
+
+exact-diamond-291020-v1: exit 0
+a-pure source clauses 243 owner words 240 integer 814 RUP 990
+a-marked source clauses 243 owner words 288 integer 2112 RUP 2981
+c-pure source clauses 242 owner words 240 integer 1006 RUP 1195
+c-marked source clauses 242 owner words 240 integer 1366 RUP 1584
+
+exact-diamond-291120-v1: exit 0
+ca-aa source clauses 246 owner words 112 integer 137 RUP 163
+ca-ab source clauses 247 owner words 64 integer 30 RUP 31
+cb-ab source clauses 273 owner words 144 integer 428 RUP 525
+cb-cb source clauses 269 owner words 176 integer 114 RUP 127
+p-aa-pure source clauses 249 owner words 224 integer 568 RUP 661
+p-aa-marked source clauses 249 owner words 256 integer 1267 RUP 1588
+p-ab-pure source clauses 249 owner words 256 integer 473 RUP 527
+p-ab-marked source clauses 249 owner words 240 integer 1600 RUP 1968
+p-ac-pure source clauses 252 owner words 256 integer 1489 RUP 1786
+p-ac-marked source clauses 252 owner words 256 integer 1020 RUP 1250
+p-ca-pure source clauses 252 owner words 192 integer 1139 RUP 1337
+p-ca-marked source clauses 252 owner words 208 integer 942 RUP 1188
+p-cb-pure source clauses 250 owner words 288 integer 1418 RUP 1577
+p-cb-marked source clauses 250 owner words 256 integer 803 RUP 950
+p-cc-pure source clauses 250 owner words 224 integer 1050 RUP 1273
+p-cc-marked source clauses 250 owner words 304 integer 1061 RUP 1318
+
+exact-diamond-3101120-v1: exit 0
+cold-a source clauses 246 owner words 256 integer 874 RUP 1101
+cold-c source clauses 248 owner words 80 integer 26 RUP 27
+a-pure source clauses 247 owner words 240 integer 1035 RUP 1268
+a-marked source clauses 247 owner words 224 integer 1054 RUP 1234
+b-pure source clauses 247 owner words 336 integer 1672 RUP 1948
+b-marked source clauses 247 owner words 272 integer 1540 RUP 1779
+c-pure source clauses 247 owner words 272 integer 2230 RUP 2943
+c-marked source clauses 247 owner words 192 integer 589 RUP 688
+
+exact-diamond-391020-v1: exit 0
+pure source clauses 242 owner words 288 integer 634 RUP 722
+marked source clauses 242 owner words 208 integer 776 RUP 984
+
+exact-diamond-391120-v1: exit 0
+cold-a source clauses 245 owner words 144 integer 246 RUP 261
+cold-b source clauses 246 owner words 32 integer 30 RUP 31
+a-pure source clauses 247 owner words 192 integer 452 RUP 547
+a-marked source clauses 247 owner words 288 integer 1778 RUP 1968
+b-pure source clauses 247 owner words 224 integer 1266 RUP 1469
+b-marked source clauses 247 owner words 192 integer 657 RUP 769
+c-pure source clauses 248 owner words 224 integer 1344 RUP 2054
+c-marked source clauses 248 owner words 272 integer 579 RUP 710

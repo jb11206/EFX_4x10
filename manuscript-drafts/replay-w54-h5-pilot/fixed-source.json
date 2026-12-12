@@ -1,0 +1,204 @@
+{
+  "verdict": "PASS for the listed WHOLE original support books only",
+  "whole_original_books": [
+    [
+      42,
+      46,
+      106,
+      121
+    ]
+  ],
+  "whole_book_count": 1,
+  "whole_book_templates": 177,
+  "whole_book_signed_charts": 7,
+  "whole_book_signed_literal_deletions": 1737,
+  "whole_book_marker_literal_deletions": 360,
+  "whole_book_receipts": [
+    {
+      "book": [
+        42,
+        46,
+        106,
+        121
+      ],
+      "nominee": 3,
+      "original_templates": 177,
+      "old_budget_exits": 122,
+      "shortest_exits": 36,
+      "feedback_exits": 0,
+      "original_complete_marker_words": 12,
+      "signed_original_charts": [
+        {
+          "book": [
+            42,
+            46,
+            106,
+            121
+          ],
+          "nominee": 3,
+          "signed_original_chart": [
+            3,
+            [
+              0,
+              1,
+              2,
+              37,
+              208,
+              10,
+              6
+            ]
+          ],
+          "signed_literal_deletions": 60,
+          "proof_payload_sha256": "9395677625b0c120f85416fd81e6f88ac70406b89538d28d8b0ae10739fad3d7"
+        },
+        {
+          "book": [
+            42,
+            46,
+            106,
+            121
+          ],
+          "nominee": 3,
+          "signed_original_chart": [
+            3,
+            [
+              0,
+              1,
+              2,
+              112,
+              133,
+              10,
+              7
+            ]
+          ],
+          "signed_literal_deletions": 405,
+          "proof_payload_sha256": "09b7e8cdbba15787763922241a91ff47833c33f15ca23e06b3fc0867b1cfc0cd"
+        },
+        {
+          "book": [
+            42,
+            46,
+            106,
+            121
+          ],
+          "nominee": 3,
+          "signed_original_chart": [
+            3,
+            [
+              1,
+              2,
+              0,
+              35,
+              196,
+              24,
+              6
+            ]
+          ],
+          "signed_literal_deletions": 27,
+          "proof_payload_sha256": "a961e06cfe83c8b09f766a1653e38f17fc010dfad680d47a238e7ec63cf47063"
+        },
+        {
+          "book": [
+            42,
+            46,
+            106,
+            121
+          ],
+          "nominee": 3,
+          "signed_original_chart": [
+            3,
+            [
+              1,
+              2,
+              0,
+              98,
+              133,
+              24,
+              7
+            ]
+          ],
+          "signed_literal_deletions": 306,
+          "proof_payload_sha256": "83e6abb8d7b8224608eace440e4403207a2ec8a3b1accb1e4673a703af40c82f"
+        },
+        {
+          "book": [
+            42,
+            46,
+            106,
+            121
+          ],
+          "nominee": 3,
+          "signed_original_chart": [
+            3,
+            [
+              1,
+              2,
+              0,
+              98,
+              388,
+              24,
+              7
+            ]
+          ],
+          "signed_literal_deletions": 474,
+          "proof_payload_sha256": "921dccb2b07c731e8fac467720af2d0ad5af1900032f0d567faf0ba465d55cb4"
+        },
+        {
+          "book": [
+            42,
+            46,
+            106,
+            121
+          ],
+          "nominee": 3,
+          "signed_original_chart": [
+            3,
+            [
+              2,
+              1,
+              0,
+              37,
+              208,
+              10,
+              6
+            ]
+          ],
+          "signed_literal_deletions": 60,
+          "proof_payload_sha256": "1cd97ef3f1139984623d17ff54b8afdda5463b3b5d49f5887a41afec1bfeab6c"
+        },
+        {
+          "book": [
+            42,
+            46,
+            106,
+            121
+          ],
+          "nominee": 3,
+          "signed_original_chart": [
+            3,
+            [
+              2,
+              1,
+              0,
+              112,
+              133,
+              10,
+              7
+            ]
+          ],
+          "signed_literal_deletions": 405,
+          "proof_payload_sha256": "9b4c885c23d6b37628e6c3964509f6b0c913352d79c73006738e6a50e67c3e4e"
+        }
+      ]
+    }
+  ],
+  "open_books": [],
+  "group_source_sha256": {
+    "0": "a961e06cfe83c8b09f766a1653e38f17fc010dfad680d47a238e7ec63cf47063",
+    "1": "9395677625b0c120f85416fd81e6f88ac70406b89538d28d8b0ae10739fad3d7",
+    "2": "83e6abb8d7b8224608eace440e4403207a2ec8a3b1accb1e4673a703af40c82f",
+    "3": "921dccb2b07c731e8fac467720af2d0ad5af1900032f0d567faf0ba465d55cb4",
+    "4": "09b7e8cdbba15787763922241a91ff47833c33f15ca23e06b3fc0867b1cfc0cd"
+  },
+  "worksheet54_closed": false
+}

@@ -1,0 +1,270 @@
+{
+  "additional_pages": {
+    "manuscript-drafts/replay-w4-neutral-reading/case-scopes.json": "966b0313049133fe284590ce7b0f8d966ed99f1c",
+    "manuscript-drafts/replay-w54-complete/component-proof-record.json": "f059490c27e77235cef9e356affc696aaefc12db",
+    "manuscript-drafts/replay-w54-h5-pilot/README.md": "c3de4556555a0c8efe686de5fdef603effe28775",
+    "manuscript-drafts/replay-w7-four-star-61/PAPER-READING.md": "75aa867f97b5480964b883265028528781804173",
+    "manuscript-drafts/w74-mathematical-evidence/README.md": "ac07b060f0a44f41fde424b079bca176124871a6"
+  },
+  "case_register": {
+    "manuscript-drafts/reader-case-register/CASE-REGISTER.md": "86ffa428f697230bdaa1e4d4c86016ce1d8f0df7",
+    "manuscript-drafts/reader-case-register/case-scopes.json": "966b0313049133fe284590ce7b0f8d966ed99f1c",
+    "manuscript-drafts/reader-case-register/check_register.py": "7f0351ca8d629bb83c2b8d8ce524155cba9475f2"
+  },
+  "document_sha256": {
+    "manuscript-drafts/no-three-cover-eleven/README.md": "6c533985c4a95253634c09e1df124429c4d931edbbd281311e80cfea2132d7db",
+    "manuscript-drafts/no-three-cover-low/README.md": "f4fcd480d360547c1fe16ffdc427015835413615fb0d70a760572535a0a45e9b",
+    "manuscript-drafts/reader-case-register/CASE-REGISTER.md": "886b6518658766b3e8ae60a5bb4fe8db530b84b781b1e64d35ae6e1e1b3cdffb",
+    "manuscript-drafts/reader-case-register/EXACT-SIXTEEN.md": "54faf2f9e0c860a927f3883f46d8a33d24ff1387734b1db8124622dd34585d68",
+    "manuscript-drafts/reader-case-register/case-scopes.json": "dc0b1b6d0e323cff9d2a7b8f1a88b461d6c539dd397ab3b3b67aea79aefada84",
+    "manuscript-drafts/reader-case-register/check_register.py": "730e497a06f4b17b36a1de684c6aa61c99f64bf5c52baefd69ef7d0b2a6081b6",
+    "manuscript-drafts/replay-fourteen-three-cover/README.md": "520e4e8d90a5603311856c9fa8f56ef9a2b40e47346c36838e6761eaa8179f30",
+    "manuscript-drafts/replay-pilot-w50/WHOLE-INLET.md": "7954f67b767465ff4b9cf6f5135b8398d9b031521bac07bddb3aa996d63fccb2",
+    "manuscript-drafts/replay-pilot-w71/WHOLE-INLET.md": "908febf873173495be73f9fb238b178b2be7e3fdd510c86fe6ae16dc9082335c",
+    "manuscript-drafts/replay-two-active-band-clean/WHOLE-INLETS.md": "8e220ce845ff7873e5a4778f884f8d623e1a4592ae427ea8923ca11d29dfc86a",
+    "manuscript-drafts/replay-two-active-cover-three-w111-w117/README.md": "b7247f612efa76b4301c325128040226e90cec2772807ac8df2cb8f225f7a8cf",
+    "manuscript-drafts/replay-two-active-six-seven/README.md": "08c11d84282294c57c8c321be3e1dd4b37b5850b52cd5d498bb260ce462ef6b5",
+    "manuscript-drafts/replay-w1-complete/README.md": "68da21476902a7c4f27438dc069142f51631c24f7970a04d4d53f5105321020e",
+    "manuscript-drafts/replay-w10-complete/README.md": "7e331a3c7e3f6ff3c8e9f25ec4fedadbb2c254967b6de8486fd71969f3e0fcc3",
+    "manuscript-drafts/replay-w101/README.md": "abe43096e67b6e18e46ce3e85eda15b2ea16759d94a4e0bf9707605f0b753044",
+    "manuscript-drafts/replay-w102/README.md": "9621b9ccff21c8ea3a09f74c993f9805be8c6a77eb6ea79f0f30de0c2cd8cd05",
+    "manuscript-drafts/replay-w103-complete/README.md": "4dce5e8f1fda11cb2a45a05b0b41c0fefc20654f089ead66babbbc820ce2ef60",
+    "manuscript-drafts/replay-w105-complete/README.md": "7d58e843a9e567d3f69b558d99da7927d00fc0920ead6e89c536ebacce7ac425",
+    "manuscript-drafts/replay-w106-complete/README.md": "410720c303de8a58cf51ddc55ccc429b1c8c3caa3aec1a8a91c70fabf6c8decd",
+    "manuscript-drafts/replay-w107/README.md": "4fa26d289c54f833f8e25cd7ffb54031efa977bc5c0f2c7c4042be0a146bf36d",
+    "manuscript-drafts/replay-w109-complete/README.md": "c0f3d1d801816f36113c1f6df9d028b6f7d48c990e0a2a30f747913aefa16f77",
+    "manuscript-drafts/replay-w11-complete/README.md": "4d3106fb4023dc6f7edac69b9cb5c54a69a7355bb8175dd4f7891a662c4d6042",
+    "manuscript-drafts/replay-w113-complete/README.md": "a62c6d13b38dca07a2b8f9bf4137317c994804605cf1a248c3c08488ce836b5d",
+    "manuscript-drafts/replay-w115-complete/README.md": "f13d5eba4adf219d935c239a7045e155878d68444407ccfb96d5ec1d120acd1e",
+    "manuscript-drafts/replay-w119-saturated/README.md": "a610f56c8d59e92b58c945dc2433b47099db129e6a6e8b339f7a72ddc60b7e2e",
+    "manuscript-drafts/replay-w12-complete/mathematics/upper-twenty/README.md": "b018da39a2e19b9d20ba82c7e44e0fe4f51208c5301d9d299a65dca08ed871ff",
+    "manuscript-drafts/replay-w120-complete/README.md": "49615c61ead13df47298a61a7d598372fa90ea8c2313ab85b53e1ddf57560b9c",
+    "manuscript-drafts/replay-w121/README.md": "c73d2f4c00cbe7bba159dd3eadb62d10c100df0a97e737b694628f2e30a8e955",
+    "manuscript-drafts/replay-w122-complete/README.md": "560e1ce57a3995fd1b0579730958e69f59d0cffa82f36fd81023f3b64e832511",
+    "manuscript-drafts/replay-w124-complete/README.md": "2397efd65ad159a9b7f61ec0ca3538bd9f30c554e0b1360670516f0db41d0201",
+    "manuscript-drafts/replay-w125-complete/README.md": "f26ea8dc6c9bb4b8814993580cc50a1c36b7f8329432665a0e5ad126ff2aa66d",
+    "manuscript-drafts/replay-w126-complete/README.md": "efed733e8799fa7132a57ae806bb13b3e202646098b4461585e704f762fe124a",
+    "manuscript-drafts/replay-w128/README.md": "9e2f78f2674b6304c73798392b40be9400b941f63cbed686f2f8a932ed4d7c2a",
+    "manuscript-drafts/replay-w13-w15/README.md": "e83051614e0cf45250fb2dd5cead467853a3f2db18bce7c6524cec4ea7c67774",
+    "manuscript-drafts/replay-w14-w16/README.md": "fb352f681834663194904459f3caa1cf4497d15265e0959fc6b2d113b235a067",
+    "manuscript-drafts/replay-w17-w18/README.md": "cea7b0dd222cefe14cf64855713087ec99cc3ff42ed4c4edc3a26f9775db011e",
+    "manuscript-drafts/replay-w19-w20/README.md": "6797074a3cd9f071d2503c678e946b394c28aab04038563643a5f181a5e77b72",
+    "manuscript-drafts/replay-w2-neutral-reading/README.md": "dcde14f8d5cdfa40fe401802276aa87e4c58bbc917388f049c9e977065ec53b7",
+    "manuscript-drafts/replay-w21-w22/RESTORE.md": "a2676e5a51cd92710e927b8a728ad4b7186eed5c337f63fdcc9291edf47a3d9a",
+    "manuscript-drafts/replay-w23-w25/README.md": "e026ebf6df152799eb92ee05159fff6e1958b5be1481c6ec7d10747425c4a603",
+    "manuscript-drafts/replay-w26-w31/mathematics/five-spoke-star/README.md": "b4dca7230d86b7baf19629748221ff220869f41238e2fd6558fa4a521afe22b2",
+    "manuscript-drafts/replay-w3-complete/README.md": "b41a9b148e6c5386ba46e859142ec6dd82b0a0164ce39a3cbf488368d3b057b8",
+    "manuscript-drafts/replay-w32-w33/mathematics/all-ready-diamond/README.md": "8cc146890e69f11c93d98b2055642657c42408692b95a655cc54fd0071062161",
+    "manuscript-drafts/replay-w34-w35-link-normalised/README.md": "d44fb136628ebaa8e63d30ff75ac38c41651dbe580a341e160be2af8a693ce73",
+    "manuscript-drafts/replay-w36-portable/README.md": "fbc02d1b5069e36e745161f7ef4a3892554933f9fd0dc949e51bd53dc7f517c9",
+    "manuscript-drafts/replay-w38-complete/README.md": "b830bb90a255f9d39a08773c7525e47029072a26c3c8a76e3760860c6c131763",
+    "manuscript-drafts/replay-w38-complete/SEGMENTED-REPLAY.md": "b41c37c0a7adb47e0569c656d04fd809acb150667ced4982811d8693061866ce",
+    "manuscript-drafts/replay-w4-neutral-reading/README.md": "a14e649becad94d40ca5daa46d7fd015fd0e4aa1c098119c7bfb29b1b79dd3a0",
+    "manuscript-drafts/replay-w4-neutral-reading/case-scopes.json": "dc0b1b6d0e323cff9d2a7b8f1a88b461d6c539dd397ab3b3b67aea79aefada84",
+    "manuscript-drafts/replay-w40-complete/README.md": "5ff3fe7551d0d94f1d8228aa99a001981bf7886e29e14c5d121f92250837c980",
+    "manuscript-drafts/replay-w43-w53/README.md": "006ee11c76a1a9d558fb611fd41f86c5de8d88dd614eaf827da20dd2d15fe7db",
+    "manuscript-drafts/replay-w44-complete/README.md": "ce21f7f32380b08e2f9420f4c4734f317c3fde58b4cdd92654ccb1275106dc75",
+    "manuscript-drafts/replay-w45-complete/README.md": "effc403a14e8290e3be6a5bae4119e1145cd422d38cad8a87eb2502d17d7967b",
+    "manuscript-drafts/replay-w46-w57/README.md": "01972f5f0b4d0c5b3af17ae3c8f9fe323dba05982abe75ac524e3d667c15c3dc",
+    "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/README.md": "8c4b90eb1c96d449e8c90bbc2ab64c5f8313e2e6bc6629e9b822fc78f96887d3",
+    "manuscript-drafts/replay-w5-complete/README.md": "2af520d45e8538ecb6d2314461f18d7bf01210b7adff4a7fadc47075848649dd",
+    "manuscript-drafts/replay-w54-complete/README.md": "e0ed9e60a1fde862bf3098f913efe798ba0dc2da92e1054ea8508e490c74781e",
+    "manuscript-drafts/replay-w54-complete/component-proof-record.json": "46e7456a2dcfb77c64cec7437e6d834f6a69c5e053fc00ee32b7bd1feb1aaddf",
+    "manuscript-drafts/replay-w54-h5-pilot/README.md": "f1f5ac4a6da1f7a59c7339bb09a13aa46009448e1c33965bddf07f70abb32e74",
+    "manuscript-drafts/replay-w55-complete/W55-README.md": "c50533e7e4ba4f1bd4251f0ff103230330ca46423b6b0345bfef1ee13f60a9e9",
+    "manuscript-drafts/replay-w56-complete/README.md": "ef9773fb05fe281a48119853b7f31ecdd968e049f12ff2afad41cf30b31f7428",
+    "manuscript-drafts/replay-w60-complete/README.md": "6dbf25a4ecff39086650fbe258070b4a093fff6d4e4b356673e76600421884f1",
+    "manuscript-drafts/replay-w61-complete/README.md": "98948b222d35a76131e9f03f033cdb76695b2c36a4ae4d4b7c19b15722c71577",
+    "manuscript-drafts/replay-w62-w63/README.md": "85d6e1db3835327545ac4259774d2a111aa11edcc301f691969bc053bb37a717",
+    "manuscript-drafts/replay-w65-complete/README.md": "96dbea5640e24cfa745c3104eea2b66c8587ab2414410c4f0e3a5603563c3f75",
+    "manuscript-drafts/replay-w66-complete/README.md": "d0f037bb4f334c69463658e24c5f4ab509dd0c2381d07a2501ac285d4cc54570",
+    "manuscript-drafts/replay-w67-w75/README.md": "5f68d456d76196c1174f124d224eacda0d587cf5d7a0ad29045b269f35001f3c",
+    "manuscript-drafts/replay-w69-complete/README.md": "44f15acd47bb2c7345b8d681f412457780b7ceee2ec7aca333cd7a4f12cd78e7",
+    "manuscript-drafts/replay-w7-four-star-61/PAPER-READING.md": "5f4855b85a5c89a8fc725e205a3f03c474c2e9b973a50257ed03b46504a28bc4",
+    "manuscript-drafts/replay-w70-complete/README.md": "09fbde2f399999fa8eace8d83f71c3399fe720e26c0117908b1aa00734610310",
+    "manuscript-drafts/replay-w73-original/README.md": "4b744130f5e477c0890964bdd9694cca4c665ca05920a0957f5a8ab8e87e3fbc",
+    "manuscript-drafts/replay-w74-neutral/README.md": "3daa15248a083507bf006c8026357cfb4242370b5486716bd41809da9034c061",
+    "manuscript-drafts/replay-w77/README.md": "17c80834eab601889151df370e6a91b03cf70788930afe44863e4402432499e9",
+    "manuscript-drafts/replay-w78-complete/README.md": "226499943ad3f8f154522e5f1bef40450822d2d090490eb0d9d055558c719b68",
+    "manuscript-drafts/replay-w79-complete/README.md": "b426f5fa4ade2a6ad22b8dc295ee864d41c7c3c5b1678a9cc1c5e889b4248c62",
+    "manuscript-drafts/replay-w8-complete/README.md": "7384611befff6f275e00b3b2c3a53480d0268a9b8b371307d9fe02be97c03b05",
+    "manuscript-drafts/replay-w81-original/README.md": "7623de8d7a6dfee2169a2cb57526f3c1bed33f22c459a77f81d8b9f9af1c09e6",
+    "manuscript-drafts/replay-w82-original/README.md": "a278774e54b6a0bd75d368bd2236953e066bfc6cbf8a910c45ff24046e67aea1",
+    "manuscript-drafts/replay-w83-w91-w99/README.md": "7d55c00576c0cf96eb7431d86ef6607645884a42db431d7cd5397da32fc4ab81",
+    "manuscript-drafts/replay-w85/README.md": "d4407de03a1ba6eede438973c1815a11f2bfb7ffb055200bbc1da4eee341f44d",
+    "manuscript-drafts/replay-w86-complete/README.md": "2aa25a578226482f938f4795c1ee223d000f49732391a8b077092da18042b886",
+    "manuscript-drafts/replay-w87-complete/README.md": "553fcc6d13ad5a41a6522e81d107274c67419f11311486b5c302bf51b9bdadd4",
+    "manuscript-drafts/replay-w89-complete/README.md": "11be4cd25f1c71f69710d1fb19a9aa751b895bd01369221344b134ca0f4c02a1",
+    "manuscript-drafts/replay-w9-complete/README.md": "cc20f6b0018d7f3dd38600e694827c6bb822585e7d52cdeaaed6efae3b7fc4fd",
+    "manuscript-drafts/replay-w90-complete/README.md": "f2adc3fe31f3155bd0e184187d931a4c030eaa23edfcde75eb5e9fca286f403f",
+    "manuscript-drafts/replay-w93/README.md": "c72414f9a705544af65ddd5bd68ff07f59700ea954f7b74d53de0cd9861477c6",
+    "manuscript-drafts/replay-w94-complete/README.md": "42153c59cbca540f609dff4c4fcd16da25521267c16c18df0a998bbbfb74fe94",
+    "manuscript-drafts/replay-w95-complete/README.md": "866ab043f5c8d2d99db52bf0b4e2fa0858457bfd451840c7b88dbe77ac2f5770",
+    "manuscript-drafts/replay-w97-complete/README.md": "52460ed72e61a61f7bea83efbdb06aa3cfe3487ea5adf0f6a797e10e607a4c9f",
+    "manuscript-drafts/replay-w98-complete/README.md": "a4b3cf38684384e28cf1f2fbe700363dba84074b48d618f435fa6ac2c0d6b20d",
+    "manuscript-drafts/two-active-dense-cover/README.md": "0e39104aa3b7e3925513329e997bd7e45fb940dbd3a465914e4c7b0d3d1c9c86",
+    "manuscript-drafts/two-active-nine-to-fourteen/README.md": "213851334ad533f2be130128f35ebd55f9ecd50af6aff8c1599c08b0cf7b5be5",
+    "manuscript-drafts/w67-hand-licences/README.md": "1690bc0296f3b7ec5a350d9a54a23284e7e42d3dac25be500affb0765e19ae11",
+    "manuscript-drafts/w74-mathematical-evidence/README.md": "ec9674aa83c45db2b52dd955647cc897d20ce67a94028390673211a7341f0034",
+    "manuscript-drafts/whole-eight-spoke/README.md": "6cf3b0f8979abbf2ed775f1d47872602d394f0adecf619e7c9fa3df97e425791"
+  },
+  "edits": [
+    [
+      "# Whole worksheets checked in the current release audit",
+      "# Reader entrances for the 128 worksheets"
+    ],
+    [
+      "**128 of 128 worksheet entries.** This conservative running audit count is for complete coverage at each worksheet's stated original inlet, not stand-alone verification of the foundational implications or the full 4×10 proof. Earlier written coverage and Lean checks are separate. Evidence for overlapping proofs is not counted twice.",
+      "**128 of 128 worksheet entries.** This table identifies the reader for each original hypothesis. The descriptions of successful mathematical checks refer to the editions on which those checks ran. A change of reader does not establish a fresh proof. Shared arguments are listed once where possible; W38 needs both links."
+    ],
+    [
+      "| Worksheets | Complete original scope checked in this pass |",
+      "| Worksheets | Proof, input conditions and recorded checks |"
+    ],
+    [
+      "../replay-w2-complete/README.md",
+      "../replay-w2-neutral-reading/README.md"
+    ],
+    [
+      "../replay-w4-complete/README.md",
+      "../replay-w4-neutral-reading/README.md"
+    ],
+    [
+      "../W34-W35-SOURCE-MAP.md",
+      "../replay-w34-w35-link-normalised/README.md"
+    ],
+    [
+      "../replay-w36-complete/README.md",
+      "../replay-w36-portable/README.md"
+    ],
+    [
+      "| 54 | [Original seven-edge support proof](../replay-w54-complete/README.md#segmented-proof-record): exact independent match across all 65,384 original supports, using 44 immutable reader components. Every component replay passed; the uninterrupted aggregate clean run is in progress. No Lean claim. |",
+      "| 54 | [Original seven-edge support proof](../replay-w54-complete/README.md#segmented-proof-record): 44 readers returned 46 projections covering exactly 65,384 distinct original price cases in the recorded edition. This is not a fresh uninterrupted run of the current edition. |"
+    ],
+    [
+      "| 74 | [Original nine-edge higher-activity triangle, minimum cover three](../replay-w74-original/README.md): complete matching-two and matching-three original price/physical joins, 2,616 native price originals and the separate G0 hand case. All material bound in a fresh isolated run; two independent original price replays and four altered-input refusals passed there. No uninterrupted second full-price run or Lean claim. |",
+      "| 74 | [Nine edges, higher activity, triangle and minimum cover three](../replay-w74-neutral/README.md): the separate G0 hand argument and 2,616 price cases. Of these, 2,311 were checked on the selected inputs; 305 rely on earlier exact checks with matched mathematical inputs. |"
+    ],
+    [
+      "Partial work does not count as closing a worksheet. The [case register](CASE-REGISTER.md) gives all original inlets and deliberately makes no claim that every proof has been independently replayed.",
+      "The [case register](CASE-REGISTER.md) states each hypothesis. The [scope check](../replay-w129-scope-register/README.md) authenticates these entrances; it does not run the underlying proofs."
+    ]
+  ],
+  "entrances": {
+    "manuscript-drafts/W34-W35-SOURCE-MAP.md": {
+      "ids": [
+        34,
+        35
+      ],
+      "reader_git": "f6931fe03b72aede7662e3147786e48aabb7752b",
+      "reader_path": "manuscript-drafts/replay-w34-w35-link-normalised/README.md",
+      "source_git": "883c55576c7287bc41d76b87d79543bb82596f1b"
+    },
+    "manuscript-drafts/replay-pilot-w50/WHOLE-INLET.md": {
+      "ids": [
+        50
+      ],
+      "reader_git": "d5781e964d88be9d50a288cbd9643e77e5f9a3d2",
+      "reader_path": "manuscript-drafts/replay-pilot-w50/WHOLE-INLET.md",
+      "source_git": "5df9f03168a960d1466d4a914de4c82ae6efaf3f"
+    },
+    "manuscript-drafts/replay-pilot-w71/WHOLE-INLET.md": {
+      "ids": [
+        71
+      ],
+      "reader_git": "24ef9abfe25422833b124dfb0485d7c1518a8d5e",
+      "reader_path": "manuscript-drafts/replay-pilot-w71/WHOLE-INLET.md",
+      "source_git": "ff729daf1ec54d2f657955734d5038745a1735c3"
+    },
+    "manuscript-drafts/replay-w115-complete/README.md": {
+      "ids": [
+        115
+      ],
+      "reader_git": "397968b50f09ec45c8ffabdc9f60ae5e49f1f97a",
+      "reader_path": "manuscript-drafts/replay-w115-complete/README.md",
+      "source_git": "2d5e8cea7703ab0ae3e20e193203a604f7d580d8"
+    },
+    "manuscript-drafts/replay-w121/README.md": {
+      "ids": [
+        121
+      ],
+      "reader_git": "ae04995d89db7fd619b18928390fe62100ef968a",
+      "reader_path": "manuscript-drafts/replay-w121/README.md",
+      "source_git": "de0a0736fa9b480e8e61e21639651214b457a29d"
+    },
+    "manuscript-drafts/replay-w128/README.md": {
+      "ids": [
+        128
+      ],
+      "reader_git": "fa3d071ef44f414e933affb1ed598f446ee10b73",
+      "reader_path": "manuscript-drafts/replay-w128/README.md",
+      "source_git": "8cae744b5be4565c7eb9bba584513e6771ae309a"
+    },
+    "manuscript-drafts/replay-w2-complete/README.md": {
+      "ids": [
+        2
+      ],
+      "reader_git": "5d1f66732c740bbbe8dca37ce5c8b21de3500dc7",
+      "reader_path": "manuscript-drafts/replay-w2-neutral-reading/README.md",
+      "source_git": "9f1df7f8a1c53c43920a9b57d0b35b76b6e1a447"
+    },
+    "manuscript-drafts/replay-w23-w25/README.md": {
+      "ids": [
+        23,
+        24,
+        25
+      ],
+      "reader_git": "41b4c21168f835fc17e4daecd060d461658f94e0",
+      "reader_path": "manuscript-drafts/replay-w23-w25/README.md",
+      "source_git": "8374434d8191a90e3a592f169d376c3f5fcc571b"
+    },
+    "manuscript-drafts/replay-w36-complete/README.md": {
+      "ids": [
+        36
+      ],
+      "reader_git": "cd30d86ffb396b088ffc4fc35cada98965ac5637",
+      "reader_path": "manuscript-drafts/replay-w36-portable/README.md",
+      "source_git": "b6646192d6ee65c4a0978b44dd797101c26341e8"
+    },
+    "manuscript-drafts/replay-w4-complete/README.md": {
+      "ids": [
+        4
+      ],
+      "reader_git": "886044571277a264a39325c19d187c19c9d1a167",
+      "reader_path": "manuscript-drafts/replay-w4-neutral-reading/README.md",
+      "source_git": "d23ce43b92ea8abd442cf24883891fcb7bc987f9"
+    },
+    "manuscript-drafts/replay-w5-complete/README.md": {
+      "ids": [
+        5
+      ],
+      "reader_git": "419b8a05303616ba1a386dea4f4096eb25c5be64",
+      "reader_path": "manuscript-drafts/replay-w5-complete/README.md",
+      "source_git": "a2372b8a3ac9ac9bd787f99f08020588a46b02dc"
+    },
+    "manuscript-drafts/replay-w54-complete/README.md": {
+      "ids": [
+        54
+      ],
+      "reader_git": "603c971f74fdf17e0ab6fc36afbcd008a7b47b31",
+      "reader_path": "manuscript-drafts/replay-w54-complete/README.md",
+      "source_git": "8b439f990d39b6864856ed2609ce1bd505b1ab62"
+    },
+    "manuscript-drafts/replay-w74-original/README.md": {
+      "ids": [
+        74
+      ],
+      "reader_git": "cfc7178847294fd5ebab8388e8d1072a56f651bd",
+      "reader_path": "manuscript-drafts/replay-w74-neutral/README.md",
+      "source_git": "cc7ba264030d6986b9b81b5e3811ba6934892da2"
+    },
+    "manuscript-drafts/replay-w9-complete/README.md": {
+      "ids": [
+        9
+      ],
+      "reader_git": "f4c33c6c672c45c986b3d8d27764613fce24a66b",
+      "reader_path": "manuscript-drafts/replay-w9-complete/README.md",
+      "source_git": "e5bea54a51eec37490cb2a1904f5cb6d05c1ff6a"
+    }
+  }
+}

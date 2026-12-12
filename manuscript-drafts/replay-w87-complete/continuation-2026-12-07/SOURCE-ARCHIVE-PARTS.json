@@ -1,0 +1,148 @@
+{
+  "archive": "PRO087-CHECKED-SOURCE-REDUCTION.tgz",
+  "archive_bytes": 4087381,
+  "archive_sha256": "2d7115a40b120ada3e6327d06efa403c5ff6d1c9ed45270be5ee422b0b88d53c",
+  "file_count": 51,
+  "parts": [
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-000",
+      "git_blob_sha": "7f14572514de379be0cc930f386f3c6d49686561",
+      "sha256": "ce70df3ee1333fc7d52902e2a3718d89cd9f4bb18749ca3d41e523a137b8e048"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-001",
+      "git_blob_sha": "7fc40684dd1782c0ad823b274f009bdbbd858448",
+      "sha256": "3ba4233752c108206a1a747f1885671a98bb155edcb8c2d13e13837c6d5bb366"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-002",
+      "git_blob_sha": "3591ea8ce3bda3859bcb85851651e3f7fbfbce29",
+      "sha256": "23151dbbd3485bf8b27bdf90e96fdc3efba4220cde3a1ec66774e1fd90540558"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-003",
+      "git_blob_sha": "c2ac69865eb7a01dee3c8f1fc4daba5a0166b4c7",
+      "sha256": "49e6ca827829e767fe55e4a10e80db056d2cedece1c8d827b0b01ed0a584fd43"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-004",
+      "git_blob_sha": "3aa9e578436f06b0feb5957806ae2555901d9b81",
+      "sha256": "817b4639ac1891e58cf6a11c97d7cecc13a89924f59463c536fd26b76f9a7418"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-005",
+      "git_blob_sha": "b88ffdb7b9fcd8c07aa62ee427218924bbf29589",
+      "sha256": "1fdddf86726a206bec22a44db26751fd553b954b73a852109c28962f9f8fdbf1"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-006",
+      "git_blob_sha": "1e921b26d341b82a388d06a2a0824e9e93a84b5d",
+      "sha256": "468d6418e4343f68e4ecfea52486410d87bbb05005348973c011058ee636e704"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-007",
+      "git_blob_sha": "9a9cbe61329e02a8608841e434a6d83caefe97c6",
+      "sha256": "36c90e417703f7cafa9aa2787c691a025705816512169028aae728dd6a8f9530"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-008",
+      "git_blob_sha": "1e25a2f2543cf31d8435fe33a95dcb1d0c78f970",
+      "sha256": "3179074b9acfe243def71db3e5d95970af7eedfb8261430fb0bbe532cbd986ed"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-009",
+      "git_blob_sha": "33a766d011db4d71ca77f971e0a66afd2c904515",
+      "sha256": "96dfb7c7aeb423d0a5f642c13d2fd398775cd99bb89ed8106cd33484868c2df3"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-010",
+      "git_blob_sha": "6f1d8f3e6d7ae97a672cb751d6a5a2692d8a976b",
+      "sha256": "f9690e1f391c0d5367a501e27ec73b2400aec1b04d227cafb1238e6992d271ca"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-011",
+      "git_blob_sha": "30df923823ed254daaa45fabe3e12f2655214826",
+      "sha256": "1e65fdb92c09b6385b59d13e50894dcad53e7ac1acf0eb3c4c378b21cc1894b4"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-012",
+      "git_blob_sha": "465053f34e882fd5e0bc9b7438abe4178a70252a",
+      "sha256": "95f428ff3e91bd4a1b2b51a699d635148174fb451577b9184ee91620e117f2c7"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-013",
+      "git_blob_sha": "49297464e3101f8483afab41af336213c0cf29e6",
+      "sha256": "6d29902ae18a60fec9b610a9a967c3272def611732bfda7ba0025eed62914deb"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-014",
+      "git_blob_sha": "f0dd078c042e4dc2bdd1e619066f32f8eead1573",
+      "sha256": "4edc41a7449bd0e53e512c564d65764f75f0d19383825d717f618df16eb9f5dc"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-015",
+      "git_blob_sha": "716b08fffa99b2ee819ea329eb9b4b4474f892ae",
+      "sha256": "452c128de37861ed42e88ac807effeb35cac71501a61fad4ba2100073affd71c"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-016",
+      "git_blob_sha": "895fa59e149c721fe87351bdca0da6f19e5d664b",
+      "sha256": "05685d5a0643a19c1825bf30205e3b40ed2117902363f90d3858eed0390c9136"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-017",
+      "git_blob_sha": "2b9c60570bced0248c33fa99e8e0ab4bd4ccc59a",
+      "sha256": "1c77ae48a2f5c3950cd195838a85b1a07ecb0987fc4102d2526fcb77e0b93dec"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-018",
+      "git_blob_sha": "26253e63d3401f6ea9439ad07af5d06dc43ca472",
+      "sha256": "8ee2b727b66ac65809b07caeb0023f96c9e6a2cb78bc19314fc8d85aa1cc8bf5"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-019",
+      "git_blob_sha": "bfabd8612170f16449333cf2f020df113c7f519a",
+      "sha256": "77e836c9c36d211e3d6c94cd7983ea7c09d57419d2a42e49e652c082598ac18f"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-020",
+      "git_blob_sha": "02194fbf01a5fb324603e8ece491e03054dfadd0",
+      "sha256": "bade5abd96c74b79325f0cdf560e4b4dd9667c670c7ac5d7a2b54f70ea30be11"
+    },
+    {
+      "bytes": 180000,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-021",
+      "git_blob_sha": "7759236d6ea91f39f6d276fe305094d270ffc83f",
+      "sha256": "ad744d32c5534d0ec9108dd5142367209af337d925303c91cf154edefcc3ea3c"
+    },
+    {
+      "bytes": 127381,
+      "file": "PRO087-CHECKED-SOURCE-REDUCTION.tgz.part-022",
+      "git_blob_sha": "64fc3e1671fe09862326a56d84e4caa9b2cea760",
+      "sha256": "b25cf2ad02812661a884d301071eb19251f05316b9a10e72eb28cedf1b428b69"
+    }
+  ],
+  "reassembly": "Concatenate the binary part files in this listed order, verify archive_sha256, then extract the resulting gzip tar archive.",
+  "schema": 1
+}

@@ -1,0 +1,4 @@
+Network controls active: new sockets denied. Only the extracted candidate follows.
+E-anchor ANCHOR-AUDIT.json dba9c9e706ccf98fe24e73704f7be136c652ab2d7e2259bb70441497733e3557 PASS
+E-q COUNT-BY-Q.json 737c17c24dd80bbffa74880ea24fb3d07fa628e1bec102d4b1aefa39f2f60ad7 PASS
+E COLD.json 8fe34c5211adb8782eeb937abcbcb9ea43d05b88e8e16c1e929b00a5c027d403 PASS

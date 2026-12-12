@@ -1,0 +1,513 @@
+{
+  "changes_by_category": {
+    "actual_new_calculations_in_this_review": [],
+    "hold": [
+      "The untouched historical writings contain original research/navigation links. A future neutral relocation must preserve the exact source or transparently bind it; a source hash alone does not clear private links. There is no inference that the absence of a whole fresh W6 transaction invalidates these earned individual calculations."
+    ],
+    "new_or_changed_mathematical_statements_in_this_custody_map": [],
+    "new_or_changed_native_inputs": [],
+    "written_navigation_staged_here": [
+      "fork-0034: replace the source-only historical introduction and obsolete next-step material by two local references to the actual four-shape reduction and four complete-board proof; quarantine the separate 13-key fork assertion. No mathematical section was reworded."
+    ]
+  },
+  "mounted_complement_private_reader_tree": "3343f6690a5f4920f23774d4e9cbc6e638eac400",
+  "mounted_residual_private_reader_tree": "5ae9567bfd2b599c1902ba870d0bc8ea36d570b4",
+  "numerical_input_change_found_at_selected_historical_sources": false,
+  "old_complement_success_stdout_sha256": "2118da98ad6ac5e566613b9a421821495b572f116de09d0f72144a819be03922",
+  "old_success_sources_rebound": 1806,
+  "original_177_key_roster_sha256": "df2f75f61b72a87eb6094816e1362fc82589f37278f527c1b8cb2ddf4163dff6",
+  "original_complement_content_addressed_index_named_pins_sha256": "e7a8b99f0455a63971957b8525a4f69c35ae9eff6a7e83530dce06e7de636da9",
+  "original_complement_success_checker_sha256": "d4658da663c82ca6c3c438828c1aeb441ba6551282a4dc3a6edef7e3df2cec3a",
+  "original_complement_transport_sha256": "8e5e11027460d1f232ee8250538af9cc5815336bba6d7921f2bcf1dc8f647111",
+  "original_explicit_shared_licences": {
+    "PRO05-PRIVATE-ADJACENT-TRUE-WIDTH-FOUR.md": {
+      "git": "6384870f7c76ffafb5626b932a6f1be533b57499",
+      "role": "exact marked width-four premise, not an adjacent-graph verdict",
+      "sha256": "a4595a2d79fb5d983270feff072e138a85db5fd655d861d76e23bf9ff0ee1ebe"
+    },
+    "PRO05-PRIVATE-ADJACENT-TWO-TRUE-TRIPOD-SOURCES.md": {
+      "git": "131e192e8a8d0d999952f00a139661a403f3631a",
+      "role": "two distinct real nominations, not a simultaneous seed",
+      "sha256": "171c3d5dae7700923c0568a97915509bb0f21ada24c1da11d558f4016202ec6f"
+    },
+    "PRO05-PRIVATE-ADJACENT-WIDTH-FOUR-TO-BANKS.md": {
+      "git": "82d7dcdb1bc107bb6eabe108d10cf17208656969",
+      "role": "same-source true funded bank, not an adjacent-graph verdict",
+      "sha256": "06ff5c38399ba296a04134afadf533f84460d38dc3bbba415d490e96575cb6a3"
+    },
+    "README.md": {
+      "git": "ecf9c2149607e4aa11ec550badfbe78b4ae284cf",
+      "role": "W6-only source requirements and last licence audit",
+      "sha256": "1690bc0296f3b7ec5a350d9a54a23284e7e42d3dac25be500affb0765e19ae11"
+    },
+    "W6-SINGLE-BANK-SCOPE.md": {
+      "git": "223249839d015b79e5f400c2e2591677d1b391c4",
+      "role": "1124 and 1125: one nominated source and its actual bank",
+      "sha256": "3c1d17d6f9904de0461ceef1c5a9cacc9d225a3c0052fa160eb34ea6b8c93e85"
+    },
+    "W6-WHOLE-ROSTER.txt": {
+      "git": "d88be191b4c1986e8b59a30db539e1c4e4f4259c",
+      "role": "177 shape-qualified structural roles, not price results",
+      "sha256": "df2f75f61b72a87eb6094816e1362fc82589f37278f527c1b8cb2ddf4163dff6"
+    },
+    "check-w6-whole-roster.py": {
+      "git": "671c296aea99a949714e3eec6941e7cd32a3ed78",
+      "role": "historical structural enumeration source, not a numerical proof",
+      "sha256": "ed86770ff4b9e5c551b47989e4fea5e7b682a62ca7728fe702f79d47fc7a5eda"
+    },
+    "common-favorite-top-three.md": {
+      "git": "aa10a66c0e01f6d1acf815e9b1ebfcdf273c6439",
+      "role": "P4 shared ends: two-agent retention at actual mutually EFX funded trios only",
+      "sha256": "f8ed465ac2243a9b7c7e563d710eff3b2e57b52d1faeb107a610c90186649616"
+    },
+    "whole-floor-divider-README.md": {
+      "git": "6b234136cda9e48eb3da4510d6b8664ad1af5f40",
+      "role": "P4 1166 weak wing includes equality",
+      "sha256": "e95ad2f83223fbeb21808110461f121d7f7ecdf5c39525cb2fedb495d709c372"
+    }
+  },
+  "original_residual_source_blob_map_sha256": "a7ff8910ea56651c271a74c15384527272a7b42a4848cba11928eacc02160c06",
+  "original_residual_transport_sha256": "4e5b42a6e9773a54fefb543c2ae712237e866c5d2982dcc2393ab20220b21278",
+  "physical_output_comparator_roles": {
+    "0016-PRO06-0016-STAR-TRIANGLE-CLOSED-20261206-star-hybrid_star-hybrid-replay.py": {
+      "evidence_role": "original price replay",
+      "sha256": "0e38e7196287127c98cb477e40ed442b76a917dda03ec7ddcc38dd74bb7d45d5"
+    },
+    "0016-PRO06-0016-STAR-TRIANGLE-CLOSED-20261206-triangle-hybrid_triangle-hybrid-replay.py": {
+      "evidence_role": "original price replay",
+      "sha256": "f71ba7efd46a328ae8573fd572737c11a4e589872779e6390f478b6f8de62dee"
+    },
+    "0035-star-failed-cut_star-failed-replay.py": {
+      "evidence_role": "original price replay",
+      "sha256": "d3f427f4b95cd169bc83b9763be94bad424946154dc812f17714836c87e9f5e9"
+    },
+    "0035-star-hybrid_star-hybrid-replay.py": {
+      "evidence_role": "original price replay",
+      "sha256": "d2bb85d71686b1d061460b181de1fe70f5926b262dae2b55407f7909f84a7bf5"
+    },
+    "asymmetric-divider-shared-keys-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "f3937ed4a01d8e24f6b3739c41ec87b4e15b33435995dcfb2092c9c5efcc5010"
+    },
+    "exclusive-adjacent-key-exclusive-adjacent-key-exclusive-adjacent-key-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "cade3dd4d8a2b5b7a868f41060c7e1c2df657e3fc1e69dc07f9fbd10ba341d88"
+    },
+    "final-p4-pair-p4-0124-0126-complete-p4-0124-0126-complete-check.py": {
+      "evidence_role": "original price replay",
+      "sha256": "73fb485c5f7670accf418ba03bde2b596670b83098c693abe4f20532fd1cd5bb"
+    },
+    "fork-PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206-fork-replay.py": {
+      "evidence_role": "original price replay",
+      "sha256": "8d9b18b4f5a302a570da465e57d6ae88ec063d1fc36b5f433364ceb3d0fc1102"
+    },
+    "fork-last-0134-terminal-proof-terminal-proof-check.py": {
+      "evidence_role": "original price replay",
+      "sha256": "93231c0b439c6c6f6ebe0511b2129890d009e61a48fad3c27319b643765630f4"
+    },
+    "p4-0236-complete-p4-0236-complete-p4-0236-complete-check.py": {
+      "evidence_role": "original price replay",
+      "sha256": "9e8d777657630612ef38fd570a08cd0ffcae569f81b1a7edc299b2ffc11b5a23"
+    },
+    "p4-1166-complete-p4-1166-complete-p4-1166-complete-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "fcd047f26c2d8aa34c14f56ec46f717ddf1fc2d4037f61e95c54c264cd8aa32c"
+    },
+    "p4-both-covered-anchors-p4-both-covered-anchors-p4-both-covered-anchors-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "4e3719ea41e8d18c45cb4fe2874ecadc37fd4ce73f1765aa8263183bf180fe4d"
+    },
+    "p4-check.py": {
+      "evidence_role": "structural enumeration",
+      "sha256": "cabfc7321daa0a80c4c7f736d47eb754d12cb7b5f0ab989bfbe637f11803f5c0"
+    },
+    "p4-one-covered-anchor-p4-one-covered-anchor-p4-one-covered-anchor-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "a754d96f2c4d830dc09bee5c32cc76609ae1c30f930d7779e82b2b9f6187b8fc"
+    },
+    "p4-shared-ends-p4-shared-ends-p4-shared-ends-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "34cbd7118496a50bb1e27be8eea722d88e93ff84db573f683833c869a0276da8"
+    },
+    "p4-single-sponsor-three-closed-p4-three-charts-p4-1224-complete-check.py": {
+      "evidence_role": "original price replay",
+      "sha256": "cb847e4d8caa04d446f7189aa0d4f606391a558dcfdf4b2a05e0bad7ad892311"
+    },
+    "p4-single-sponsor-three-closed-p4-three-charts-p4-1226-complete-check.py": {
+      "evidence_role": "original price replay",
+      "sha256": "22edf453ce1bdcc258498a28bc110c70b7da1fe9dff876365f0c81ea7b2ccbf4"
+    },
+    "p4-single-sponsor-three-closed-p4-three-charts-p4-2236-complete-check.py": {
+      "evidence_role": "original price replay",
+      "sha256": "928807316988449f214e8d7d972b65566bec399205559e1b021e2dc4659a4a35"
+    },
+    "p4-single-sponsor-three-closed-p4-three-charts-p4-2236-veto-trio-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "9a096feaee15301a2d73abb01a8c07d53bbdb6635d92db81b6eeb2d9332814b6"
+    },
+    "p4-single-sponsor-three-closed-p4-three-charts-p4-pure-right-bare-centre-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "2a2b3c231e892aabd006e48226442d84088e519d18ceb301d162d99a1fef1e0f"
+    },
+    "p4-single-sponsor-three-closed-p4-three-charts-p4-sole-right-reserve-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "2a4932af8286ad8fffdb9ff42ca26f2343187fd96c5adebf35387f4b189de709"
+    },
+    "p42-p4-two-active-complete-p4-two-active-complete-check.py": {
+      "evidence_role": "original price replay",
+      "sha256": "3d2bdc5405036b911527c672c2c35050278ffd4192e3a64c925d48484ceb00ef"
+    },
+    "shared-sole-pair-shared-sole-pair-completion-shared-sole-pair-completion-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "3a84da193b2d716b7ad68a9c853b30f54edce2cafe78500d6f4bf9452b9beda2"
+    },
+    "star-audit-star-exchange-bank.py": {
+      "evidence_role": "structural enumeration",
+      "sha256": "87d45760e592e3433ae5927656c8543bf9b0ef459952b5545c6f330d0e896a25"
+    },
+    "tri-PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206-triangle-centres-replay.py": {
+      "evidence_role": "original price replay",
+      "sha256": "717708d841b20f05972e9c7e4edf20472810aae6fe087802a62b2a94cf3096ac"
+    },
+    "tri-PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206-triangle-one-centre-replay.py": {
+      "evidence_role": "original price replay",
+      "sha256": "e1736297c93c7ed6a9fe1ddc6d82b420887d7be72d69f8a406e6532e65d73b77"
+    },
+    "tri-PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206-triangle-sole-cycle-replay.py": {
+      "evidence_role": "original price replay",
+      "sha256": "585e7167c6791c03013aedff9f5630e653ded338ad8773a3d4ee56d9c9ab8c94"
+    },
+    "tri-PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206-triangle-sole-cycle-roster.py": {
+      "evidence_role": "structural enumeration",
+      "sha256": "dc43d2fefdb2d055e854fa51c6caf83ff018cc7cc66a07c0f2cb4f59db17d8b1"
+    },
+    "tri-PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206-triangle-sole-reciprocal-replay.py": {
+      "evidence_role": "original price replay",
+      "sha256": "e22f92041ca11f90d1bd2a9e9cae5f24f3dfd43eae70cd058161460f3fe0ba35"
+    },
+    "two-covered-path-keys-two-covered-path-keys-two-covered-path-keys-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "bb082bda9fa2697ac8f467b0fc3de5d2331a2347d9aa76dfca14e5853d5888cb"
+    },
+    "two-shared-keys-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "a7dbaa635f1fcb43c07f292dccd463f9c213b7064c12d4c5d17e8b418ec8c445"
+    },
+    "two-singleton-spokes-two-singleton-spokes-two-singleton-spokes-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "8e73db92e4fd7a0c157483dd124fcdec6de24516569cf641ae65d7c418ca358e"
+    },
+    "two-sole-pair-sponsors-two-sole-pair-sponsors-two-sole-pair-sponsors-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "1ac2ead83bf70746493279e893a4be4136fa20005645ee698ceb342ad6339509"
+    },
+    "unshared-path-shared-edge-check.py": {
+      "evidence_role": "illustrative/diagnostic output; written argument is required",
+      "sha256": "db199137f1d509e23eb61ada2821eb67b5575a857eecf1bcb91962020f411277"
+    }
+  },
+  "price_reruns": 0,
+  "prior_source_groups": {
+    "0016": {
+      "all_named_input_byteset_sha256": "e6e04e3aa56e01fd1effd2353809a0335a953e289fc50fcc9f654cb78b4b3fcc",
+      "members": 21
+    },
+    "0035": {
+      "all_named_input_byteset_sha256": "1fed5358198a6d8737cadbb92286d21a485a02a328085f5f9c4162e85904c91f",
+      "members": 19
+    },
+    "asymmetric-divider-shared-keys": {
+      "all_named_input_byteset_sha256": "26c145b454700cdd15ba166eda6c2683b6a64f163b8cc4a3b4cab2caf3646f60",
+      "members": 3
+    },
+    "exclusive-adjacent-key": {
+      "all_named_input_byteset_sha256": "32b88226f638d19fd3e0e1e3e1dc84de5d71217f0b721f70ed992b5dfc1d6edf",
+      "members": 4
+    },
+    "final-p4-pair": {
+      "all_named_input_byteset_sha256": "ff1c2c812d9e98a479b6f59a02811af5a12028250c823eb87f0a7ea67e2d3ae6",
+      "members": 689
+    },
+    "fork": {
+      "all_named_input_byteset_sha256": "65b62d82b92b35fa7bb5bc62c4f7465928021ce1350ffb2770e1c5ad393efee5",
+      "members": 12
+    },
+    "fork-last-0134": {
+      "all_named_input_byteset_sha256": "161b7c0361c551e3822ab6f80959d8d8e0b12cb5cb3a35c245163320e4095e47",
+      "members": 16
+    },
+    "p4": {
+      "all_named_input_byteset_sha256": "b049308695c1425048e0670a4ce976f892db1efb6dbd2b249245bc1ed9ffc859",
+      "members": 2
+    },
+    "p4-0236-complete": {
+      "all_named_input_byteset_sha256": "c5e3254c33fded63d1d451354e985f77b79906e2c052d5e4527d6d1332640afe",
+      "members": 211
+    },
+    "p4-1166-complete": {
+      "all_named_input_byteset_sha256": "f75610d64619159bf4d3e55f412d04da677a137190ee4dd90ef4ac72258f2103",
+      "members": 4
+    },
+    "p4-both-covered-anchors": {
+      "all_named_input_byteset_sha256": "9ba4e6e19d2bcb78a5dfd2154ea447f23a4184f46df15cbc4d28bedb3e67eca4",
+      "members": 4
+    },
+    "p4-one-covered-anchor": {
+      "all_named_input_byteset_sha256": "ebbfc3bf86ca71f926c05b78830e3d2e5076ba5a6a7e7e14f45955390857f266",
+      "members": 4
+    },
+    "p4-shared-ends": {
+      "all_named_input_byteset_sha256": "af614002282001ca9c502731237f0337f1344ddc681258937c53e91ae9729701",
+      "members": 4
+    },
+    "p4-single-sponsor-three-closed": {
+      "all_named_input_byteset_sha256": "1f3fb52d16469ff56a7ea4840ba6283a6a6b743ff3fa7de2328b1ac37f56bef4",
+      "members": 430
+    },
+    "p42": {
+      "all_named_input_byteset_sha256": "f18d865ef465cfc87e441fa7eafadcb3938d56c57641d3785467585693c2c82f",
+      "members": 282
+    },
+    "shared-sole-pair": {
+      "all_named_input_byteset_sha256": "64a4feb643d2ed5446d2e2b1a9b6d30d3f1cb4515e30939cda1fe0f6b48970f6",
+      "members": 6
+    },
+    "star": {
+      "all_named_input_byteset_sha256": "1648c8393a42d174ee1bee653eab64362ae4d9858dac3ca0ceb31590f3bcdb3a",
+      "members": 24
+    },
+    "tri": {
+      "all_named_input_byteset_sha256": "ca121256a1b063252eb2c44141f4917e4ea2534666d0e92cda389eb7b3a7c32b",
+      "members": 53
+    },
+    "two-covered-path-keys": {
+      "all_named_input_byteset_sha256": "8f1947fa782c92fd75da1c3ac7b4b08806ad930c72859d1603050713f6573db1",
+      "members": 4
+    },
+    "two-shared-keys": {
+      "all_named_input_byteset_sha256": "093372c8cea3fd438932cc091e7c2ddf5f48b8314ce2ba33062b4a9f20d9c436",
+      "members": 3
+    },
+    "two-singleton-spokes": {
+      "all_named_input_byteset_sha256": "c7d785c01de21a6554b1568dba3dce6cf4623a2217b1597ff2ee99657de49e09",
+      "members": 4
+    },
+    "two-sole-pair-sponsors": {
+      "all_named_input_byteset_sha256": "b61187a0ff5b053bc5c3bb44077f1172fdae4c5004a7053b1508b1912f7c59e2",
+      "members": 4
+    },
+    "unshared-path-shared-edge": {
+      "all_named_input_byteset_sha256": "17e161cb925dced8e62c33ab531529ba7613c55449cfb091d83e39acf73dc17a",
+      "members": 3
+    }
+  },
+  "prior_typed_ledger_sha256": "9d4cb52ee568d83e9783a99783ca5a8e8268a11bf91f64caa8cfead38ed777cd",
+  "prior_written_geometry_entrances": {
+    "fork": {
+      "keys": 14,
+      "prefixes": [
+        "fork",
+        "fork-last-0134",
+        "exclusive-adjacent-key",
+        "shared-sole-pair",
+        "two-covered-path-keys",
+        "two-shared-keys",
+        "two-singleton-spokes",
+        "two-sole-pair-sponsors",
+        "unshared-path-shared-edge"
+      ],
+      "reports": [
+        "exclusive-adjacent-key-exclusive-adjacent-key-exclusive-adjacent-key-check.py",
+        "fork-PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206-fork-replay.py",
+        "fork-last-0134-terminal-proof-terminal-proof-check.py",
+        "shared-sole-pair-shared-sole-pair-completion-shared-sole-pair-completion-check.py",
+        "two-covered-path-keys-two-covered-path-keys-two-covered-path-keys-check.py",
+        "two-shared-keys-check.py",
+        "two-singleton-spokes-two-singleton-spokes-two-singleton-spokes-check.py",
+        "two-sole-pair-sponsors-two-sole-pair-sponsors-two-sole-pair-sponsors-check.py",
+        "unshared-path-shared-edge-check.py"
+      ],
+      "source": "0034 four source shapes followed by four explicit complete maps; the optional four-card exact tape corroborates. The 13 at higher activity keep eight predecessors. Among them 0134 keeps four actual free-good price checks; no lower-activity transfer.",
+      "written_inlet_or_proof_path_to_sha256": {
+        "fork/FORK_0034_FOUR_SHAPES.md": "f6a50f13c05b5ab11631aa489fa46714c91b093a6a87904aceb98cbf1f6193a8",
+        "fork/FORK_SOURCE_AUDIT.md": "21417fb885c79cb949352b061ae9eedda5ab8e95955a7c8ba823bfedfd0b836a",
+        "fork/PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206/PRO06-EXACT-THREE-FORK-WHOLE-JOIN.md": "2828bfb99c3b731321185b97be66025afe891904937a664306ed10f3f7667bb2",
+        "fork/PRO06-EXACT-THREE-FORK-WHOLE-CLOSED-20261206/PRO06-FORK-0034-CLOSED.md": "bceaa42a2c14bed18946ab5e0483324c18bec1f8627147a45fe6af9c27183397"
+      }
+    },
+    "matching": {
+      "keys": 2,
+      "prefixes": [],
+      "reports": [],
+      "source": "Three pairwise disjoint paid pairs have distinct possible sponsors by the cold cross-matching sum. Assign each edge to an actual payer and h to the fourth row. No numerical tape.",
+      "written_inlet_or_proof_path_to_sha256": {
+        "star/README.md": "e318dcf9c763ef23d1f8a43d26745c037c4093a43812f7879c3341ef776af723"
+      }
+    },
+    "p4": {
+      "keys": 31,
+      "prefixes": [
+        "p4",
+        "p42",
+        "p4-0236-complete",
+        "p4-1166-complete",
+        "asymmetric-divider-shared-keys",
+        "p4-both-covered-anchors",
+        "p4-one-covered-anchor",
+        "p4-shared-ends",
+        "p4-single-sponsor-three-closed",
+        "final-p4-pair"
+      ],
+      "reports": [
+        "asymmetric-divider-shared-keys-check.py",
+        "final-p4-pair-p4-0124-0126-complete-p4-0124-0126-complete-check.py",
+        "p4-0236-complete-p4-0236-complete-p4-0236-complete-check.py",
+        "p4-1166-complete-p4-1166-complete-p4-1166-complete-check.py",
+        "p4-both-covered-anchors-p4-both-covered-anchors-p4-both-covered-anchors-check.py",
+        "p4-check.py",
+        "p4-one-covered-anchor-p4-one-covered-anchor-p4-one-covered-anchor-check.py",
+        "p4-shared-ends-p4-shared-ends-p4-shared-ends-check.py",
+        "p4-single-sponsor-three-closed-p4-three-charts-p4-1224-complete-check.py",
+        "p4-single-sponsor-three-closed-p4-three-charts-p4-1226-complete-check.py",
+        "p4-single-sponsor-three-closed-p4-three-charts-p4-2236-complete-check.py",
+        "p4-single-sponsor-three-closed-p4-three-charts-p4-2236-veto-trio-check.py",
+        "p4-single-sponsor-three-closed-p4-three-charts-p4-pure-right-bare-centre-check.py",
+        "p4-single-sponsor-three-closed-p4-three-charts-p4-sole-right-reserve-check.py",
+        "p42-p4-two-active-complete-p4-two-active-complete-check.py"
+      ],
+      "source": "29 at higher activity, 2 at two active rows. Worked-price fixtures are illustrative, not universal. Keep actual retained-trio and divider inlets including equality at 1166. Seven higher-activity families plus two-active source; genuine finite roles at 0124/0126,0236,1224/1226/2236 and 0016/0036.",
+      "written_inlet_or_proof_path_to_sha256": {
+        "p4/README.md": "f5dd5c9b1354df488f786a69ebb301707fba04be2d16213c599b1809a7312341",
+        "p42/p4-two-active-complete/p4-two-active-complete/README.md": "e944b60a3821f280bdc29f493a4c6cb970c07e9ab7193867ba6740736574b2df"
+      }
+    },
+    "star": {
+      "keys": 65,
+      "prefixes": [
+        "star",
+        "0016",
+        "0035"
+      ],
+      "reports": [
+        "0016-PRO06-0016-STAR-TRIANGLE-CLOSED-20261206-star-hybrid_star-hybrid-replay.py",
+        "0035-star-failed-cut_star-failed-replay.py",
+        "0035-star-hybrid_star-hybrid-replay.py",
+        "star-audit-star-exchange-bank.py"
+      ],
+      "source": "43 full/thin hand; 0016 8 actual star, not its 4 triangle charts; 0035 failed cut plus 10 genuine hybrids and two actual supplies; 13 exchanges and 0356 hand rank. Six residual keys separately use 49 charts. 1124 and 1125 require the real same-source single-bank licence.",
+      "written_inlet_or_proof_path_to_sha256": {
+        "0016/PRO06-0016-STAR-TRIANGLE-CLOSED-20261206/PRO06-0016-STAR-TRIANGLE-CLOSED.md": "066e8b1f5c7a946819f72e06ccfa3f5ae6174c7e512925ef2d44c8ad9f6e66b8",
+        "0035/PRO06-0035-STAR-ACTUAL-DISPATCH.md": "cfd983b66c0ad6890ce88954d1b924b032ed9449a1396ba50cdc8f9951fa0cbf",
+        "0035/PRO06-0035-STAR-CLOSED.md": "9bfae90f7af57a872498956b157d1a95d98b54f278ac52ebbd66e4a433f1613d",
+        "star/INLET-PROOF.md": "492dbade8ad1eee4abdbed30fcbf1e77b6e74d97a199694663259cd30d40239c",
+        "star/INTERSECTING-EXTENSION.md": "87736710d4631eaea1a2519376bd851093cce376247ec71d60eee353133c4e52",
+        "star/PRO06-EXACT-THREE-STAR-0356-RANK-EXCHANGE.md": "7d2bd08f50f71b1406bb4c225b319ffe87df7df15ab7faf5dddac875eb259a23",
+        "star/PRO06-EXACT-THREE-STAR-EXCHANGE-BANK-13-BOOKS.md": "ca67d556b6db3df29ec50ccf5843fafcbd59df6a7673377c2cdd90770b13db60",
+        "star/README.md": "e318dcf9c763ef23d1f8a43d26745c037c4093a43812f7879c3341ef776af723"
+      }
+    },
+    "triangle": {
+      "keys": 65,
+      "prefixes": [
+        "tri",
+        "0016",
+        "star"
+      ],
+      "reports": [
+        "0016-PRO06-0016-STAR-TRIANGLE-CLOSED-20261206-triangle-hybrid_triangle-hybrid-replay.py",
+        "tri-PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206-triangle-centres-replay.py",
+        "tri-PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206-triangle-one-centre-replay.py",
+        "tri-PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206-triangle-sole-cycle-replay.py",
+        "tri-PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206-triangle-sole-cycle-roster.py",
+        "tri-PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206-triangle-sole-reciprocal-replay.py"
+      ],
+      "source": "43 full/thin hand; four charts shared across the 11 distinct-double-centre books and a different four charts shared across the 9 single-centre books; four reciprocal and fifteen 3-cycle charts for 2 sole-payer books with only 0124 admitting the 3-cycle. Earlier 0016 triangle four-card tape is an overlapping independent treatment, not 4 new books.",
+      "written_inlet_or_proof_path_to_sha256": {
+        "star/INLET-PROOF.md": "492dbade8ad1eee4abdbed30fcbf1e77b6e74d97a199694663259cd30d40239c",
+        "star/INTERSECTING-EXTENSION.md": "87736710d4631eaea1a2519376bd851093cce376247ec71d60eee353133c4e52",
+        "tri/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL-20261206/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL.md": "2e987e01d1cb660aae140a014d9ddc365871a9f6b19a493b7800d93d27b3d7ab",
+        "tri/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206/PRO06-TRIANGLE-DOUBLE-CENTRES-ORIGINAL.md": "2e987e01d1cb660aae140a014d9ddc365871a9f6b19a493b7800d93d27b3d7ab",
+        "tri/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL-20261206/PRO06-TRIANGLE-ONE-DOUBLE-CENTRE-ORIGINAL.md": "e521a2511a8f7ad168c6ae3fa9aa8f91107ae653f05b336abb1400054499ecdd",
+        "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/PRO06-EXACT-THREE-TRIANGLE-WHOLE-JOIN.md": "eeb29fc20b18c7933aa251e0fcd72dc95dd4c18757a45e0d66c6b182e5da6b19",
+        "tri/PRO06-TRIANGLE-WHOLE-LAST-BRANCH-ORIGINAL-20261206/PRO06-TRIANGLE-SOLE-PAYERS-ORIGINAL-SOURCE.md": "20675ff7c605ccf28d6aae5778613a6bbaa6f3d83d6b55c4b64a30ed5e307eeb",
+        "tri/README.md": "fd8b8201f8df920bd33faa60f7930ff024ef6de65c6645f9e6cf4f4e9d76410f"
+      }
+    }
+  },
+  "residual_49_earlier_summary_sha256": "26a54fae88804f8f43fb98c5ce28d4b6e3d04a83a23946150459b2ce21562254",
+  "residual_complete_18_source_outputs_matched": true,
+  "residual_per_book": {
+    "0124": {
+      "actual_receipt_sha256": "b1216aac847e6d4e1d2ca7d076b7ed7b9c1434d3510f9abfaf9c172de13c9664",
+      "nested_members": 9,
+      "package": "PRO06-0124-ORIGINAL-WHOLE-20261206.tgz",
+      "package_sha256": "eb078c78c12460f47bfdb4d0fd2441ef600e5a6faa233f8aec051362e8a27994",
+      "physical_charts": 1,
+      "prior_comparison_member": "ROOT-EXACT-REPLAY.txt",
+      "results": {
+        "charts": 1,
+        "exact_integer_bills": 477,
+        "physical_clauses": 203,
+        "positive_rup": 672
+      }
+    },
+    "0125": {
+      "actual_receipt_sha256": "841ecc6581dc5084bf14dc6aed833a8253a859e2ab35b6e48f0e8af412b81371",
+      "nested_members": 21,
+      "package": "PRO06-0125-ORIGINAL-WHOLE-20261206.tgz",
+      "package_sha256": "e6fd0953655250735497bf4c0a2daf2b83d2afffba3c8aafb663b6091af514a5",
+      "physical_charts": 12,
+      "prior_comparison_member": "REPLAY-0125.txt",
+      "results": {
+        "charts": 12,
+        "exact_integer_bills": 3434,
+        "physical_clauses": 1195,
+        "positive_rup": 4673
+      }
+    },
+    "0135-1135": {
+      "actual_receipt_sha256": "d317e0f17732a190867c3cfca7e41a6342ed517601a5ec6c6da524ef9166e4fb",
+      "nested_members": 29,
+      "package": "PRO06-0135-1135-ORIGINAL-WHOLE-20261206.tgz",
+      "package_sha256": "4b79e8f81abfdc49812fe1f17eb59c65e5f4369d1d73be5d589de9c8c7dd6cd8",
+      "physical_charts": 30,
+      "prior_comparison_member": "ROOT-EXACT-REPLAY.txt",
+      "results": {
+        "charts": 30,
+        "exact_integer_bills": 2774,
+        "physical_clauses": 1613,
+        "positive_rup": 3310
+      }
+    },
+    "1124": {
+      "actual_receipt_sha256": "c30110418c17395ad5258f9b87522841cd9135d622eb3dc8a53faf77cf70327d",
+      "nested_members": 9,
+      "package": "PRO06-1124-ORIGINAL-WHOLE-20261206.tgz",
+      "package_sha256": "4fdbf3b92a723aca9ca3dcccae774661c8d5ea27a49dfeb7562ccbca7e30a99c",
+      "physical_charts": 3,
+      "prior_comparison_member": "REPLAY-1124.txt",
+      "results": {
+        "charts": 3,
+        "exact_integer_bills": 1054,
+        "physical_clauses": 251,
+        "positive_rup": 1583
+      }
+    },
+    "1125": {
+      "actual_receipt_sha256": "a72fa3675aafbae1a79d2acb636e4d9f3776262fccc8bb0b131d981d0e9e861c",
+      "nested_members": 9,
+      "package": "PRO06-1125-ORIGINAL-WHOLE-20261206.tgz",
+      "package_sha256": "15e1d35048351b4cb201a6c1a0bcb9783b0372961aaf2ef71873d21b525fe654",
+      "physical_charts": 3,
+      "prior_comparison_member": "REPLAY-1125.txt",
+      "results": {
+        "charts": 3,
+        "exact_integer_bills": 1094,
+        "physical_clauses": 376,
+        "positive_rup": 1424
+      }
+    }
+  },
+  "scope": "Worksheet 6 / exactly three distinct paid ordinary pairs",
+  "scope_limits": "Numerical comparisons are against the authenticated mounted historical readers and the exact labelled inputs of their successful past runs. They are not a claim about unbuilt future checkouts, publication-safe history, or approval of every written argument. No from-empty whole-W6 receipt is inferred. All remaining work at this cut is reader routing/private-navigation clearance, unless source, certificate, checker or premise changes. Fork 0034 now has a separately bound hand-first entrance."
+}

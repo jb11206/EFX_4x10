@@ -1,0 +1,32 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Left pendant",
+  "id": "G16",
+  "mathematical_archive_sha256": "5d1514144eb9d29a10a7a3e1e1408a4d2ea4df24139636d494f8963d55dce662",
+  "members_scanned_recursively": 559,
+  "original_upstream_archive_sha256": "f29ef04d9566746a433a63201f59ce63d80d849897b50577690fd0e255bc7c58",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "76e949daa402e9e644d4df60221e593ec7df413833eea69e54d2820c1f4e816b"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-001",
+      "sha256": "c8226df01d507fd05b0ee11d202afe83e2fcfc71a197ec397319c963b641c54c"
+    },
+    {
+      "bytes": 450812,
+      "file": "part-002",
+      "sha256": "0d912dcafe6be5b2f07a9bf743ee481ae258c36811ce4df77caba04cf54cd0d0"
+    }
+  ],
+  "physical_key": "03 16 26 35 45 46 56",
+  "stdout_sha256": "8b9ab9d845493ce705544beb1e5fdafcdecf1302181ddc5d04b56bbf84622159"
+}

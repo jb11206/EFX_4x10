@@ -1,0 +1,27 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Paw bridged to star-three",
+  "id": "G29",
+  "mathematical_archive_sha256": "20e29461cd796316877c2754458066462069f196af994c2f8167782d75e1c302",
+  "members_scanned_recursively": 322,
+  "original_upstream_archive_sha256": "6ac8776b32a9470f40441c2562aa099b434cc60a75ca05adb8f65bccc10ee095",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "31979fc548b7f1d6af39fdfa597a882bd73f21124a29b7ef4f1cb81023674572"
+    },
+    {
+      "bytes": 593120,
+      "file": "part-001",
+      "sha256": "0e0189e988f89cbee6eec32703537a201c1e0572d6335e2ec909360040e43452"
+    }
+  ],
+  "physical_key": "05 15 23 26 36 45 46",
+  "stdout_sha256": "2f17c3e9632bba70c232374e34af9fa6ba671067db319dd4ea12a4e5edc1ccfb"
+}

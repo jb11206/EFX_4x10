@@ -1,0 +1,5 @@
+clean original G05 chart test passed
+physical original G05 chart test passed
+price original G05 chart test passed
+Rejected original W56 false cold crossed pair
+Rejected original W56 duplicate graph in signed catalogue

@@ -1,0 +1,32 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Square-side pendant of shared-edge square\u2013triangle",
+  "id": "G27",
+  "mathematical_archive_sha256": "4f4d6ff0a570748fa23c337b1b3e26750815e74c4c6c35d8d11fd663bf4a49ca",
+  "members_scanned_recursively": 559,
+  "original_upstream_archive_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "3be62db6d7fd19851f2ec34a454f1f7c0e4fcd6765c8f55306409f546b5348d3"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-001",
+      "sha256": "e4ffb8ae372cf69fe7fd0ed671e05c8032d9b301d99a89a3f660ce6925fc6d33"
+    },
+    {
+      "bytes": 187906,
+      "file": "part-002",
+      "sha256": "457735088a5a550e75449313ae43fb594c41a3ad60c1ead28593210a972759c1"
+    }
+  ],
+  "physical_key": "03 13 14 24 25 35 45",
+  "stdout_sha256": "23a2dd95967af397a7d9df4c048b8ff549f4fa4cd073e946459e4c03dfbfa2da"
+}

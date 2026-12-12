@@ -1,0 +1,23 @@
+{
+  "actual_release_folder_check_performed_in_this_test": false,
+  "checker_sha256": "a1ead9fde563804f05e06aec44b54852a6b9ceafb648bdaf6d9f3e381bfded70",
+  "commit_or_placement_verified": false,
+  "mathematical_proofs_run": 0,
+  "publication_authorised": false,
+  "refusals_observed": [
+    "swapped roles",
+    "same folder twice",
+    "nested folders",
+    "synthetic material against release pins",
+    "same-length binary change",
+    "executable file",
+    "internal rename",
+    "omitted member",
+    "symbolic link",
+    "unlisted member",
+    "multiply linked file",
+    "extra empty directory"
+  ],
+  "same_content_after_outer_relocation": true,
+  "test_material": "Small synthetic native and recorded folders; no Git or remote acquisition."
+}

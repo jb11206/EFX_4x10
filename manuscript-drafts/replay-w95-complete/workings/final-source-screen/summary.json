@@ -1,0 +1,31 @@
+{
+  "task": 95,
+  "status": "complete exact original-source exhaustion; joint necessary residual zero",
+  "catalogue_chain": [
+    4563,
+    503,
+    230,
+    0
+  ],
+  "personal_cap_ten_imported": false,
+  "diagnostic_141_filter_used": false,
+  "price_solver_used": false,
+  "no_lean_written_or_run": true,
+  "github_actions_not_invoked": true,
+  "input_sha256": "515527ff64c41f849aeb11c204562829b83745bfb408794d382db719f264353a",
+  "producer_ledger_sha256": "ee867980259979f6da3beb5ab3696a21088547c8a231e575bc2a6d92f8503114",
+  "independent_ledger_sha256": "bb356150cd549ccb331d1412a3b1867a5e452164e12c3e88690a080214a69703",
+  "complete_oriented_marked_lists_agree": true,
+  "sourceA": {
+    "supports": 10,
+    "physical_slots": 26,
+    "marks": 52
+  },
+  "sourceB": {
+    "supports": 6,
+    "physical_slots": 6,
+    "marks": 10
+  },
+  "joint_supports": 0,
+  "proof": "../../FINAL-SOURCE-CERTIFICATE.md"
+}

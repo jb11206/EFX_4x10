@@ -1,0 +1,65 @@
+{
+  "edition": "W2 reading edition 2",
+  "acceptance_record": "COLD-ACCEPTANCE.json",
+  "previous_accepted_carrier": {
+    "sha256": "cfef5e703d4eb5af3cd93b04203126231b3876cb69cf1ef3363da57e6b141a9e",
+    "git": "a3ee0a5d30a82db121aa95972a9d7d5bda6e0fcf",
+    "bytes": 458324
+  },
+  "new_carrier": {
+    "sha256": "845505966f3404288c7e6ada0a2a95cae8ad4bf7538d71863ecd40f6a780907b",
+    "git": "ea2de02939711709bbae9238c7f3eb917cfe16af",
+    "bytes": 457404
+  },
+  "new_edition_mathematical_replay": false,
+  "comparison": "All eight compressed and decompressed price tapes, all seven numerical checkers, original all-tape driver, structural/priority controls, dense backwards-dependency checker and separate diagnostic programs are unchanged. Only documentation and the custody checks for changed files/archives differ.",
+  "price_payloads": {
+    "dense/funded-active-004.json.gz": {
+      "gzip_sha256": "84a8fcef2dfd5181d95c754f70569e679d0aab917ac7a6900dbc56aaa696f737",
+      "json_sha256": "6c0010cb36d528e97b46ca0c11582ff012c17e3f5a7cd527d23e15c9a81aed7d"
+    },
+    "genuine/genuine-source-first-proof.json.gz": {
+      "gzip_sha256": "2aa90b9997eea586e89259213468e4678d244e615af6f5d19a937a0c2ce7043d",
+      "json_sha256": "4b85cfa9836546bc7b906b8000cd6c1f16ccea88b2742b7e19fd3c0d00220023"
+    },
+    "genuine/p-second-high-proof.json.gz": {
+      "gzip_sha256": "ef69a3a67860b53409a19b3b37e26561dce6b0444a51f0b85d4fe0dc88873e48",
+      "json_sha256": "ac22a74966be5e53adfb7e3eaf2688bfbd2f6e95921e24c42136638c4b196032"
+    },
+    "genuine/p-second-low-proof.json.gz": {
+      "gzip_sha256": "c0e0fdd0aded28d472b51b220d2678ba9d56f483641f1f6f29c1928d0896c2ae",
+      "json_sha256": "6e22ee392581a90a7e5496ee72f527e003e1d81d8129b29728278f27fafda32c"
+    },
+    "genuine/second-high-proof.json.gz": {
+      "gzip_sha256": "2005f5875627614c1ca69438dd8a83da5ad78922b4f57b6a99edb7c08e1d8b47",
+      "json_sha256": "6c7ab5f1a1c74ed23b1924f8f4fc6d0c9337ab1268fa4d4cbf2870fe838a9d36"
+    },
+    "genuine/second-low-proof.json.gz": {
+      "gzip_sha256": "193c921b85f4dcfd37ec92916c70b8e796b5970709213eabb42a2d8ca15cb655",
+      "json_sha256": "6d30a3cfb330fb4c1eb5fbde6ff8b1608374171355b4efa61200fd96f1600080"
+    },
+    "pair/source-first-proof.json.gz": {
+      "gzip_sha256": "b974aea17e6a5aff33133059614766a8c98d6b65b58815125402fc40780b37d0",
+      "json_sha256": "b455da4edba6a7d863052f9f2ba651c35f106937f125d5b59dc2d1c0f3c77e60"
+    },
+    "pair/sparse-safe22-active-proof.json.gz": {
+      "gzip_sha256": "d597a406721d33e2f9b3bf9b48b856d317a805260e9071c43e2f68613ced06b1",
+      "json_sha256": "c25276dabfe6699a72a6260e534ad59b3efb3431ddd94f2c188404e526de0986"
+    }
+  },
+  "dense_safe_join_sha256": "7dc7c5dbf6286d9d05ad4fa5146819ad60a5c6b8293128bb548f5033f74886aa",
+  "previous_and_current_nested_carrier_sha256": [
+    "121c92d4d871ff3a0e413c63294603c7d8b8003449266533437b58dd06dcb80c",
+    "f33c77ebf727dc33cfe1da44e5502fce9b94df29b63ee9626c4445a39b8732d5"
+  ],
+  "previous_and_current_manifest_sha256": {
+    "outer": [
+      "2bc642b749c3995dee15d87de9b7818fb6fba566aebc99f1924e3166920a1010",
+      "ef0be507cf9357013eec96ef47aaa3536946381223afce8794d54d96227d51b6"
+    ],
+    "inner": [
+      "db7edb335f3c7eb146c9f4ead47b0cc0326a0730e6b7270514b34da07852b0a1",
+      "362bcc223c5bb9b698c259a899c9b07b9b8103a8dfc5092c09992aeae29cd468"
+    ]
+  }
+}

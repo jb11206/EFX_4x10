@@ -1,0 +1,8105 @@
+{
+  "graphs": [
+    {
+      "after_height_three_exclusion": 18,
+      "after_initial_hand_exclusions": 64,
+      "after_necessary_source_screen": 16,
+      "all_two_author_orbits": 653,
+      "height_signature_histogram": {
+        "((4, 2, 1), (3, 3, 1))": 1,
+        "((4, 3, 1), (3, 2, 1))": 1,
+        "((5, 1, 1), (4, 2, 1))": 1,
+        "((5, 2, 1), (3, 2, 1))": 1,
+        "((5, 2, 1), (3, 3, 1))": 1,
+        "((5, 2, 1), (4, 2, 1))": 1,
+        "((5, 2, 1), (5, 0, 0))": 1,
+        "((5, 2, 1), (5, 0, 1))": 1,
+        "((5, 2, 1), (5, 1, 1))": 1,
+        "((5, 2, 1), (5, 2, 1))": 1,
+        "((5, 3, 1), (2, 2, 1))": 1,
+        "((5, 3, 1), (3, 2, 1))": 4,
+        "((5, 3, 1), (3, 3, 1))": 1,
+        "((6, 0, 0), (5, 1, 1))": 1,
+        "((6, 0, 0), (5, 2, 1))": 1
+      },
+      "nonempty_threshold_books": 1346,
+      "physical_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "shape": "same_private"
+    },
+    {
+      "after_height_three_exclusion": 10,
+      "after_initial_hand_exclusions": 22,
+      "after_necessary_source_screen": 10,
+      "all_two_author_orbits": 157,
+      "height_signature_histogram": {
+        "((4, 2, 1), (4, 2, 1))": 1,
+        "((4, 3, 1), (3, 2, 1))": 1,
+        "((5, 1, 1), (5, 1, 1))": 1,
+        "((5, 2, 1), (4, 1, 1))": 1,
+        "((5, 2, 1), (4, 2, 1))": 1,
+        "((5, 2, 1), (5, 1, 1))": 1,
+        "((5, 2, 1), (5, 2, 1))": 2,
+        "((5, 3, 1), (3, 1, 1))": 1,
+        "((5, 3, 1), (3, 2, 1))": 1
+      },
+      "nonempty_threshold_books": 1071,
+      "physical_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "shape": "split_private"
+    },
+    {
+      "after_height_three_exclusion": 13,
+      "after_initial_hand_exclusions": 31,
+      "after_necessary_source_screen": 13,
+      "all_two_author_orbits": 314,
+      "height_signature_histogram": {
+        "((3, 3, 1), (3, 3, 1))": 1,
+        "((4, 2, 1), (4, 2, 1))": 1,
+        "((4, 3, 1), (3, 2, 1))": 1,
+        "((4, 3, 1), (3, 3, 1))": 1,
+        "((5, 1, 1), (5, 1, 1))": 1,
+        "((5, 2, 1), (4, 1, 1))": 1,
+        "((5, 2, 1), (4, 2, 1))": 1,
+        "((5, 2, 1), (5, 1, 1))": 1,
+        "((5, 2, 1), (5, 2, 1))": 2,
+        "((5, 3, 1), (3, 1, 1))": 1,
+        "((5, 3, 1), (3, 2, 1))": 1,
+        "((5, 3, 1), (3, 3, 1))": 1
+      },
+      "nonempty_threshold_books": 1526,
+      "physical_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "shape": "isolate"
+    }
+  ],
+  "hand_stages": [
+    "reciprocal retained-bank guard; no full author; no ordinary degree >=7; no row with both hub spoke heights >=4",
+    "add: no row with lesser hub height 3 when both active rows have >=4 exterior mates"
+  ],
+  "label_order": [
+    "a",
+    "b",
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6"
+  ],
+  "records": [
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c3"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "id": "same_private-001",
+      "row_A": {
+        "core_paid": false,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          0
+        ],
+        "ordinary_degrees": [
+          5,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "paid_edges": 5
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_masks": [
+        6816,
+        1375
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        42,
+        6
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        null,
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "id": "same_private-002",
+      "row_A": {
+        "core_paid": false,
+        "exterior_mates": 6,
+        "hub_spoke_heights": [
+          6,
+          0
+        ],
+        "ordinary_degrees": [
+          6,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          1,
+          5
+        ],
+        "ordinary_degrees": [
+          2,
+          6,
+          2,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_masks": [
+        6824,
+        1367
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        0,
+        10
+      ],
+      "survives_source_screen": false
+    },
+    {
+      "first_source_A_B": [
+        null,
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-003",
+      "row_A": {
+        "core_paid": false,
+        "exterior_mates": 6,
+        "hub_spoke_heights": [
+          6,
+          0
+        ],
+        "ordinary_degrees": [
+          6,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          2,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_masks": [
+        6824,
+        1879
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        0,
+        6
+      ],
+      "survives_source_screen": false
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-004",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 2,
+        "hub_spoke_heights": [
+          2,
+          2
+        ],
+        "ordinary_degrees": [
+          3,
+          3,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 5
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          3
+        ],
+        "ordinary_degrees": [
+          6,
+          4,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        1921,
+        6271
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        194,
+        3
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-005",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          2
+        ],
+        "ordinary_degrees": [
+          4,
+          3,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          3
+        ],
+        "ordinary_degrees": [
+          6,
+          4,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        1953,
+        6271
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        88,
+        3
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-006",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          2,
+          3
+        ],
+        "ordinary_degrees": [
+          3,
+          4,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        1985,
+        6207
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        80,
+        12
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-007",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          2,
+          3
+        ],
+        "ordinary_degrees": [
+          3,
+          4,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          3
+        ],
+        "ordinary_degrees": [
+          6,
+          4,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        1985,
+        6271
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        80,
+        3
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c3"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ]
+      ],
+      "id": "same_private-008",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          3
+        ],
+        "ordinary_degrees": [
+          4,
+          4,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          4,
+          2
+        ],
+        "ordinary_degrees": [
+          5,
+          3,
+          2,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 7
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        2017,
+        6175
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        46,
+        33
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c3"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ]
+      ],
+      "id": "same_private-009",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          3
+        ],
+        "ordinary_degrees": [
+          4,
+          4,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        2017,
+        6687
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        46,
+        12
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c3"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ]
+      ],
+      "id": "same_private-010",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          3
+        ],
+        "ordinary_degrees": [
+          4,
+          4,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          3
+        ],
+        "ordinary_degrees": [
+          6,
+          4,
+          2,
+          2,
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        2017,
+        7711
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        46,
+        3
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c3",
+            "c4"
+          ],
+          "other_active_V": [
+            "c0",
+            "c5",
+            "c6"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-011",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          2,
+          4
+        ],
+        "ordinary_degrees": [
+          3,
+          5,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          1
+        ],
+        "ordinary_degrees": [
+          6,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 7
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        2001,
+        6191
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        29,
+        25
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-012",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          2,
+          4
+        ],
+        "ordinary_degrees": [
+          3,
+          5,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          2,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        2001,
+        6255
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        29,
+        12
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c3",
+            "c4"
+          ],
+          "other_active_V": [
+            "c2",
+            "c5",
+            "c6"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c0",
+            "c1"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          0,
+          1
+        ]
+      ],
+      "id": "same_private-013",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          0
+        ],
+        "ordinary_degrees": [
+          6,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 6
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        2005,
+        6187
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        6,
+        42
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c3",
+            "c4"
+          ],
+          "other_active_V": [
+            "c2",
+            "c5",
+            "c6"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c0",
+            "c1"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "id": "same_private-014",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          1
+        ],
+        "ordinary_degrees": [
+          6,
+          2,
+          1,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 7
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        2005,
+        6251
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        6,
+        25
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-015",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          1,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        2005,
+        6267
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        6,
+        12
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-016",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          2
+        ],
+        "ordinary_degrees": [
+          4,
+          3,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          4,
+          3
+        ],
+        "ordinary_degrees": [
+          5,
+          4,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        6017,
+        2175
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        85,
+        13
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c4",
+            "c5"
+          ],
+          "other_active_V": [
+            "a",
+            "c6"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-017",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          2
+        ],
+        "ordinary_degrees": [
+          4,
+          3,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          3
+        ],
+        "ordinary_degrees": [
+          6,
+          4,
+          2,
+          2,
+          2,
+          0,
+          1,
+          1,
+          0
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        6017,
+        2687
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        85,
+        5
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "same_private-018",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          2
+        ],
+        "ordinary_degrees": [
+          4,
+          3,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          3
+        ],
+        "ordinary_degrees": [
+          6,
+          4,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "a",
+          "c6"
+        ]
+      ],
+      "row_masks": [
+        6017,
+        6271
+      ],
+      "shape": "same_private",
+      "source_counts_A_B": [
+        85,
+        3
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "c3",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "b",
+            "c2",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "b",
+            "c3"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c5"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "id": "split_private-001",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          1,
+          3
+        ],
+        "ordinary_degrees": [
+          2,
+          4,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 5
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          3
+        ],
+        "ordinary_degrees": [
+          6,
+          4,
+          2,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        5889,
+        2303
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        139,
+        4
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "c3",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "b",
+            "c2",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "split_private-002",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          2,
+          3
+        ],
+        "ordinary_degrees": [
+          3,
+          4,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          4,
+          3
+        ],
+        "ordinary_degrees": [
+          5,
+          4,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        6017,
+        2175
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        85,
+        13
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "c3",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "b",
+            "c2",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c3",
+            "c6"
+          ],
+          "other_active_V": [
+            "b",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c5"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "split_private-003",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          2,
+          3
+        ],
+        "ordinary_degrees": [
+          3,
+          4,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          3
+        ],
+        "ordinary_degrees": [
+          6,
+          4,
+          2,
+          2,
+          2,
+          0,
+          1,
+          1,
+          0
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        6017,
+        2687
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        85,
+        4
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c3"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "id": "split_private-004",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          1,
+          4
+        ],
+        "ordinary_degrees": [
+          2,
+          5,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          2,
+          2,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        5953,
+        2239
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        63,
+        11
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c3"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "id": "split_private-005",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          2,
+          4
+        ],
+        "ordinary_degrees": [
+          3,
+          5,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          4,
+          2
+        ],
+        "ordinary_degrees": [
+          5,
+          3,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        6081,
+        2111
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        34,
+        34
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c4"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c3",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c2",
+            "c4"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "id": "split_private-006",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          2,
+          4
+        ],
+        "ordinary_degrees": [
+          3,
+          5,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        6081,
+        2623
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        34,
+        11
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c0",
+            "c5"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c6"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c3",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "id": "split_private-007",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          1,
+          5
+        ],
+        "ordinary_degrees": [
+          2,
+          6,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          1
+        ],
+        "ordinary_degrees": [
+          6,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        5969,
+        2223
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        21,
+        21
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c0",
+            "c5"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c6"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c3",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "id": "split_private-008",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          1,
+          5
+        ],
+        "ordinary_degrees": [
+          2,
+          6,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          2,
+          1,
+          1,
+          2,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        5969,
+        2479
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        21,
+        11
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c0",
+            "c5"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c6"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c3",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "id": "split_private-009",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 8
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          2,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        6097,
+        3631
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        11,
+        11
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c0",
+            "c5"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c6"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c4"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c3",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c2",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c1",
+            "c4"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "id": "split_private-010",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "paid_edges": 8
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "b",
+          "c6"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          2,
+          1,
+          2,
+          0,
+          1,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        6097,
+        2671
+      ],
+      "shape": "split_private",
+      "source_counts_A_B": [
+        11,
+        11
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "id": "isolate-001",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          1
+        ],
+        "ordinary_degrees": [
+          4,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        "paid_edges": 5
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          3,
+          5
+        ],
+        "ordinary_degrees": [
+          4,
+          6,
+          2,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_masks": [
+        6785,
+        1407
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        141,
+        5
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c3",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "isolate-002",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          2
+        ],
+        "ordinary_degrees": [
+          4,
+          3,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          3,
+          4
+        ],
+        "ordinary_degrees": [
+          4,
+          5,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ]
+      ],
+      "row_masks": [
+        7809,
+        383
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        87,
+        15
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c3",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "id": "isolate-003",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          2
+        ],
+        "ordinary_degrees": [
+          4,
+          3,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          3,
+          5
+        ],
+        "ordinary_degrees": [
+          4,
+          6,
+          2,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        7809,
+        4479
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        87,
+        5
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c2",
+            "c6"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            },
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "inactive"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ]
+      ],
+      "id": "isolate-004",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          3
+        ],
+        "ordinary_degrees": [
+          4,
+          4,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          3
+        ],
+        "ordinary_degrees": [
+          4,
+          4,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ]
+      ],
+      "row_masks": [
+        8065,
+        127
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        48,
+        48
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c2",
+            "c6"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "a",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ]
+      ],
+      "id": "isolate-005",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          3
+        ],
+        "ordinary_degrees": [
+          4,
+          4,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          4,
+          3
+        ],
+        "ordinary_degrees": [
+          5,
+          4,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        8065,
+        2175
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        48,
+        15
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c2",
+            "c6"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "c0",
+                "c1",
+                "c2"
+              ],
+              "row_role": "B"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c3",
+            "c6"
+          ],
+          "other_active_V": [
+            "b",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "c0",
+            "c1",
+            "c2",
+            "c4"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ]
+      ],
+      "id": "isolate-006",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 3,
+        "hub_spoke_heights": [
+          3,
+          3
+        ],
+        "ordinary_degrees": [
+          4,
+          4,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          3
+        ],
+        "ordinary_degrees": [
+          6,
+          4,
+          2,
+          2,
+          2,
+          0,
+          1,
+          1,
+          0
+        ],
+        "paid_edges": 9
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        8065,
+        2687
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        48,
+        5
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c3",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c3"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "id": "isolate-007",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          4,
+          1
+        ],
+        "ordinary_degrees": [
+          5,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "paid_edges": 6
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_masks": [
+        6817,
+        1375
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        65,
+        12
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c3",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c3"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "id": "isolate-008",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          4,
+          2
+        ],
+        "ordinary_degrees": [
+          5,
+          3,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          2,
+          4
+        ],
+        "ordinary_degrees": [
+          3,
+          5,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ]
+      ],
+      "row_masks": [
+        7841,
+        351
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        36,
+        36
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c0"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c3",
+            "c6"
+          ],
+          "other_active_V": [
+            "c2",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c0",
+            "c1"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c3"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c1",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c2",
+            "c3"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "id": "isolate-009",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 4,
+        "hub_spoke_heights": [
+          4,
+          2
+        ],
+        "ordinary_degrees": [
+          5,
+          3,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          2,
+          2,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        7841,
+        4447
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        36,
+        12
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c0",
+            "c6"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "id": "isolate-010",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          1
+        ],
+        "ordinary_degrees": [
+          6,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          1,
+          5
+        ],
+        "ordinary_degrees": [
+          2,
+          6,
+          2,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_masks": [
+        6825,
+        1367
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        22,
+        22
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c0",
+            "c6"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c5",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c3",
+            "c4"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "id": "isolate-011",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          1
+        ],
+        "ordinary_degrees": [
+          6,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        "paid_edges": 7
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          2,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ]
+      ],
+      "row_masks": [
+        6825,
+        1879
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        22,
+        12
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c0",
+            "c6"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c3",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "id": "isolate-012",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          2,
+          1,
+          1,
+          1,
+          0,
+          2,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        7849,
+        6487
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        12,
+        12
+      ],
+      "survives_source_screen": true
+    },
+    {
+      "first_source_A_B": [
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "b",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "b",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "a",
+            "c0",
+            "c6"
+          ],
+          "other_active_V": [
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "b",
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "conservative_veto_options": [
+            {
+              "packet": [
+                "a",
+                "c1"
+              ],
+              "row_role": "B_pair"
+            },
+            {
+              "packet": [
+                "a",
+                "c2"
+              ],
+              "row_role": "B_pair"
+            }
+          ],
+          "inactive_T": [
+            "b",
+            "c4",
+            "c6"
+          ],
+          "other_active_V": [
+            "c0",
+            "c3",
+            "c5"
+          ],
+          "padded_deficient_S": [
+            "a",
+            "c1",
+            "c2"
+          ]
+        }
+      ],
+      "height_signature": [
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          1
+        ]
+      ],
+      "id": "isolate-013",
+      "row_A": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          5,
+          2
+        ],
+        "ordinary_degrees": [
+          6,
+          3,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_A_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c1"
+        ],
+        [
+          "a",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "a",
+          "c4"
+        ],
+        [
+          "b",
+          "c4"
+        ],
+        [
+          "a",
+          "c5"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_B": {
+        "core_paid": true,
+        "exterior_mates": 5,
+        "hub_spoke_heights": [
+          2,
+          5
+        ],
+        "ordinary_degrees": [
+          3,
+          6,
+          2,
+          1,
+          1,
+          2,
+          0,
+          1,
+          0
+        ],
+        "paid_edges": 8
+      },
+      "row_B_edges": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c0"
+        ],
+        [
+          "b",
+          "c0"
+        ],
+        [
+          "b",
+          "c1"
+        ],
+        [
+          "b",
+          "c2"
+        ],
+        [
+          "a",
+          "c3"
+        ],
+        [
+          "b",
+          "c3"
+        ],
+        [
+          "b",
+          "c5"
+        ]
+      ],
+      "row_masks": [
+        7849,
+        4567
+      ],
+      "shape": "isolate",
+      "source_counts_A_B": [
+        12,
+        12
+      ],
+      "survives_source_screen": true
+    }
+  ],
+  "schema": "pro-prompt-102-residual-supports-v1",
+  "source_screen": "Two separate designated orientations; widths (S,V,T)=(3,3,3),(4,2,3); independent S,T and tripod V; actual B bank/veto pair; flexible core-bank exclusion; funded-inactive exterior reserve; necessary append-veto guards. No source-price feasibility converse.",
+  "status": "Necessary support records only; not numerical bad profiles or whole-leaf closure."
+}

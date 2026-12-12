@@ -1,0 +1,34 @@
+{
+  "command_stages": [
+    [
+      "python3",
+      "-I",
+      "-B",
+      "replay.py"
+    ]
+  ],
+  "graph_name": "Square and triangle sharing a side, with pendant",
+  "id": "G15",
+  "mathematical_archive_sha256": "86ab9c2e873a36cdea6107ddfd6bfc4ef84883c19473c12b192ad1e5bbbdb20e",
+  "members_scanned_recursively": 1189,
+  "original_upstream_archive_sha256": "86ab9c2e873a36cdea6107ddfd6bfc4ef84883c19473c12b192ad1e5bbbdb20e",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "31cae7bccd8a5158345fe3132f400e977de6948d000dd2b1e4d2bc3830665250"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-001",
+      "sha256": "54fbf18999816484b4cd2d233edee7623252666105138c6830aaa1305392b84b"
+    },
+    {
+      "bytes": 1042192,
+      "file": "part-002",
+      "sha256": "833c51459b8645f9b72802311ef41b5e52149d241cbb9394126726c7ca87d5ee"
+    }
+  ],
+  "physical_key": "05 12 14 25 34 35 45",
+  "stdout_sha256": "843c897b3c940282a1f1e0fc2ae785c0dec5ab673e469dbc334b1b0f06ce9888"
+}

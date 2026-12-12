@@ -1,0 +1,60 @@
+{
+  "definition": "separately observed native results for the four double-hybrid templates at the stated inlet",
+  "fresh_single_uninterrupted_all_four": false,
+  "native_outputs": {
+    "0": {
+      "generated_used_bills_rup": [
+        3258,
+        100,
+        311,
+        397
+      ],
+      "native_exit": 0,
+      "native_stderr_bytes": 0,
+      "output": "results/cone-0.stdout",
+      "raw_output_sha256": "ad010772f1f27becf32805bae2eaf20cba96769a3e19f13ac6d2b0977bf69564",
+      "unmodified_native_line_sha256": "e01f1c8698501a81aa3e7678fe7fe890a8abfeaeaf5e04bd224704a22c13f6bc"
+    },
+    "1": {
+      "generated_used_bills_rup": [
+        3282,
+        105,
+        404,
+        519
+      ],
+      "native_exit": 0,
+      "native_stderr_bytes": 0,
+      "output": "results/cone-1.stdout",
+      "raw_output_sha256": "6cff32d813b1adf34dcefd0d551d329deae34458b7560654777d4e331db6abf4",
+      "unmodified_native_line_sha256": "0e2e28787bde9226d61a5db3cee7c5db2a3631e9b6af308b2a47d8190eee0a37"
+    },
+    "2": {
+      "generated_used_bills_rup": [
+        3309,
+        40,
+        27,
+        28
+      ],
+      "native_exit": 0,
+      "native_stderr_bytes": 0,
+      "output": "results/cone-2.stdout",
+      "raw_output_sha256": "d6a5299c143e3b754fa3f5174a176bfa1e90bd8ab8236c574502a68fef39f409",
+      "unmodified_native_line_sha256": "ed69452660ed0771256346755eca4c077ef1869b266e49ebd7b508411d01be0c"
+    },
+    "3": {
+      "generated_used_bills_rup": [
+        3305,
+        167,
+        530,
+        638
+      ],
+      "native_exit": 0,
+      "native_stderr_bytes": 0,
+      "output": "results/cone-3.stdout",
+      "raw_output_sha256": "69d607879c156a8db2b6423aa927a8c39254852c1eab1de6d532a71af2699229",
+      "unmodified_native_line_sha256": "3df485be8053e39a172bd1c28640d4088f298d1fdf14b622d10be94d8df70686"
+    }
+  },
+  "original_default_driver_four_line_comparison_sha256": "b3678c174e5965fae5c65a4ed61d81c15105a9ce9c6f9cce015941627670ebc6",
+  "whole_W5": false
+}

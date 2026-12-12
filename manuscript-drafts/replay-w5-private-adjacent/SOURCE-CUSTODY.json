@@ -1,0 +1,114 @@
+{
+  "format": "w5-four-cone-source-v1",
+  "original_transport_bytes": 67923,
+  "original_transport_sha256": "e6c10524aa1e1111c709d655385177b997a64b8430c30989f0161f85840ec893",
+  "source": [
+    {
+      "file": "hand/PRO05-PRIVATE-ADJACENT-DOUBLE-HYBRID-CLOSED.md",
+      "operation": "one working-directory instruction adjusted; original example command and all mathematics unchanged",
+      "precursor_sha256": "5dfbb12fb1787336a94cd91b0b6c2734c5ad82c216942ea800a6ecdd79f68521",
+      "sha256": "ded868e71a488b190443c0312269f1c3d84be2134ccc348f2645cce9e36ecd94"
+    },
+    {
+      "file": "hand/PRO05-PRIVATE-ADJACENT-TWO-NOMINATION-DISPATCH.md",
+      "operation": "unchanged mathematical source",
+      "precursor_sha256": "1dec74b8ce486c5ddc1754264f77bbe7a57252b2592a0d41412543219ba541d6",
+      "sha256": "1dec74b8ce486c5ddc1754264f77bbe7a57252b2592a0d41412543219ba541d6"
+    },
+    {
+      "file": "hand/PRO05-PRIVATE-ADJACENT-TWO-TRUE-TRIPOD-SOURCES.md",
+      "operation": "one administrative checkpoint parenthesis removed; otherwise byte-identical",
+      "precursor_sha256": "171c3d5dae7700923c0568a97915509bb0f21ada24c1da11d558f4016202ec6f",
+      "sha256": "a4333ac7a682b0352b6bd62502c16879d1cfa23ad8a754408e94e760afceed7b"
+    },
+    {
+      "file": "hand/PRO05-PRIVATE-ADJACENT-TRUE-WIDTH-FOUR.md",
+      "operation": "unchanged mathematical source",
+      "precursor_sha256": "a4595a2d79fb5d983270feff072e138a85db5fd655d861d76e23bf9ff0ee1ebe",
+      "sha256": "a4595a2d79fb5d983270feff072e138a85db5fd655d861d76e23bf9ff0ee1ebe"
+    },
+    {
+      "file": "hand/PRO05-PRIVATE-ADJACENT-WIDTH-FOUR-TO-BANKS.md",
+      "operation": "unchanged mathematical source",
+      "precursor_sha256": "06ff5c38399ba296a04134afadf533f84460d38dc3bbba415d490e96575cb6a3",
+      "sha256": "06ff5c38399ba296a04134afadf533f84460d38dc3bbba415d490e96575cb6a3"
+    },
+    {
+      "file": "hand/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md",
+      "operation": "unchanged mathematical source",
+      "precursor_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+      "sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc"
+    },
+    {
+      "file": "hand/PRO05-PRIVATE-ADJACENT-333-ONE-LEAF-FUNDED-CUT.md",
+      "operation": "one historical link destination changed to local exact section 3; otherwise byte-identical",
+      "precursor_sha256": "062df1628db487e84e083e1ee6292caeadc81dc870d4b69318c7dda06348b95a",
+      "sha256": "4fcb6387adf51ff4d04a96b821cb999eb69b008a001680b567c3cf5d282b6151"
+    },
+    {
+      "file": "source/double-hybrid-geometries.py",
+      "operation": "unchanged",
+      "precursor_sha256": "e16b58962132efb0c68a0d36f2f4cc05f4784c53661b634571dcaaeb18e9d02c",
+      "sha256": "e16b58962132efb0c68a0d36f2f4cc05f4784c53661b634571dcaaeb18e9d02c"
+    },
+    {
+      "file": "source/double-hybrid-replay.py",
+      "operation": "unchanged",
+      "precursor_sha256": "e6cf2187452375bfa5adf946983524a680aef87a0d6e5e4de4dba4ff56408a09",
+      "sha256": "e6cf2187452375bfa5adf946983524a680aef87a0d6e5e4de4dba4ff56408a09"
+    },
+    {
+      "file": "source/double-hybrid-0-certificate.json.gz",
+      "operation": "unchanged",
+      "precursor_sha256": "ff254df18a4ec91636840ed8770470539d100a3fa06b03b2a08ffd1f85cb1cbb",
+      "sha256": "ff254df18a4ec91636840ed8770470539d100a3fa06b03b2a08ffd1f85cb1cbb"
+    },
+    {
+      "file": "source/double-hybrid-1-certificate.json.gz",
+      "operation": "unchanged",
+      "precursor_sha256": "922e3662d8bb1f409c177ec47e45221c667720682fecfd69d9cbc6be58505f28",
+      "sha256": "922e3662d8bb1f409c177ec47e45221c667720682fecfd69d9cbc6be58505f28"
+    },
+    {
+      "file": "source/double-hybrid-2-certificate.json.gz",
+      "operation": "unchanged",
+      "precursor_sha256": "7faa8bafd8416f33e854e6fb735bf2fb77467ced2fe63dbcddc9983d328c4ce6",
+      "sha256": "7faa8bafd8416f33e854e6fb735bf2fb77467ced2fe63dbcddc9983d328c4ce6"
+    },
+    {
+      "file": "source/double-hybrid-3-certificate.json.gz",
+      "operation": "unchanged",
+      "precursor_sha256": "4762418485244b9d03cf9f38a0c32f59cc1594d1bf3ce1b8f4253f01a149248a",
+      "sha256": "4762418485244b9d03cf9f38a0c32f59cc1594d1bf3ce1b8f4253f01a149248a"
+    },
+    {
+      "file": "hand/PRO05-PRIVATE-ADJACENT-FAILED-CUT-REVERSE-APPEND-CLOSED.md",
+      "operation": "unchanged",
+      "precursor_sha256": "d5401a9b14cf302eea24a15836b6dfa66cc9f16a8c4357941fe916ad5cd3c7fa",
+      "sha256": "d5401a9b14cf302eea24a15836b6dfa66cc9f16a8c4357941fe916ad5cd3c7fa"
+    },
+    {
+      "file": "hand/SOURCE-FOUR-GEOMETRIES.md",
+      "operation": "exact contiguous section 3, no other chapters imported",
+      "precursor_byte_range_half_open": [
+        2207,
+        3040
+      ],
+      "precursor_git": "35f1c494768b78d922f0b7c6cf50476f09a46e5f",
+      "precursor_sha256": "5dd5ce5b9f616119e2ed263cbf9693ce1cf4d957c12a59f23ac673830acff244",
+      "sha256": "3d5f1e620a88625bdda5cade1d8c423a49bf2a8e4414db38e28b3bdd8f5cbfca"
+    },
+    {
+      "file": "hand/PRIVATE-ADJACENT-JOIN.md",
+      "operation": "exact private-adjacent section through its two exits; outside graph branches and overall conclusion omitted",
+      "precursor_byte_range_half_open": [
+        3993,
+        8417
+      ],
+      "precursor_git": "5b0c8a0d3cd289baaf6d3a1f1ae57bc114b81ce9",
+      "precursor_sha256": "2581938fd8483ec70db70cfc2412d53f14d925d62a962f5097ce615427e430cc",
+      "sha256": "39fefa783f0922566618e170d2f4cd9a5768d7bf244687f9c1ab575d1d5c3b37"
+    }
+  ],
+  "unchanged_price_components": 6
+}

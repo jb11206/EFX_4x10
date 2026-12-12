@@ -1,0 +1,29 @@
+# Genuine hand exits for a shared opposite edge
+
+Reuse the independently checked foundations in the five-edge cover-three bundle (main 584e3e0a399bcfbb6626bbfa19a4e1f1bb4e1526): the original-price robust two-pair theorem and the isolated genuinely doubly supported bridge. The physical comparisons here verify their premises from scratch at six edges.
+
+## Robust book when another core actor exists
+
+Suppose ef actually has two funders and another core row pays a core pair R which D also pays. The two support groups of ef and R are actually disjoint by MATCHING3-INLET.md, so the bank condition (two distinct actual funders remain even after removing any one row) holds. 
+
+If every pair connecting R to ef is globally cold, each mark of ef dominates both R marks at any real ef payer, and vice versa, by comparison with the cold replacement pair with the same partner. Freeze ef at a real ef payer and split R between its two actual funders. The checked original-price robust two-pair theorem completes.
+
+There may instead be one true connecting key G=f+t, with t in R={t,u}. At an ef sponsor, f dominates t and u, and e dominates u, by the still physically cold replacement pairs. If that sponsor is cold on G, it also prices e above t. At an R sponsor, t dominates e and f, and u dominates e. If that sponsor is cold on G, it also prices u above f. Thus robust matching still completes if some true ef sponsor is cold on G and some true R sponsor is cold on G: freeze ef at the first; split R with u at the second and t at a distinct actual R sponsor. Their actual identities are disjoint from the ef group. This is an optional separate refinement; a cofunded connector is not presumed cold.
+
+For G07/G26/G28 every R lies in a completely disconnected piece from every exterior ef. For G10 the connector starts at d, while the only possible shared core keys are ab/ac, which both avoid d. Hence the no-connector robust proof covers these four graph shapes whenever the opposite edge is actually shared and there is another true core actor. For G12/G13 it covers a shared R avoiding the connector's core endpoint, or the signed cold-sponsor condition just proved.
+
+## If D is the only actual core payer
+
+Assume an actual exterior ef has two sponsors, and all actual core keys pay only D. For G07 all five internal K4-minus-edge keys pay D; its true two core tops have an actually paid common third mate and after deleting those top two the remaining pair is the unique missing edge (the two lowest prices give the smallest pair). For G26 D pays the two leaf spokes and all three triangle sides by the multiple matching argument. Choose D's two core tops from the centre and the preferred non-central triangle atom. The other triangle mark is a common paid mate; the two leaves and that remaining triangle atom have no paid pair within their set. The same choice of centre and preferred triangle atom works in G10, G12, G13 and G28, whose actual core is exactly Paw. These chosen core pairs are true paid pairs at D; the bridge does not require them to be the two dearest among all ordinary atoms, though they are the natural core choices.
+
+With P=ef and the chosen actual A-book ab at D, the five leftover physical L goods have globally cold pairs: the residual core pairs are as just described, and any possible sixth exterior or connecting key meets ef. All outside-D paid keys meet ef as well. In G28 this holds even if the other exterior path edge pays a different actual row. The checked doubly-supported isolated bridge applies with its native/price premises exactly as written, and gives completion. No assumption on the ranks at the actual ef sponsors is needed for this case.
+
+Thus for G07, G26, G28, and G10, the case of any cofunded exterior opposite edge is closed by hand under the genuine inlet. For G12/G13 it is likewise closed when D is the only core actor or the robust conditions above hold. All sole-exterior cases and the remaining genuine connecting-price wings are separate.
+
+## Reverse robust orientation improves the two genuine link wings
+
+In G12 and G13, D really dominates both exterior atoms e,f at each of the two atoms of any shared core cross R=ab or ac. For G12 the connector is at a non-central triangle atom t: D(a)>D(t) by the true core paid partners and globally cold bd/cd, and D is cold on G=f+t since otherwise it pays the absent af. Thus D's cold replacements show every core atom exceeds both outside atoms. For G13, t=a. The actual bc payment and globally cold bf,cf imply D(b),D(c)>D(f), while D(a)>D(b),D(c). The outside e has no connector at any core label, so the corresponding paid-to-cold comparisons give all required e domination too. In particular D may really pay G in G13 without affecting this proof.
+
+Use the robust theorem with the orientation reversed: freeze R at its true sponsor D and split ef at its two real different sponsors. At each exterior sponsor f exceeds both R atoms, since e has no connecting paid edge. The atom e exceeds every R mark other than the linked t. If R touches t and a true ef sponsor has e at least as dear as t, assign e to that row and f to the other; both real budgets hold. If R avoids t this is automatic. Therefore in every surviving shared-connector wing **each** true exterior sponsor strictly prices t above e, and in particular also actually pays G. No actual cold G guard at a core sponsor is needed.
+
+Consequently in G12/G13 with shared ef and another core actor, there are exactly two exterior sponsors (both actually pay f+t), a distinct other core actor, and D. For G12 that core actor pays only the core key hitting t (ab), as the other one would avoid the connector. For G13 all shared core crosses hit a, so the other actor may have either or both ab/ac; at least one is actual. This does not exclude either remaining price wing.

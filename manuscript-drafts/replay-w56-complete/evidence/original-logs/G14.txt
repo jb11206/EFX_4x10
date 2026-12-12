@@ -1,0 +1,1382 @@
+./JOIN.md: OK
+./SOURCE-LICENCES.md: OK
+./bowtie-peripheral-b046/abstract.py: OK
+./bowtie-peripheral-b046/boards.py: OK
+./bowtie-peripheral-b046/eta_discounted_stock_base.py: OK
+./bowtie-peripheral-b046/kernel.py: OK
+./bowtie-peripheral-b046/replay.py: OK
+./bowtie-peripheral-b046/selected.json: OK
+./bowtie-peripheral-b046/setting.py: OK
+./bowtie-peripheral-b046/seven_actual.py: OK
+./bowtie-peripheral-b046/tapes/0.bills.json: OK
+./bowtie-peripheral-b046/tapes/0.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/0.lrat: OK
+./bowtie-peripheral-b046/tapes/1.bills.json: OK
+./bowtie-peripheral-b046/tapes/1.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/1.lrat: OK
+./bowtie-peripheral-b046/tapes/10.bills.json: OK
+./bowtie-peripheral-b046/tapes/10.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/10.lrat: OK
+./bowtie-peripheral-b046/tapes/100.bills.json: OK
+./bowtie-peripheral-b046/tapes/100.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/100.lrat: OK
+./bowtie-peripheral-b046/tapes/101.bills.json: OK
+./bowtie-peripheral-b046/tapes/101.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/101.lrat: OK
+./bowtie-peripheral-b046/tapes/102.bills.json: OK
+./bowtie-peripheral-b046/tapes/102.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/102.lrat: OK
+./bowtie-peripheral-b046/tapes/103.bills.json: OK
+./bowtie-peripheral-b046/tapes/103.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/103.lrat: OK
+./bowtie-peripheral-b046/tapes/104.bills.json: OK
+./bowtie-peripheral-b046/tapes/104.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/104.lrat: OK
+./bowtie-peripheral-b046/tapes/105.bills.json: OK
+./bowtie-peripheral-b046/tapes/105.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/105.lrat: OK
+./bowtie-peripheral-b046/tapes/106.bills.json: OK
+./bowtie-peripheral-b046/tapes/106.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/106.lrat: OK
+./bowtie-peripheral-b046/tapes/107.bills.json: OK
+./bowtie-peripheral-b046/tapes/107.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/107.lrat: OK
+./bowtie-peripheral-b046/tapes/108.bills.json: OK
+./bowtie-peripheral-b046/tapes/108.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/108.lrat: OK
+./bowtie-peripheral-b046/tapes/109.bills.json: OK
+./bowtie-peripheral-b046/tapes/109.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/109.lrat: OK
+./bowtie-peripheral-b046/tapes/11.bills.json: OK
+./bowtie-peripheral-b046/tapes/11.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/11.lrat: OK
+./bowtie-peripheral-b046/tapes/110.bills.json: OK
+./bowtie-peripheral-b046/tapes/110.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/110.lrat: OK
+./bowtie-peripheral-b046/tapes/111.bills.json: OK
+./bowtie-peripheral-b046/tapes/111.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/111.lrat: OK
+./bowtie-peripheral-b046/tapes/12.bills.json: OK
+./bowtie-peripheral-b046/tapes/12.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/12.lrat: OK
+./bowtie-peripheral-b046/tapes/13.bills.json: OK
+./bowtie-peripheral-b046/tapes/13.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/13.lrat: OK
+./bowtie-peripheral-b046/tapes/14.bills.json: OK
+./bowtie-peripheral-b046/tapes/14.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/14.lrat: OK
+./bowtie-peripheral-b046/tapes/15.bills.json: OK
+./bowtie-peripheral-b046/tapes/15.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/15.lrat: OK
+./bowtie-peripheral-b046/tapes/16.bills.json: OK
+./bowtie-peripheral-b046/tapes/16.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/16.lrat: OK
+./bowtie-peripheral-b046/tapes/17.bills.json: OK
+./bowtie-peripheral-b046/tapes/17.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/17.lrat: OK
+./bowtie-peripheral-b046/tapes/18.bills.json: OK
+./bowtie-peripheral-b046/tapes/18.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/18.lrat: OK
+./bowtie-peripheral-b046/tapes/19.bills.json: OK
+./bowtie-peripheral-b046/tapes/19.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/19.lrat: OK
+./bowtie-peripheral-b046/tapes/2.bills.json: OK
+./bowtie-peripheral-b046/tapes/2.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/2.lrat: OK
+./bowtie-peripheral-b046/tapes/20.bills.json: OK
+./bowtie-peripheral-b046/tapes/20.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/20.lrat: OK
+./bowtie-peripheral-b046/tapes/21.bills.json: OK
+./bowtie-peripheral-b046/tapes/21.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/21.lrat: OK
+./bowtie-peripheral-b046/tapes/22.bills.json: OK
+./bowtie-peripheral-b046/tapes/22.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/22.lrat: OK
+./bowtie-peripheral-b046/tapes/23.bills.json: OK
+./bowtie-peripheral-b046/tapes/23.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/23.lrat: OK
+./bowtie-peripheral-b046/tapes/24.bills.json: OK
+./bowtie-peripheral-b046/tapes/24.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/24.lrat: OK
+./bowtie-peripheral-b046/tapes/25.bills.json: OK
+./bowtie-peripheral-b046/tapes/25.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/25.lrat: OK
+./bowtie-peripheral-b046/tapes/26.bills.json: OK
+./bowtie-peripheral-b046/tapes/26.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/26.lrat: OK
+./bowtie-peripheral-b046/tapes/27.bills.json: OK
+./bowtie-peripheral-b046/tapes/27.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/27.lrat: OK
+./bowtie-peripheral-b046/tapes/28.bills.json: OK
+./bowtie-peripheral-b046/tapes/28.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/28.lrat: OK
+./bowtie-peripheral-b046/tapes/29.bills.json: OK
+./bowtie-peripheral-b046/tapes/29.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/29.lrat: OK
+./bowtie-peripheral-b046/tapes/3.bills.json: OK
+./bowtie-peripheral-b046/tapes/3.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/3.lrat: OK
+./bowtie-peripheral-b046/tapes/30.bills.json: OK
+./bowtie-peripheral-b046/tapes/30.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/30.lrat: OK
+./bowtie-peripheral-b046/tapes/31.bills.json: OK
+./bowtie-peripheral-b046/tapes/31.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/31.lrat: OK
+./bowtie-peripheral-b046/tapes/32.bills.json: OK
+./bowtie-peripheral-b046/tapes/32.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/32.lrat: OK
+./bowtie-peripheral-b046/tapes/33.bills.json: OK
+./bowtie-peripheral-b046/tapes/33.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/33.lrat: OK
+./bowtie-peripheral-b046/tapes/34.bills.json: OK
+./bowtie-peripheral-b046/tapes/34.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/34.lrat: OK
+./bowtie-peripheral-b046/tapes/35.bills.json: OK
+./bowtie-peripheral-b046/tapes/35.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/35.lrat: OK
+./bowtie-peripheral-b046/tapes/36.bills.json: OK
+./bowtie-peripheral-b046/tapes/36.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/36.lrat: OK
+./bowtie-peripheral-b046/tapes/37.bills.json: OK
+./bowtie-peripheral-b046/tapes/37.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/37.lrat: OK
+./bowtie-peripheral-b046/tapes/38.bills.json: OK
+./bowtie-peripheral-b046/tapes/38.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/38.lrat: OK
+./bowtie-peripheral-b046/tapes/39.bills.json: OK
+./bowtie-peripheral-b046/tapes/39.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/39.lrat: OK
+./bowtie-peripheral-b046/tapes/4.bills.json: OK
+./bowtie-peripheral-b046/tapes/4.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/4.lrat: OK
+./bowtie-peripheral-b046/tapes/40.bills.json: OK
+./bowtie-peripheral-b046/tapes/40.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/40.lrat: OK
+./bowtie-peripheral-b046/tapes/41.bills.json: OK
+./bowtie-peripheral-b046/tapes/41.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/41.lrat: OK
+./bowtie-peripheral-b046/tapes/42.bills.json: OK
+./bowtie-peripheral-b046/tapes/42.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/42.lrat: OK
+./bowtie-peripheral-b046/tapes/43.bills.json: OK
+./bowtie-peripheral-b046/tapes/43.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/43.lrat: OK
+./bowtie-peripheral-b046/tapes/44.bills.json: OK
+./bowtie-peripheral-b046/tapes/44.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/44.lrat: OK
+./bowtie-peripheral-b046/tapes/45.bills.json: OK
+./bowtie-peripheral-b046/tapes/45.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/45.lrat: OK
+./bowtie-peripheral-b046/tapes/46.bills.json: OK
+./bowtie-peripheral-b046/tapes/46.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/46.lrat: OK
+./bowtie-peripheral-b046/tapes/47.bills.json: OK
+./bowtie-peripheral-b046/tapes/47.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/47.lrat: OK
+./bowtie-peripheral-b046/tapes/48.bills.json: OK
+./bowtie-peripheral-b046/tapes/48.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/48.lrat: OK
+./bowtie-peripheral-b046/tapes/49.bills.json: OK
+./bowtie-peripheral-b046/tapes/49.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/49.lrat: OK
+./bowtie-peripheral-b046/tapes/5.bills.json: OK
+./bowtie-peripheral-b046/tapes/5.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/5.lrat: OK
+./bowtie-peripheral-b046/tapes/50.bills.json: OK
+./bowtie-peripheral-b046/tapes/50.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/50.lrat: OK
+./bowtie-peripheral-b046/tapes/51.bills.json: OK
+./bowtie-peripheral-b046/tapes/51.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/51.lrat: OK
+./bowtie-peripheral-b046/tapes/52.bills.json: OK
+./bowtie-peripheral-b046/tapes/52.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/52.lrat: OK
+./bowtie-peripheral-b046/tapes/53.bills.json: OK
+./bowtie-peripheral-b046/tapes/53.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/53.lrat: OK
+./bowtie-peripheral-b046/tapes/54.bills.json: OK
+./bowtie-peripheral-b046/tapes/54.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/54.lrat: OK
+./bowtie-peripheral-b046/tapes/55.bills.json: OK
+./bowtie-peripheral-b046/tapes/55.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/55.lrat: OK
+./bowtie-peripheral-b046/tapes/56.bills.json: OK
+./bowtie-peripheral-b046/tapes/56.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/56.lrat: OK
+./bowtie-peripheral-b046/tapes/57.bills.json: OK
+./bowtie-peripheral-b046/tapes/57.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/57.lrat: OK
+./bowtie-peripheral-b046/tapes/58.bills.json: OK
+./bowtie-peripheral-b046/tapes/58.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/58.lrat: OK
+./bowtie-peripheral-b046/tapes/59.bills.json: OK
+./bowtie-peripheral-b046/tapes/59.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/59.lrat: OK
+./bowtie-peripheral-b046/tapes/6.bills.json: OK
+./bowtie-peripheral-b046/tapes/6.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/6.lrat: OK
+./bowtie-peripheral-b046/tapes/60.bills.json: OK
+./bowtie-peripheral-b046/tapes/60.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/60.lrat: OK
+./bowtie-peripheral-b046/tapes/61.bills.json: OK
+./bowtie-peripheral-b046/tapes/61.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/61.lrat: OK
+./bowtie-peripheral-b046/tapes/62.bills.json: OK
+./bowtie-peripheral-b046/tapes/62.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/62.lrat: OK
+./bowtie-peripheral-b046/tapes/63.bills.json: OK
+./bowtie-peripheral-b046/tapes/63.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/63.lrat: OK
+./bowtie-peripheral-b046/tapes/64.bills.json: OK
+./bowtie-peripheral-b046/tapes/64.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/64.lrat: OK
+./bowtie-peripheral-b046/tapes/65.bills.json: OK
+./bowtie-peripheral-b046/tapes/65.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/65.lrat: OK
+./bowtie-peripheral-b046/tapes/66.bills.json: OK
+./bowtie-peripheral-b046/tapes/66.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/66.lrat: OK
+./bowtie-peripheral-b046/tapes/67.bills.json: OK
+./bowtie-peripheral-b046/tapes/67.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/67.lrat: OK
+./bowtie-peripheral-b046/tapes/68.bills.json: OK
+./bowtie-peripheral-b046/tapes/68.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/68.lrat: OK
+./bowtie-peripheral-b046/tapes/69.bills.json: OK
+./bowtie-peripheral-b046/tapes/69.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/69.lrat: OK
+./bowtie-peripheral-b046/tapes/7.bills.json: OK
+./bowtie-peripheral-b046/tapes/7.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/7.lrat: OK
+./bowtie-peripheral-b046/tapes/70.bills.json: OK
+./bowtie-peripheral-b046/tapes/70.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/70.lrat: OK
+./bowtie-peripheral-b046/tapes/71.bills.json: OK
+./bowtie-peripheral-b046/tapes/71.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/71.lrat: OK
+./bowtie-peripheral-b046/tapes/72.bills.json: OK
+./bowtie-peripheral-b046/tapes/72.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/72.lrat: OK
+./bowtie-peripheral-b046/tapes/73.bills.json: OK
+./bowtie-peripheral-b046/tapes/73.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/73.lrat: OK
+./bowtie-peripheral-b046/tapes/74.bills.json: OK
+./bowtie-peripheral-b046/tapes/74.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/74.lrat: OK
+./bowtie-peripheral-b046/tapes/75.bills.json: OK
+./bowtie-peripheral-b046/tapes/75.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/75.lrat: OK
+./bowtie-peripheral-b046/tapes/76.bills.json: OK
+./bowtie-peripheral-b046/tapes/76.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/76.lrat: OK
+./bowtie-peripheral-b046/tapes/77.bills.json: OK
+./bowtie-peripheral-b046/tapes/77.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/77.lrat: OK
+./bowtie-peripheral-b046/tapes/78.bills.json: OK
+./bowtie-peripheral-b046/tapes/78.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/78.lrat: OK
+./bowtie-peripheral-b046/tapes/79.bills.json: OK
+./bowtie-peripheral-b046/tapes/79.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/79.lrat: OK
+./bowtie-peripheral-b046/tapes/8.bills.json: OK
+./bowtie-peripheral-b046/tapes/8.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/8.lrat: OK
+./bowtie-peripheral-b046/tapes/80.bills.json: OK
+./bowtie-peripheral-b046/tapes/80.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/80.lrat: OK
+./bowtie-peripheral-b046/tapes/81.bills.json: OK
+./bowtie-peripheral-b046/tapes/81.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/81.lrat: OK
+./bowtie-peripheral-b046/tapes/82.bills.json: OK
+./bowtie-peripheral-b046/tapes/82.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/82.lrat: OK
+./bowtie-peripheral-b046/tapes/83.bills.json: OK
+./bowtie-peripheral-b046/tapes/83.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/83.lrat: OK
+./bowtie-peripheral-b046/tapes/84.bills.json: OK
+./bowtie-peripheral-b046/tapes/84.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/84.lrat: OK
+./bowtie-peripheral-b046/tapes/85.bills.json: OK
+./bowtie-peripheral-b046/tapes/85.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/85.lrat: OK
+./bowtie-peripheral-b046/tapes/86.bills.json: OK
+./bowtie-peripheral-b046/tapes/86.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/86.lrat: OK
+./bowtie-peripheral-b046/tapes/87.bills.json: OK
+./bowtie-peripheral-b046/tapes/87.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/87.lrat: OK
+./bowtie-peripheral-b046/tapes/88.bills.json: OK
+./bowtie-peripheral-b046/tapes/88.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/88.lrat: OK
+./bowtie-peripheral-b046/tapes/89.bills.json: OK
+./bowtie-peripheral-b046/tapes/89.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/89.lrat: OK
+./bowtie-peripheral-b046/tapes/9.bills.json: OK
+./bowtie-peripheral-b046/tapes/9.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/9.lrat: OK
+./bowtie-peripheral-b046/tapes/90.bills.json: OK
+./bowtie-peripheral-b046/tapes/90.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/90.lrat: OK
+./bowtie-peripheral-b046/tapes/91.bills.json: OK
+./bowtie-peripheral-b046/tapes/91.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/91.lrat: OK
+./bowtie-peripheral-b046/tapes/92.bills.json: OK
+./bowtie-peripheral-b046/tapes/92.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/92.lrat: OK
+./bowtie-peripheral-b046/tapes/93.bills.json: OK
+./bowtie-peripheral-b046/tapes/93.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/93.lrat: OK
+./bowtie-peripheral-b046/tapes/94.bills.json: OK
+./bowtie-peripheral-b046/tapes/94.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/94.lrat: OK
+./bowtie-peripheral-b046/tapes/95.bills.json: OK
+./bowtie-peripheral-b046/tapes/95.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/95.lrat: OK
+./bowtie-peripheral-b046/tapes/96.bills.json: OK
+./bowtie-peripheral-b046/tapes/96.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/96.lrat: OK
+./bowtie-peripheral-b046/tapes/97.bills.json: OK
+./bowtie-peripheral-b046/tapes/97.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/97.lrat: OK
+./bowtie-peripheral-b046/tapes/98.bills.json: OK
+./bowtie-peripheral-b046/tapes/98.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/98.lrat: OK
+./bowtie-peripheral-b046/tapes/99.bills.json: OK
+./bowtie-peripheral-b046/tapes/99.exact-words.json: OK
+./bowtie-peripheral-b046/tapes/99.lrat: OK
+./replay.sh: OK
+./verify-diamond-tail-join.py: OK
+EXACT 0 0 15 346
+EXACT 1 0 1 221
+EXACT 2 0 3 224
+EXACT 3 0 15 346
+EXACT 4 108 25 419
+EXACT 5 0 3 220
+EXACT 6 0 3 210
+EXACT 7 108 27 416
+EXACT 8 0 3 309
+EXACT 9 0 4 309
+EXACT 10 0 1 303
+EXACT 11 0 1 303
+EXACT 12 0 1 303
+EXACT 13 0 1 221
+EXACT 14 0 1 168
+EXACT 15 0 1 188
+EXACT 16 0 1 303
+EXACT 17 108 2 354
+EXACT 18 108 9 238
+EXACT 19 0 1 184
+EXACT 20 0 3 224
+EXACT 21 0 1 184
+EXACT 22 108 37 416
+EXACT 23 0 4 336
+EXACT 24 0 2 258
+EXACT 25 108 2 359
+EXACT 26 0 1 303
+EXACT 27 0 10 313
+EXACT 28 0 1 184
+EXACT 29 0 1 184
+EXACT 30 101 33 404
+EXACT 31 0 5 337
+EXACT 32 108 26 410
+EXACT 33 0 3 309
+EXACT 34 0 4 202
+EXACT 35 108 5 252
+EXACT 36 0 5 260
+EXACT 37 0 4 202
+EXACT 38 0 1 303
+EXACT 39 108 14 379
+EXACT 40 0 4 333
+EXACT 41 0 1 303
+EXACT 42 104 17 289
+EXACT 43 0 1 224
+EXACT 44 0 4 294
+EXACT 45 0 1 244
+EXACT 46 0 2 329
+EXACT 47 108 1 330
+EXACT 48 0 4 336
+EXACT 49 0 1 305
+EXACT 50 0 1 244
+EXACT 51 72 18 377
+EXACT 52 0 3 307
+EXACT 53 0 5 308
+EXACT 54 0 4 298
+EXACT 55 0 4 309
+EXACT 56 0 1 184
+EXACT 57 0 1 303
+EXACT 58 0 1 303
+EXACT 59 0 1 184
+EXACT 60 92 1 331
+EXACT 61 0 4 335
+EXACT 62 0 5 336
+EXACT 63 0 2 258
+EXACT 64 98 25 416
+EXACT 65 0 7 339
+EXACT 66 0 7 339
+EXACT 67 0 3 266
+EXACT 68 0 2 258
+EXACT 69 108 17 401
+EXACT 70 0 5 336
+EXACT 71 0 4 335
+EXACT 72 0 6 247
+EXACT 73 0 5 262
+EXACT 74 108 1 323
+EXACT 75 0 4 328
+EXACT 76 0 1 301
+EXACT 77 0 1 301
+EXACT 78 0 1 224
+EXACT 79 0 1 244
+EXACT 80 292 80 442
+EXACT 81 108 27 279
+EXACT 82 0 5 332
+EXACT 83 0 6 333
+EXACT 84 0 1 301
+EXACT 85 0 6 331
+EXACT 86 0 1 222
+EXACT 87 108 21 308
+EXACT 88 0 1 244
+EXACT 89 0 4 294
+EXACT 90 108 8 359
+EXACT 91 108 1 324
+EXACT 92 0 6 332
+EXACT 93 0 1 301
+EXACT 94 0 6 331
+EXACT 95 0 1 244
+EXACT 96 0 7 312
+EXACT 97 108 1 323
+EXACT 98 0 3 309
+EXACT 99 0 1 306
+EXACT 100 0 3 309
+EXACT 101 0 1 224
+EXACT 102 0 6 329
+EXACT 103 0 1 244
+EXACT 104 0 1 297
+EXACT 105 0 1 220
+EXACT 106 0 1 297
+EXACT 107 0 6 325
+EXACT 108 0 8 335
+EXACT 109 0 8 314
+EXACT 110 108 8 368
+EXACT 111 0 8 314
+TOTAL 112 2703 696 33191
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-peripheral-b046 196 1393 112 2703 696 33191
+./JOIN.md: OK
+./SOURCE-LICENCES.md: OK
+./bowtie-peripheral-b110/abstract.py: OK
+./bowtie-peripheral-b110/boards.py: OK
+./bowtie-peripheral-b110/eta_discounted_stock_base.py: OK
+./bowtie-peripheral-b110/kernel.py: OK
+./bowtie-peripheral-b110/replay.py: OK
+./bowtie-peripheral-b110/selected.json: OK
+./bowtie-peripheral-b110/setting.py: OK
+./bowtie-peripheral-b110/seven_actual.py: OK
+./bowtie-peripheral-b110/tapes/0.bills.json: OK
+./bowtie-peripheral-b110/tapes/0.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/0.lrat: OK
+./bowtie-peripheral-b110/tapes/1.bills.json: OK
+./bowtie-peripheral-b110/tapes/1.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/1.lrat: OK
+./bowtie-peripheral-b110/tapes/10.bills.json: OK
+./bowtie-peripheral-b110/tapes/10.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/10.lrat: OK
+./bowtie-peripheral-b110/tapes/100.bills.json: OK
+./bowtie-peripheral-b110/tapes/100.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/100.lrat: OK
+./bowtie-peripheral-b110/tapes/101.bills.json: OK
+./bowtie-peripheral-b110/tapes/101.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/101.lrat: OK
+./bowtie-peripheral-b110/tapes/102.bills.json: OK
+./bowtie-peripheral-b110/tapes/102.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/102.lrat: OK
+./bowtie-peripheral-b110/tapes/11.bills.json: OK
+./bowtie-peripheral-b110/tapes/11.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/11.lrat: OK
+./bowtie-peripheral-b110/tapes/12.bills.json: OK
+./bowtie-peripheral-b110/tapes/12.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/12.lrat: OK
+./bowtie-peripheral-b110/tapes/13.bills.json: OK
+./bowtie-peripheral-b110/tapes/13.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/13.lrat: OK
+./bowtie-peripheral-b110/tapes/14.bills.json: OK
+./bowtie-peripheral-b110/tapes/14.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/14.lrat: OK
+./bowtie-peripheral-b110/tapes/15.bills.json: OK
+./bowtie-peripheral-b110/tapes/15.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/15.lrat: OK
+./bowtie-peripheral-b110/tapes/16.bills.json: OK
+./bowtie-peripheral-b110/tapes/16.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/16.lrat: OK
+./bowtie-peripheral-b110/tapes/17.bills.json: OK
+./bowtie-peripheral-b110/tapes/17.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/17.lrat: OK
+./bowtie-peripheral-b110/tapes/18.bills.json: OK
+./bowtie-peripheral-b110/tapes/18.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/18.lrat: OK
+./bowtie-peripheral-b110/tapes/19.bills.json: OK
+./bowtie-peripheral-b110/tapes/19.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/19.lrat: OK
+./bowtie-peripheral-b110/tapes/2.bills.json: OK
+./bowtie-peripheral-b110/tapes/2.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/2.lrat: OK
+./bowtie-peripheral-b110/tapes/20.bills.json: OK
+./bowtie-peripheral-b110/tapes/20.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/20.lrat: OK
+./bowtie-peripheral-b110/tapes/21.bills.json: OK
+./bowtie-peripheral-b110/tapes/21.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/21.lrat: OK
+./bowtie-peripheral-b110/tapes/22.bills.json: OK
+./bowtie-peripheral-b110/tapes/22.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/22.lrat: OK
+./bowtie-peripheral-b110/tapes/23.bills.json: OK
+./bowtie-peripheral-b110/tapes/23.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/23.lrat: OK
+./bowtie-peripheral-b110/tapes/24.bills.json: OK
+./bowtie-peripheral-b110/tapes/24.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/24.lrat: OK
+./bowtie-peripheral-b110/tapes/25.bills.json: OK
+./bowtie-peripheral-b110/tapes/25.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/25.lrat: OK
+./bowtie-peripheral-b110/tapes/26.bills.json: OK
+./bowtie-peripheral-b110/tapes/26.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/26.lrat: OK
+./bowtie-peripheral-b110/tapes/27.bills.json: OK
+./bowtie-peripheral-b110/tapes/27.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/27.lrat: OK
+./bowtie-peripheral-b110/tapes/28.bills.json: OK
+./bowtie-peripheral-b110/tapes/28.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/28.lrat: OK
+./bowtie-peripheral-b110/tapes/29.bills.json: OK
+./bowtie-peripheral-b110/tapes/29.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/29.lrat: OK
+./bowtie-peripheral-b110/tapes/3.bills.json: OK
+./bowtie-peripheral-b110/tapes/3.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/3.lrat: OK
+./bowtie-peripheral-b110/tapes/30.bills.json: OK
+./bowtie-peripheral-b110/tapes/30.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/30.lrat: OK
+./bowtie-peripheral-b110/tapes/31.bills.json: OK
+./bowtie-peripheral-b110/tapes/31.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/31.lrat: OK
+./bowtie-peripheral-b110/tapes/32.bills.json: OK
+./bowtie-peripheral-b110/tapes/32.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/32.lrat: OK
+./bowtie-peripheral-b110/tapes/33.bills.json: OK
+./bowtie-peripheral-b110/tapes/33.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/33.lrat: OK
+./bowtie-peripheral-b110/tapes/34.bills.json: OK
+./bowtie-peripheral-b110/tapes/34.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/34.lrat: OK
+./bowtie-peripheral-b110/tapes/35.bills.json: OK
+./bowtie-peripheral-b110/tapes/35.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/35.lrat: OK
+./bowtie-peripheral-b110/tapes/36.bills.json: OK
+./bowtie-peripheral-b110/tapes/36.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/36.lrat: OK
+./bowtie-peripheral-b110/tapes/37.bills.json: OK
+./bowtie-peripheral-b110/tapes/37.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/37.lrat: OK
+./bowtie-peripheral-b110/tapes/38.bills.json: OK
+./bowtie-peripheral-b110/tapes/38.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/38.lrat: OK
+./bowtie-peripheral-b110/tapes/39.bills.json: OK
+./bowtie-peripheral-b110/tapes/39.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/39.lrat: OK
+./bowtie-peripheral-b110/tapes/4.bills.json: OK
+./bowtie-peripheral-b110/tapes/4.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/4.lrat: OK
+./bowtie-peripheral-b110/tapes/40.bills.json: OK
+./bowtie-peripheral-b110/tapes/40.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/40.lrat: OK
+./bowtie-peripheral-b110/tapes/41.bills.json: OK
+./bowtie-peripheral-b110/tapes/41.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/41.lrat: OK
+./bowtie-peripheral-b110/tapes/42.bills.json: OK
+./bowtie-peripheral-b110/tapes/42.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/42.lrat: OK
+./bowtie-peripheral-b110/tapes/43.bills.json: OK
+./bowtie-peripheral-b110/tapes/43.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/43.lrat: OK
+./bowtie-peripheral-b110/tapes/44.bills.json: OK
+./bowtie-peripheral-b110/tapes/44.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/44.lrat: OK
+./bowtie-peripheral-b110/tapes/45.bills.json: OK
+./bowtie-peripheral-b110/tapes/45.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/45.lrat: OK
+./bowtie-peripheral-b110/tapes/46.bills.json: OK
+./bowtie-peripheral-b110/tapes/46.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/46.lrat: OK
+./bowtie-peripheral-b110/tapes/47.bills.json: OK
+./bowtie-peripheral-b110/tapes/47.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/47.lrat: OK
+./bowtie-peripheral-b110/tapes/48.bills.json: OK
+./bowtie-peripheral-b110/tapes/48.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/48.lrat: OK
+./bowtie-peripheral-b110/tapes/49.bills.json: OK
+./bowtie-peripheral-b110/tapes/49.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/49.lrat: OK
+./bowtie-peripheral-b110/tapes/5.bills.json: OK
+./bowtie-peripheral-b110/tapes/5.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/5.lrat: OK
+./bowtie-peripheral-b110/tapes/50.bills.json: OK
+./bowtie-peripheral-b110/tapes/50.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/50.lrat: OK
+./bowtie-peripheral-b110/tapes/51.bills.json: OK
+./bowtie-peripheral-b110/tapes/51.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/51.lrat: OK
+./bowtie-peripheral-b110/tapes/52.bills.json: OK
+./bowtie-peripheral-b110/tapes/52.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/52.lrat: OK
+./bowtie-peripheral-b110/tapes/53.bills.json: OK
+./bowtie-peripheral-b110/tapes/53.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/53.lrat: OK
+./bowtie-peripheral-b110/tapes/54.bills.json: OK
+./bowtie-peripheral-b110/tapes/54.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/54.lrat: OK
+./bowtie-peripheral-b110/tapes/55.bills.json: OK
+./bowtie-peripheral-b110/tapes/55.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/55.lrat: OK
+./bowtie-peripheral-b110/tapes/56.bills.json: OK
+./bowtie-peripheral-b110/tapes/56.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/56.lrat: OK
+./bowtie-peripheral-b110/tapes/57.bills.json: OK
+./bowtie-peripheral-b110/tapes/57.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/57.lrat: OK
+./bowtie-peripheral-b110/tapes/58.bills.json: OK
+./bowtie-peripheral-b110/tapes/58.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/58.lrat: OK
+./bowtie-peripheral-b110/tapes/59.bills.json: OK
+./bowtie-peripheral-b110/tapes/59.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/59.lrat: OK
+./bowtie-peripheral-b110/tapes/6.bills.json: OK
+./bowtie-peripheral-b110/tapes/6.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/6.lrat: OK
+./bowtie-peripheral-b110/tapes/60.bills.json: OK
+./bowtie-peripheral-b110/tapes/60.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/60.lrat: OK
+./bowtie-peripheral-b110/tapes/61.bills.json: OK
+./bowtie-peripheral-b110/tapes/61.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/61.lrat: OK
+./bowtie-peripheral-b110/tapes/62.bills.json: OK
+./bowtie-peripheral-b110/tapes/62.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/62.lrat: OK
+./bowtie-peripheral-b110/tapes/63.bills.json: OK
+./bowtie-peripheral-b110/tapes/63.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/63.lrat: OK
+./bowtie-peripheral-b110/tapes/64.bills.json: OK
+./bowtie-peripheral-b110/tapes/64.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/64.lrat: OK
+./bowtie-peripheral-b110/tapes/65.bills.json: OK
+./bowtie-peripheral-b110/tapes/65.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/65.lrat: OK
+./bowtie-peripheral-b110/tapes/66.bills.json: OK
+./bowtie-peripheral-b110/tapes/66.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/66.lrat: OK
+./bowtie-peripheral-b110/tapes/67.bills.json: OK
+./bowtie-peripheral-b110/tapes/67.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/67.lrat: OK
+./bowtie-peripheral-b110/tapes/68.bills.json: OK
+./bowtie-peripheral-b110/tapes/68.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/68.lrat: OK
+./bowtie-peripheral-b110/tapes/69.bills.json: OK
+./bowtie-peripheral-b110/tapes/69.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/69.lrat: OK
+./bowtie-peripheral-b110/tapes/7.bills.json: OK
+./bowtie-peripheral-b110/tapes/7.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/7.lrat: OK
+./bowtie-peripheral-b110/tapes/70.bills.json: OK
+./bowtie-peripheral-b110/tapes/70.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/70.lrat: OK
+./bowtie-peripheral-b110/tapes/71.bills.json: OK
+./bowtie-peripheral-b110/tapes/71.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/71.lrat: OK
+./bowtie-peripheral-b110/tapes/72.bills.json: OK
+./bowtie-peripheral-b110/tapes/72.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/72.lrat: OK
+./bowtie-peripheral-b110/tapes/73.bills.json: OK
+./bowtie-peripheral-b110/tapes/73.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/73.lrat: OK
+./bowtie-peripheral-b110/tapes/74.bills.json: OK
+./bowtie-peripheral-b110/tapes/74.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/74.lrat: OK
+./bowtie-peripheral-b110/tapes/75.bills.json: OK
+./bowtie-peripheral-b110/tapes/75.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/75.lrat: OK
+./bowtie-peripheral-b110/tapes/76.bills.json: OK
+./bowtie-peripheral-b110/tapes/76.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/76.lrat: OK
+./bowtie-peripheral-b110/tapes/77.bills.json: OK
+./bowtie-peripheral-b110/tapes/77.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/77.lrat: OK
+./bowtie-peripheral-b110/tapes/78.bills.json: OK
+./bowtie-peripheral-b110/tapes/78.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/78.lrat: OK
+./bowtie-peripheral-b110/tapes/79.bills.json: OK
+./bowtie-peripheral-b110/tapes/79.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/79.lrat: OK
+./bowtie-peripheral-b110/tapes/8.bills.json: OK
+./bowtie-peripheral-b110/tapes/8.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/8.lrat: OK
+./bowtie-peripheral-b110/tapes/80.bills.json: OK
+./bowtie-peripheral-b110/tapes/80.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/80.lrat: OK
+./bowtie-peripheral-b110/tapes/81.bills.json: OK
+./bowtie-peripheral-b110/tapes/81.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/81.lrat: OK
+./bowtie-peripheral-b110/tapes/82.bills.json: OK
+./bowtie-peripheral-b110/tapes/82.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/82.lrat: OK
+./bowtie-peripheral-b110/tapes/83.bills.json: OK
+./bowtie-peripheral-b110/tapes/83.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/83.lrat: OK
+./bowtie-peripheral-b110/tapes/84.bills.json: OK
+./bowtie-peripheral-b110/tapes/84.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/84.lrat: OK
+./bowtie-peripheral-b110/tapes/85.bills.json: OK
+./bowtie-peripheral-b110/tapes/85.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/85.lrat: OK
+./bowtie-peripheral-b110/tapes/86.bills.json: OK
+./bowtie-peripheral-b110/tapes/86.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/86.lrat: OK
+./bowtie-peripheral-b110/tapes/87.bills.json: OK
+./bowtie-peripheral-b110/tapes/87.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/87.lrat: OK
+./bowtie-peripheral-b110/tapes/88.bills.json: OK
+./bowtie-peripheral-b110/tapes/88.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/88.lrat: OK
+./bowtie-peripheral-b110/tapes/89.bills.json: OK
+./bowtie-peripheral-b110/tapes/89.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/89.lrat: OK
+./bowtie-peripheral-b110/tapes/9.bills.json: OK
+./bowtie-peripheral-b110/tapes/9.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/9.lrat: OK
+./bowtie-peripheral-b110/tapes/90.bills.json: OK
+./bowtie-peripheral-b110/tapes/90.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/90.lrat: OK
+./bowtie-peripheral-b110/tapes/91.bills.json: OK
+./bowtie-peripheral-b110/tapes/91.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/91.lrat: OK
+./bowtie-peripheral-b110/tapes/92.bills.json: OK
+./bowtie-peripheral-b110/tapes/92.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/92.lrat: OK
+./bowtie-peripheral-b110/tapes/93.bills.json: OK
+./bowtie-peripheral-b110/tapes/93.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/93.lrat: OK
+./bowtie-peripheral-b110/tapes/94.bills.json: OK
+./bowtie-peripheral-b110/tapes/94.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/94.lrat: OK
+./bowtie-peripheral-b110/tapes/95.bills.json: OK
+./bowtie-peripheral-b110/tapes/95.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/95.lrat: OK
+./bowtie-peripheral-b110/tapes/96.bills.json: OK
+./bowtie-peripheral-b110/tapes/96.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/96.lrat: OK
+./bowtie-peripheral-b110/tapes/97.bills.json: OK
+./bowtie-peripheral-b110/tapes/97.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/97.lrat: OK
+./bowtie-peripheral-b110/tapes/98.bills.json: OK
+./bowtie-peripheral-b110/tapes/98.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/98.lrat: OK
+./bowtie-peripheral-b110/tapes/99.bills.json: OK
+./bowtie-peripheral-b110/tapes/99.exact-words.json: OK
+./bowtie-peripheral-b110/tapes/99.lrat: OK
+./replay.sh: OK
+./verify-diamond-tail-join.py: OK
+EXACT 0 0 1 303
+EXACT 1 0 1 221
+EXACT 2 0 1 188
+EXACT 3 0 1 303
+EXACT 4 108 8 385
+EXACT 5 0 3 220
+EXACT 6 0 3 210
+EXACT 7 108 26 397
+EXACT 8 0 3 309
+EXACT 9 0 4 302
+EXACT 10 0 1 303
+EXACT 11 0 1 303
+EXACT 12 0 1 303
+EXACT 13 0 1 221
+EXACT 14 0 1 188
+EXACT 15 95 59 461
+EXACT 16 200 35 447
+EXACT 17 108 17 272
+EXACT 18 0 3 220
+EXACT 19 0 3 224
+EXACT 20 0 3 210
+EXACT 21 98 31 421
+EXACT 22 0 3 309
+EXACT 23 0 2 258
+EXACT 24 108 2 356
+EXACT 25 0 1 303
+EXACT 26 0 10 313
+EXACT 27 0 1 184
+EXACT 28 0 1 184
+EXACT 29 108 22 396
+EXACT 30 0 5 337
+EXACT 31 0 16 322
+EXACT 32 0 3 309
+EXACT 33 0 1 303
+EXACT 34 106 12 365
+EXACT 35 0 5 333
+EXACT 36 0 1 303
+EXACT 37 108 23 298
+EXACT 38 0 1 224
+EXACT 39 0 4 281
+EXACT 40 0 1 244
+EXACT 41 0 1 303
+EXACT 42 108 18 388
+EXACT 43 0 4 336
+EXACT 44 0 1 305
+EXACT 45 0 1 244
+EXACT 46 101 24 388
+EXACT 47 0 3 307
+EXACT 48 0 5 308
+EXACT 49 0 4 285
+EXACT 50 0 4 302
+EXACT 51 0 1 303
+EXACT 52 0 1 303
+EXACT 53 106 1 333
+EXACT 54 0 4 335
+EXACT 55 0 5 336
+EXACT 56 0 2 258
+EXACT 57 108 27 427
+EXACT 58 0 3 309
+EXACT 59 0 3 309
+EXACT 60 0 3 266
+EXACT 61 0 2 258
+EXACT 62 108 1 329
+EXACT 63 0 5 336
+EXACT 64 0 4 335
+EXACT 65 108 12 387
+EXACT 66 0 5 332
+EXACT 67 0 1 301
+EXACT 68 0 1 301
+EXACT 69 0 1 224
+EXACT 70 0 1 244
+EXACT 71 85 28 336
+EXACT 72 96 29 306
+EXACT 73 0 5 332
+EXACT 74 0 1 302
+EXACT 75 0 1 301
+EXACT 76 0 6 331
+EXACT 77 0 1 222
+EXACT 78 108 28 322
+EXACT 79 0 1 244
+EXACT 80 0 4 281
+EXACT 81 108 8 362
+EXACT 82 106 1 327
+EXACT 83 0 7 347
+EXACT 84 0 1 301
+EXACT 85 0 5 306
+EXACT 86 0 1 244
+EXACT 87 0 7 312
+EXACT 88 104 1 327
+EXACT 89 0 4 336
+EXACT 90 0 1 306
+EXACT 91 0 3 309
+EXACT 92 0 1 224
+EXACT 93 0 1 298
+EXACT 94 0 1 244
+EXACT 95 0 1 297
+EXACT 96 0 1 220
+EXACT 97 0 1 297
+EXACT 98 0 5 302
+EXACT 99 0 9 337
+EXACT 100 0 7 312
+EXACT 101 86 10 359
+EXACT 102 0 9 336
+TOTAL 103 2479 658 31105
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-peripheral-b110 222 1547 103 2479 658 31105
+./JOIN.md: OK
+./SOURCE-LICENCES.md: OK
+./bowtie-peripheral-b113/abstract.py: OK
+./bowtie-peripheral-b113/boards.py: OK
+./bowtie-peripheral-b113/eta_discounted_stock_base.py: OK
+./bowtie-peripheral-b113/kernel.py: OK
+./bowtie-peripheral-b113/replay.py: OK
+./bowtie-peripheral-b113/selected.json: OK
+./bowtie-peripheral-b113/setting.py: OK
+./bowtie-peripheral-b113/seven_actual.py: OK
+./bowtie-peripheral-b113/tapes/0.bills.json: OK
+./bowtie-peripheral-b113/tapes/0.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/0.lrat: OK
+./bowtie-peripheral-b113/tapes/1.bills.json: OK
+./bowtie-peripheral-b113/tapes/1.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/1.lrat: OK
+./bowtie-peripheral-b113/tapes/10.bills.json: OK
+./bowtie-peripheral-b113/tapes/10.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/10.lrat: OK
+./bowtie-peripheral-b113/tapes/100.bills.json: OK
+./bowtie-peripheral-b113/tapes/100.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/100.lrat: OK
+./bowtie-peripheral-b113/tapes/101.bills.json: OK
+./bowtie-peripheral-b113/tapes/101.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/101.lrat: OK
+./bowtie-peripheral-b113/tapes/102.bills.json: OK
+./bowtie-peripheral-b113/tapes/102.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/102.lrat: OK
+./bowtie-peripheral-b113/tapes/103.bills.json: OK
+./bowtie-peripheral-b113/tapes/103.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/103.lrat: OK
+./bowtie-peripheral-b113/tapes/104.bills.json: OK
+./bowtie-peripheral-b113/tapes/104.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/104.lrat: OK
+./bowtie-peripheral-b113/tapes/105.bills.json: OK
+./bowtie-peripheral-b113/tapes/105.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/105.lrat: OK
+./bowtie-peripheral-b113/tapes/106.bills.json: OK
+./bowtie-peripheral-b113/tapes/106.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/106.lrat: OK
+./bowtie-peripheral-b113/tapes/107.bills.json: OK
+./bowtie-peripheral-b113/tapes/107.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/107.lrat: OK
+./bowtie-peripheral-b113/tapes/108.bills.json: OK
+./bowtie-peripheral-b113/tapes/108.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/108.lrat: OK
+./bowtie-peripheral-b113/tapes/109.bills.json: OK
+./bowtie-peripheral-b113/tapes/109.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/109.lrat: OK
+./bowtie-peripheral-b113/tapes/11.bills.json: OK
+./bowtie-peripheral-b113/tapes/11.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/11.lrat: OK
+./bowtie-peripheral-b113/tapes/110.bills.json: OK
+./bowtie-peripheral-b113/tapes/110.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/110.lrat: OK
+./bowtie-peripheral-b113/tapes/111.bills.json: OK
+./bowtie-peripheral-b113/tapes/111.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/111.lrat: OK
+./bowtie-peripheral-b113/tapes/112.bills.json: OK
+./bowtie-peripheral-b113/tapes/112.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/112.lrat: OK
+./bowtie-peripheral-b113/tapes/113.bills.json: OK
+./bowtie-peripheral-b113/tapes/113.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/113.lrat: OK
+./bowtie-peripheral-b113/tapes/114.bills.json: OK
+./bowtie-peripheral-b113/tapes/114.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/114.lrat: OK
+./bowtie-peripheral-b113/tapes/115.bills.json: OK
+./bowtie-peripheral-b113/tapes/115.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/115.lrat: OK
+./bowtie-peripheral-b113/tapes/116.bills.json: OK
+./bowtie-peripheral-b113/tapes/116.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/116.lrat: OK
+./bowtie-peripheral-b113/tapes/117.bills.json: OK
+./bowtie-peripheral-b113/tapes/117.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/117.lrat: OK
+./bowtie-peripheral-b113/tapes/118.bills.json: OK
+./bowtie-peripheral-b113/tapes/118.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/118.lrat: OK
+./bowtie-peripheral-b113/tapes/12.bills.json: OK
+./bowtie-peripheral-b113/tapes/12.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/12.lrat: OK
+./bowtie-peripheral-b113/tapes/13.bills.json: OK
+./bowtie-peripheral-b113/tapes/13.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/13.lrat: OK
+./bowtie-peripheral-b113/tapes/14.bills.json: OK
+./bowtie-peripheral-b113/tapes/14.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/14.lrat: OK
+./bowtie-peripheral-b113/tapes/15.bills.json: OK
+./bowtie-peripheral-b113/tapes/15.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/15.lrat: OK
+./bowtie-peripheral-b113/tapes/16.bills.json: OK
+./bowtie-peripheral-b113/tapes/16.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/16.lrat: OK
+./bowtie-peripheral-b113/tapes/17.bills.json: OK
+./bowtie-peripheral-b113/tapes/17.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/17.lrat: OK
+./bowtie-peripheral-b113/tapes/18.bills.json: OK
+./bowtie-peripheral-b113/tapes/18.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/18.lrat: OK
+./bowtie-peripheral-b113/tapes/19.bills.json: OK
+./bowtie-peripheral-b113/tapes/19.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/19.lrat: OK
+./bowtie-peripheral-b113/tapes/2.bills.json: OK
+./bowtie-peripheral-b113/tapes/2.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/2.lrat: OK
+./bowtie-peripheral-b113/tapes/20.bills.json: OK
+./bowtie-peripheral-b113/tapes/20.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/20.lrat: OK
+./bowtie-peripheral-b113/tapes/21.bills.json: OK
+./bowtie-peripheral-b113/tapes/21.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/21.lrat: OK
+./bowtie-peripheral-b113/tapes/22.bills.json: OK
+./bowtie-peripheral-b113/tapes/22.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/22.lrat: OK
+./bowtie-peripheral-b113/tapes/23.bills.json: OK
+./bowtie-peripheral-b113/tapes/23.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/23.lrat: OK
+./bowtie-peripheral-b113/tapes/24.bills.json: OK
+./bowtie-peripheral-b113/tapes/24.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/24.lrat: OK
+./bowtie-peripheral-b113/tapes/25.bills.json: OK
+./bowtie-peripheral-b113/tapes/25.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/25.lrat: OK
+./bowtie-peripheral-b113/tapes/26.bills.json: OK
+./bowtie-peripheral-b113/tapes/26.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/26.lrat: OK
+./bowtie-peripheral-b113/tapes/27.bills.json: OK
+./bowtie-peripheral-b113/tapes/27.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/27.lrat: OK
+./bowtie-peripheral-b113/tapes/28.bills.json: OK
+./bowtie-peripheral-b113/tapes/28.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/28.lrat: OK
+./bowtie-peripheral-b113/tapes/29.bills.json: OK
+./bowtie-peripheral-b113/tapes/29.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/29.lrat: OK
+./bowtie-peripheral-b113/tapes/3.bills.json: OK
+./bowtie-peripheral-b113/tapes/3.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/3.lrat: OK
+./bowtie-peripheral-b113/tapes/30.bills.json: OK
+./bowtie-peripheral-b113/tapes/30.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/30.lrat: OK
+./bowtie-peripheral-b113/tapes/31.bills.json: OK
+./bowtie-peripheral-b113/tapes/31.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/31.lrat: OK
+./bowtie-peripheral-b113/tapes/32.bills.json: OK
+./bowtie-peripheral-b113/tapes/32.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/32.lrat: OK
+./bowtie-peripheral-b113/tapes/33.bills.json: OK
+./bowtie-peripheral-b113/tapes/33.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/33.lrat: OK
+./bowtie-peripheral-b113/tapes/34.bills.json: OK
+./bowtie-peripheral-b113/tapes/34.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/34.lrat: OK
+./bowtie-peripheral-b113/tapes/35.bills.json: OK
+./bowtie-peripheral-b113/tapes/35.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/35.lrat: OK
+./bowtie-peripheral-b113/tapes/36.bills.json: OK
+./bowtie-peripheral-b113/tapes/36.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/36.lrat: OK
+./bowtie-peripheral-b113/tapes/37.bills.json: OK
+./bowtie-peripheral-b113/tapes/37.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/37.lrat: OK
+./bowtie-peripheral-b113/tapes/38.bills.json: OK
+./bowtie-peripheral-b113/tapes/38.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/38.lrat: OK
+./bowtie-peripheral-b113/tapes/39.bills.json: OK
+./bowtie-peripheral-b113/tapes/39.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/39.lrat: OK
+./bowtie-peripheral-b113/tapes/4.bills.json: OK
+./bowtie-peripheral-b113/tapes/4.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/4.lrat: OK
+./bowtie-peripheral-b113/tapes/40.bills.json: OK
+./bowtie-peripheral-b113/tapes/40.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/40.lrat: OK
+./bowtie-peripheral-b113/tapes/41.bills.json: OK
+./bowtie-peripheral-b113/tapes/41.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/41.lrat: OK
+./bowtie-peripheral-b113/tapes/42.bills.json: OK
+./bowtie-peripheral-b113/tapes/42.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/42.lrat: OK
+./bowtie-peripheral-b113/tapes/43.bills.json: OK
+./bowtie-peripheral-b113/tapes/43.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/43.lrat: OK
+./bowtie-peripheral-b113/tapes/44.bills.json: OK
+./bowtie-peripheral-b113/tapes/44.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/44.lrat: OK
+./bowtie-peripheral-b113/tapes/45.bills.json: OK
+./bowtie-peripheral-b113/tapes/45.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/45.lrat: OK
+./bowtie-peripheral-b113/tapes/46.bills.json: OK
+./bowtie-peripheral-b113/tapes/46.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/46.lrat: OK
+./bowtie-peripheral-b113/tapes/47.bills.json: OK
+./bowtie-peripheral-b113/tapes/47.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/47.lrat: OK
+./bowtie-peripheral-b113/tapes/48.bills.json: OK
+./bowtie-peripheral-b113/tapes/48.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/48.lrat: OK
+./bowtie-peripheral-b113/tapes/49.bills.json: OK
+./bowtie-peripheral-b113/tapes/49.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/49.lrat: OK
+./bowtie-peripheral-b113/tapes/5.bills.json: OK
+./bowtie-peripheral-b113/tapes/5.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/5.lrat: OK
+./bowtie-peripheral-b113/tapes/50.bills.json: OK
+./bowtie-peripheral-b113/tapes/50.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/50.lrat: OK
+./bowtie-peripheral-b113/tapes/51.bills.json: OK
+./bowtie-peripheral-b113/tapes/51.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/51.lrat: OK
+./bowtie-peripheral-b113/tapes/52.bills.json: OK
+./bowtie-peripheral-b113/tapes/52.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/52.lrat: OK
+./bowtie-peripheral-b113/tapes/53.bills.json: OK
+./bowtie-peripheral-b113/tapes/53.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/53.lrat: OK
+./bowtie-peripheral-b113/tapes/54.bills.json: OK
+./bowtie-peripheral-b113/tapes/54.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/54.lrat: OK
+./bowtie-peripheral-b113/tapes/55.bills.json: OK
+./bowtie-peripheral-b113/tapes/55.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/55.lrat: OK
+./bowtie-peripheral-b113/tapes/56.bills.json: OK
+./bowtie-peripheral-b113/tapes/56.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/56.lrat: OK
+./bowtie-peripheral-b113/tapes/57.bills.json: OK
+./bowtie-peripheral-b113/tapes/57.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/57.lrat: OK
+./bowtie-peripheral-b113/tapes/58.bills.json: OK
+./bowtie-peripheral-b113/tapes/58.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/58.lrat: OK
+./bowtie-peripheral-b113/tapes/59.bills.json: OK
+./bowtie-peripheral-b113/tapes/59.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/59.lrat: OK
+./bowtie-peripheral-b113/tapes/6.bills.json: OK
+./bowtie-peripheral-b113/tapes/6.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/6.lrat: OK
+./bowtie-peripheral-b113/tapes/60.bills.json: OK
+./bowtie-peripheral-b113/tapes/60.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/60.lrat: OK
+./bowtie-peripheral-b113/tapes/61.bills.json: OK
+./bowtie-peripheral-b113/tapes/61.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/61.lrat: OK
+./bowtie-peripheral-b113/tapes/62.bills.json: OK
+./bowtie-peripheral-b113/tapes/62.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/62.lrat: OK
+./bowtie-peripheral-b113/tapes/63.bills.json: OK
+./bowtie-peripheral-b113/tapes/63.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/63.lrat: OK
+./bowtie-peripheral-b113/tapes/64.bills.json: OK
+./bowtie-peripheral-b113/tapes/64.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/64.lrat: OK
+./bowtie-peripheral-b113/tapes/65.bills.json: OK
+./bowtie-peripheral-b113/tapes/65.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/65.lrat: OK
+./bowtie-peripheral-b113/tapes/66.bills.json: OK
+./bowtie-peripheral-b113/tapes/66.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/66.lrat: OK
+./bowtie-peripheral-b113/tapes/67.bills.json: OK
+./bowtie-peripheral-b113/tapes/67.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/67.lrat: OK
+./bowtie-peripheral-b113/tapes/68.bills.json: OK
+./bowtie-peripheral-b113/tapes/68.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/68.lrat: OK
+./bowtie-peripheral-b113/tapes/69.bills.json: OK
+./bowtie-peripheral-b113/tapes/69.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/69.lrat: OK
+./bowtie-peripheral-b113/tapes/7.bills.json: OK
+./bowtie-peripheral-b113/tapes/7.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/7.lrat: OK
+./bowtie-peripheral-b113/tapes/70.bills.json: OK
+./bowtie-peripheral-b113/tapes/70.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/70.lrat: OK
+./bowtie-peripheral-b113/tapes/71.bills.json: OK
+./bowtie-peripheral-b113/tapes/71.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/71.lrat: OK
+./bowtie-peripheral-b113/tapes/72.bills.json: OK
+./bowtie-peripheral-b113/tapes/72.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/72.lrat: OK
+./bowtie-peripheral-b113/tapes/73.bills.json: OK
+./bowtie-peripheral-b113/tapes/73.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/73.lrat: OK
+./bowtie-peripheral-b113/tapes/74.bills.json: OK
+./bowtie-peripheral-b113/tapes/74.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/74.lrat: OK
+./bowtie-peripheral-b113/tapes/75.bills.json: OK
+./bowtie-peripheral-b113/tapes/75.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/75.lrat: OK
+./bowtie-peripheral-b113/tapes/76.bills.json: OK
+./bowtie-peripheral-b113/tapes/76.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/76.lrat: OK
+./bowtie-peripheral-b113/tapes/77.bills.json: OK
+./bowtie-peripheral-b113/tapes/77.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/77.lrat: OK
+./bowtie-peripheral-b113/tapes/78.bills.json: OK
+./bowtie-peripheral-b113/tapes/78.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/78.lrat: OK
+./bowtie-peripheral-b113/tapes/79.bills.json: OK
+./bowtie-peripheral-b113/tapes/79.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/79.lrat: OK
+./bowtie-peripheral-b113/tapes/8.bills.json: OK
+./bowtie-peripheral-b113/tapes/8.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/8.lrat: OK
+./bowtie-peripheral-b113/tapes/80.bills.json: OK
+./bowtie-peripheral-b113/tapes/80.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/80.lrat: OK
+./bowtie-peripheral-b113/tapes/81.bills.json: OK
+./bowtie-peripheral-b113/tapes/81.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/81.lrat: OK
+./bowtie-peripheral-b113/tapes/82.bills.json: OK
+./bowtie-peripheral-b113/tapes/82.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/82.lrat: OK
+./bowtie-peripheral-b113/tapes/83.bills.json: OK
+./bowtie-peripheral-b113/tapes/83.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/83.lrat: OK
+./bowtie-peripheral-b113/tapes/84.bills.json: OK
+./bowtie-peripheral-b113/tapes/84.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/84.lrat: OK
+./bowtie-peripheral-b113/tapes/85.bills.json: OK
+./bowtie-peripheral-b113/tapes/85.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/85.lrat: OK
+./bowtie-peripheral-b113/tapes/86.bills.json: OK
+./bowtie-peripheral-b113/tapes/86.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/86.lrat: OK
+./bowtie-peripheral-b113/tapes/87.bills.json: OK
+./bowtie-peripheral-b113/tapes/87.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/87.lrat: OK
+./bowtie-peripheral-b113/tapes/88.bills.json: OK
+./bowtie-peripheral-b113/tapes/88.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/88.lrat: OK
+./bowtie-peripheral-b113/tapes/89.bills.json: OK
+./bowtie-peripheral-b113/tapes/89.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/89.lrat: OK
+./bowtie-peripheral-b113/tapes/9.bills.json: OK
+./bowtie-peripheral-b113/tapes/9.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/9.lrat: OK
+./bowtie-peripheral-b113/tapes/90.bills.json: OK
+./bowtie-peripheral-b113/tapes/90.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/90.lrat: OK
+./bowtie-peripheral-b113/tapes/91.bills.json: OK
+./bowtie-peripheral-b113/tapes/91.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/91.lrat: OK
+./bowtie-peripheral-b113/tapes/92.bills.json: OK
+./bowtie-peripheral-b113/tapes/92.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/92.lrat: OK
+./bowtie-peripheral-b113/tapes/93.bills.json: OK
+./bowtie-peripheral-b113/tapes/93.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/93.lrat: OK
+./bowtie-peripheral-b113/tapes/94.bills.json: OK
+./bowtie-peripheral-b113/tapes/94.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/94.lrat: OK
+./bowtie-peripheral-b113/tapes/95.bills.json: OK
+./bowtie-peripheral-b113/tapes/95.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/95.lrat: OK
+./bowtie-peripheral-b113/tapes/96.bills.json: OK
+./bowtie-peripheral-b113/tapes/96.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/96.lrat: OK
+./bowtie-peripheral-b113/tapes/97.bills.json: OK
+./bowtie-peripheral-b113/tapes/97.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/97.lrat: OK
+./bowtie-peripheral-b113/tapes/98.bills.json: OK
+./bowtie-peripheral-b113/tapes/98.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/98.lrat: OK
+./bowtie-peripheral-b113/tapes/99.bills.json: OK
+./bowtie-peripheral-b113/tapes/99.exact-words.json: OK
+./bowtie-peripheral-b113/tapes/99.lrat: OK
+./replay.sh: OK
+./verify-diamond-tail-join.py: OK
+EXACT 0 0 1 241
+EXACT 1 108 1 272
+EXACT 2 0 22 270
+EXACT 3 0 1 194
+EXACT 4 0 1 194
+EXACT 5 0 1 241
+EXACT 6 0 1 241
+EXACT 7 0 1 241
+EXACT 8 0 1 207
+EXACT 9 0 1 207
+EXACT 10 0 1 207
+EXACT 11 0 1 146
+EXACT 12 0 1 186
+EXACT 13 0 1 186
+EXACT 14 0 1 186
+EXACT 15 108 21 325
+EXACT 16 0 4 280
+EXACT 17 108 29 343
+EXACT 18 0 6 288
+EXACT 19 0 25 284
+EXACT 20 0 3 218
+EXACT 21 0 3 242
+EXACT 22 108 19 282
+EXACT 23 0 4 273
+EXACT 24 108 36 366
+EXACT 25 0 6 288
+EXACT 26 0 3 218
+EXACT 27 0 3 248
+EXACT 28 108 18 338
+EXACT 29 0 3 240
+EXACT 30 0 4 257
+EXACT 31 108 3 210
+EXACT 32 108 2 303
+EXACT 33 0 10 251
+EXACT 34 0 1 241
+EXACT 35 108 17 303
+EXACT 36 0 3 178
+EXACT 37 0 1 194
+EXACT 38 0 1 194
+EXACT 39 108 24 338
+EXACT 40 0 3 247
+EXACT 41 107 28 345
+EXACT 42 0 5 280
+EXACT 43 0 1 194
+EXACT 44 0 1 241
+EXACT 45 0 1 241
+EXACT 46 0 1 207
+EXACT 47 0 1 194
+EXACT 48 105 7 276
+EXACT 49 0 5 276
+EXACT 50 89 1 265
+EXACT 51 0 1 196
+EXACT 52 102 6 284
+EXACT 53 0 1 216
+EXACT 54 0 5 289
+EXACT 55 108 1 268
+EXACT 56 0 4 279
+EXACT 57 0 5 279
+EXACT 58 108 11 305
+EXACT 59 0 6 257
+EXACT 60 0 6 288
+EXACT 61 88 62 312
+EXACT 62 0 3 242
+EXACT 63 178 170 529
+EXACT 64 0 13 301
+EXACT 65 0 1 196
+EXACT 66 108 4 273
+EXACT 67 0 8 261
+EXACT 68 0 1 216
+EXACT 69 0 4 248
+EXACT 70 0 4 228
+EXACT 71 0 2 273
+EXACT 72 0 9 293
+EXACT 73 197 21 323
+EXACT 74 0 5 246
+EXACT 75 106 7 287
+EXACT 76 0 7 284
+EXACT 77 0 5 280
+EXACT 78 292 47 391
+EXACT 79 0 5 272
+EXACT 80 0 1 235
+EXACT 81 0 8 274
+EXACT 82 0 1 196
+EXACT 83 0 1 216
+EXACT 84 0 17 330
+EXACT 85 200 19 300
+EXACT 86 108 5 306
+EXACT 87 0 5 276
+EXACT 88 0 5 246
+EXACT 89 0 1 241
+EXACT 90 0 1 196
+EXACT 91 0 1 216
+EXACT 92 0 5 249
+EXACT 93 0 1 216
+EXACT 94 84 8 275
+EXACT 95 200 33 321
+EXACT 96 0 1 196
+EXACT 97 0 11 314
+EXACT 98 0 1 216
+EXACT 99 0 7 250
+EXACT 100 108 50 343
+EXACT 101 0 4 248
+EXACT 102 108 5 306
+EXACT 103 0 6 278
+EXACT 104 0 1 241
+EXACT 105 0 7 250
+EXACT 106 0 1 235
+EXACT 107 0 1 216
+EXACT 108 0 1 196
+EXACT 109 0 17 284
+EXACT 110 0 1 216
+EXACT 111 0 8 274
+EXACT 112 0 1 235
+EXACT 113 0 8 254
+EXACT 114 0 8 261
+EXACT 115 108 8 311
+EXACT 116 0 11 260
+EXACT 117 0 8 252
+EXACT 118 0 7 250
+TOTAL 119 3584 1048 30782
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-peripheral-b113 226 1838 119 3584 1048 30782
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-peripheral-b110 222 1547 103 2479 658 31105
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-peripheral-b046 196 1393 112 2703 696 33191
+SEVEN ORIGINAL PHYSICAL JOIN bowtie-peripheral-b113 226 1838 119 3584 1048 30782
+WHOLE SEVEN ORIGINAL BOWTIE PERIPHERAL 644 4778 334 8766 2402 95078

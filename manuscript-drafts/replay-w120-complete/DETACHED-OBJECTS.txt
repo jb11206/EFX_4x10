@@ -1,0 +1,11 @@
+ca65b8aac8ff2bd44f33c138d5dc80c96013d2d8  EIGHT-INDEPENDENT-REFEREES.log
+917a19880f15f269ce7cc6e2170a1bfcdafc1074  INLET.md
+c50921f148dc36be1121e2aa0106ac2d1cf8332d  POSITIVE-AND-SIX-PRICE-LANES.log
+506f57fa571497fcd2bb09abdac44c76375a0e51  README.md
+2ea49c9680f320bcf006337008c64540afa4b19c  RECEIPT.md
+bac0f98722f4b2c5b4d9f4b0a06b5f9da1b12ffc  VERIFIED-REPLAY.log
+af242ea056ecfa2e08d2740db0a4cfdfb0cb72f2  W120-original-reader.tar.xz.part00
+7a5330d9ffd970a53ad2c8a03f447fdac87c4043  W120-original-reader.tar.xz.part01
+0afb09649949c2292915df6697d3ec44fb846696  W120-original-reader.tar.xz.part02
+4082dd6abe3f2f1413738869850a37937f7e8cf5  W120-original-reader.tar.xz.part03
+955b1480efdeebbce3a569815e280d14108e872d  replay.py

@@ -1,0 +1,23 @@
+START geometry
+ORIG WHOLE GRAPH HEADING JOIN 1d6384aa334978312cfea1a48ce1772982fd21a1cc62b7b79c5fb1a952e1e2be
+START h6-w63
+FRESH WHOLE ORIGINAL H6 W63 all 101 Counter({'actual raw original board': 71, 'actual central co-paid quiet seven': 30}) 71 [10837, 4141, 6058, 196819] 4e8f1fa17d8b7b2c54116f895f7c74585973041ddf4c06c7a103b2cf71731abc
+START h5-w55
+FRESH WHOLE H5 W55 ORIGINAL all 76 Counter({'actual raw original board': 57, 'actual central co-paid quiet seven': 19}) 57 [10450, 4637, 6730, 209630] cb1191f2ef24cfd10cd56622e132a54171e41e71e10bfa26bb5eccbeb9b5b1d6
+START h5-w31
+COLD ORIGINAL H5 W31 WHOLE ROLE all 236 Counter({'actual physical W31 original source': 174, 'actual co-paid central 01': 46, 'adaptive quiet bank': 16}) 174 [23683, 8896, 13342, 436144] eec03166de1994f98f8512534b775b8a32703e24a73ea19154569d764676389e
+START h4-w23
+COLD ORIGINAL H4 W23 WHOLE ROLE all 314 Counter({'actual physical W23 original source': 147, 'private-bank actual ETA strict atom rank': 121, 'actual central co-paid quiet seven': 46}) 147 [31710, 18427, 25913, 793738] 76cca0adaa39cb1c467fea41cfdaef370b830f87833defa405ff2921c59947ee
+START h4-w15
+COLD ORIGINAL H4 W15 WHOLE ROLE all 185 Counter({'actual physical W15 original source': 128, 'actual central co-paid quiet seven': 30, 'adaptive quiet bank': 27}) 128 [16471, 6569, 10153, 317270] 2542a80452c0a059ec83963ffa1e71b2ecdd620a74f962ab9f9214193ba30466
+START h4-w27
+COLD ORIGINAL H4 W27 WHOLE ROLE all 290 Counter({'actual physical W27 original source': 203, 'actual central co-paid quiet seven': 46, 'adaptive quiet bank': 41}) 203 [32799, 16509, 23941, 751195] 53a1e0aa16147637cd55f61afbc27ba3f50b60a1b5a5dbec84496c6e1a02b57e
+START h3-triangle
+FRESH ADJACENT 2-COMMON TRIANGLE-ONLY 4 54 181 24 [0, 158, 267, 7350] 7456308df6558eca40057c11e962798ad9107e361fe74fbbecf6449bdc058ee5
+START h3-mix-w3
+FRESH TRIANGLE WITH REAL STAR 3 72 Counter({'needing literal source': 63, 'old continuing fails true mark cap': 9}) 63 [16664, 8398, 11213, 371217] c8b471ad78df239347b62451ef642a4a3ae7644135ec494d991cb89ac30bf7e3
+START h3-mix-w4
+FRESH TRIANGLE WITH REAL STAR 4 124 Counter({'needing literal source': 72, 'old continuing fails true mark cap': 25, 'old central bank leaves actual pairquiet seven': 20, 'all literal appended heads cold in true caps': 7}) 72 [16190, 9008, 11576, 390000] c8662658a2f4ed08729e63d35e8a4249d3d3f263f96a3952826509cbb0cd0685
+START h3-mix-w5
+FRESH TRIANGLE WITH REAL STAR 5 12 Counter({'needing literal source': 9, 'all literal appended heads cold in true caps': 3}) 9 [2975, 2958, 4021, 127660] 69417416529da83dee7bbb3c87130f28b90275085c3ce52e36882770e3f61929
+START h3-w7-w3

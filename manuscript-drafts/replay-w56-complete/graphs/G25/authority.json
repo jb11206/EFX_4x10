@@ -1,0 +1,22 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Connected tail",
+  "id": "G25",
+  "mathematical_archive_sha256": "c4259d496ba3107dc0fdb289a85e6ecaa3820b397b2e8b6fc81f2c8c80bc3353",
+  "members_scanned_recursively": 233,
+  "original_upstream_archive_sha256": "95897f7991de0cdf30b6178a2cda2d97eceeb6671ec7f1ea67e7233f0995994b",
+  "parts": [
+    {
+      "bytes": 1215297,
+      "file": "part-000",
+      "sha256": "c4259d496ba3107dc0fdb289a85e6ecaa3820b397b2e8b6fc81f2c8c80bc3353"
+    }
+  ],
+  "physical_key": "02 14 15 23 34 35 45",
+  "stdout_sha256": "17598a08613bbde64e1a7edb711088d39b5a6a7b7f955ac24f41864675df07d3"
+}

@@ -1,0 +1,1 @@
+PASS: 20349 fixed-cover graphs; 279036 positive and 36 zero crossing orientations; three invalid admissions rejected.

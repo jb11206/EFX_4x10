@@ -1,0 +1,21 @@
+# W36: a single clean reader for the actual five-pair complement
+
+From the root of the release input tree, run:
+
+    python3 -IBS manuscript-drafts/replay-w36-complete/replay-w36.py /path/to/a/new-w36-work-directory 2
+
+Use an existing parent and a **new** work directory outside the checkout. Python 3.12+ on Linux, GNU core archive/hash utilities, bash and POSIX sh are required; no solver, network or Lean is used. The final argument can be 1–4. Do not omit any pinned input because an older file has a similar name. No previously generated output should be supplied or copied into the work directory. The input checkout can be read-only. `results/W36/summary.json` must have SHA256 `27e23bd5e86ab45fe77e8ba42f8cf64709ea315c64b48271c0d215fd927c0399`. Every stage also writes fresh logs and physical-key or shape receipts. The entry point restores the large shared archive bank from checked inputs; four geometry archives are separately authenticated citation-normalised editions.
+
+## Exact result and ownership
+
+At the actual positive subset-generic common-strict-favourite W36 inlet, with no complete EFX/no genuine four-funded partial and the W3 designated attained source, five original paid-pair keys imply at least one of the **actual** numbered predicates W13–W35. W2 licences the four-funded exit to the original question. Equivalently the assigned W36 complement is impossible. This is not a proof of any of those other worksheets, not the unrestricted 4×10 theorem and not Lean verification. The standing mathematical inlets, finite secondary choices and real normalisation/descent must be supplied by the outside global proof. Scope is for the physical room owners and every literal deletion; counting source keys is not counting owner maps.
+
+* At exactly two active rows the true 80 canonical assignments split as 51 assigned to W13–25 and 29 handled by W36. Of the 29, 14 have written hand exits, and 15 tie to the correct numerically checked H5, square, fork and balanced authorities.
+* At three/four active rows, the actual selected star exits at its full author, or falls into the chosen-witness W26–31 predicates. No different W is substituted on another row's source. For the remaining non-diamond graph geometries use the eleven actual physical price suites, source-free five-cycle and three-component hand exits, and the true common-payer exit for unmatched books. Same-centre’s exceptional marker crossings consume the direct H4/15/19 card and actual G06/G21 at their own inlets, not the optional G03/G18. Split-leaves’ independent roster tests 1,061 original keys and 41,676 labelled supports.
+* In the diamond the original assignment has 2,411 keys. W36 owns 2,218 matched + two unmatched. Among the matched, its no-full all-ready books are 577 historical + 631 additional; no-full uniquely indispensable books comprise 7 + 330; among the 673 other matched keys, 627 are full payer with all other rows ready and 46 are doubly indispensable (30+14+2). Frozen W32/33 own 123 no-full all-ready keys (14 three-active, 109 four-active); W34/35 own the different 68 uniquely indispensable keys (34+34). The two unmatched keys (0,1,1,31) and (1,1,1,31) use the direct common-payer/fixed-bank proof. Exact key lists remain in checkout baseline and are physically compared against regenerated outputs.
+* Read `01-funded-receipts-extension/pro-prompts/pro-prompt-036/PROOF.md`, its hand workings, the two-active and double-indispensable readmes, and the restored marked-exchange and geometry scope notes alongside these finite replays. The old missing wider-C atlas is **not** credited; original-price exchange at its genuine nominated source bypasses it.
+
+`required-existing.json` pins every already-existing reader input at its original checkout path. The adjacent `replay-w36-geometry` directory is the one shared immutable price bank. This script never uses past result JSON files from the research repository, a checkout outside this release, GitHub Actions, or a running proof assistant.
+
+
+The selected matched-diamond, actual native-payer and marked-exchange route replaces historical producer claims. See the source guide in the local reading tree. No whole-W36 native clean run of this derived edition is recorded by this package.

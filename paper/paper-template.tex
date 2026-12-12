@@ -1,0 +1,34 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,array}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue!40!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{2}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\hypersetup{pdftitle={$title$},pdfauthor={$author$}}
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{24mm}
+{\LARGE\bfseries $title$\par}
+\vspace{13mm}
+{\large $author$\par}
+\vspace{4mm}
+{$date$\par}
+\vspace{19mm}
+\begin{abstract}
+$abstract$
+\end{abstract}
+\end{titlepage}
+\setcounter{page}{2}
+\tableofcontents
+\clearpage
+$body$
+\end{document}

@@ -1,0 +1,2071 @@
+{
+ "archive": "424fc2b3c7f65e880afaf94c2cb406751b4ac6242bfea20c9409fe3f459999ea",
+ "component": "W54 H5 B-rotated; 139 original books, not a whole height or worksheet",
+ "distinct_canonical_books": [
+  [
+   2,
+   8,
+   62,
+   97
+  ],
+  [
+   2,
+   8,
+   62,
+   105
+  ],
+  [
+   2,
+   8,
+   62,
+   107
+  ],
+  [
+   2,
+   9,
+   62,
+   112
+  ],
+  [
+   2,
+   9,
+   62,
+   120
+  ],
+  [
+   2,
+   9,
+   62,
+   122
+  ],
+  [
+   2,
+   40,
+   62,
+   105
+  ],
+  [
+   2,
+   41,
+   62,
+   76
+  ],
+  [
+   2,
+   41,
+   62,
+   108
+  ],
+  [
+   2,
+   42,
+   62,
+   105
+  ],
+  [
+   2,
+   42,
+   62,
+   107
+  ],
+  [
+   2,
+   43,
+   62,
+   72
+  ],
+  [
+   2,
+   43,
+   62,
+   76
+  ],
+  [
+   2,
+   43,
+   62,
+   106
+  ],
+  [
+   2,
+   43,
+   62,
+   108
+  ],
+  [
+   6,
+   8,
+   62,
+   105
+  ],
+  [
+   6,
+   8,
+   62,
+   107
+  ],
+  [
+   6,
+   33,
+   62,
+   106
+  ],
+  [
+   6,
+   40,
+   62,
+   105
+  ],
+  [
+   6,
+   40,
+   62,
+   107
+  ],
+  [
+   6,
+   41,
+   62,
+   106
+  ],
+  [
+   6,
+   42,
+   62,
+   105
+  ],
+  [
+   6,
+   42,
+   62,
+   107
+  ],
+  [
+   6,
+   43,
+   62,
+   106
+  ],
+  [
+   8,
+   9,
+   62,
+   112
+  ],
+  [
+   8,
+   9,
+   62,
+   120
+  ],
+  [
+   8,
+   9,
+   62,
+   122
+  ],
+  [
+   8,
+   10,
+   62,
+   97
+  ],
+  [
+   8,
+   10,
+   62,
+   105
+  ],
+  [
+   8,
+   10,
+   62,
+   107
+  ],
+  [
+   8,
+   14,
+   62,
+   105
+  ],
+  [
+   8,
+   14,
+   62,
+   107
+  ],
+  [
+   8,
+   33,
+   62,
+   76
+  ],
+  [
+   8,
+   33,
+   62,
+   108
+  ],
+  [
+   8,
+   40,
+   62,
+   113
+  ],
+  [
+   8,
+   40,
+   62,
+   121
+  ],
+  [
+   8,
+   41,
+   62,
+   76
+  ],
+  [
+   8,
+   41,
+   62,
+   108
+  ],
+  [
+   8,
+   41,
+   62,
+   112
+  ],
+  [
+   8,
+   41,
+   62,
+   120
+  ],
+  [
+   8,
+   41,
+   62,
+   122
+  ],
+  [
+   8,
+   42,
+   62,
+   97
+  ],
+  [
+   8,
+   42,
+   62,
+   105
+  ],
+  [
+   8,
+   42,
+   62,
+   107
+  ],
+  [
+   8,
+   42,
+   62,
+   113
+  ],
+  [
+   8,
+   42,
+   62,
+   121
+  ],
+  [
+   8,
+   43,
+   62,
+   106
+  ],
+  [
+   8,
+   43,
+   62,
+   108
+  ],
+  [
+   8,
+   43,
+   62,
+   112
+  ],
+  [
+   8,
+   43,
+   62,
+   120
+  ],
+  [
+   8,
+   43,
+   62,
+   122
+  ],
+  [
+   8,
+   46,
+   62,
+   107
+  ],
+  [
+   9,
+   10,
+   62,
+   112
+  ],
+  [
+   9,
+   10,
+   62,
+   120
+  ],
+  [
+   9,
+   10,
+   62,
+   122
+  ],
+  [
+   9,
+   34,
+   62,
+   112
+  ],
+  [
+   9,
+   34,
+   62,
+   120
+  ],
+  [
+   9,
+   34,
+   62,
+   122
+  ],
+  [
+   9,
+   40,
+   62,
+   112
+  ],
+  [
+   9,
+   40,
+   62,
+   120
+  ],
+  [
+   9,
+   40,
+   62,
+   122
+  ],
+  [
+   9,
+   42,
+   62,
+   112
+  ],
+  [
+   9,
+   42,
+   62,
+   120
+  ],
+  [
+   9,
+   42,
+   62,
+   122
+  ],
+  [
+   9,
+   48,
+   62,
+   106
+  ],
+  [
+   9,
+   50,
+   62,
+   106
+  ],
+  [
+   9,
+   58,
+   62,
+   106
+  ],
+  [
+   10,
+   40,
+   62,
+   97
+  ],
+  [
+   10,
+   40,
+   62,
+   105
+  ],
+  [
+   10,
+   40,
+   62,
+   113
+  ],
+  [
+   10,
+   40,
+   62,
+   121
+  ],
+  [
+   10,
+   41,
+   62,
+   76
+  ],
+  [
+   10,
+   41,
+   62,
+   108
+  ],
+  [
+   10,
+   41,
+   62,
+   112
+  ],
+  [
+   10,
+   41,
+   62,
+   120
+  ],
+  [
+   10,
+   41,
+   62,
+   122
+  ],
+  [
+   10,
+   42,
+   62,
+   97
+  ],
+  [
+   10,
+   42,
+   62,
+   105
+  ],
+  [
+   10,
+   42,
+   62,
+   107
+  ],
+  [
+   10,
+   42,
+   62,
+   113
+  ],
+  [
+   10,
+   42,
+   62,
+   121
+  ],
+  [
+   10,
+   43,
+   62,
+   72
+  ],
+  [
+   10,
+   43,
+   62,
+   76
+  ],
+  [
+   10,
+   43,
+   62,
+   97
+  ],
+  [
+   10,
+   43,
+   62,
+   105
+  ],
+  [
+   10,
+   43,
+   62,
+   106
+  ],
+  [
+   10,
+   43,
+   62,
+   107
+  ],
+  [
+   10,
+   43,
+   62,
+   108
+  ],
+  [
+   10,
+   43,
+   62,
+   112
+  ],
+  [
+   10,
+   43,
+   62,
+   120
+  ],
+  [
+   10,
+   43,
+   62,
+   122
+  ],
+  [
+   14,
+   40,
+   62,
+   97
+  ],
+  [
+   14,
+   40,
+   62,
+   105
+  ],
+  [
+   14,
+   40,
+   62,
+   107
+  ],
+  [
+   14,
+   41,
+   62,
+   106
+  ],
+  [
+   14,
+   41,
+   62,
+   112
+  ],
+  [
+   14,
+   41,
+   62,
+   120
+  ],
+  [
+   14,
+   41,
+   62,
+   122
+  ],
+  [
+   14,
+   42,
+   62,
+   97
+  ],
+  [
+   14,
+   42,
+   62,
+   105
+  ],
+  [
+   14,
+   42,
+   62,
+   107
+  ],
+  [
+   14,
+   43,
+   62,
+   106
+  ],
+  [
+   14,
+   43,
+   62,
+   112
+  ],
+  [
+   14,
+   43,
+   62,
+   120
+  ],
+  [
+   14,
+   43,
+   62,
+   122
+  ],
+  [
+   41,
+   42,
+   62,
+   76
+  ],
+  [
+   41,
+   42,
+   62,
+   78
+  ],
+  [
+   41,
+   42,
+   62,
+   105
+  ],
+  [
+   41,
+   42,
+   62,
+   107
+  ],
+  [
+   41,
+   42,
+   62,
+   108
+  ],
+  [
+   41,
+   43,
+   62,
+   76
+  ],
+  [
+   41,
+   43,
+   62,
+   78
+  ],
+  [
+   41,
+   43,
+   62,
+   105
+  ],
+  [
+   41,
+   43,
+   62,
+   107
+  ],
+  [
+   41,
+   43,
+   62,
+   108
+  ],
+  [
+   41,
+   46,
+   62,
+   76
+  ],
+  [
+   41,
+   46,
+   62,
+   105
+  ],
+  [
+   41,
+   46,
+   62,
+   106
+  ],
+  [
+   41,
+   46,
+   62,
+   107
+  ],
+  [
+   41,
+   46,
+   62,
+   108
+  ],
+  [
+   41,
+   46,
+   62,
+   112
+  ],
+  [
+   41,
+   46,
+   62,
+   120
+  ],
+  [
+   41,
+   46,
+   62,
+   122
+  ],
+  [
+   41,
+   62,
+   76,
+   78
+  ],
+  [
+   41,
+   62,
+   77,
+   78
+  ],
+  [
+   42,
+   43,
+   62,
+   76
+  ],
+  [
+   42,
+   43,
+   62,
+   78
+  ],
+  [
+   42,
+   43,
+   62,
+   105
+  ],
+  [
+   42,
+   43,
+   62,
+   106
+  ],
+  [
+   42,
+   43,
+   62,
+   107
+  ],
+  [
+   42,
+   43,
+   62,
+   108
+  ],
+  [
+   42,
+   46,
+   62,
+   105
+  ],
+  [
+   42,
+   46,
+   62,
+   107
+  ],
+  [
+   42,
+   46,
+   62,
+   113
+  ],
+  [
+   42,
+   46,
+   62,
+   121
+  ],
+  [
+   42,
+   62,
+   77,
+   78
+  ],
+  [
+   43,
+   46,
+   62,
+   106
+  ],
+  [
+   43,
+   46,
+   62,
+   120
+  ],
+  [
+   43,
+   46,
+   62,
+   122
+  ]
+ ],
+ "frozen_original_residual": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+ "individual_original_charts": 796,
+ "original_price_receipts": {
+  "B193": {
+   "actual_f_hall_used": 0,
+   "authority": "B193",
+   "authority_pin": "62974c0e51b268524c288c1b1965d137f85a09c7",
+   "bank": "b-rotated",
+   "capsule_sha256": "cd47b5df793659d1a609c8416bb16fc061349f99f57ff07a5a68ad3f4f8524af",
+   "exact_price_sha256": "edae4e17e2b941b12caa883d8f2cdb1a877ad59389f032e4066b42df2e4eadd5",
+   "frozen_original_frontier": "c19a29c6a447b697342a9e0ab404e866aa3fb49ce91d3f95700a660b84cb7ce8",
+   "original_residual_charts": 74,
+   "originals": [
+    [
+     2,
+     43,
+     62,
+     106
+    ],
+    [
+     6,
+     33,
+     62,
+     106
+    ],
+    [
+     6,
+     41,
+     62,
+     106
+    ],
+    [
+     6,
+     43,
+     62,
+     106
+    ],
+    [
+     8,
+     43,
+     62,
+     106
+    ],
+    [
+     9,
+     48,
+     62,
+     106
+    ],
+    [
+     9,
+     50,
+     62,
+     106
+    ],
+    [
+     9,
+     58,
+     62,
+     106
+    ],
+    [
+     10,
+     43,
+     62,
+     106
+    ],
+    [
+     14,
+     41,
+     62,
+     106
+    ],
+    [
+     14,
+     43,
+     62,
+     106
+    ],
+    [
+     41,
+     46,
+     62,
+     106
+    ],
+    [
+     42,
+     43,
+     62,
+     106
+    ],
+    [
+     43,
+     46,
+     62,
+     106
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "4b270725a13ab523c9009d5f86463cc2406866778cb869759a4942c48f7cc3fb",
+   "source": {
+    "hash": "f711d2486330cbef67062ea76020a8e143c2a9d0317893e4940059516021f1ec",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-62-106-fourteen-proposals.json",
+    "scope": "scope-b-first-h5-62-106-fourteen.json"
+   },
+   "source_sha256": "f711d2486330cbef67062ea76020a8e143c2a9d0317893e4940059516021f1ec"
+  },
+  "B194": {
+   "actual_f_hall_used": 0,
+   "authority": "B194",
+   "authority_pin": "1edb1cc0a600cebcd121ddc57fd494f29bdc5ef9",
+   "bank": "b-rotated",
+   "capsule_sha256": "0c17007f853c575f48123b62f7cdfb809514f7360d99f458dee5313b7b633bc3",
+   "exact_price_sha256": "316d925a9b4c43f63ec81628f88402c5c62dceef60eb391f63fb6bf9aaf4eab8",
+   "frozen_original_frontier": "2923be6e95b71837dd45d166cd835fe93f4ac93b76875d2cda0e7175b47e40d3",
+   "original_residual_charts": 83,
+   "originals": [
+    [
+     2,
+     9,
+     62,
+     112
+    ],
+    [
+     8,
+     9,
+     62,
+     112
+    ],
+    [
+     8,
+     41,
+     62,
+     112
+    ],
+    [
+     8,
+     43,
+     62,
+     112
+    ],
+    [
+     9,
+     10,
+     62,
+     112
+    ],
+    [
+     9,
+     34,
+     62,
+     112
+    ],
+    [
+     9,
+     40,
+     62,
+     112
+    ],
+    [
+     9,
+     42,
+     62,
+     112
+    ],
+    [
+     10,
+     41,
+     62,
+     112
+    ],
+    [
+     10,
+     43,
+     62,
+     112
+    ],
+    [
+     14,
+     41,
+     62,
+     112
+    ],
+    [
+     14,
+     43,
+     62,
+     112
+    ],
+    [
+     41,
+     46,
+     62,
+     112
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "bf548c82a61eb3ddef8acbcf735a5f65a3e2372f54dfe43ae8ee593bc44baa7f",
+   "source": {
+    "hash": "d37a8448f207c9026ae9df49daadbd8a0da175cbf8b857325139e5706d9b2126",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-62-112-thirteen-proposals.json",
+    "scope": "scope-b-first-h5-62-112-thirteen.json"
+   },
+   "source_sha256": "d37a8448f207c9026ae9df49daadbd8a0da175cbf8b857325139e5706d9b2126"
+  },
+  "B195": {
+   "actual_f_hall_used": 0,
+   "authority": "B195",
+   "authority_pin": "557e5267b6e97474f031223c0ba36f1f2b776e2f",
+   "bank": "b-rotated",
+   "capsule_sha256": "6e830d48e75932f9e4207b57aa5fb3260513016ec3c37212065a5d629d440713",
+   "exact_price_sha256": "8bdd43aaada781fd562be51af116631c758e6c55c791bf8e8440c80b60a47a9e",
+   "frozen_original_frontier": "2923be6e95b71837dd45d166cd835fe93f4ac93b76875d2cda0e7175b47e40d3",
+   "original_residual_charts": 38,
+   "originals": [
+    [
+     8,
+     40,
+     62,
+     113
+    ],
+    [
+     8,
+     42,
+     62,
+     113
+    ],
+    [
+     10,
+     40,
+     62,
+     113
+    ],
+    [
+     10,
+     42,
+     62,
+     113
+    ],
+    [
+     42,
+     46,
+     62,
+     113
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "468ab59fba796178634061f9fe70d5133dc5051d65e7a7fba4276e0118723753",
+   "source": {
+    "hash": "333577881f87e6f2aa9cefe312468b574e2a97c56febf24864295168b3f6df5b",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-113-five-proposals.json",
+    "scope": "scope-b-62-113-five.json"
+   },
+   "source_sha256": "333577881f87e6f2aa9cefe312468b574e2a97c56febf24864295168b3f6df5b"
+  },
+  "B196": {
+   "actual_f_hall_used": 0,
+   "authority": "B196",
+   "authority_pin": "abede856c71255831535eb3a5f9710156c5b32e1",
+   "bank": "b-rotated",
+   "capsule_sha256": "e6c5f4f62b07fd06859fb7f48368f9b2c5bd6d5fd5c2959782adc128960cdf66",
+   "exact_price_sha256": "2204879b748e6802a97be2a0cdff7db80d02a0db815b16159f1338e9cb32f894",
+   "frozen_original_frontier": "e66fa2f27a3f3f4d8a46c75e4f2c23077e641da3f5a92ab4f3a55f69f0063687",
+   "original_residual_charts": 48,
+   "originals": [
+    [
+     2,
+     8,
+     62,
+     97
+    ],
+    [
+     8,
+     10,
+     62,
+     97
+    ],
+    [
+     8,
+     42,
+     62,
+     97
+    ],
+    [
+     10,
+     40,
+     62,
+     97
+    ],
+    [
+     10,
+     42,
+     62,
+     97
+    ],
+    [
+     10,
+     43,
+     62,
+     97
+    ],
+    [
+     14,
+     40,
+     62,
+     97
+    ],
+    [
+     14,
+     42,
+     62,
+     97
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "9dbb0fc9711eb5a02006dffb8ec6ed008bf0012f23314f75000d7c15db4eff70",
+   "source": {
+    "hash": "468859ba072ae5cf9c97af34cdf8e2fafd2062a8400e94d8a1c3b6c3fe1e2e24",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-97-eight-proposals.json",
+    "scope": "scope-b-62-97-eight.json"
+   },
+   "source_sha256": "468859ba072ae5cf9c97af34cdf8e2fafd2062a8400e94d8a1c3b6c3fe1e2e24"
+  },
+  "B197": {
+   "actual_f_hall_used": 0,
+   "authority": "B197",
+   "authority_pin": "f753ee703f9ac369061ba1f08044b84ac2d07bd9",
+   "bank": "b-rotated",
+   "capsule_sha256": "3890c50c95fbf1e3e9a27fe96ed97079ef0c5dc2490d0fe1d81df824bcca7ec2",
+   "exact_price_sha256": "47b608b8d12e4ea91858575c95e647268bbc27967b58dde49ab487b669345f71",
+   "frozen_original_frontier": "e66fa2f27a3f3f4d8a46c75e4f2c23077e641da3f5a92ab4f3a55f69f0063687",
+   "original_residual_charts": 88,
+   "originals": [
+    [
+     2,
+     9,
+     62,
+     120
+    ],
+    [
+     8,
+     9,
+     62,
+     120
+    ],
+    [
+     8,
+     41,
+     62,
+     120
+    ],
+    [
+     8,
+     43,
+     62,
+     120
+    ],
+    [
+     9,
+     10,
+     62,
+     120
+    ],
+    [
+     9,
+     34,
+     62,
+     120
+    ],
+    [
+     9,
+     40,
+     62,
+     120
+    ],
+    [
+     9,
+     42,
+     62,
+     120
+    ],
+    [
+     10,
+     41,
+     62,
+     120
+    ],
+    [
+     10,
+     43,
+     62,
+     120
+    ],
+    [
+     14,
+     41,
+     62,
+     120
+    ],
+    [
+     14,
+     43,
+     62,
+     120
+    ],
+    [
+     41,
+     46,
+     62,
+     120
+    ],
+    [
+     43,
+     46,
+     62,
+     120
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "feb2a86476ade032f9d815b7bc3eeaa74b5bece0417cd170aa9e759645ac891e",
+   "source": {
+    "hash": "589308d0a5c64078b920cc6b96f2337b61fa8dcc2a097c3e13f5cfdac42bfa47",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-120-fourteen-proposals.json",
+    "scope": "scope-b-62-120-fourteen.json"
+   },
+   "source_sha256": "589308d0a5c64078b920cc6b96f2337b61fa8dcc2a097c3e13f5cfdac42bfa47"
+  },
+  "B198": {
+   "actual_f_hall_used": 0,
+   "authority": "B198",
+   "authority_pin": "e65c6f3e9ba57bde4aa9b1ebc5d4b7d5e3d980ff",
+   "bank": "b-rotated",
+   "capsule_sha256": "9b70d6c40ebc4730ecc44d4f9f0bb3e0a708df2f70795f77757e77bc5268169b",
+   "exact_price_sha256": "fc210c81612f9018d62e1b85e61c635ebdf606311ff997849e57b51e89558434",
+   "frozen_original_frontier": "e66fa2f27a3f3f4d8a46c75e4f2c23077e641da3f5a92ab4f3a55f69f0063687",
+   "original_residual_charts": 87,
+   "originals": [
+    [
+     2,
+     9,
+     62,
+     122
+    ],
+    [
+     8,
+     9,
+     62,
+     122
+    ],
+    [
+     8,
+     41,
+     62,
+     122
+    ],
+    [
+     8,
+     43,
+     62,
+     122
+    ],
+    [
+     9,
+     10,
+     62,
+     122
+    ],
+    [
+     9,
+     34,
+     62,
+     122
+    ],
+    [
+     9,
+     40,
+     62,
+     122
+    ],
+    [
+     9,
+     42,
+     62,
+     122
+    ],
+    [
+     10,
+     41,
+     62,
+     122
+    ],
+    [
+     10,
+     43,
+     62,
+     122
+    ],
+    [
+     14,
+     41,
+     62,
+     122
+    ],
+    [
+     14,
+     43,
+     62,
+     122
+    ],
+    [
+     41,
+     46,
+     62,
+     122
+    ],
+    [
+     43,
+     46,
+     62,
+     122
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "e07f4c71af882db56b0dfe57e00be6883615bd871632a692041c13c34a15a51f",
+   "source": {
+    "hash": "6a320e546f81d863958660729d6e9a9ca9b115036cccc3b8f268a9d759d97167",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-122-fourteen-proposals.json",
+    "scope": "scope-b-62-122-fourteen.json"
+   },
+   "source_sha256": "6a320e546f81d863958660729d6e9a9ca9b115036cccc3b8f268a9d759d97167"
+  },
+  "B199": {
+   "actual_f_hall_used": 0,
+   "authority": "B199",
+   "authority_pin": "c51259fb784aad4c16917149805a6c4110b6c8f6",
+   "bank": "b-rotated",
+   "capsule_sha256": "43aec982a5caca146d2fff05f004f722cc9fe5e4553578e809e943c72e3d6c79",
+   "exact_price_sha256": "acb7683d1d3933e929c3f62b5cd38400f1a0ca14d36cc76c2c9ef43a4417bc67",
+   "frozen_original_frontier": "9376b0acc91d1dd34d0b77be3e13dbc4998cfd65068873f1f1b344776ebaaed1",
+   "original_residual_charts": 46,
+   "originals": [
+    [
+     8,
+     40,
+     62,
+     121
+    ],
+    [
+     8,
+     42,
+     62,
+     121
+    ],
+    [
+     10,
+     40,
+     62,
+     121
+    ],
+    [
+     10,
+     42,
+     62,
+     121
+    ],
+    [
+     42,
+     46,
+     62,
+     121
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "e6088add8bbbcdd009dc8b02bb2d7e88908e8e754eb55c2aa835b91e3753506d",
+   "source": {
+    "hash": "c24d8388932b1249096037075208fcb7a5bc9c35623b1436857314497acc1622",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-121-five-proposals.json",
+    "scope": "scope-b-62-121-five.json"
+   },
+   "source_sha256": "c24d8388932b1249096037075208fcb7a5bc9c35623b1436857314497acc1622"
+  },
+  "B200a": {
+   "actual_f_hall_used": 0,
+   "authority": "B200a",
+   "authority_pin": "8fbabb97d6c5ff087d53ff1846593c33974527cb",
+   "bank": "b-rotated",
+   "capsule_sha256": "284fa698ebc3c06d3717430a41e40a15c103b62e87770b82ff6d69408473ab91",
+   "exact_price_sha256": "3fca9c7c2a639fa1e7d0b21e86fd71df3fc5b81e9b3aeab73edaf6f29ee76f8f",
+   "frozen_original_frontier": "9376b0acc91d1dd34d0b77be3e13dbc4998cfd65068873f1f1b344776ebaaed1",
+   "original_residual_charts": 20,
+   "originals": [
+    [
+     2,
+     8,
+     62,
+     105
+    ],
+    [
+     10,
+     43,
+     62,
+     105
+    ],
+    [
+     41,
+     42,
+     62,
+     105
+    ],
+    [
+     41,
+     43,
+     62,
+     105
+    ],
+    [
+     41,
+     46,
+     62,
+     105
+    ],
+    [
+     42,
+     43,
+     62,
+     105
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "d38461c5859fb3b056c79883b21d9a7842d38618f92fdbad3ab70e5d81f21358",
+   "source": {
+    "hash": "41c3761ac621571667ed882acacf8c8e7936f83a0197109b797d0bfce012667b",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-105-nineteen-proposals.json",
+    "scope": "scope-b-62-105-nineteen.json"
+   },
+   "source_sha256": "41c3761ac621571667ed882acacf8c8e7936f83a0197109b797d0bfce012667b"
+  },
+  "B200b": {
+   "actual_f_hall_used": 0,
+   "authority": "B200b",
+   "authority_pin": "58162b1f08136e1c7e6e59ebefcd4f166bf28133",
+   "bank": "b-rotated",
+   "capsule_sha256": "931b9eb285805645562b8e204ce52681a26441a7223c623a4b9a07b1c69fd88d",
+   "exact_price_sha256": "b279da71678615adf382e4681a8df303cb5b02881b0fe54ccf795e6cacd96b0f",
+   "frozen_original_frontier": "9376b0acc91d1dd34d0b77be3e13dbc4998cfd65068873f1f1b344776ebaaed1",
+   "original_residual_charts": 80,
+   "originals": [
+    [
+     2,
+     40,
+     62,
+     105
+    ],
+    [
+     2,
+     42,
+     62,
+     105
+    ],
+    [
+     6,
+     8,
+     62,
+     105
+    ],
+    [
+     6,
+     40,
+     62,
+     105
+    ],
+    [
+     6,
+     42,
+     62,
+     105
+    ],
+    [
+     8,
+     10,
+     62,
+     105
+    ],
+    [
+     8,
+     14,
+     62,
+     105
+    ],
+    [
+     8,
+     42,
+     62,
+     105
+    ],
+    [
+     10,
+     40,
+     62,
+     105
+    ],
+    [
+     10,
+     42,
+     62,
+     105
+    ],
+    [
+     14,
+     40,
+     62,
+     105
+    ],
+    [
+     14,
+     42,
+     62,
+     105
+    ],
+    [
+     42,
+     46,
+     62,
+     105
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "86d0ef5360e8f194f0a8b92c8de5353a250f1fb079caabe2af4b8242d0610874",
+   "source": {
+    "hash": "41c3761ac621571667ed882acacf8c8e7936f83a0197109b797d0bfce012667b",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-105-nineteen-proposals.json",
+    "scope": "scope-b-62-105-nineteen.json"
+   },
+   "source_sha256": "41c3761ac621571667ed882acacf8c8e7936f83a0197109b797d0bfce012667b"
+  },
+  "B201": {
+   "actual_f_hall_used": 0,
+   "authority": "B201",
+   "authority_pin": "e43d62f512b9810fa50d2c6b3d4d4df887feff4b",
+   "bank": "b-rotated",
+   "capsule_sha256": "2f59ec1b8a4e11ebcc1db04aa5c30706c6318d3ca6f1872eb7b8a7aadd00d594",
+   "exact_price_sha256": "2bd36aaa96f822489eeb9e5b0ed9762514bee0fcaa62657f57d1569b0c65074d",
+   "frozen_original_frontier": "c917e10a2bb39ea3f3b53c421365464bc6394261ced3d8c2efd677a9c2f9ef6b",
+   "original_residual_charts": 73,
+   "originals": [
+    [
+     2,
+     8,
+     62,
+     107
+    ],
+    [
+     2,
+     42,
+     62,
+     107
+    ],
+    [
+     6,
+     8,
+     62,
+     107
+    ],
+    [
+     6,
+     40,
+     62,
+     107
+    ],
+    [
+     6,
+     42,
+     62,
+     107
+    ],
+    [
+     8,
+     10,
+     62,
+     107
+    ],
+    [
+     8,
+     14,
+     62,
+     107
+    ],
+    [
+     8,
+     42,
+     62,
+     107
+    ],
+    [
+     8,
+     46,
+     62,
+     107
+    ],
+    [
+     10,
+     42,
+     62,
+     107
+    ],
+    [
+     10,
+     43,
+     62,
+     107
+    ],
+    [
+     14,
+     40,
+     62,
+     107
+    ],
+    [
+     14,
+     42,
+     62,
+     107
+    ],
+    [
+     41,
+     42,
+     62,
+     107
+    ],
+    [
+     41,
+     43,
+     62,
+     107
+    ],
+    [
+     41,
+     46,
+     62,
+     107
+    ],
+    [
+     42,
+     43,
+     62,
+     107
+    ],
+    [
+     42,
+     46,
+     62,
+     107
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "812cd5f329540e07e39543918912a203c3b2ae61abc0a74f0135e615da90cdac",
+   "source": {
+    "hash": "804eccb9c1efef5a7cd0159ad47054352f7c9782fe7e6697b54d074bd0a50f06",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-107-eighteen-proposals.json",
+    "scope": "scope-b-62-107-eighteen.json"
+   },
+   "source_sha256": "804eccb9c1efef5a7cd0159ad47054352f7c9782fe7e6697b54d074bd0a50f06"
+  },
+  "BH5-189": {
+   "actual_f_hall_used": 0,
+   "authority": "BH5-189",
+   "authority_pin": "392066de7ae8f05f54f5a7f9c829f1e026f727b2",
+   "bank": "b-rotated",
+   "capsule_sha256": "94dc8d1a10b11ff93e43a3c90016a3d44ad9595609fc81a87a5695e58da646bd",
+   "exact_price_sha256": "fa0c491d4833db0ed6263b4ff5b6db2b1e944e704c96afa26c6334fad070b20f",
+   "frozen_original_frontier": "351545242949c3a1c70f2354543e037e19a1700579dfafc4b0dd8781656e259a",
+   "original_residual_charts": 13,
+   "originals": [
+    [
+     41,
+     42,
+     62,
+     78
+    ],
+    [
+     41,
+     43,
+     62,
+     78
+    ],
+    [
+     41,
+     62,
+     76,
+     78
+    ],
+    [
+     41,
+     62,
+     77,
+     78
+    ],
+    [
+     42,
+     43,
+     62,
+     78
+    ],
+    [
+     42,
+     62,
+     77,
+     78
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "7fa424ce132c71ca6728c6fc40cefb1a1e56ea32a74ed3c19bc2d79a4b9e6d8f",
+   "source": {
+    "hash": "b3f5b23612a45b36477459a4663dd2fe428f0b1c8d7235c1d80d93421bf7b02e",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-suffix78-six-proposals.json",
+    "scope": "scope-b-first-h5-suffix78-six.json"
+   },
+   "source_sha256": "b3f5b23612a45b36477459a4663dd2fe428f0b1c8d7235c1d80d93421bf7b02e"
+  },
+  "BH5-190": {
+   "actual_f_hall_used": 0,
+   "authority": "BH5-190",
+   "authority_pin": "83e15825ebe425815c6f939155f10e8478fe38ec",
+   "bank": "b-rotated",
+   "capsule_sha256": "58eabf517c75fc69a152327d5a3c053329380d2f71a66838ef7b85b9697daf8b",
+   "exact_price_sha256": "398470bf3b7b0dcc35e970cdabfb4cd9f005baf41f2e769e40af3370cf3e6c33",
+   "frozen_original_frontier": "69158113111d9ecf1e27f0faa0b69387a2f3e1c494053238a5c178f7fb177e33",
+   "original_residual_charts": 61,
+   "originals": [
+    [
+     2,
+     41,
+     62,
+     76
+    ],
+    [
+     2,
+     43,
+     62,
+     76
+    ],
+    [
+     8,
+     33,
+     62,
+     76
+    ],
+    [
+     8,
+     41,
+     62,
+     76
+    ],
+    [
+     10,
+     41,
+     62,
+     76
+    ],
+    [
+     10,
+     43,
+     62,
+     76
+    ],
+    [
+     41,
+     42,
+     62,
+     76
+    ],
+    [
+     41,
+     43,
+     62,
+     76
+    ],
+    [
+     41,
+     46,
+     62,
+     76
+    ],
+    [
+     42,
+     43,
+     62,
+     76
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "3f00bb4f3b3093c2f662e474d4d0afae66c174c154a82dd9baa378e52ff78037",
+   "source": {
+    "hash": "d993dac87e2300e213dea5ea5ea72faab1c42b25c2e9a7b21b011fb88b4fd8a8",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-suffix76-ten-proposals.json",
+    "scope": "scope-b-first-h5-suffix76-ten.json"
+   },
+   "source_sha256": "d993dac87e2300e213dea5ea5ea72faab1c42b25c2e9a7b21b011fb88b4fd8a8"
+  },
+  "BH5-191": {
+   "actual_f_hall_used": 0,
+   "authority": "BH5-191",
+   "authority_pin": "4925224f4e1d779d336fe1fcfe87e78063f2eb68",
+   "bank": "b-rotated",
+   "capsule_sha256": "295f627cd0d4ff341127d8fe55b6d5baf30a8693dc5c81be3d5053810c77435a",
+   "exact_price_sha256": "ad7ad74c39c7fecaa93cd79e9cde8a9837b859426e262ea987ff09d114f11cb2",
+   "frozen_original_frontier": "69158113111d9ecf1e27f0faa0b69387a2f3e1c494053238a5c178f7fb177e33",
+   "original_residual_charts": 12,
+   "originals": [
+    [
+     2,
+     43,
+     62,
+     72
+    ],
+    [
+     10,
+     43,
+     62,
+     72
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "f4d0d493036dd2e9f5ed6942749a896a71fd7ae84a58fa8d36676c3ddb10bffa",
+   "source": {
+    "hash": "650bd55adf064e26deb48d56b96e06b83160b382c89fe3a91393b6bba6dab920",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-suffix72-two-proposals.json",
+    "scope": "scope-b-first-h5-suffix72-two.json"
+   },
+   "source_sha256": "650bd55adf064e26deb48d56b96e06b83160b382c89fe3a91393b6bba6dab920"
+  },
+  "BH5-192": {
+   "actual_f_hall_used": 0,
+   "authority": "BH5-192",
+   "authority_pin": "34afcb01e2beadb191f65c6a1ddbbe3557c6c18c",
+   "bank": "b-rotated",
+   "capsule_sha256": "bccf80a15d32352f1e8e0179bde6fab1b9002c84feae1f00103e0797d0a83e6e",
+   "exact_price_sha256": "3a3995df87b63cbbdddc178795ad4ed34f66785c76fc37abb766dbdaa8da7bc9",
+   "frozen_original_frontier": "69158113111d9ecf1e27f0faa0b69387a2f3e1c494053238a5c178f7fb177e33",
+   "original_residual_charts": 73,
+   "originals": [
+    [
+     2,
+     41,
+     62,
+     108
+    ],
+    [
+     2,
+     43,
+     62,
+     108
+    ],
+    [
+     8,
+     33,
+     62,
+     108
+    ],
+    [
+     8,
+     41,
+     62,
+     108
+    ],
+    [
+     8,
+     43,
+     62,
+     108
+    ],
+    [
+     10,
+     41,
+     62,
+     108
+    ],
+    [
+     10,
+     43,
+     62,
+     108
+    ],
+    [
+     41,
+     42,
+     62,
+     108
+    ],
+    [
+     41,
+     43,
+     62,
+     108
+    ],
+    [
+     41,
+     46,
+     62,
+     108
+    ],
+    [
+     42,
+     43,
+     62,
+     108
+    ]
+   ],
+   "owner_freeze": "e70da0dc8a5ee558d2947ffd5dfa6b07f81c928a7761e613b95e534b479426d8",
+   "price_checker_sha256": "b00ca87400eb44ad702462ccf06fe44780e88acb9bc8b6559542bd3bd204dcfb",
+   "source": {
+    "hash": "14ce84da5ec69e4d479be9e95db128ac3e888460b3706491d0c1e3f505b4c51e",
+    "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-62-108-eleven-proposals.json",
+    "scope": "scope-b-first-h5-62-108-eleven.json"
+   },
+   "source_sha256": "14ce84da5ec69e4d479be9e95db128ac3e888460b3706491d0c1e3f505b4c51e"
+  }
+ },
+ "physical_sources": {
+  "D-B-62-105-NINETEEN-OUTER-REPLAY.json": {
+   "hash": "41c3761ac621571667ed882acacf8c8e7936f83a0197109b797d0bfce012667b",
+   "historical_scope_sha256": "54564e587f42e8efc8fcc4b0aeb02c361603b43233e52af73d0e7b96fb94c670",
+   "immutable_proposal_sha256": "e9d8a43c7110d6e9e997fbd372064e47e6dc2aa3edc7269aae81e7eb1fa42d1f",
+   "original_exterior_books": 19,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-105-nineteen-proposals.json",
+   "scope": "scope-b-62-105-nineteen.json"
+  },
+  "D-B-62-106-FOURTEEN-OUTER-REPLAY.json": {
+   "hash": "f711d2486330cbef67062ea76020a8e143c2a9d0317893e4940059516021f1ec",
+   "historical_scope_sha256": "dedd2005ed9cfa8127e1b4c55855e672de6217af388250ad5a4405422dc694e1",
+   "immutable_proposal_sha256": "1dc32286fa9e9d481f32dc2458d3c47e97146cc3f8de3004698f2dcb288f6502",
+   "original_exterior_books": 14,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-62-106-fourteen-proposals.json",
+   "scope": "scope-b-first-h5-62-106-fourteen.json"
+  },
+  "D-B-62-107-EIGHTEEN-OUTER-REPLAY.json": {
+   "hash": "804eccb9c1efef5a7cd0159ad47054352f7c9782fe7e6697b54d074bd0a50f06",
+   "historical_scope_sha256": "caf93129cf75f3587a94be4b697f3e5caf7c136b98e6bb054d6a3b2c808c803a",
+   "immutable_proposal_sha256": "a717197642a4182e230cb03b05fdaa787cf20cca9ee1f2b0425f4f1c007df10c",
+   "original_exterior_books": 18,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-107-eighteen-proposals.json",
+   "scope": "scope-b-62-107-eighteen.json"
+  },
+  "D-B-62-108-ELEVEN-OUTER-REPLAY.json": {
+   "hash": "14ce84da5ec69e4d479be9e95db128ac3e888460b3706491d0c1e3f505b4c51e",
+   "historical_scope_sha256": "df9dce315e181e8bbb3af4c7347188e37b6d7b3acef0de3e0b17a7a92d7e2ba8",
+   "immutable_proposal_sha256": "d35914ac39cc1951f15420e834db91d5bcb4744108b92428b441f7847d43d0d0",
+   "original_exterior_books": 11,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-62-108-eleven-proposals.json",
+   "scope": "scope-b-first-h5-62-108-eleven.json"
+  },
+  "D-B-62-112-THIRTEEN-OUTER-REPLAY.json": {
+   "hash": "d37a8448f207c9026ae9df49daadbd8a0da175cbf8b857325139e5706d9b2126",
+   "historical_scope_sha256": "4ff25c494ce6af31e403f9889c53a2597895894a40afb5769ca714ca8d50a8d2",
+   "immutable_proposal_sha256": "35842b983671c381138eece66ec9cab276596efc7c8d34ae713988c56d8d66da",
+   "original_exterior_books": 13,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-62-112-thirteen-proposals.json",
+   "scope": "scope-b-first-h5-62-112-thirteen.json"
+  },
+  "D-B-62-113-FIVE-OUTER-REPLAY.json": {
+   "hash": "333577881f87e6f2aa9cefe312468b574e2a97c56febf24864295168b3f6df5b",
+   "historical_scope_sha256": "d77ff2dcc71c1c6b4fbecded8881b7d496dcae6bf07aae173e9b34f908d7b864",
+   "immutable_proposal_sha256": "63cf6c7a49023743a384e670f44d53cc265552c86405251fcde35178d91998c3",
+   "original_exterior_books": 5,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-113-five-proposals.json",
+   "scope": "scope-b-62-113-five.json"
+  },
+  "D-B-62-120-FOURTEEN-OUTER-REPLAY.json": {
+   "hash": "589308d0a5c64078b920cc6b96f2337b61fa8dcc2a097c3e13f5cfdac42bfa47",
+   "historical_scope_sha256": "a71814729e2aadbd46c56dd6666df1bbad044cef2b05a7aef9c66f9c3580ca88",
+   "immutable_proposal_sha256": "a71989d3fcef9fba9b41e1e2d7277efd070fe846d816b3b283cc90a2461df315",
+   "original_exterior_books": 14,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-120-fourteen-proposals.json",
+   "scope": "scope-b-62-120-fourteen.json"
+  },
+  "D-B-62-121-FIVE-OUTER-REPLAY.json": {
+   "hash": "c24d8388932b1249096037075208fcb7a5bc9c35623b1436857314497acc1622",
+   "historical_scope_sha256": "b65e6469484dd6c8db480e0a7007ea79852dcbe11c3ec42d76c72313e56d509b",
+   "immutable_proposal_sha256": "63b3e97d7e744a19ddedf14b72ba021da129460fc2511bfb56e8cf435cfaeec6",
+   "original_exterior_books": 5,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-121-five-proposals.json",
+   "scope": "scope-b-62-121-five.json"
+  },
+  "D-B-62-122-FOURTEEN-OUTER-REPLAY.json": {
+   "hash": "6a320e546f81d863958660729d6e9a9ca9b115036cccc3b8f268a9d759d97167",
+   "historical_scope_sha256": "e44e2efc5e802cecb63ad7cffa8fb2647dd3c195df7ca35bbab9e53c9b4ea43d",
+   "immutable_proposal_sha256": "181a4e2285648e3650875d065ae180b55d5988c4ea593d953c6bf64168e45a77",
+   "original_exterior_books": 14,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-122-fourteen-proposals.json",
+   "scope": "scope-b-62-122-fourteen.json"
+  },
+  "D-B-62-97-EIGHT-OUTER-REPLAY.json": {
+   "hash": "468859ba072ae5cf9c97af34cdf8e2fafd2062a8400e94d8a1c3b6c3fe1e2e24",
+   "historical_scope_sha256": "38339bf609d7c28e88fdb6e63539dfea68f04d262b78ca241b4739a0deb96b83",
+   "immutable_proposal_sha256": "fe5bbe72cce6ac63cd702867b59348b9afb6e316c2f8640e058673d5e59273a6",
+   "original_exterior_books": 8,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-62-97-eight-proposals.json",
+   "scope": "scope-b-62-97-eight.json"
+  },
+  "D-B-SUFFIX72-TWO-OUTER-REPLAY.json": {
+   "hash": "650bd55adf064e26deb48d56b96e06b83160b382c89fe3a91393b6bba6dab920",
+   "historical_scope_sha256": "50a04e45b4828646281636434680c666a2b514b298fa1283179aa1d7b801147d",
+   "immutable_proposal_sha256": "cf2822333ff22393ffc1c8dc84ac5e3371f763f857666edc048f57fae0424d83",
+   "original_exterior_books": 2,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-suffix72-two-proposals.json",
+   "scope": "scope-b-first-h5-suffix72-two.json"
+  },
+  "D-B-SUFFIX76-TEN-OUTER-REPLAY.json": {
+   "hash": "d993dac87e2300e213dea5ea5ea72faab1c42b25c2e9a7b21b011fb88b4fd8a8",
+   "historical_scope_sha256": "a946d4d6cf1203cff18348d6acf13d2094888b67a5501ad1a57e680aa9fa7fdb",
+   "immutable_proposal_sha256": "32dcf736c246a7af04f06bff7d42f05c4b63287548fa88a99597918d2546f032",
+   "original_exterior_books": 10,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-suffix76-ten-proposals.json",
+   "scope": "scope-b-first-h5-suffix76-ten.json"
+  },
+  "D-B-SUFFIX78-SIX-OUTER-REPLAY.json": {
+   "hash": "b3f5b23612a45b36477459a4663dd2fe428f0b1c8d7235c1d80d93421bf7b02e",
+   "historical_scope_sha256": "ef7792c23e54479b1e420794cd306b94f625dc6c7b4f5ce7944d1f36d1bc4842",
+   "immutable_proposal_sha256": "cb941e0a91b8eec653a8fcbabe2e3116e1fce56d985869b291e01aa1980f7d2a",
+   "original_exterior_books": 6,
+   "proposal": "JOINT-C-REMAINDER-H5-scope-b-first-h5-suffix78-six-proposals.json",
+   "scope": "scope-b-first-h5-suffix78-six.json"
+  }
+ },
+ "reader_files": 184,
+ "restored_positive_and_controls": {
+  "controls": "938ce8a074747ff1b69e1b0f85a436ca72d6bc19c76a3df36d5156b6c6d5a819",
+  "restored-controls": "2a7ea2ea80cedcb9c769dc145f1be81494b92f5752cb2684e800caf4fc449957",
+  "restored-eighteen": "befab7427e74b767edf776d75dffab57d77d773e1246d20317e78b62982e0ace"
+ },
+ "run_description": "Native full replay of all 13 physical exteriors and all 14 historical prices against their exact submitted inputs, including literal-removal, rank and price obligations, with no credit from merely archived passes. Segmented into source and price passes. Then the isolated restored package passed the direct eighteen-book B201 route and re-authenticated mathematical corruption controls."
+}

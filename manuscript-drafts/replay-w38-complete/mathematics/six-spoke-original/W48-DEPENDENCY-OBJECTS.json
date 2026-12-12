@@ -1,0 +1,114 @@
+{
+  "scope": "The first of four W38 actual seven-edge successors, exactly the complete W48 reader; do not duplicate these files.",
+  "captured_at_commit": "58dcbbf2281e6560c5b9c863458a0236a2aef9a3",
+  "relative_sibling": "../replay-w48-complete",
+  "git_tree": "9f57991b6245a1ba25e6e1f05d044d1c8ccbecf6",
+  "assembled_W48_proof_sha256": "3e68801ee8818e0a99452a90b19c64d3f91a8fec934f65d4a72ec09d6a18eb1a",
+  "files": [
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/README.md",
+      "git_blob": "308637be628f3970142931525bd107c2a59c50c8",
+      "sha256": "8c4b90eb1c96d449e8c90bbc2ab64c5f8313e2e6bc6629e9b822fc78f96887d3",
+      "bytes": 3283,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-00.xzpart",
+      "git_blob": "436b6bed941680925ebf85762b462db9008d577f",
+      "sha256": "d6f420ecacaa871520c4d51babc6108bbbe79e3efe716e3e2988f2b571dada27",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-01.xzpart",
+      "git_blob": "4d9e79a3cc43ab0d16b240026ec8001a3c96f077",
+      "sha256": "4d91e1253d62ee420bcfcd2d6f245406ab4be67aed563fac84cca80ec258d709",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-02.xzpart",
+      "git_blob": "11af89c042b183cefb25778c9906592a4f296d71",
+      "sha256": "e7d8ea4fe84aed464f26c1883cc0263977cbf772ae4df567471401c0260e28d0",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-03.xzpart",
+      "git_blob": "725d37003339d42c93d879240182c95abd2daf47",
+      "sha256": "45073a4e747cff7bca11a3722dee3b35c1a017ed48c35c49c07ae6bc90f53a85",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-04.xzpart",
+      "git_blob": "a91489f125bd777f3a36bee56f74508f18bcc486",
+      "sha256": "24bbfa7cda40df957da488a26040a26f21635b5ec3cf7ec066b54b22d5fa8fdc",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-05.xzpart",
+      "git_blob": "3f9a4823d0933bc27507b2049902856a6ee52139",
+      "sha256": "02f0199aae2b3f561746e1fadf08d5a9f3b9da6a8c67321ceea2812f6ccf3a6c",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-06.xzpart",
+      "git_blob": "f6d935b3c766c45eac58a2da8cdfc79271f10c03",
+      "sha256": "367b515c02879a427aab7fe0ab4542c619b41f8c121d88e51b136bfdf7288505",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-07.xzpart",
+      "git_blob": "19bce9dc84bd93cb77f4bb1e3a9ff433d5726fc4",
+      "sha256": "c2775cdbc365f11ad10b3f1dab1db001501d6dbda68ddaea9aa735f4f5961fef",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-08.xzpart",
+      "git_blob": "762ab2e294e57bc3ab4984a1a54f947e0528e9f6",
+      "sha256": "78544ca13ee5347c95ec35cd80a9f2c6be794fbab25616b80923fa531ef29b12",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-09.xzpart",
+      "git_blob": "573720f917ba1d7b34f0999f3bb256ae287e8c75",
+      "sha256": "efb3958a6c75706250031204c5ea711d51ecd342437294ba83c73d8eedb7515f",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-10.xzpart",
+      "git_blob": "20fcafd3b32b53063b92d59982abda269abca574",
+      "sha256": "3adc3e6a1b7af3207405c71c2b754213ab837832176a5beac4d7cc70d57d135a",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-11.xzpart",
+      "git_blob": "9668b6b3fa6d4579ea4ba92866a551a4421ae15d",
+      "sha256": "11c1c70b26c7716ebc31c62b050deace8a5a02d75acd24b020dd190d7097f894",
+      "bytes": 310000,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/mathematics/full-seven-spoke/source-12.xzpart",
+      "git_blob": "df5b46d78f41189e63ef6bb92bd6d4a7303e3445",
+      "sha256": "63d090cc65393e41a4b6cea1b7edb19325bd5e3610f9592abbd8954d82fa6072",
+      "bytes": 150128,
+      "mode": "100644"
+    },
+    {
+      "reader_path": "manuscript-drafts/replay-w48-complete/replay-w48-original.py",
+      "git_blob": "2ed03823627f8c1e8c8014948745380bfaa27b9a",
+      "sha256": "dcc7191b9221f00db50d3888a0d94f3592af797bf48fce5e416011188b1d2e7d",
+      "bytes": 2592,
+      "mode": "100644"
+    }
+  ]
+}

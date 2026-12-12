@@ -1,0 +1,47 @@
+{
+  "base_screen_ledger_semantic_sha256": "2488e7e7866b382ab388029c85e45301706558692ca73a1d785a517eafc62025",
+  "remaining_actual_source_spares": 39431,
+  "remaining_sources_gzip_sha256": "a31b0b318c7d0b4ee1f945a08c797ea6edd346dfe1b375c27ee30f13dda0c09c",
+  "remaining_sources_uncompressed_sha256": "a35fe55e285dfc7608963f839a3376555c5df9712bf76c0174400cf55c5e2792",
+  "remaining_supports": 513,
+  "schema": "pro087-summary-v1",
+  "scope": "Necessary original-price supports and physical source placements only; no surviving book is asserted feasible, and no whole-leaf closure is claimed.",
+  "source_spares_by_width_and_bank": [
+    [
+      [
+        3,
+        3,
+        3
+      ],
+      "triple",
+      5747
+    ],
+    [
+      [
+        4,
+        2,
+        3
+      ],
+      "private",
+      24372
+    ],
+    [
+      [
+        4,
+        2,
+        3
+      ],
+      "shared",
+      9312
+    ]
+  ],
+  "support_catalogue_sha256": "7ec7836a2ffb9e7afb69b1975299f8d8b3db6609abba12b557b9a02b357f055f",
+  "support_stages": [
+    3119,
+    649,
+    523,
+    517,
+    513
+  ],
+  "whole_subcase": "At least one personal paid-pair graph is pairwise intersecting: all 543 supports excluded."
+}

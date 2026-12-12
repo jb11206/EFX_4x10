@@ -1,0 +1,23 @@
+# Two disjoint ordinary pairs with two sponsors each
+
+Let four additive agents share a weak favorite $h$. Fix two disjoint ordinary pairs $P,Q$. Divide the four agents into two groups of two. Each agent in the first group values $P$ at least as highly as $h$, and each in the second values $Q$ at least as highly as $h$. Call these the agents' native pairs. Assume that in each group each member of its native pair is at least as valuable as each member of the opposite pair. Finally, assume that in **at least one** of the four rows every cross pair $p+q$, $p\in P$, $q\in Q$, costs at most $h$.
+
+**Theorem.** On any inventory of at least five goods there is complete EFX or a partial EFX allocation giving all four agents at least their own price of $h$. This is the alternative used in Worksheet 5. For the separate ten-good implication from a four-funded start see [Worksheet 2](../manuscript-drafts/replay-w2-neutral-reading/README.md).
+
+If every cross pair costs at most $h$ at all four agents, the native-pair comparisons are automatic. In the first group, writing $P=\{p,p'\}$, we have $v_i(p+p')\ge v_i(h)\ge v_i(p'+q)$ for every $q\in Q$, so $p$ covers $q$, and likewise for the other native atom. The reverse comparison holds in the second group.
+
+## Allocating the goods outside the pairs
+
+Write $W$ for all ordinary goods outside $P\cup Q$. A packet funds its owner if its value in that owner's row reaches the owner's price of $h$.
+
+If $W$ funds some agent, choose an inclusion-minimal subset $T\subseteq W$ funding **any** agent and give it to a row it funds. Give the respective native pairs to two different remaining sponsors, which is possible because each group has two agents, and give bare $h$ to the fourth. Every head of $T$ costs at most $h$ in every row by minimality (an empty packet exposes nothing). Heads of the pairs are singletons. These three ordinary receipts and the favorite are therefore all funded at partial EFX.
+
+We may suppose $v_i(W)<v_i(h)$ at all four agents. Suppose some row $i$ values $W$ at least as highly as every individual good in $P\cup Q$. Give it $W$, reserve the native pairs at two other agents as above, and give bare $h$ to the last. The holder of $W$ pays both pairs' heads. All other agents are funded and pay $W$ even whole. This partition is complete EFX.
+
+It remains that, for every row, the sum of all the goods of $W$ is strictly less than the price of some good from $P\cup Q$. The native-pair assumption shows that the dearest member of the native pair beats $W$ whole in each row. Name the groups so that a row which covers every cross pair from $h$ belongs to the $P$ group. Give that row bare $h$ and give $P$ to its partner. Divide $Q\cup W$ at two-agent EFX between the two $Q$ sponsors. Such a division exists for nonnegative additive prices: one agent makes an EFX cut for its own valuation by putting the goods in decreasing-price order, each on a currently cheaper side, and the other agent takes its preferred side. Removing the last good placed on the more valuable final side gives the cutter's EFX bound.
+
+The two $Q$ marks must separate. If they were together, the holder of the other packet would receive a subset of $W$, which cannot pay even the dearest $Q$ singleton in its row. The packet with both marks exposes that singleton or a more valuable head. Consequently each $Q$ sponsor receives a native mark and pays every atomic head of $P$. It already pays all heads inside the two-agent division.
+
+In the row receiving $h$, every resulting packet in $Q\cup W$ costs even whole at most the price of one $Q$ singleton plus all of $W$. This is at most the price of that $Q$ good plus the dearest $P$ good there, and $h$ covers this cross pair. In the row holding $P$, its dearest member pays all of $W$ and its other member pays any $Q$ good. Thus this owner likewise pays each of the two-agent packets even whole. These are all physical comparisons. No restriction on ties or zero prices is needed.
+
+Finally, two disjoint funded ordinary pairs at one row force **at least four** distinct funded pairs. Order their four goods by decreasing price. The pairs $14,23$ meet the floor because either matching on these positions can be repaired to the outer-inner pairing without lowering its minimum. Explicitly a matching using $34$ makes both $14,23$ affordable; a matching using $24$ does the same; and the remaining matching is already $14,23$. The better pairs $12,13$ also fund that row. Thus in the three-pair sector every row lacks disjoint funded pairs, so the analytical ten-good four-funded implication applies.

@@ -1,0 +1,118 @@
+"""Independent physical-set source and actual role-projection coverage."""
+from itertools import combinations,permutations,product
+from collections import Counter
+from functools import lru_cache
+from settings import j as graph_id,w
+from support_gate import cases
+E,H,A,B,F,rank=cases(graph_id,w)
+print('actual ranked source books',len(F),flush=True)
+N=set(range(9));OUT=set().union(*(set(U)for U in A))
+# Independently recover every physical symmetry preserving E and true W.
+degree={v:sum(v in Q for Q in E)for v in sorted(N)}
+cells=tuple(tuple(v for v in sorted(N)if degree[v]==k)for k in sorted(set(degree.values())))
+base=sum(cells,())
+def packed(f, family):return frozenset(frozenset(f[x]for x in r)for r in family)
+PERM=tuple(f for p in product(*(permutations(C)for C in cells)) if
+           packed(f:=dict(zip(base,sum(p,()))),E)==frozenset(E) and packed(f,H)==H)
+assert PERM
+physical_index={e:i for i,e in enumerate(E)}
+def code(Q):return sum(1<<physical_index[e]for e in Q)
+B0={tuple(sorted(code(q)for q in R))for R in F}
+for p in PERM:
+    emap=tuple(physical_index[frozenset(p[x]for x in e)]for e in E)
+    cp={m:sum(1<<emap[i]for i in range(len(E))if m>>i&1)for m in range(1<<len(E))}
+    assert {tuple(sorted(cp[q]for q in R))for R in B0}==B0
+    assert {(p[a],p[b])for a,b in rank}==rank
+import gc
+del F,B;gc.collect()
+print('actual source symmetries checked',len(PERM),flush=True)
+bits=lambda U:sum(1<<g for g in U)
+mv=lambda U,p:bits(p.get(u,u)for u in U)
+counts=Counter();P=set()
+for w0 in (3,4,5):
+    for S0 in combinations(N,w0):
+        S=set(S0)
+        if any(e<=S for e in H):continue
+        quiet=not any(e<=S for e in E)
+        if w0==3 and quiet:continue
+        L=N-S
+        for k in range(2,len(L)-1):
+            for j0 in combinations(L,k):
+                J=set(j0);T=L-J
+                if bits(J)>bits(T):continue
+                if any(frozenset(Q)not in OUT if len(Q)==2 else any(e<=Q for e in H)for Q in (J,T)):continue
+                for f in S:
+                    U=S-{f}
+                    if (w0==3 or w0==4 and quiet)and any((f,u)in rank for u in U):continue
+                    counts[w0]+=1
+                    P.add(min((mv(U,p),*sorted((mv(J,p),mv(T,p))),512)for p in PERM))
+from board4 import CARDS,baseline_old_role_mask,ROSTERS
+def old_role_records(Q):
+    M=baseline_old_role_mask(Q)
+    out=set()
+    while M:
+        b=M&-M;M-=b
+        out.add(ROSTERS[b.bit_length()-1])
+    return out
+assert tuple(sorted(P))==CARDS
+def setof(m):return frozenset(i for i in range(9)if m>>i&1)
+@lru_cache(maxsize=None)
+def embed(U,L):
+    # Independent physical injection; don't use the compiler's bitmask routine.
+    return any(all(a==b or (b,a)in rank for a,b in zip(sorted(U),V))
+               for V in permutations(sorted(L),len(U)))
+# Exact acceleration: represent sets of labelled actual row rosters by bitsets.
+# Conjunction/alternative in the original tests become intersection/union.
+mask_of={bits(e):1<<i for i,e in enumerate(E)}
+role_rows=tuple(tuple(sum(mask_of[m]for m in Q)for Q in R)for R in ROSTERS)
+assert set(role_rows)=={Q for R in B0 for Q in permutations(R)}
+assert len(role_rows)==len(set(role_rows))
+del B0;gc.collect()
+FULL=(1<<len(role_rows))-1
+raw={(r,e):bytearray((len(role_rows)+7)//8) for r in (1,2,3) for e in E}
+ep=tuple(enumerate(E))
+for i,R in enumerate(role_rows):
+    for r,Q in enumerate(R,1):
+        for eidx,e in ep:
+            if Q>>eidx&1:raw[r,e][i//8]|=1<<(i%8)
+del role_rows;gc.collect()
+print('actual ordered payer masks checked',flush=True)
+paid={k:int.from_bytes(b,'little') for k,b in raw.items()}
+del raw;gc.collect()
+paid.update({(0,e):FULL if e in H else 0 for e in E})
+V=tuple((a,b)for a,b in combinations(E,2)if not a&b)
+@lru_cache(maxsize=4096)
+def all_omissions(M):
+    result=FULL
+    for r in range(4):
+        found=0
+        for a,b in M:
+            for v,t in permutations(range(4),2):
+                if r!=v and r!=t:found|=paid[v,a]&paid[t,b]
+        result&=found
+    return result
+status=Counter()
+for Q in CARDS:
+    U,J,T=setof(Q[0]),setof(Q[1]),setof(Q[2])
+    S=N-J-T
+    union={a|b for a,b in V if embed(U,frozenset(N-(a|b)))}
+    elig=FULL
+    if len(J)==2:elig&=paid.get((1,J),0)
+    if len(T)==2:elig&=paid.get((2,T),0)
+    for a in E:
+        if a<=S:elig&=~paid[3,a]
+    def remove(mask,key):
+        global elig
+        status[key]+=(elig&mask).bit_count()
+        elig&=~mask
+    remove(all_omissions(tuple((a,b)for a,b in V if not (a|b)&S)),'switching-bank append rejections')
+    remove(all_omissions(tuple((a,b)for a,b in V if not (a|b)&J))|all_omissions(tuple((a,b)for a,b in V if not (a|b)&T)),'true funded continuer contradictions')
+    mask=0
+    for Z in union:mask|=all_omissions(tuple((a,b)for a,b in V if a|b==Z))
+    remove(mask,'switching-bank five-pool rejections')
+    assert elig==baseline_old_role_mask(Q),Q
+    if Q==CARDS[0]: print('first baseline card matched pointwise',flush=True)
+    if not elig:status['empty physical source']+=1
+    status['compatible typed roster records']+=elig.bit_count()
+status=Counter({k:v for k,v in status.items() if v or k=='compatible typed roster records'})
+print('Actual independent labelled positions and charts',graph_id,w,dict(sorted(counts.items())),len(P),dict(status),flush=True)

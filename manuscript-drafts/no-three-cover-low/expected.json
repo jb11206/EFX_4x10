@@ -1,0 +1,32 @@
+{
+  "6": {
+    "books": 1,
+    "structure_records.json": "5b788e5bb0a1c5d7903fcb7f7507651c1ef651ac65c826495c3e3de2719b3e98",
+    "source_check_ledger.json": "8345a17427ef1f7f3684034434aac23dc554e9e9f24f056d690cf1c4a56eaef0",
+    "counts": "cdd3c10bb405ca0df8683a340f9bd763596509c5a55447e67359bc0d92c6a0e0"
+  },
+  "7": {
+    "books": 4,
+    "structure_records.json": "2577031be1b58098028e5a97dabf1e1e3b06ee76adb2512445b7f124c2092000",
+    "source_check_ledger.json": "38dc5ecae8e31f499c800a047880ea8309013f62739bf07f212385cd2be3a31f",
+    "counts": "8793757841a86a899992d9a3a10bc66a6a2e7672caec73bbf78209924cf9cdb2"
+  },
+  "8": {
+    "books": 20,
+    "structure_records.json": "7774d297cbc774fd80e1dce8ba7b0f5d456d6d1b4dcc2831ae8daf73e902dbdc",
+    "source_check_ledger.json": "fe7992b04f2eb61ad612181da96ef8874960c85561f149199f6051c42ed50f24",
+    "counts": "f0d54353b749cb832c649fb0bb8044df72fe01ba83a1e67e73d133163b1ab152"
+  },
+  "9": {
+    "books": 93,
+    "structure_records.json": "dc56b350d52cf34e907857ff143b564ed03485276716dedb395a18d789327f7c",
+    "source_check_ledger.json": "8d8fe5280139540fd81320650344b69d178880afb9b556aa87e53204329643a1",
+    "counts": "2b1250d5e83a4dd380da12903b010ceda646c297f15a6fbb251d4386e6c9b8a0"
+  },
+  "10": {
+    "books": 496,
+    "structure_records.json": "79403b4cd6146f31e10ea69b605ecad9a4ba36217112ee28098f72e6b10714a0",
+    "source_check_ledger.json": "58af8b09ce47fb79de7039c0609bc5155e3f444a92e699b3e50803ba5febee95",
+    "counts": "abe989528e5b8404c300c7def9f389437510b76eed23510112b18a4eb43835e1"
+  }
+}

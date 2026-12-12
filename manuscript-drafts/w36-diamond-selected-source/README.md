@@ -1,0 +1,7 @@
+# W36: the designated source for the three-sponsor diamond
+
+The three-sponsor reserve proof needs an actual one-free EFX allocation at its chosen deficient row, **at the marker and prices used by the proof**. Read the [W3 attained-source proof](PROOF.md) and its [three-plus-one favourite argument](MIXED-ALTERNATIVE.md). Both written proofs are supplied here, not just a summary or a hash. Their only editorial changes are four citation destinations, which now point to the [two published inputs](CITED-RESULTS.md).
+
+This link serves a specific case: the three rows other than F fund the pair P and no other ordinary pair; F funds the opposite pair Q, the only funded ordinary pair disjoint from P. In the diamond book (2,2,2,29) one takes P = ac and Q = bd. The source has h bare elsewhere, one free ordinary good, F’s deficient receipt and two genuinely funded ordinary receipts. W3 supplies the source under its own hypotheses. It does not assert that Q is cold or that the source survives arbitrary repricing. The physical reserve proof still has to reach a complete allocation or a four-funded partial; W2 supplies the separate completion implication for the latter.
+
+This reading edition is separate from the source files consumed by W36. It neither replaces them nor authorises any other copy of the cited URLs. No calculation, test of a newly downloaded distribution or release approval is claimed here.

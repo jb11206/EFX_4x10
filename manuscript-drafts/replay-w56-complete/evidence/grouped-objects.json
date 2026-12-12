@@ -1,0 +1,62 @@
+{
+  "G03": {
+    "inner_path": "./stages/exact-seven-bowtie-centre-pendant-whole.tgz",
+    "inner_sha256": "e80713249adeb143857d502ad5742fe38ec84f80d7c909673dd909db6c0afcd7",
+    "manifest_sha256": "e64a441ea427fd28bc359ff5d529ac46622f490ce43859813ef54035bb3d7d36",
+    "native_log_path": "./exact-seven-bowtie-centre-pendant-whole.log",
+    "native_log_sha256": "e3d55ede1e752c5c874c3e1fff1ced2d13c9fa74a7576209b16afd0226c34c4c",
+    "outer_archive": "older-nine-original-seven.tar.xz",
+    "outer_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+    "physical_key": "05 12 15 25 34 35 45"
+  },
+  "G04": {
+    "inner_path": "./stages/exact-seven-tri-two-leaf-tail-whole.tgz",
+    "inner_sha256": "209128f41c0e5f2ac8d4880f2d3e1c6d821dbe48a627b6fff20eca5049b157b3",
+    "manifest_sha256": "e64a441ea427fd28bc359ff5d529ac46622f490ce43859813ef54035bb3d7d36",
+    "native_log_path": "./exact-seven-tri-two-leaf-tail-whole.log",
+    "native_log_sha256": "30de273f23052b84bef34d9b4485c22111bed1f0a81eed55d85c6db30520832a",
+    "outer_archive": "older-nine-original-seven.tar.xz",
+    "outer_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+    "physical_key": "03 16 26 36 45 46 56"
+  },
+  "G14": {
+    "inner_path": "export/stages/exact-seven-bowtie-peripheral-whole.tgz",
+    "inner_sha256": "b19890de5b9c40c82cdee644e0ef1f6a182ee015babb20c1d99856d7f9f161e7",
+    "manifest_sha256": "a323b2240b2aa8ad0964df6d72b905cc9ce23caccdbaa19229a58b94480ff13a",
+    "native_log_path": "export/exact-seven-bowtie-peripheral-whole.log",
+    "native_log_sha256": "eee91f69b5fdd912bab75d8c71913be63451daf274e9ed1a40717a3d348c7229",
+    "outer_archive": "older-four-original-seven.tar.xz",
+    "outer_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+    "physical_key": "04 12 15 25 34 35 45"
+  },
+  "G21": {
+    "inner_path": "export/stages/exact-seven-triangle-star-bridge-whole.tgz",
+    "inner_sha256": "c5c583e24513bbebe7df0e446ae6d3398edbf9b1c051dff3c4623d864c6fd1fe",
+    "manifest_sha256": "a323b2240b2aa8ad0964df6d72b905cc9ce23caccdbaa19229a58b94480ff13a",
+    "native_log_path": "export/exact-seven-triangle-star-bridge-whole.log",
+    "native_log_sha256": "60a1221b9a84d97eeb88ce4848aaca4cc19ef9fd4d4b1f28456d0f6965ec3226",
+    "outer_archive": "older-four-original-seven.tar.xz",
+    "outer_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+    "physical_key": "06 16 26 34 35 45 56"
+  },
+  "G24": {
+    "inner_path": "./stages/exact-seven-diamond-two-pendants-whole.tgz",
+    "inner_sha256": "4e56474b92e399f8c2d84ae82a38190026814f8c501ed03599cabd99fa71868f",
+    "manifest_sha256": "e64a441ea427fd28bc359ff5d529ac46622f490ce43859813ef54035bb3d7d36",
+    "native_log_path": "./exact-seven-diamond-two-pendants-whole.log",
+    "native_log_sha256": "6c7d44bc87dbb2e1058af365473d99739c1eb48463318890611d667e5f0560d2",
+    "outer_archive": "older-nine-original-seven.tar.xz",
+    "outer_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+    "physical_key": "02 13 24 25 34 35 45"
+  },
+  "G27": {
+    "inner_path": "export/stages/exact-seven-square-triangle-edge-pendant-whole.tgz",
+    "inner_sha256": "10f25a685a3d11c45810e3e674e13c90b316d1403f26c0bdbb0efb3218614ac2",
+    "manifest_sha256": "a323b2240b2aa8ad0964df6d72b905cc9ce23caccdbaa19229a58b94480ff13a",
+    "native_log_path": "export/exact-seven-square-triangle-edge-pendant-whole.log",
+    "native_log_sha256": "23a2dd95967af397a7d9df4c048b8ff549f4fa4cd073e946459e4c03dfbfa2da",
+    "outer_archive": "older-four-original-seven.tar.xz",
+    "outer_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+    "physical_key": "03 13 14 24 25 35 45"
+  }
+}

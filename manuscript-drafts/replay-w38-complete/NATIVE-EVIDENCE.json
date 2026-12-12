@@ -1,0 +1,297 @@
+{
+  "native_source_files_exactly_equal_to_reader": {
+    "adjacent": {
+      "atlas.py": "904f5fd5f06a045fc4048a4751c7ff8ab3e9687139907229a38f9df1768212b0",
+      "capsules/h2-board0.b64": "a89b114c0e014e0b11004866a3a2d4ef9f2a9dfc8614b2523c0ac8a395215b02",
+      "capsules/h2-board1.b64": "28640622a69d6db0713f54023844edfba3169c643fa637e70f002cb182f155b8",
+      "capsules/h2-board2.b64": "1b9ea03029aa48100b49963c692292c5903cb68af8f8ffd7eedf597112ececbc",
+      "capsules/h2-board3.b64": "9f25ec799713dc8996383a82f8296abc66cb3cae984bc7d15b3f949ee8315f61",
+      "capsules/h3-w14.jsonl": "24a592778d8fe3b7df147b5a6aa293a3bafef987ac1630d86fdc4d306faac75f",
+      "capsules/h3-w70.jsonl": "57fcd48a524b4cd0f1fe99b687517de44e6708866ef76ec65681e3bd7cfd79e3",
+      "capsules/h4-w30.jsonl": "dd31e497b85f470dd7ce6f7de71633e63ea35aa5fdff61197f4a143e4a0810cf",
+      "capsules/h4-w78.jsonl": "aeeb146786d6bed891639a34b9f07992a3cc59c254739851ccbd3881f5c2c962",
+      "capsules/h5-w62.jsonl": "65c47c5a4adb629d9dc459b8b38c4722600fe06adcc3d5f0f05e7d462216abf1",
+      "capsules/h5-w94.jsonl": "e7d70448de565183a86545beb6e913d28b137c6238b3ac36c633bb1dfcea995b",
+      "capsules/h6-w126.jsonl": "1ef3208db1d13e68639c6fbfcfff66c0abeadc9d6c5ffd55532f4b7272347257",
+      "direct.py": "9714376bdbbf8c71cd73eaba260642f7e250fdc25c04bf7d2b374964ec5e94a3",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "manifest.json": "9488d0c658b5c092e767878adda0cedb33a75b1cad1b85214c3a2ca78f354cf4",
+      "replay.py": "fcb82845fe8bb03defe8d3033c970006c7ce78dfba428675f10e34183bd41c6f",
+      "role-3-14.py": "a2a4de590782af8a74bbb64f30bf2af08a8ad1abc1cfcb5a86da8495a2162105",
+      "role-3-70.py": "a2a4de590782af8a74bbb64f30bf2af08a8ad1abc1cfcb5a86da8495a2162105",
+      "role-4-30.py": "0a099e0a8f7779bdd2b583a7408d5b8e77a2e096d355aa5f9f8f11f339a15ad2",
+      "role-4-78.py": "0a099e0a8f7779bdd2b583a7408d5b8e77a2e096d355aa5f9f8f11f339a15ad2",
+      "role-5-62.py": "ce92f40fa647ab974fd2f86a535cd4f9479e65af87cb8ac67d5ff11ef777abda",
+      "role-5-94.py": "ce92f40fa647ab974fd2f86a535cd4f9479e65af87cb8ac67d5ff11ef777abda",
+      "role-6-126.py": "8bcf117de3bb83a39c3e3d02ff693222d6924d4619cbe14fa3d0c3b5c8379c9b"
+    },
+    "h2": {
+      "capsules_w3.json": "d4f345e84757fbf7c6fd339da53c94c695a3c6a8f1b8d225c05b7f6f31840ec9",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_literal_audit.py": "05addd10fe644a61c6567427617751139f14a1fefb34b4e82be4dc00d597ee29",
+      "replay_w3.py": "66f410c7e36f3ec3cf6894c99b98e21b69aacb2912d41281b791b748bbc53a15"
+    },
+    "h3-w7": {
+      "capsules_w7.json": "0bd974c753b6090eb2fdb1edb9d51501dc3de0af3c1dc7e722bf3b7255f2a17f",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_literal_audit.py": "05addd10fe644a61c6567427617751139f14a1fefb34b4e82be4dc00d597ee29",
+      "replay_w7.py": "21fe1d9d9d58ae99f5188a91adf39371f43c7809ae19be9d9effe856b120f3ce"
+    },
+    "h7": {
+      "capsules.json": "cf6a76c0194f3795ccf0252031907e8cc467341aad478fdf3f9b35c8da3aa1bd",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_h7.py": "20544a8f4b29648f9cdc977217f3adce12ccf1e5268c25cca3c89b0c2915a6a6"
+    },
+    "six-star/price": {
+      "diamond_board.py": "c3fd556eda0d5523e428388ada0716040b26f5519cc62557681027b4d6d45285",
+      "final-bills-1.z": "6b7eb01e0a99e9464fca6920bee5cac935a87443e893979e5ee4c9f05f71a786",
+      "final-bills-10.z": "027eb14c5a3abf204e594d4c9c002b78f7eb1b990771825a5b80640fb9240955",
+      "final-bills-11.z": "4e644e0d822684e311833b5df3ca136eac2ca5067f59178cbc7b4ef4c76de72a",
+      "final-bills-12.z": "d278cf3d5efda6b5e71cdb94c481beb4d27262583b09f1b606990c7f2a2d64aa",
+      "final-bills-2.z": "acb2423eb431750eb4321822748264a52bc966f4ab7e6e7ed2de12d43a8c4949",
+      "final-bills-3.z": "936d723332809cdcc74c59890e32435ea8ec0f840c66330e6b5dee295a368e27",
+      "final-bills-4.z": "2d75dafc1d182225cdaf70a9ab7dd8f96d60d4194ddc95867b345779fa7dbbc0",
+      "final-bills-5.z": "42e544117ffad1b5fdf4c7ab1f1d11521422c41c6b573c14636dfd060edad5d0",
+      "final-bills-6.z": "d2e855c8e53d4eb384aeeec076c9cdbe80e48d37089d4fd6a650a443a033ef8b",
+      "final-bills-7.z": "5cfa7159c17014cd4e24d695bb61ef506ab96aa2e2b90200c2fd7b6de503e492",
+      "final-bills-8.z": "35e2f50c09ed83d10129f18aaaeb910fbe9b7e6f1ca31e19f6629109814a12f9",
+      "final-bills-9.z": "cf3489230bdc39a82c7ae184da2ccd73b1e6c656a8a6e5eb2f96a9125cac30a5",
+      "final-rup-1.z": "2e138d4b9165742dc2e2cce87d9231d5a8419304268951fe773fe70053379002",
+      "final-rup-10.z": "f90f1a39959741bd0fdd994670e5dc30b6b5f392e2a1b9b9d9dd7cc15e92d1a9",
+      "final-rup-11.z": "588fdbbf2c4044cdd37feb857e7aa797e961c242849cbb4f4c2290e4b193db3a",
+      "final-rup-12.z": "bad335f4d06b59ee6ce15b823faaa152db45ceaf60d4a1fb4b796b7170d56272",
+      "final-rup-2.z": "dee31c6283639051d81d2367c96f5cd4e4af25f6a5f9d1a4372611024841df9d",
+      "final-rup-3.z": "bc8605ac1bbe64c851ff3ba996cd2049f8b918e424e5b400b837758d94b95ff8",
+      "final-rup-4.z": "e872b2f9191a70bae2c0515a1014316a6478d16b60a83929f70628920e192d86",
+      "final-rup-5.z": "e11fddcdf16f57495a6fd5e9e8e9915e48d652a03f277a65f0d5386dab20f82c",
+      "final-rup-6.z": "57dd4af861e5d374f5df6908746b6e862897fa59730b652cd7dd064ceba0e562",
+      "final-rup-7.z": "8b8c4d04dee070933d194297969f6421585d19111c704c7df2e3551340256109",
+      "final-rup-8.z": "2b9f6b1ed7ece34de453c76d6edb1707c73c4c7623f01d1358e71756c0e31559",
+      "final-rup-9.z": "5f83d03118f3b3e7a3ee23ab4f1b81fdf3f7300a4ac3365f41f70d8ee0eb73d6",
+      "final-words-1.json": "c6ca02174e957e97028b30825e3b5bc9c319a508fd450d1026a889ad37afbbb4",
+      "final-words-10.json": "a7c601ccbf2ed309aa6c53cea9ee0d9fd838abc39b08a7ec7b2bca000af0aae3",
+      "final-words-11.json": "515f2ef3c556217d209dde37c508816709550658a1cbe224526607db86be768a",
+      "final-words-12.json": "70b6468326fb85d0a5e1ee5c81e07927e57b0992c5e0fc6e3ae26f7378ffcfe8",
+      "final-words-2.json": "f15a3204a1c2cf34f4cc5b3afb511b80196c5ba6a2a22ee8737e621b09863df0",
+      "final-words-3.json": "1cc48551677a1a28fd853f81bf04d7575c28213fe16fb96f2866f947fd64c385",
+      "final-words-4.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "final-words-5.json": "d783c3c8c9146478bdbc311844ac67af1ab6f8c56f6d5907b2c59ce2c9f29f0e",
+      "final-words-6.json": "951dbc24dbf0421a482f43aab4c90cbc7fab2ac031b4eb6823e821bdb86d9d1c",
+      "final-words-7.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "final-words-8.json": "63840a618f6a5be63a206d60d4f11da873ccccda6e720438099c216f8217c8ad",
+      "final-words-9.json": "7bf5824831411827f4215edae4029ebf13543b9c6c1bbe9d510931b8b6650a55",
+      "verify_final.py": "837eccd00255b3b3c507e654a6fa82756a04969edb2135158cf707f9e0502bad"
+    },
+    "w103": {
+      "capsules_w103.json": "5ca25f775f8cb84bd0061e6af8b298eea9fa264c38e4dc577e31150a58b3df47",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w103.py": "9e66e4f12c025cf715c19088dc4c08d985ae678de661288044c137f1b61d284e"
+    },
+    "w111": {
+      "capsules_w111.json": "eef6b9cd08346528f305c5aac568d84bd25e8aa33e07d3bfeec72ce34f390a6b",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w111.py": "c67c937f28b14d3f4855ac63f2b4948ad7963259857b023bf271a5ad7d2dce0f"
+    },
+    "w112": {
+      "capsules_w112.json": "f5920610aac3fd8c35ecaf659fdf42f24c9070583276c7b80147ba00a21b005d",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w112.py": "ed7f3dde4e02d14476d7a3cc7a6674ecbfb5727eb43e2f91323343289915079a"
+    },
+    "w113": {
+      "capsules_w113.json": "ff1772ef2ea9bc5da5f2dbb5ea04392ecdc5814e25cb46657a71a6fec9f2620d",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w113.py": "fd4db0ff1bed0895ff59bb5f1669c99af6adfaefedbc0639bde01e06dbb9c41a"
+    },
+    "w115": {
+      "capsules_w115.json": "583798ce8f14716a6b1ba72cb0f3bf78d127d02ab828fe71cbac145df1263139",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w115.py": "d1f912d31498bfa4538fea041e77271a19b0fd833886bae21d4f04141788c3c7"
+    },
+    "w119": {
+      "capsules_w119.json": "3f3b5ea721eea7d0656a1cb450533c1ccc0a4cf0ff150ec7669ef8f98cb66eb9",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w119.py": "f50381eb3904d7f781e350ffcdff9298fbfa033b195721bc03343cfe0cc2072f"
+    },
+    "w15": {
+      "capsules_w15.json": "395392e24aebc29f7384dba5eb7949237cd085e0c85999c12556a15608bf2642",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w15.py": "126231ec76bdd8131912c38fa0d75a7bb4dd82fdd20791d078d24aa355399fd6"
+    },
+    "w39": {
+      "capsules_w39.json": "dd6b63e69ee69f31e1f92e46a7b2c61455d8b9677a2b377e50cf891b69d39279",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w39.py": "6ea40e0caef6dbd864eab75cadd2dd2a67b0e229a847c6e4c6d15a02e0062af6"
+    },
+    "w47": {
+      "capsules_w47.json": "6e1c5ba0091f25f11af722a069cbe9146311932685ead66209013713bc33c788",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w47.py": "cf7be3feb101f618b3661960c572c39e36e3aee227788ac0d0ddf289e856cde6"
+    },
+    "w99": {
+      "capsules_w99.json": "58475de228e3ba7fa3263abbc4fe8495527889ca841a83ca98a69fb878cf7be0",
+      "lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "replay_w99.py": "3874546f2e816cbe417585d51308318e89d11d50597f570e7d1507240ccca4ac"
+    },
+    "whole-final-roles": {
+      "check-whole-census.py": "dabf06dce23e854269d8a8afb032029d215bbea20cca3c1db63659cdc1fa0a24",
+      "replay_literal_audit.py": "05addd10fe644a61c6567427617751139f14a1fefb34b4e82be4dc00d597ee29",
+      "w35/capsules_w35.json": "2a7e18d8ee9ff33aaff86ea74dbd5bc2c00fd96bc11faa8ea9f77f2421e2cc2d",
+      "w35/lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "w35/lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "w35/lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "w35/lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "w35/lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "w35/replay_w35.py": "af28472f1c4d7bf39432462d4aaaf1e741d80a05c79d4185bcff07e1349137eb",
+      "w97/capsules_w97.json": "eada38118944cee32aa8df94f2fb7a86baac79693d36bb41a1bf52c2163a800c",
+      "w97/lib/abstract.py": "e69f7cbda5ae0cdc3af08a14b76044bae366f21037946936783cee9d55d88a68",
+      "w97/lib/boards.py": "f3b98daffd2b082ca28cfd269512ea2c56d90abe67e00b626d72a4ba414bdabe",
+      "w97/lib/eta_discounted_stock_base.py": "67f8a05688c8346baa171c765ab32cbb8566ba5a77cdd8f6caca1e18004ff53a",
+      "w97/lib/kernel.py": "87a8175c7736e674cc8ee8f21776145c908030af7a8a8fde31e73db5d4048b8d",
+      "w97/lib/seven_actual.py": "6098a766d6df1a90a53f0178babc71fa6b6fcde3297ce0629764220a2c29fe74",
+      "w97/replay_w97.py": "0b6f60c97b3062eabeea2c51dde80005d31a73358245fc9f08ded3cfbc64fb97"
+    }
+  },
+  "original_output_objects": {
+    "W48": {
+      "full_transcript_sha256": "591ea978e0b22145267c3dba0af2eebead197ba1d1da6fa6d4f613a8667834d2",
+      "source_region": "complete W48 companion"
+    },
+    "adjacent": {
+      "full_transcript_sha256": "f81e89e7a1228c2e4c0f25ec6c1d237b94ed0d1aea78ea80d6a673af966ef3b3",
+      "source_region": "adjacent"
+    },
+    "detached": {
+      "full_transcript_sha256": "6d5e0834c7b80e0a7e32c37ec9f8c8fe66abaf010446e66c2860db88a2b99427",
+      "source_region": "edge-plus-six-star.tgz"
+    },
+    "h2": {
+      "full_transcript_sha256": "c52a03a00d26e4e5d516607bde1944395154c6e7228e1796d37ef75710ff867e",
+      "source_region": "h2"
+    },
+    "h2-corrections": {
+      "full_transcript_sha256": "e0222e288925e0e45819f6bd44a7bfa6b9582ee11bf5ac5d4fc0d381f68fa937",
+      "source_region": "h2"
+    },
+    "h3-w7": {
+      "full_transcript_sha256": "7150982bce399d0dcaf6c393a93d78c16826c5f3d222518f2c2fcbb0679d2213",
+      "source_region": "h3-w7"
+    },
+    "h3-w7-corrections": {
+      "full_transcript_sha256": "e0222e288925e0e45819f6bd44a7bfa6b9582ee11bf5ac5d4fc0d381f68fa937",
+      "source_region": "h3-w7"
+    },
+    "h7": {
+      "full_transcript_sha256": "f93f7378882eb38b35ca6ed6ca5ad8cf1b50057f9364e40c769b57da23eafe74",
+      "source_region": "h7"
+    },
+    "inlet": {
+      "full_transcript_sha256": "b844c2492cf1f2a5080790b097a723a0362c560b05a415ece4691505d902e957",
+      "source_region": "actual-ports.py"
+    },
+    "racks": {
+      "full_transcript_sha256": "af5589966fef76a445b6677412afd56f0745c05678c51e25c7f2d9f472827231",
+      "source_region": "six-star/price"
+    },
+    "triangle.final.four": {
+      "full_transcript_sha256": "2f2ddd79034bfe5701cb57cb7d834e5ae3d805e2b02002eedb3d61818c2d1bab",
+      "source_region": "whole-final-roles"
+    },
+    "w103": {
+      "full_transcript_sha256": "f75b455e36e9ef0ed44d37991d5cf7459ae754af81dc2756e9dad3a9c0b6bde8",
+      "source_region": "w103"
+    },
+    "w111": {
+      "full_transcript_sha256": "a78b0eafdadfc2561302aa168d30d1a8035861060451b746033c237bbdcb0964",
+      "source_region": "w111"
+    },
+    "w112": {
+      "full_transcript_sha256": "2e409f04eaae62f6ae6f236d1b6c5b4133af2067cdc0b49520b9b6ef1dfe7287",
+      "source_region": "w112"
+    },
+    "w113": {
+      "full_transcript_sha256": "136fc441f774e1405bf03d2718d4589ce6eb1a2212a848b02bd80f6bdc7dcbbe",
+      "source_region": "w113"
+    },
+    "w115": {
+      "full_transcript_sha256": "46065b82a21caf1f4e2c8332c43a617f11402988cc6084477aa7515839696cf2",
+      "source_region": "w115"
+    },
+    "w119": {
+      "full_transcript_sha256": "74a42f460cb40c847a3402e685bb55444b494797c1cd7b3dfc06bccb388c3f5a",
+      "source_region": "w119"
+    },
+    "w15": {
+      "full_transcript_sha256": "b70c8d16cee58766c3a4c149f4897e6e43b41612aaad8851e02591dd59e9afa3",
+      "source_region": "w15"
+    },
+    "w39": {
+      "full_transcript_sha256": "bf563169cefa75b4dd49ab49e362a572aebfe8e89c7c7fafb23e11b231478a71",
+      "source_region": "w39"
+    },
+    "w47": {
+      "full_transcript_sha256": "82de4abb7cf914201cee0be52cd0acbfd3eb11f20b9633e044566db1b47b561d",
+      "source_region": "w47"
+    },
+    "w99": {
+      "full_transcript_sha256": "70d923f1ef192dffc95037fdbff47da9e2235b25fa25405a56a635541044cc12",
+      "source_region": "w99"
+    }
+  },
+  "purpose": "Independent native check of original mathematical checkers, inputs and complete source-specific stdout identities. This is provenance; the default reader still recomputes every claim."
+}

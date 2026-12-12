@@ -1,0 +1,3 @@
+# Worksheet 54: 130 selected original height-five supports
+
+Run `python3 -ISB replay.py new-output` with the supplied files. The reader reconstructs both cold source banks, then checks all appointed physical candidates and signed original-price words. Each representative and every target in a shared family is matched to its own labelled original books, caps, cells, signs and literal deletion comparisons. Thirty-one independent admissions are counted once. This scope is conditional on the common worksheet reductions and is not an end-to-end worksheet claim. No previous checkout, network, solver or Lean installation is needed.

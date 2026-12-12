@@ -1,0 +1,658 @@
+{
+  "archives": [
+    {
+      "aggregate_staged": true,
+      "archive": "adjacent-double-star-all-books-thin-unpadded-join.tgz",
+      "git_blob": "8aca6232af5555e2098024d40ca7deb21c8f6a07",
+      "material": [
+        {
+          "path": "evidence/adjacent-double-star-all-books-thin-unpadded-join.tgz",
+          "sha": "8aca6232af5555e2098024d40ca7deb21c8f6a07",
+          "size": 2634
+        }
+      ],
+      "sha256": "f310640d4ca2c9b86bd1e07e91a26571bc85fcc2c11b2116310f96168437c1d3",
+      "size": 2634
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "adjacent-double-star-one-plus-three-all-books-unpadded.tgz",
+      "git_blob": "6ff76c2ae8d74cba69cdb7616ae4cac23a063568",
+      "material": [
+        {
+          "path": "evidence/adjacent-double-star-one-plus-three-all-books-unpadded.tgz",
+          "sha": "6ff76c2ae8d74cba69cdb7616ae4cac23a063568",
+          "size": 1487194
+        }
+      ],
+      "sha256": "d85f401f936770c53c6a9c7b5984f8439b04e94b7ea1e9a1aa981732c461e244",
+      "size": 1487194
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "adjacent-double-star-one-plus-two-genuine-bridge-only-unpadded.tgz",
+      "git_blob": "8a7be2796c99066417ef6714121b208b8c3118e0",
+      "material": [
+        {
+          "path": "evidence/adjacent-double-star-one-plus-two-genuine-bridge-only-unpadded.tgz",
+          "sha": "8a7be2796c99066417ef6714121b208b8c3118e0",
+          "size": 2580725
+        }
+      ],
+      "sha256": "a28ae2da6c12942ba68941cffc92c6bf478bd35d9bf4117457e2866f8832fb85",
+      "size": 2580725
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "adjacent-double-star-one-plus-two-no-bridge-only-unpadded.tgz",
+      "git_blob": "a648be18ad705dcb15dd2f8229314d329c025207",
+      "material": [
+        {
+          "path": "evidence/adjacent-double-star-one-plus-two-no-bridge-only-unpadded.tgz",
+          "sha": "a648be18ad705dcb15dd2f8229314d329c025207",
+          "size": 2364397
+        }
+      ],
+      "sha256": "a75974b7bc68cb2b745fcaa486bb9b197a7ddf581272809b5bc80f206e4ff9ca",
+      "size": 2364397
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "adjacent-double-star-two-plus-two-all-books-unpadded.tgz",
+      "git_blob": "1c1c81aeb87cf38e4d8e90008f24091e970653e2",
+      "material": [
+        {
+          "path": "evidence/adjacent-double-star-two-plus-two-all-books-unpadded.tgz",
+          "sha": "1c1c81aeb87cf38e4d8e90008f24091e970653e2",
+          "size": 3830299
+        }
+      ],
+      "sha256": "4f0ae7c47afcd4a021cc7c94e822e1b19d38b9232f13634a9a1603bdc424e47a",
+      "size": 3830299
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "adjacent-double-star-two-soles-bridge-only-unpadded.tgz",
+      "git_blob": "eb23dea4fa6420f0450f7bc4518fe2797b886ee4",
+      "material": [
+        {
+          "path": "evidence/adjacent-double-star-two-soles-bridge-only-unpadded.tgz",
+          "sha": "eb23dea4fa6420f0450f7bc4518fe2797b886ee4",
+          "size": 417693
+        }
+      ],
+      "sha256": "c444be37758a6191a8d33bf3e582534588c2d8fb559b931ca54c70334ddd5bce",
+      "size": 417693
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "attached-four-star-tail-complete-join.tgz",
+      "git_blob": "2aea4cf8b2640f9e0c8491e2c7b2251a92714090",
+      "material": [
+        {
+          "path": "evidence/attached-four-star-tail-complete-join.tgz",
+          "sha": "2aea4cf8b2640f9e0c8491e2c7b2251a92714090",
+          "size": 5243
+        }
+      ],
+      "sha256": "736ea55d7776cda54bb4420e09a6ef542a49d931657e7ff8f8b60a30a6e568b9",
+      "size": 5243
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-TSL-height4-book15-card19-independent.tgz",
+      "git_blob": "b2c293ec5012b82607af95f730a3f3922c03f316",
+      "material": [
+        {
+          "path": "evidence/exact-five-TSL-height4-book15-card19-independent.tgz",
+          "sha": "b2c293ec5012b82607af95f730a3f3922c03f316",
+          "size": 259388
+        }
+      ],
+      "sha256": "122192f659e843b98d4afeb8d00f198532307919a7fa9847adde7d1ed6f9eff1",
+      "size": 259388
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-TSL-whole-graph.tgz",
+      "git_blob": "6df7ef4ab4bd252778eebf08728e557b2af76e12",
+      "material": [
+        {
+          "path": "evidence/exact-five-TSL-whole-graph.tgz",
+          "sha": "6df7ef4ab4bd252778eebf08728e557b2af76e12",
+          "size": 8915771
+        }
+      ],
+      "sha256": "b03646f601a2fabf953ffad23023163f2771eb1e5a179c4b89c221004486adbb",
+      "size": 8915771
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-attached-four-star-tail-shared-end-unpadded.tgz",
+      "git_blob": "be62694591365cfff42169ee9e25fce933a5e9f7",
+      "material": [
+        {
+          "path": "evidence/exact-five-attached-four-star-tail-shared-end-unpadded.tgz",
+          "sha": "be62694591365cfff42169ee9e25fce933a5e9f7",
+          "size": 1709162
+        }
+      ],
+      "sha256": "375401c444c5ad84eff59691dbb9bae5fe3b05473049080c0b0c2ad36d32559d",
+      "size": 1709162
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-attached-tail-bridge-only-disjoint-native-unpadded.tgz",
+      "git_blob": "bcf7bbe037570deac029d37012a23947a36031b1",
+      "material": [
+        {
+          "path": "evidence/exact-five-attached-tail-bridge-only-disjoint-native-unpadded.tgz",
+          "sha": "bcf7bbe037570deac029d37012a23947a36031b1",
+          "size": 1087828
+        }
+      ],
+      "sha256": "c053baf1e47699ae1849fef12f97281cd89e39b8cade21c89d4800dfb5eaf54f",
+      "size": 1087828
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-attached-tail-bridge-only-shared-native-unpadded.tgz",
+      "git_blob": "6d50032c8271c90bea189d68902d6208585dc2e3",
+      "material": [
+        {
+          "path": "evidence/exact-five-attached-tail-bridge-only-shared-native-unpadded.tgz",
+          "sha": "6d50032c8271c90bea189d68902d6208585dc2e3",
+          "size": 3960199
+        }
+      ],
+      "sha256": "5e4b179311b71694d92250f4129ce2b321450663b8f55a5dfa738188d88ed10b",
+      "size": 3960199
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-attached-tail-inactive-disjoint-native-unpadded.tgz",
+      "git_blob": "64601e51e0bfdfdc6dab0b148e6d055bd8099e6a",
+      "material": [
+        {
+          "path": "evidence/exact-five-attached-tail-inactive-disjoint-native-unpadded.tgz",
+          "sha": "64601e51e0bfdfdc6dab0b148e6d055bd8099e6a",
+          "size": 966756
+        }
+      ],
+      "sha256": "ef6a1b7b95af7a2d67053edf9278299ae1033b7d5593cea752540a22ccaf21c9",
+      "size": 966756
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-attached-tail-inactive-shared-native-unpadded.tgz",
+      "git_blob": "ed6ec0cf296c5b7f96b473298de854ab132af978",
+      "material": [
+        {
+          "path": "evidence/exact-five-attached-tail-inactive-shared-native-unpadded.tgz",
+          "sha": "ed6ec0cf296c5b7f96b473298de854ab132af978",
+          "size": 3032518
+        }
+      ],
+      "sha256": "1df7793fdb10ae9a265546ff0a1f0ef03c10fc89fd39bbfa41fbd712cd230e0f",
+      "size": 3032518
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-attached-tail-three-native-cold-end-unpadded.tgz",
+      "git_blob": "59676f4d4c585f5972615ae9b98baf310db58f6f",
+      "material": [
+        {
+          "path": "evidence/exact-five-attached-tail-three-native-cold-end-unpadded.tgz",
+          "sha": "59676f4d4c585f5972615ae9b98baf310db58f6f",
+          "size": 5963781
+        }
+      ],
+      "sha256": "19f136e661cd333dd7631d1982c6cdf1caf3c6b6dcb64f4645c6717fb88e03dd",
+      "size": 5963781
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-attached-tail-three-native-warm-end-unpadded.tgz",
+      "git_blob": "537295b3eccc33b67ab7f0ebe6f5e0afa1b1d7f7",
+      "material": [
+        {
+          "path": "evidence/exact-five-attached-tail-three-native-warm-end-unpadded.tgz",
+          "sha": "537295b3eccc33b67ab7f0ebe6f5e0afa1b1d7f7",
+          "size": 6442788
+        }
+      ],
+      "sha256": "6be6d8936cbcb828c75cf27a0497bb8e8bfddf6038a158648c4f0a9473e9576d",
+      "size": 6442788
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-attached-tail-two-sole-spokes-unpadded.tgz",
+      "git_blob": "f313ab45db49688b4117bb246868fb3988375e53",
+      "material": [
+        {
+          "path": "evidence/exact-five-attached-tail-two-sole-spokes-unpadded.tgz",
+          "sha": "f313ab45db49688b4117bb246868fb3988375e53",
+          "size": 657189
+        }
+      ],
+      "sha256": "18ba6abca4ba0a5da9215b5b9528eaa9bd2038c61f3d5dabe35e2b4cfd4a945b",
+      "size": 657189
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-attached-triangle-tail-all-supports-recovered-unpadded.tgz",
+      "git_blob": "547c90e876fbc8513844ad1bc4385ecd736ff5e7",
+      "material": [
+        {
+          "path": "evidence/exact-five-attached-triangle-tail-all-supports-recovered-unpadded.tgz",
+          "sha": "547c90e876fbc8513844ad1bc4385ecd736ff5e7",
+          "size": 807941
+        }
+      ],
+      "sha256": "a570d98847f854060896655cde55176476ee6ab2428eedf40b4e8c777af83f88",
+      "size": 807941
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-detached-four-star-and-pair-all-supports-unpadded.tgz",
+      "git_blob": "8d1b61ac2a619e402d96c09974d0eaa5c523d6a0",
+      "material": [
+        {
+          "path": "evidence/exact-five-detached-four-star-and-pair-all-supports-unpadded.tgz",
+          "sha": "8d1b61ac2a619e402d96c09974d0eaa5c523d6a0",
+          "size": 721411
+        }
+      ],
+      "sha256": "780272863444124533f147c4504deae4d16aa3e227c8e4d222e3c98e98050a94",
+      "size": 721411
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-detached-paw-all-supports-unpadded.tgz",
+      "git_blob": "694452fb056dc3937df8f77c41af6891a8699af6",
+      "material": [
+        {
+          "path": "evidence/exact-five-detached-paw-all-supports-unpadded.tgz",
+          "sha": "694452fb056dc3937df8f77c41af6891a8699af6",
+          "size": 326636
+        }
+      ],
+      "sha256": "e7411b8f020fc52ad8c6d0cdf2edbdc3a9ad77bfca134f388510875609478b10",
+      "size": 326636
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-detached-stars-all-supports-unpadded.tgz",
+      "git_blob": "d99bf360f5b1610bd823b6f4ce4dec478ac6cea3",
+      "material": [
+        {
+          "path": "evidence/exact-five-detached-stars-all-supports-unpadded.tgz",
+          "sha": "d99bf360f5b1610bd823b6f4ce4dec478ac6cea3",
+          "size": 508098
+        }
+      ],
+      "sha256": "e8300a741851a84c32865579a326ce719a67eff349deb786a8a6d0642ad0acc7",
+      "size": 508098
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-detached-triangle-star-all-supports-unpadded.tgz",
+      "git_blob": "c81d17b1f413d0ee5a3cf1fd85132958635e51e2",
+      "material": [
+        {
+          "path": "evidence/exact-five-detached-triangle-star-all-supports-unpadded.tgz",
+          "sha": "c81d17b1f413d0ee5a3cf1fd85132958635e51e2",
+          "size": 115823
+        }
+      ],
+      "sha256": "695bf9838e7b1d04a5d680645023ca1e398b6dadc1cdba7d2d09e7120d7ab6d9",
+      "size": 115823
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-six-mark-fork-tail-all-supports-unpadded.tgz",
+      "git_blob": "6171e518c5af02b50c2f481b657c81b42c2f8a63",
+      "material": [
+        {
+          "path": "evidence/exact-five-six-mark-fork-tail-all-supports-unpadded.tgz",
+          "sha": "6171e518c5af02b50c2f481b657c81b42c2f8a63",
+          "size": 920573
+        }
+      ],
+      "sha256": "a6328bfc5f9ef480740d2920563f4dea7a613932caaf1e70f2748a4bf7de7caf",
+      "size": 920573
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-double-shared-unpadded.tgz",
+      "git_blob": "34bb7ae8b3f042faed2ba5ac62291d048467b4ca",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-double-shared-unpadded.tgz",
+          "sha": "34bb7ae8b3f042faed2ba5ac62291d048467b4ca",
+          "size": 947625
+        }
+      ],
+      "sha256": "76de1a505cb1587da899eae7771fafa233e9a7037e7682b56195eefe79e655b2",
+      "size": 947625
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-one-one-bstar-unpadded.tgz",
+      "git_blob": "3e4c4f3829fa203d1ad76b28e1a7b87de79ccee6",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-one-one-bstar-unpadded.tgz",
+          "sha": "3e4c4f3829fa203d1ad76b28e1a7b87de79ccee6",
+          "size": 3495199
+        }
+      ],
+      "sha256": "2e8ac95abb23f33f24ffb285cea64e48d064d85ff95ac56bbfb358bf19c2fd18",
+      "size": 3495199
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-one-one-cross-only-unpadded.tgz",
+      "git_blob": "83c6c780f647300bde67281ab4bee18c54c97065",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-one-one-cross-only-unpadded.tgz",
+          "sha": "83c6c780f647300bde67281ab4bee18c54c97065",
+          "size": 256501
+        }
+      ],
+      "sha256": "93ddbc56293ae600bc9ef703bfadf4a52ced6c319085472dffec690ea5c698f9",
+      "size": 256501
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-one-one-forced-reciprocal-unpadded.tgz",
+      "git_blob": "b6cb6af3a6182bd3b80eef0eb5757a992b59a05b",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-one-one-forced-reciprocal-unpadded.tgz",
+          "sha": "b6cb6af3a6182bd3b80eef0eb5757a992b59a05b",
+          "size": 97491
+        }
+      ],
+      "sha256": "682d684b1833ef7a5e48eedc9acba2c80323b90bddb3d652b553c0278bb9d120",
+      "size": 97491
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-one-one-guarded-reciprocal-unpadded.tgz",
+      "git_blob": "8a76e510461e0df45f2541ce28b877143339aaef",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-one-one-guarded-reciprocal-unpadded.tgz",
+          "sha": "8a76e510461e0df45f2541ce28b877143339aaef",
+          "size": 1981931
+        }
+      ],
+      "sha256": "5b7453819b739201989cf9baa6c2b5be577cf4f56199a884171cfe2fdd65d5c0",
+      "size": 1981931
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-one-one-one-spare-unpadded.tgz",
+      "git_blob": "4cc4e444b66960f608f64b8bbc453350ab63cde2",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-one-one-one-spare-unpadded.tgz",
+          "sha": "4cc4e444b66960f608f64b8bbc453350ab63cde2",
+          "size": 2864821
+        }
+      ],
+      "sha256": "6e62b9d0901581b0c2e7111d80f5012e0d3ff17fbf1a93ae2e57cbea90c291e6",
+      "size": 2864821
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-one-two-by-only-ac-unpadded.tgz",
+      "git_blob": "7625ac92169c7c51b37aa95151fd6ae7109f16f0",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-one-two-by-only-ac-unpadded.tgz",
+          "sha": "7625ac92169c7c51b37aa95151fd6ae7109f16f0",
+          "size": 1179473
+        }
+      ],
+      "sha256": "1ef331ef4fb98d72c4a207bcb26399815e8b6fa9e91b5dba4479442f85ffa11e",
+      "size": 1179473
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-one-two-sole-ac-unpadded.tgz",
+      "git_blob": "6f6da4365f94014ea6f2a69916ff45b972551e29",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-one-two-sole-ac-unpadded.tgz",
+          "sha": "6f6da4365f94014ea6f2a69916ff45b972551e29",
+          "size": 2954634
+        }
+      ],
+      "sha256": "2c9a0b803d9c48495adda99395c431439808863afb9b2cafdb5979f4ab70eb15",
+      "size": 2954634
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-one-two-spare-ac-unpadded.tgz",
+      "git_blob": "028ea9aacacb16f44d8e7dee4b0f3ccb79775f5b",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-one-two-spare-ac-unpadded.tgz",
+          "sha": "028ea9aacacb16f44d8e7dee4b0f3ccb79775f5b",
+          "size": 3092436
+        }
+      ],
+      "sha256": "149a20411c52a187b421ed9269c43e25262afc6ec83f3467855cde0c5a2e24f2",
+      "size": 3092436
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-outside-ac-unpadded.tgz",
+      "git_blob": "45fb106b921b6f5fe5e015f2baf3a73281577d0f",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-outside-ac-unpadded.tgz",
+          "sha": "45fb106b921b6f5fe5e015f2baf3a73281577d0f",
+          "size": 851315
+        }
+      ],
+      "sha256": "ffef0973aec9de5262884fa20a43be589d0ddf0abff91327dbe4bd217ea63bb9",
+      "size": 851315
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-split-leaves-triangle-sole-ac-unpadded.tgz",
+      "git_blob": "20717c895a6d2382bda2f401f8e7a1fb0ca0d1fe",
+      "material": [
+        {
+          "path": "evidence/exact-five-split-leaves-triangle-sole-ac-unpadded.tgz",
+          "sha": "20717c895a6d2382bda2f401f8e7a1fb0ca0d1fe",
+          "size": 967685
+        }
+      ],
+      "sha256": "f3a8d81e1c5f52a7bbecf6794a185129a7bb3012bcd712c10e0106d97637b683",
+      "size": 967685
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "exact-five-square-plus-pendant-all-supports-unpadded.tgz",
+      "git_blob": "d9594b9c9f112b8e197a6a20bbb1e1d0f2f2192c",
+      "material": [
+        {
+          "path": "evidence/exact-five-square-plus-pendant-all-supports-unpadded.tgz",
+          "sha": "d9594b9c9f112b8e197a6a20bbb1e1d0f2f2192c",
+          "size": 908433
+        }
+      ],
+      "sha256": "0f3bf08bf5be9c4cdc646503e86e05de44d3ea26277d15bee13d1cf0f82ac117",
+      "size": 908433
+    },
+    {
+      "aggregate_staged": false,
+      "archive": "exact-six-G06-whole-graph.tgz",
+      "git_blob": "882fdeb3f04a85ba9540f12ab3a5bdf42daba45b",
+      "material": [
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-000",
+          "sha": "84c5847f72ad750586df9a74fa56370dc7a0c1ae",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-001",
+          "sha": "bfc95f1931f21ee9a2c26fd757009004a35fbae0",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-002",
+          "sha": "d5fec4bfdf92f8f1031b08382c78c593592a80e0",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-003",
+          "sha": "09b1a6dcf70056656a48677b64efe56adafd8860",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-004",
+          "sha": "589291fc22435e3567d899727ba98d800583890a",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-005",
+          "sha": "47af5667ed7a66fa8f5a0e1d7ef3a48cc6b5d8c1",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-006",
+          "sha": "fa0828358297e4c99b6cc1c81e46513a9c7d7417",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-007",
+          "sha": "9b5aac9057551dd4014a74b7a2d8862bbacae7e3",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-008",
+          "sha": "60f707f7c967702b00d3f711badf5499e8872adc",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-009",
+          "sha": "ca5db80fead3b20150765243465086694b364efb",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-010",
+          "sha": "a355917ce76c249d19fe7e71e93b9116610fe841",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-011",
+          "sha": "8c5c944976c02a9a830f2ade0fd7045f9cab3931",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G06-whole-graph.tgz.part-012",
+          "sha": "a01de5f219a1db67d3bcbf33998c8df984fe9b22",
+          "size": 351902
+        }
+      ],
+      "sha256": "9794233b688ad43491aebb36c1e1d56be12a8e1ca94cdf00e5c8cf9ee418bbbb",
+      "size": 15759902
+    },
+    {
+      "aggregate_staged": false,
+      "archive": "exact-six-G21-whole-graph-v2.tgz",
+      "git_blob": "6b12f3274beff6a0a15c3544fffd76f8f506e15c",
+      "material": [
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-000",
+          "sha": "fcd9d254edfe03bb501fe835b2b367f3317f2366",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-001",
+          "sha": "451dcece35056139750a4d9e7ec898523725f658",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-002",
+          "sha": "82ba161c7c2f3aa5e0ed1ea4b0dd26f5a54a4848",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-003",
+          "sha": "e23dc47f09dec57d174c42bfd98752994be87580",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-004",
+          "sha": "79cc48afbc5a930ef239ffa5ab403fdf7f770030",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-005",
+          "sha": "2b628fe1a1542f9cae72c49d97dae642d689e609",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-006",
+          "sha": "573a65c1322467bf5418ac97223146baaba137c1",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-007",
+          "sha": "847a1e9f00c188d1ded0db59340f8592ed551994",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-008",
+          "sha": "c01e8e3aa8936e3c13770d34e77746d0afe3de58",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-009",
+          "sha": "2ebbff5fad02f91641d71011dfdcd40fddd9bf70",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-010",
+          "sha": "9ce464787d37b804823998ffb4b4f798370a170e",
+          "size": 1284000
+        },
+        {
+          "path": "raw-parts/exact-six-G21-whole-graph-v2.tgz.part-011",
+          "sha": "b67593485b5180f71760b376e1216cdfee321a83",
+          "size": 1106692
+        }
+      ],
+      "sha256": "f444796f5db5f2820c3f861d810ced66cad6cd088721073d52403be725514890",
+      "size": 15230692
+    },
+    {
+      "aggregate_staged": true,
+      "archive": "split-leaves-triangle-complete-join.tgz",
+      "git_blob": "c8b34f993f2fdc5438402784340507a49b95c255",
+      "material": [
+        {
+          "path": "evidence/split-leaves-triangle-complete-join.tgz",
+          "sha": "c8b34f993f2fdc5438402784340507a49b95c255",
+          "size": 10123
+        }
+      ],
+      "sha256": "ac1baf9acb18b3897de657885c48d4c331cf819116d1d6472932399e473547df",
+      "size": 10123
+    }
+  ],
+  "edition": "28 original, four earlier citation-edited, and six balanced-geometry source/header-custody derivative archives; 38 physical geometry inputs.",
+  "program": {
+    "path": "w36-geometry-program.tar.xz",
+    "sha": "dc79f7d0fc709509635edbc366e184bc8ee5bc45",
+    "sha256": "bb2b6c060c8531affa02cad003bbbcca1a61d74c3589a5fa3361a5eeb18124d1",
+    "size": 75036
+  }
+}

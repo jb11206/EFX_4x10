@@ -1,0 +1,4 @@
+bc literal full / fully funded partial / integer / RUP [90, 6, 395, 561]
+da literal full / fully funded partial / integer / RUP [150, 10, 1263, 1854]
+dc literal full / fully funded partial / integer / RUP [62, 10, 308, 398]
+PASS: all original-source explicit complete/stock words checked; totals [302, 26, 1966, 2813]

@@ -1,0 +1,167 @@
+{
+  "method": "frozensets, all raw labelled B books, no canonicalization",
+  "types": [
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ]
+  ],
+  "labelled_B_books": 70065,
+  "labelled_B_book_list_sha256": "b5e10e4754e475573861a471780520905746a471c4e03994d5ed022ce7c0f29f",
+  "aggregate_format": "r,s|sorted A edges separated by dots|sorted B edges separated by dots|first discharging orientation A or B; newline",
+  "aggregate_sha256": "8bcdff51f3ab96419e91f179b27c37b2a078d52ae324cf3590d22c7f362eb8a8",
+  "rows": [
+    {
+      "typeA": [
+        4,
+        3
+      ],
+      "source_templates": 127,
+      "union18": 2926,
+      "excluded_B": 1002,
+      "excluded_A": 1924
+    },
+    {
+      "typeA": [
+        4,
+        4
+      ],
+      "source_templates": 79,
+      "union18": 7160,
+      "excluded_B": 1032,
+      "excluded_A": 6128
+    },
+    {
+      "typeA": [
+        5,
+        2
+      ],
+      "source_templates": 155,
+      "union18": 2480,
+      "excluded_A": 2068,
+      "excluded_B": 412
+    },
+    {
+      "typeA": [
+        5,
+        3
+      ],
+      "source_templates": 95,
+      "union18": 7413,
+      "excluded_A": 6483,
+      "excluded_B": 930
+    },
+    {
+      "typeA": [
+        5,
+        4
+      ],
+      "source_templates": 62,
+      "union18": 13305,
+      "excluded_A": 12729,
+      "excluded_B": 576
+    },
+    {
+      "typeA": [
+        6,
+        1
+      ],
+      "source_templates": 190,
+      "union18": 2340,
+      "excluded_A": 2340
+    },
+    {
+      "typeA": [
+        6,
+        2
+      ],
+      "source_templates": 125,
+      "union18": 7480,
+      "excluded_A": 7480
+    },
+    {
+      "typeA": [
+        6,
+        3
+      ],
+      "source_templates": 81,
+      "union18": 13762,
+      "excluded_A": 13762
+    },
+    {
+      "typeA": [
+        7,
+        0
+      ],
+      "source_templates": 280,
+      "union18": 2800,
+      "excluded_A": 2800
+    },
+    {
+      "typeA": [
+        7,
+        1
+      ],
+      "source_templates": 190,
+      "union18": 7555,
+      "excluded_A": 7555
+    },
+    {
+      "typeA": [
+        7,
+        2
+      ],
+      "source_templates": 125,
+      "union18": 15260,
+      "excluded_A": 15260
+    }
+  ],
+  "total": {
+    "union18": 82481,
+    "excluded_A": 78529,
+    "excluded_B": 3952,
+    "survives": 0
+  },
+  "source_cache_records": 2947,
+  "seconds": 20.657
+}

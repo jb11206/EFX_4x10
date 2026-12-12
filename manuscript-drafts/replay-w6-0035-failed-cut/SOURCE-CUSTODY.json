@@ -1,0 +1,36 @@
+{
+  "original_complement_sha256": "8e5e11027460d1f232ee8250538af9cc5815336bba6d7921f2bcf1dc8f647111",
+  "source": {
+    "hand/ACTUAL-DISPATCH.md": {
+      "change": "one reference to the original fixed-bank proof redirected to its exact local excerpt, with no change to the argument",
+      "original": "0035/PRO06-0035-STAR-ACTUAL-DISPATCH.md",
+      "precursor_sha256": "cfd983b66c0ad6890ce88954d1b924b032ed9449a1396ba50cdc8f9951fa0cbf",
+      "sha256": "5254224a3de48e2d334c22742d04ead566c53704038c9524a68706ead6246681"
+    },
+    "hand/FIXED-BANK.md": {
+      "change": "Unmodified lines 25\u201348 and 103\u2013185, with an editorial heading and separating blank line; original complete proof of the fixed-bank lemma at its stated inlet.",
+      "original": "star/INLET-PROOF.md",
+      "precursor_sha256": "492dbade8ad1eee4abdbed30fcbf1e77b6e74d97a199694663259cd30d40239c",
+      "sha256": "c3e3efc00b2de3a8a395ff461765710665c6eb3b0c15931f6f19976ad49b6647"
+    },
+    "source/star-failed-0-certificate.json.gz": {
+      "change": "none",
+      "original": "0035/star-failed-cut/star-failed-0-certificate.json.gz",
+      "precursor_sha256": "fdfdf0204a48f1cf407a800a2d975eb387f7b723cba18a4bc6ce902bc96942b4",
+      "sha256": "fdfdf0204a48f1cf407a800a2d975eb387f7b723cba18a4bc6ce902bc96942b4"
+    },
+    "source/star-failed-physical.py": {
+      "change": "none",
+      "original": "0035/star-failed-cut/star-failed-physical.py",
+      "precursor_sha256": "ba0ac7160914da8b4e282bb020009dbc898bbd4075c397b804b0a35ea90541ff",
+      "sha256": "ba0ac7160914da8b4e282bb020009dbc898bbd4075c397b804b0a35ea90541ff"
+    },
+    "source/star-failed-replay.py": {
+      "change": "none",
+      "original": "0035/star-failed-cut/star-failed-replay.py",
+      "precursor_sha256": "6438246b357ab6cc1ac7d9398a8133cae3585a04ff9a044510092b35068349f8",
+      "sha256": "6438246b357ab6cc1ac7d9398a8133cae3585a04ff9a044510092b35068349f8"
+    }
+  },
+  "three_input_carrier_sha256": "c21c29806933d601a55563cd155a04de28f7a32e83fbf55941c3079342bf297c"
+}

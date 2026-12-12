@@ -1,0 +1,4 @@
+01 02 13 14 23 24 34 row masks 34 automorphisms 4 histogram {5: 415, 4: 1430, 3: 347, 2: 24} total 2216
+FRESH EXACT SEVEN TWO TRIANGLE FAN ORIGINAL W77 all 57 Counter({'actual raw original board': 18, 'actual adaptive quiet rank': 14, 'strict actual spare swap after rank': 13, 'actual literal roster-adaptive reserve recut': 8, 'roster-adaptive actual spare swap': 2, 'actual fixed-W jointly improved secondary': 2}) 18 [1436, 483, 833, 24982] dc30c4cf3122cfb9713a620f7d48ad4464789a4dac3439cdad0b5d355c8417db
+FRESH EXACT SEVEN TWO TRIANGLE FAN ORIGINAL W124 all 22 Counter({'actual raw original board': 8, 'actual adaptive quiet rank': 7, 'strict actual spare swap after rank': 3, 'actual fixed-W jointly improved secondary': 2, 'actual literal roster-adaptive reserve recut': 1, 'roster-adaptive actual spare swap': 1}) 8 [423, 202, 356, 9259] f0b095285e762824a61d0476ef34e3f0d6de71570acef68caab19ae32c649d7a
+[1859, 685, 1189]

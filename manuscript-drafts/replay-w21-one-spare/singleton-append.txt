@@ -1,0 +1,1 @@
+Append free goods to empty or singleton bundles as long as possible. The resulting rival head is always a singleton or empty, so it is affordable by the old funding.

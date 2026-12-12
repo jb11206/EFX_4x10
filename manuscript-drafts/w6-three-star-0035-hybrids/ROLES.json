@@ -1,0 +1,456 @@
+{
+  "cards": [
+    {
+      "atoms": 287,
+      "candidate_physical": 3263,
+      "card": 0,
+      "certificate_bytes": 7542,
+      "certificate_sha256": "0a21532670645a5df6928697fa000fa5c8d8a5d04423b92c6de0146bd85febab",
+      "chart": [
+        0,
+        3
+      ],
+      "file": "star-hybrid-0-certificate.json.gz",
+      "integer_bills": 214,
+      "overlap_type": 0,
+      "positive_rup": 241,
+      "prior_full_stdout_sha256": "dc40df6f3e40c8c00cb00d54cefd0f5768575e9707d41717a7902e3bde712f3a",
+      "r": "a",
+      "selected": 87,
+      "terminal_empty_id": 5905,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        5,
+        8
+      ]
+    },
+    {
+      "atoms": 317,
+      "candidate_physical": 3287,
+      "card": 1,
+      "certificate_bytes": 10369,
+      "certificate_sha256": "27941dbe7c91f9c54c4b8ef3019aa7c9cce7b4a591080b3bdf94c79faeef5e86",
+      "chart": [
+        1,
+        4
+      ],
+      "file": "star-hybrid-1-certificate.json.gz",
+      "integer_bills": 275,
+      "overlap_type": 1,
+      "positive_rup": 342,
+      "prior_full_stdout_sha256": "b00b3c6a14007c859a915c56486d165c391f41a6361f19c05a2d8cc560403331",
+      "r": "b",
+      "selected": 95,
+      "terminal_empty_id": 6597,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        8,
+        8
+      ]
+    },
+    {
+      "atoms": 272,
+      "candidate_physical": 3311,
+      "card": 2,
+      "certificate_bytes": 8879,
+      "certificate_sha256": "a26f3347353cdfbdbf4f42d35f1d3c07b3c890834ad126663414ee15e3cef333",
+      "chart": [
+        2,
+        3
+      ],
+      "file": "star-hybrid-2-certificate.json.gz",
+      "integer_bills": 232,
+      "overlap_type": 2,
+      "positive_rup": 289,
+      "prior_full_stdout_sha256": "839d8b4e9eb98818a27c178407d0812d4c92819673bea209ab9642fae74d8aab",
+      "r": "a",
+      "selected": 105,
+      "terminal_empty_id": 6065,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        5,
+        7
+      ]
+    },
+    {
+      "atoms": 61,
+      "candidate_physical": 3314,
+      "card": 3,
+      "certificate_bytes": 1161,
+      "certificate_sha256": "30b7afec61fa0b48efd927ba8bc6f6f29378716be1ab646a4771b6683031f08a",
+      "chart": [
+        2,
+        4
+      ],
+      "file": "star-hybrid-3-certificate.json.gz",
+      "integer_bills": 25,
+      "overlap_type": 2,
+      "positive_rup": 27,
+      "prior_full_stdout_sha256": "87fffb3338da920797a8eb061b8a9ce7e5942a58fd57bda6067eb38a92504526",
+      "r": "b",
+      "selected": 37,
+      "terminal_empty_id": 5343,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        5,
+        7
+      ]
+    },
+    {
+      "atoms": 61,
+      "candidate_physical": 3310,
+      "card": 4,
+      "certificate_bytes": 1165,
+      "certificate_sha256": "47b23628b942a5381316e5ab1991782fcabf1856d53aed2e3ef422509dd092f8",
+      "chart": [
+        2,
+        5
+      ],
+      "file": "star-hybrid-4-certificate.json.gz",
+      "integer_bills": 25,
+      "overlap_type": 2,
+      "positive_rup": 27,
+      "prior_full_stdout_sha256": "9fe8313509e329c481813d445a8482fda446a938e3680f274f350ea056022b5c",
+      "r": "c",
+      "selected": 37,
+      "terminal_empty_id": 5363,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        5,
+        7
+      ]
+    },
+    {
+      "atoms": 65,
+      "candidate_physical": 3317,
+      "card": 5,
+      "certificate_bytes": 1155,
+      "certificate_sha256": "eb712d2bcd0e4e60ae9ccc88700025d98a3731c0d1b08674e8ac3d7f4e21a0fe",
+      "chart": [
+        2,
+        8
+      ],
+      "file": "star-hybrid-5-certificate.json.gz",
+      "integer_bills": 27,
+      "overlap_type": 2,
+      "positive_rup": 28,
+      "prior_full_stdout_sha256": "e7ddbc88d1caa1539f74d9dd6f74d4ce337265050dd385778d950523d2915e7b",
+      "r": "f",
+      "selected": 39,
+      "terminal_empty_id": 5345,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        5,
+        7
+      ]
+    },
+    {
+      "atoms": 735,
+      "candidate_physical": 3307,
+      "card": 6,
+      "certificate_bytes": 28042,
+      "certificate_sha256": "9afc81a43732ff6e9e782ce3d73adb2c1e3dc94340b4cfe0476985ce7ff33607",
+      "chart": [
+        3,
+        3
+      ],
+      "file": "star-hybrid-6-certificate.json.gz",
+      "integer_bills": 748,
+      "overlap_type": 3,
+      "positive_rup": 921,
+      "prior_full_stdout_sha256": "dbb334df77fe232f08b27eea86c76bd45534b9fff57c12066032c9c03de5a59a",
+      "r": "a",
+      "selected": 181,
+      "terminal_empty_id": 7755,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        8,
+        8
+      ]
+    },
+    {
+      "atoms": 4,
+      "candidate_physical": 3310,
+      "card": 7,
+      "certificate_bytes": 178,
+      "certificate_sha256": "547a20c5dfddefbd962342e636f4e99bb46484dcd03e8e4f0ad29185ee33a509",
+      "chart": [
+        3,
+        5
+      ],
+      "file": "star-hybrid-7-certificate.json.gz",
+      "integer_bills": 1,
+      "overlap_type": 3,
+      "positive_rup": 1,
+      "prior_full_stdout_sha256": "19e469fd06976bfbb6308121217736989b5cadbb8e09715fbac29c38d2c86f2a",
+      "r": "c",
+      "selected": 4,
+      "terminal_empty_id": 5282,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        8,
+        8
+      ]
+    },
+    {
+      "atoms": 550,
+      "candidate_physical": 3313,
+      "card": 8,
+      "certificate_bytes": 19579,
+      "certificate_sha256": "d35b9d39b5bceba041f29ba25eb1b1104c358b0e423ff2b63fc32ce0ddace6c6",
+      "chart": [
+        3,
+        7
+      ],
+      "file": "star-hybrid-8-certificate.json.gz",
+      "integer_bills": 557,
+      "overlap_type": 3,
+      "positive_rup": 637,
+      "prior_full_stdout_sha256": "0b3500c5b24fe9afdaad7433297db7d0dc321844f46b82bcd1551ff6b1e6814d",
+      "r": "e",
+      "selected": 144,
+      "terminal_empty_id": 6892,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        8,
+        8
+      ]
+    },
+    {
+      "atoms": 62,
+      "candidate_physical": 3305,
+      "card": 9,
+      "certificate_bytes": 1162,
+      "certificate_sha256": "53eadc8b7ed82061fc3f1919668ae108d801731be1e95fcccea6ce18f001794b",
+      "chart": [
+        3,
+        8
+      ],
+      "file": "star-hybrid-9-certificate.json.gz",
+      "integer_bills": 25,
+      "overlap_type": 3,
+      "positive_rup": 27,
+      "prior_full_stdout_sha256": "cb5f2385693312776fc8abf0a41fbd530fd73e14e8dcfc990df6870c402d4cb1",
+      "r": "f",
+      "selected": 38,
+      "terminal_empty_id": 5348,
+      "trios_pads_and_omitted": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        8,
+        8
+      ]
+    }
+  ],
+  "companion_required": {
+    "hand/ACTUAL-DISPATCH.md": "5254224a3de48e2d334c22742d04ead566c53704038c9524a68706ead6246681",
+    "hand/FIXED-BANK.md": "c3e3efc00b2de3a8a395ff461765710665c6eb3b0c15931f6f19976ad49b6647",
+    "result/FAILED-CUT.json": "0fc7409d5cf2dd88137494e79970728b5325788007d764653fca49c18d94e3f4",
+    "result/native.stdout": "d3f427f4b95cd169bc83b9763be94bad424946154dc812f17714836c87e9f5e9",
+    "source/star-failed-0-certificate.json.gz": "fdfdf0204a48f1cf407a800a2d975eb387f7b723cba18a4bc6ce902bc96942b4",
+    "source/star-failed-physical.py": "ba0ac7160914da8b4e282bb020009dbc898bbd4075c397b804b0a35ea90541ff",
+    "source/star-failed-replay.py": "6438246b357ab6cc1ac7d9398a8133cae3585a04ff9a044510092b35068349f8"
+  },
+  "format": "W6-0035-original-hybrid-domain-v1",
+  "helper_hand": {
+    "hand/PRO05-PRIVATE-ADJACENT-HYBRID-OVERLAPS.md": {
+      "operation": "unchanged mathematical source",
+      "precursor_sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc",
+      "sha256": "cd5e28c537e161233fa50a97811a8b9b8373880d77175ce9623185dcd1426ebc"
+    },
+    "hand/PRO05-PRIVATE-ADJACENT-TRUE-WIDTH-FOUR.md": {
+      "operation": "unchanged mathematical source",
+      "precursor_sha256": "a4595a2d79fb5d983270feff072e138a85db5fd655d861d76e23bf9ff0ee1ebe",
+      "sha256": "a4595a2d79fb5d983270feff072e138a85db5fd655d861d76e23bf9ff0ee1ebe"
+    },
+    "hand/PRO05-PRIVATE-ADJACENT-TWO-TRUE-TRIPOD-SOURCES.md": {
+      "operation": "one administrative checkpoint parenthesis removed; otherwise byte-identical",
+      "precursor_sha256": "171c3d5dae7700923c0568a97915509bb0f21ada24c1da11d558f4016202ec6f",
+      "sha256": "a4333ac7a682b0352b6bd62502c16879d1cfa23ad8a754408e94e760afceed7b"
+    },
+    "hand/PRO05-PRIVATE-ADJACENT-WIDTH-FOUR-TO-BANKS.md": {
+      "operation": "unchanged mathematical source",
+      "precursor_sha256": "06ff5c38399ba296a04134afadf533f84460d38dc3bbba415d490e96575cb6a3",
+      "sha256": "06ff5c38399ba296a04134afadf533f84460d38dc3bbba415d490e96575cb6a3"
+    }
+  },
+  "join_reading_text_sha256": "14091fb9ef936d333ffe80363e49ef74d6e264a7740d2bb9631607c84aeadc88",
+  "original_complement_sha256": "8e5e11027460d1f232ee8250538af9cc5815336bba6d7921f2bcf1dc8f647111",
+  "original_join_text_sha256": "9bfae90f7af57a872498956b157d1a95d98b54f278ac52ebbd66e4a433f1613d",
+  "original_scope_manifest_sha256": "8dc6fae997b9c5563e494f858192968a7765eda43af96c69cf2bc94d36fc2e61",
+  "physical_class": "Three paid ordinary pairs on one star: W pays px and pr, A pays py and pr, other two rows pairless.",
+  "retained_join": "Original source identification in lines 3\u20137 and source/terminal derivation in lines 10\u201395, with local reading directions and without the historical overall verdict.",
+  "shared_sources": {
+    "star-hybrid-physical.py": "85862241aedb038c9d82addf62c1c80028b457b43876993952a7e0a7cf3debe8",
+    "star-hybrid-replay.py": "8fc336d538aea1afbdf92653124fb4c5a801c46caf17b8d97e71850854f3d00d"
+  }
+}

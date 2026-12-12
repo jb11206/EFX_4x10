@@ -1,0 +1,36 @@
+# Width-four B-pool with actual q spare: original-price hand terminal
+
+This is the terminal for the last B-labelled layout in the sole-sponsor small-overlap zero-bank proof. It uses no numerical chart or new Lean. Work at the original positive subset-generic simultaneous bad profile, with literal physical deletions, no complete EFX and no four-funded literal EFX partial. The funded graph is the two universal hubs p,q and only one nonhub paid pair bx. Use the genuine Pareto-saturated attained B-labelled one-free maximum (choose the finite Pareto saturation on the same actual η-fibre before the established one-free bound). Its actual rooms are B:W (nonhub triple), A:P (nonhub triple), K:p+s (paid at K and also B), H:h with s one of the specials, and the actual free good q. Among W∪P at most the other special remains, so all physical nonhub pairs within it are globally cold. B's actual η=B(W) is below its marker and above every ordinary singleton; every strict eligible improvement keeping the three other rows funded is forbidden even with several goods free.
+
+The earlier width-four source refund gives (i) every q+w, w∈W, actually pays exclusively A, and (ii) in a remaining bad source A(W)<A(P). For (i), B cannot fund a pair in its own pool; a K/H payer could take q+w with B:p+s and A's old pure triple retained, giving bare h to the remaining row. Cold P pairheads make all rooms literal. For (ii), when A(W)≥A(P), saturation bounds every A(q+u)≤A(P) for u∈P by admitting the exact pair q+u at A using the free q if it improved A. Then append q to A; any K/H-paid q+u could be used alongside A:W and B:p+s, so those pairs are K/H cold. A B append veto on a triple is refunded with B on that triple and A on W, since B knows W's pair heads from its own old W and A buys those of the new B room from A(P). Therefore all authentic heads of the appended room are B-affordable. Any K/H veto can now be refunded with its desired triple, A:W and B:p+s. This proves (ii) without assuming a second q-sponsor.
+
+## Find an actual A repair on the B-pool
+
+Let F_B be an inclusion-minimal physical subset of W∪{q} which is strictly preferred by at least one of the four rows to that row's own *old actual receipt*. It exists because B prefers W∪{q} to W. Every proper subset of F_B is affordable from each row's old actual own receipt.
+
+- B cannot strictly want it: give B:F_B, keep all three original rooms. Every new B literal head is afforded by the old other receipts and B strictly improves all its outgoing guards.
+- Neither K nor H can want it: give that actual payer F_B, B:p+s, retain A:P and give the remaining row bare h. P's heads are globally cold pairs. F_B's heads are bought at B and A from their literal old-guard affordability (B now funds); the chooser funds and buys the atomic heads of p+s and the globally cold P heads. These three funded ordinary rooms are internally literal EFX, so the bare-marker lifting lemma applies.
+- Therefore A strictly wants F_B. Since A(W)<A(P), F_B contains q. Since B strictly wants the full W∪{q}, which was excluded for F_B, it is proper. No single ordinary atom exceeds any old receipt, so F_B={q}∪T for a true T⊂W with 1≤|T|≤2. Select a real remaining w∈W∖T; the actual A:q+w is paid and is disjoint from P∪T.
+
+We use the bare-marker lifting in its elementary original form: once three disjoint ordinary funded rooms internally satisfy literal EFX, give the fourth row bare h. If it rejects a head, give it the maximum-price rejecting literal head and give the parent room's previous holder bare h. The two unchanged ordinary owners paid the chosen head even whole by their old literal guard; the new ordinary owner pays all other actual heads by maximality. Thus internal EFX and funding persist and one allocated ordinary good is removed. This finite chase must end with bare h also guarded.
+
+## Stock constraints on the other compartment
+
+First P is affordable whole to every row from its own old actual receipt. B could otherwise take P, A take F_B, K/H remain fixed. B's new literal P pairheads are globally cold and B buys every F_B head from its old η by minimality; the others likewise guard the new heads. This would strictly improve B. If K or H strictly wanted P, give that row P, B p+s, A F_B and remaining h. The true chooser's new price pays F_B heads by its old-price minimality, B buys them from its old η, and A and B buy P's globally cold pairheads. The ordinary rooms internally fund and satisfy literal EFX, so the bare-marker lift applies. Thus K/H cannot strictly want P either; A of course pays P from its own old price.
+
+Second every physical trio in P∪T is priced at most η by B, and is marker-cold at K,H. For B, put a hypothetically η-exceeding trio onto B with the actual disjoint A:q+w, old K:p+s and H:h. All new B heads are globally cold nonhub pairs and all rival new heads are atomic or empty, so this is an eligible strict increase (or four funded). For an actual K/H funded trio, instead put that payer onto it, reserve A:q+w and B:p+s, and give the remaining row bare h. All heads are globally cold pairs, atoms or empty, contradicting badness. By nonnegativity, the η bound also holds for all smaller subsets of P∪T.
+
+## The second minimum stock closes the actual source
+
+Choose inclusion-minimal F_A⊆P∪{q} which is strictly preferred at any row to its original own receipt. A has positive q, so this exists. All four original receipts pay every proper subset of F_A, and by whole-P affordability F_A={q}∪S with nonempty S⊆P.
+
+If A strictly wants F_A, give A F_A keeping all other old rooms fixed. Minimality pays all newly exposed heads, and only A increases, contradicting genuine Pareto saturation.
+
+Otherwise A(q)+A(S)≤A(P), hence A(P∖S)≥A(q). Put X=T∪(P∖S). The two original compartments are disjoint, and the actual strict A repair F_B gives
+  A(X)=A(T)+A(P∖S) ≥ A(T)+A(q) > A(P).
+This actually funds, X is disjoint from F_A, and |X|≤4 because |T|≤2 and |P∖S|≤2. Every literal X-head is a subset of P∪T of size at most three. It is affordable at B from η, and at K,H from their marker floors (all nonhub pairs globally cold, and all such trios marker cold as just proved).
+
+- If B strictly wants F_A, give B that actual F_A, give A X, and retain K:p+s,H:h. B buys actual X heads from its old η bound. A buys literal F_A heads from its old A price, which it has exceeded. The two bystanders buy F_A heads by genuine F_A minimality, X heads at their floors. B and A buy atomic and empty K/H heads. This is a true eligible strict B improvement.
+- If K or H strictly wants F_A, give that row F_A, A:X, and B:p+s. Both B,A afford all F_A heads from their now improved old prices; B and the F_A chooser buy the X heads from their funded floors, and both other ordinary owners buy atomic heads of p+s. The three disjoint ordinary rooms really fund and satisfy literal EFX internally. Apply the bare-marker lift to obtain a four-funded literal partial.
+
+All possible actual strict payers contradict badness. Thus the original width-four B-pool with true q spare is excluded. No assumption about a common full q-bank, the overlap number, q+y exclusivity or the unrelated D-labelled witness is used in this terminal.

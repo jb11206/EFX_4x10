@@ -1,0 +1,9 @@
+# Preserve paid-pair authorship during actual marker lowering
+
+Use the actual [single-row lowering lemma](eta-relowering-physical-pair-stability.md). Work with its genuine fixed ordinary prices, strict common marker good, no-complete and no-four-funded obstruction, and attained deficient receipts `η_i` above all ordinary atoms and below actual markers.
+
+For each row `i`, let `t_i` be the greatest price of any ordinary physical pair that is cold on that row initially (use zero if there is none). This number stays fixed because ordinary prices do not change. In one pass, choose each new actual marker above `M_i = max(t_i,η_i)`, below the next larger ordinary subset price, and no higher than the current marker. Choose it off the finitely many genericity boundaries. The intervals are nonempty since both components of `M_i` are below the current marker. The actual one-row lemma preserves the obstruction, and the threshold preserves every individual paid pair and every individual cold pair.
+
+At the final vector, `η_i` is still the price of an attained ordinary receipt and is below the chosen actual marker. Monotonicity makes it no smaller than at the lowering step. There was no ordinary subset price between `M_i` and the chosen marker, so the final `max(t_i,η_i)` is still `M_i`. All actual markers therefore lie immediately after their corresponding final maxima in the ordinary subset spectrum.
+
+For each ordinary packet `Q`, the verified disjunction is: `Q` reaches the true marker, or the final attained receipt buys it, or some actually cold physical pair costs at least as much as `Q`. If `t_i ≤ η_i`, the second and third alternatives reduce to the ordinary attained-price guard. Otherwise that guard can fail only between `η_i` and `t_i`. This isolates the needed price comparisons without identifying distinct payers or licensing any dependence on an upper-marker endpoint. It is a reduction, not a claim that every case satisfies the stronger guard.

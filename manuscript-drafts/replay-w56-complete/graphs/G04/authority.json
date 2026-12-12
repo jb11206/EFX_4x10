@@ -1,0 +1,27 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Triangle with two-leaf tail",
+  "id": "G04",
+  "mathematical_archive_sha256": "209128f41c0e5f2ac8d4880f2d3e1c6d821dbe48a627b6fff20eca5049b157b3",
+  "members_scanned_recursively": 602,
+  "original_upstream_archive_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "f2c1fca744debef8c5b458c39e024418c03615dba800678b4cc0257429be32c0"
+    },
+    {
+      "bytes": 262155,
+      "file": "part-001",
+      "sha256": "ad31c74cd5e2501bd5ad85448b56093a6d221740a34841a56178890660ff02ec"
+    }
+  ],
+  "physical_key": "03 16 26 36 45 46 56",
+  "stdout_sha256": "30de273f23052b84bef34d9b4485c22111bed1f0a81eed55d85c6db30520832a"
+}

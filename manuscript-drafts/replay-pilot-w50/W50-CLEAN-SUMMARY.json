@@ -1,0 +1,69 @@
+{
+  "A15": {
+    "archive_sha256": "22b65e29b2dbac9428a8acc40cf0e5774a19335e4bd658a69cd35b7cdb42a7ea",
+    "claimed_physical_keys": [
+      "06 17 27 37 47 57 67"
+    ],
+    "log_sha256": "ffa50a0488ac6f70846e302f32604de828753c7de4d65257e39adde10d5f3db5",
+    "seconds": 204.6
+  },
+  "A24": {
+    "archive_sha256": "ae6edae92d2e3ee074a46821fe0dca23b622e83b4ec98b4581e786342c0368d4",
+    "claimed_physical_keys": [
+      "06 16 27 37 47 57 67"
+    ],
+    "log_sha256": "dacd39b2dbec641398da4e5c556e2da5b4c85d651b80c72a29d4fb68292ad1fb",
+    "seconds": 58.34
+  },
+  "A33": {
+    "archive_sha256": "7723ef3539b666711993190451a6a4acce52f5f44c37aed339534d0d1cbfd067",
+    "claimed_physical_keys": [
+      "01 02 03 04 15 16 17"
+    ],
+    "log_sha256": "a569da55efe125d7049ffd5c6ed73abe50279f236473c6159691797903628074",
+    "seconds": 15.458
+  },
+  "D": {
+    "archive_sha256": "0bd3a8eea8128b72ed02ae3d1a288401b95252990bb8ecea3006ceea4b26c8f2",
+    "claimed_physical_keys": [
+      "01 28 38 48 58 68 78",
+      "02 12 38 48 58 68 78",
+      "03 13 23 48 58 68 78"
+    ],
+    "log_sha256": "227895ac6a8300e8f043f7b16012898e734858973f09e9f318ea82247dd6be15",
+    "seconds": 98.588
+  },
+  "I01": {
+    "archive_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+    "claimed_physical_keys": [
+      "05 14 15 24 25 34 35"
+    ],
+    "log_sha256": "2a4673fcc1bcbd0ba1508e24192855ba3223f29658d43d1d06c725aa6db60a7e",
+    "seconds": 12.468
+  },
+  "I12": {
+    "archive_sha256": "d3877ce08ab4df889ada13ec1e8751131f922789a47f1705ae4ff1656306694c",
+    "claimed_physical_keys": [
+      "05 16 26 35 36 45 46"
+    ],
+    "log_sha256": "6f54f9efcb0d92426c7aff8b9a0f32a35e3651d0117c7ea2ca683f34937af9e1",
+    "seconds": 16.659
+  },
+  "I14": {
+    "archive_sha256": "fd2b487a4ad144c87a32dcc1f6ac3cd3720677828e69517f3b01f99d28799ce4",
+    "claimed_physical_keys": [
+      "05 17 27 37 47 56 67"
+    ],
+    "log_sha256": "905dc05ebb058f26cfaab5c47485bb31cbd2d12380848de122f8dbb4617cde99",
+    "seconds": 57.488
+  },
+  "I23-N": {
+    "archive_sha256": "33dcb57698c0f9f5d67dc1fa1109a040af310117cc726b3fd8d2407b14aa6104",
+    "claimed_physical_keys": [
+      "06 16 27 37 47 56 57",
+      "06 16 26 34 35 46 56"
+    ],
+    "log_sha256": "50887523bb5e66ef9242c24e87550bda4b8e286edc3140d87b05fe579291ab3e",
+    "seconds": 29.55
+  }
+}

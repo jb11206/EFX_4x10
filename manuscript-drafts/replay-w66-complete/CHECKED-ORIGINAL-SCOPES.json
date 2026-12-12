@@ -1,0 +1,185 @@
+{
+  "all_original_price_replays": true,
+  "alternate_native_whole_sources": 7,
+  "canonical_archive_bytes_count": 50,
+  "disjoint_physical_keys": 54,
+  "end_to_end_lean": false,
+  "graphs": {
+    "45": {
+      "min3-id45-whole-original-price.tgz": "a3dbb9a302ab96d9f0bebd71d5410ca9cf29a674ef322e97768c03272f1fa200"
+    },
+    "46": {
+      "exact-eight-min3-id46-complete-no-gap.tgz": "0d96f346837d06d7868225f7b679db4a310656e1907288392649aa57d4bc31bd"
+    },
+    "47": {
+      "min3-id47-whole-original-price.tgz": "21127588376cba8cd482b1c0b9be0eb74940c3b3dcdb96703914a14fc803baee"
+    },
+    "48": {
+      "min3-id48-whole-original-price.tgz": "0a08dc2162711b154eebfb679193c980e7e7497da279105d237fe7ac5029b495"
+    },
+    "49": {
+      "min3-id49-whole-original-price.tgz": "9cf50cc3239d4299c479088129ee12c0e442290afc7b7ac3d87dabf2364053d1"
+    },
+    "51": {
+      "min3-id51-whole-original-price.tgz": "5c4f3af0330bf575285d699ce0f40d0470e4ad7d1611656cc7f38bd5b275beb8"
+    },
+    "52": {
+      "exact-eight-id52-and-id120-source-free-fibres.tgz": "c3ed246fcdef3ca5791cb3c51af99389536b52f8d68c0f210bc29bfbf78407af",
+      "min3-id52-w111-actual-nogap.tgz": "3880259ca11ffc66ab061421c895675fded15c4b5a4411aa162f47d3cff41537"
+    },
+    "56": {
+      "min3-id56-whole-original-price.tgz": "a67dfc2841281bd0ca3d8b1d87e6f26803cfe58da238f1cf22ddafe4057e1dd2"
+    },
+    "57": {
+      "min3-id57-whole-original-price.tgz": "5a7cae66ff49c4887f09765864934465dc6cb5d00ee9be9c337af0ac6e0550d7"
+    },
+    "58": {
+      "min3-id58-whole-original-price.tgz": "be80ecfb46967883944c953d74c62407714f2d7c065812cb210044ec8313df02"
+    },
+    "59": {
+      "min3-id59-whole-original-price.tgz": "a70a0519a382d63437814d6efc1e450d08e1076550f4c7b80ad4c7feb4eb3769"
+    },
+    "62": {
+      "min3-id62-whole-original-price.tgz": "9bbe7992489b9fa44cd1b678354918ff2da344b8cec196b99b37bf62f8ae37ec"
+    },
+    "66": {
+      "min3-id66-whole-original-price.tgz": "480e1cbdf7ee44a0f5a074f10ab236f509c042fc97b5583775982e8d35cc2106"
+    },
+    "67": {
+      "min3-id67-whole-original-price.tgz": "18bd56e3bb3d15f42669c1965da25583257b84b8e0fd8ac14dd6f7b7d79d0ef2"
+    },
+    "68": {
+      "min3-id68-whole-original-price.tgz": "079aaa3aaa2e229e0271a06c5a8d64d4310db830eed5ada8f10561d1987c3960"
+    },
+    "69": {
+      "min3-id69-whole-original-price.tgz": "835f09a541ecb0e31c96b7a8f1b1715d315e870e4377de14eb53913a4c4364e0"
+    },
+    "71": {
+      "min3-id71-whole-original-price.tgz": "dbb593c31d0a3ae6f48260f6bb271552d501467cae86ef5971c1e40e38853a3e"
+    },
+    "73": {
+      "min3-id73-whole-original-price.tgz": "17c1af7aa6ed5e05d4c6c5915fe1be7db5b5d4b8f9098c0928c6ef027e72b29f"
+    },
+    "74": {
+      "min3-id74-whole-original-price.tgz": "7d297c0c36b32c2ea2054e80c42d9b70db446f1a2537198f2a99990808698189"
+    },
+    "82": {
+      "min3-id82-whole-original-price.tgz": "6c2bfad86b95e25c696035b86f5f2d5618fa48b9bd1d5a45ffd64e90890124a0"
+    },
+    "83": {
+      "min3-id83-whole-original-price.tgz": "6c6e4170006b5edf4197f6b6965acb71fa048c68df39939e4f9ac292889059d2"
+    },
+    "85": {
+      "min3-id85-whole-original-price.tgz": "122a02527e8ed028173885408bab243e41e2d45fd346b877b76b0a8183d1c0e6"
+    },
+    "92": {
+      "min3-id92-whole-original-price.tgz": "3f843129e098a05e2504c5ea5044f24f4da6c3f4c024bb9319973e45da6f73bc"
+    },
+    "93": {
+      "min3-id93-whole-original-price.tgz": "b06d1ed36003341f913068c3cdac673ba2d851f00c7b4f74b71fa52f3f32f6f8"
+    },
+    "95": {
+      "min3-id95-whole-original-price.tgz": "0d787bdd51f12dc0a9d6299231526d26a8739f470fc5991f395ca2166586ad5d"
+    },
+    "96": {
+      "min3-id96-whole-original-price.tgz": "b548bbc933bfa229f32e2e5722c9537cb98c3032f9fe1bd2596ece8773bde257"
+    },
+    "97": {
+      "min3-id97-whole-original-price-v2.tgz": "fcc6e0f87571db38a5b5359d49220d0cdf5183746dca27baf10c1fea7cafe398"
+    },
+    "98": {
+      "min3-id98-whole-original-price.tgz": "476216887f047dd819ce4d0d64aa3a6ec3f9ac6acef5cacb8534ab3a614f78b3"
+    },
+    "99": {
+      "min3-id99-whole-original-price.tgz": "ea35b787e4db8a1a6a5759efbdbdb4a3c7d3392d615eda311940b75df112f974"
+    },
+    "104": {
+      "min3-id104-whole-original-price.tgz": "6f250ff0865972ec79080b25c722bd571a650e12227b1c46b5405c673bf3d9b0"
+    },
+    "110": {
+      "min3-id110-whole-original-price.tgz": "fa926383149748bcc070242d167ca0ebc18e0b56c0c34f3ca4a03018b0fb5e8d"
+    },
+    "112": {
+      "min3-id112-whole-original-price.tgz": "eaa170ddd645b282fc0fc969fb02a4409ae8c1436b857a0729b20fe4120f34b4"
+    },
+    "113": {
+      "all_original_positive_doctape": "c57a57887d597a7796d97daf1f26316cd6ae5767c037c40d40aa27d0d2a49bd3",
+      "input_manifest": "eb0def613788ca4d78ec5672631375293911e46c24cffef81364f462d6ce6fc9"
+    },
+    "114": {
+      "all_original_positive_doctape": "65bb998a97a94f26e67b0795db785be96a065872c584d900bdf49d7257a09690",
+      "input_manifest": "7e9da134acb2cf8fd9171373972e67a3d8519087d0589c56602c3973a2ed1361"
+    },
+    "115": {
+      "min3-id115-no-gap-last-twelve.tgz": "f5a76596c830c4d31b4701b10db1c6268a7d2da0c350fbcf7ae7d593413a51a8",
+      "min3-v6-id115-no-gap-pilot.tgz": "f5a76596c830c4d31b4701b10db1c6268a7d2da0c350fbcf7ae7d593413a51a8",
+      "min3-v6-id115-no-gap-three.tgz": "f5a76596c830c4d31b4701b10db1c6268a7d2da0c350fbcf7ae7d593413a51a8"
+    },
+    "116": {
+      "all_original_positive_doctape": "93b64f0725d75b9a8a1054a4392566d085c310a4662fafa8e6a4859d59dc9ad7",
+      "input_manifest": "3d47c0912c1ac7785a1d46beb6c2387994b3d3a9928a5d6abe2302eaa6326a7d"
+    },
+    "117": {
+      "min3-id117-whole-original-price.tgz": "57eec25f341478fc5c2fbdb908dea0c98f80a33b76e555427e42e06f4320033b"
+    },
+    "118": {
+      "min3-id118-whole-original-price.tgz": "f7985db8cdd958706041d8b1192881a71d2bd1777119226fba6b7e28ea0e7c5a"
+    },
+    "119": {
+      "min3-id119-whole-original-price.tgz": "ab78f9097ed23ef85966646f10fc94e79310e9aa550dd3fecd549553a0a57b77"
+    },
+    "120": {
+      "exact-eight-id52-and-id120-source-free-fibres.tgz": "c3ed246fcdef3ca5791cb3c51af99389536b52f8d68c0f210bc29bfbf78407af",
+      "min3-id120-w063-actual-nogap.tgz": "52a8ea440c6d0623a619a2556ed7b9e260a90069c49d485d6d31783cefc2d4f9"
+    },
+    "121": {
+      "min3-id121-whole-original-price.tgz": "66975cbad30b789ee6bfedce2216116a5d08e73b57c13420d09735db0e23063e"
+    },
+    "122": {
+      "min3-id122-whole-original-price.tgz": "d642d90f0cf07da987c1f8c68e9aee4d96c1c30766b08cc4231c2df0e7856599"
+    },
+    "123": {
+      "min3-id123-whole-original-price.tgz": "5a4d5deb760dff5db6dcc3b78fb600ab0a22cbf56195753af89c817b1a21a082"
+    },
+    "124": {
+      "min3-id124-whole-original-price.tgz": "55ec4d046f795ee9ec39b34b2b4d91f926029506c17c21494eec31b1612b606e"
+    },
+    "128": {
+      "all_original_positive_doctape": "908735d7327c6fa29bf9d3b1f40a9a84abb5792080327b6804171a53dc5275b0",
+      "input_manifest": "cbadfdd14b2a7ab6c3e00a3586b352668df84d1c8e23681a3143ed4c6519d63d"
+    },
+    "129": {
+      "min3-id129-whole-original-price.tgz": "c8232f6409c13737e5ca7643da64421ff56cc301133c98dd233719e749f584a2"
+    },
+    "130": {
+      "min3-id130-whole-original-price.tgz": "bfb50dc0adb1bc93f22605df04855bc153b438085f138f407e287b6731a25476"
+    },
+    "131": {
+      "min3-id131-whole-original-price.tgz": "1e2e6b6bdf6e29c892d5c4e505bd17bd5458ea6291957c8709a4178d556aaad7"
+    },
+    "132": {
+      "min3-id132-whole-original-price.tgz": "576404816428be924b773cb77eca3bb73efa9516538e7f1e6b750cbebc386efd"
+    },
+    "133": {
+      "min3-id133-whole-original-price.tgz": "fa320826cccd601082db3a22763116505730b4fe18b8106fb69d1f4ad46b97ba"
+    },
+    "136": {
+      "min3-id136-whole-original-price.tgz": "dd01c1dfcb2da2ce769b435acde4e2779a45dee385ac3bafc956f39fbbd3e334"
+    },
+    "139": {
+      "all_bounded_or_original_prices": "7f0934e2e9633d76c2ea93f42cb119348dbb1b19656d56d3fbc4569ee766115d",
+      "reader_archive": "10a34256860e0342c594a7fbec6fe00f4c988e345ef1366155993defb485745e"
+    },
+    "140": {
+      "all_bounded_or_original_prices": "643e13aa17be66b9f10f20f085fc77b96011f1e510ce695039ef093c03f5a488",
+      "reader_archive": "22420b02ed935e866d86facd0f3a582cf1b26218d3d9290d811aa4a4b075a9a8"
+    },
+    "141": {
+      "all_original_positive_doctape": "efe288b30a64859afbc4c605b70831bb0b48c4987c829b4f75505c7b434d25c1",
+      "input_manifest": "ef62b60fbba4556b2bdceb7de26553ac0944bf41bb961dee34f5398aa4bfb00b"
+    }
+  },
+  "independent_geometry_sha256": "62735dbcc60ce397d37a698c7a53753ba122de11da134f212aaa1213479f0775",
+  "resumed_exact_replay": true,
+  "scope": "exactly eight paid actual pairs, >=3 active, physical triangle, minimum cover three, at the original marked source"
+}

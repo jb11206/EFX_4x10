@@ -1,0 +1,34 @@
+from hashlib import sha256
+from pathlib import Path
+import argparse,json,subprocess,sys,tarfile,tempfile
+P=argparse.ArgumentParser()
+P.add_argument('original_root',type=Path)
+P.add_argument('--archives',type=Path)
+P.add_argument('--replay',action='store_true')
+P.add_argument('--member')
+O=P.parse_args()
+h=O.original_root.resolve()
+M=json.loads((h/'MEMBERS.json').read_text())
+subprocess.run([sys.executable,'-B',str(h/'physical_join.py')],check=True)
+assert len(M['higher'])==6 and len(M['lower'])==7
+allw=[i for a in M['lower']for i in a['scope']]
+assert len(set(allw))==len(allw)==14
+assert set(allw)=={11,27,41,43,56,57,59,96,97,104,105,107,224,225}
+rows=M['higher']+M['lower']
+assert not O.member or O.member in {a['role']for a in rows}
+assert not O.member or O.replay
+for a in rows:
+ p=(O.archives/a['name']).resolve()if O.archives else h/Path(a['path'])
+ assert p.is_file() and sha256(p.read_bytes()).hexdigest()==a['sha256'],p
+ if O.replay and (not O.member or O.member==a['role']):
+  if a['scope']==[107] and p.name=='min2-id152-w107-actual-original.tgz':
+   subprocess.run([sys.executable,'-ISB',str(Path(__file__).with_name('check-original.py')),str(p)],check=True)
+   continue
+  with tempfile.TemporaryDirectory(prefix='id152-fresh-actual-price-audit-')as d:
+   with tarfile.open(p)as T:
+    assert all((v.isfile()or v.isdir())and not v.name.startswith('/')and '..' not in Path(v.name).parts for v in T.getmembers())
+    T.extractall(d)
+   c,=Path(d).iterdir()
+   subprocess.run(['sh',str(c/'replay.sh')],check=True)
+print('Six original-price higher source classes, fourteen original-price lower W fibres, immutable child hashes verified.')
+print('Lower original-price exact charter total:',sum(sum(a['charts'].values())for a in M['lower']))

@@ -1,0 +1,220 @@
+{
+  "geometry": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "86458c7d997a31e004c12780b836fd273f2d8b8ea8bda0d340771ed2690cfe72",
+    "exact_rooms": 0,
+    "physical_rooms": 0,
+    "prerequisites": [],
+    "role_line_1based": 2,
+    "script": "4cad4f45c75d16d439e5d0c8b12b3960e886b6d19e2e3b2fa6e8284ea8c7cd18",
+    "start_line_1based": 1
+  },
+  "h3-mix-w3": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "e3f8a8b194fd682b533e63715862fed09604fb4e35ff0c95990fba51a3011702",
+    "exact_rooms": 63,
+    "physical_rooms": 72,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 18,
+    "script": "55b07d056c2b0036fee1b3a843e042925b57930e06991343445db47b67753dcd",
+    "start_line_1based": 17
+  },
+  "h3-mix-w4": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "6abc3d91907620ae9c28fbc27e44e10c3a365efcf1114b7cd88fcff728c37c28",
+    "exact_rooms": 72,
+    "physical_rooms": 124,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 20,
+    "script": "55b07d056c2b0036fee1b3a843e042925b57930e06991343445db47b67753dcd",
+    "start_line_1based": 19
+  },
+  "h3-mix-w5": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "238bd09d961e4e3a7545e59a5d2a9ce1c7b08d94f5b89532959966dfb5b6b3fb",
+    "exact_rooms": 9,
+    "physical_rooms": 12,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 22,
+    "script": "55b07d056c2b0036fee1b3a843e042925b57930e06991343445db47b67753dcd",
+    "start_line_1based": 21
+  },
+  "h3-triangle": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "12b940a81235d8854bfd95dcf3c702fd05432e11b7534e8d4b0c424cb5ae05a1",
+    "exact_rooms": 24,
+    "physical_rooms": 181,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 16,
+    "script": "e7570f008e5f3e1918ba0d30d1262faf0e4359aab7ab4b0119e3e40f7465b5ed",
+    "start_line_1based": 15
+  },
+  "h3-w11-w3": {
+    "actual_native_log": "verbatim-native-3.txt",
+    "actual_verified_terminal_sha256": "1d6dffaf624cd0caf7157d8286f2c32691b4132d57c12d801301d2d6fea73435",
+    "exact_rooms": 65,
+    "physical_rooms": 153,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 4,
+    "script": "9906d659026726f80735950dc8b8fa0b344cdaa055cfce2930e0b170e52aa46e",
+    "start_line_1based": 3
+  },
+  "h3-w11-w4": {
+    "actual_native_log": "verbatim-native-3.txt",
+    "actual_verified_terminal_sha256": "d14471f78f9df118387d12acc21b76c2becfeb228afeb15af87c97ad027b5403",
+    "exact_rooms": 66,
+    "physical_rooms": 232,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 6,
+    "script": "9906d659026726f80735950dc8b8fa0b344cdaa055cfce2930e0b170e52aa46e",
+    "start_line_1based": 5
+  },
+  "h3-w11-w5": {
+    "actual_native_log": "verbatim-native-3.txt",
+    "actual_verified_terminal_sha256": "abd6d801908a2b4cd33ab91f3c8a6972d70f6a2dbf8b8328f6125dd7b6453534",
+    "exact_rooms": 21,
+    "physical_rooms": 21,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 8,
+    "script": "ef7bfe04a66ac122e90a7fbcd927ad272e18da8e6f65fb0ba34d03f2fb7d433e",
+    "start_line_1based": 7
+  },
+  "h3-w14": {
+    "actual_native_log": "verbatim-native-4.txt",
+    "actual_verified_terminal_sha256": "d2e886616450cae1cf3038b978441c6c8378032900d6a92c2424445b55d721ca",
+    "exact_rooms": 42,
+    "physical_rooms": 209,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 7,
+    "script": "8352c90c8be8aa4582d829d5af97660c15ae85478a9ab751c27ff0608274ec2f",
+    "start_line_1based": 6
+  },
+  "h3-w7-w3": {
+    "actual_native_log": "verbatim-native-2.txt",
+    "actual_verified_terminal_sha256": "5832305675df4fb06a73e4c5c2166c2627afa7a87671efa62bd2f9c7bdd7bd3d",
+    "exact_rooms": 49,
+    "physical_rooms": 100,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 4,
+    "script": "cd62a2d7e0d411ee779d877a6b3f0ae5874e76bb00ead54cf9d547fb065a0f10",
+    "start_line_1based": 3
+  },
+  "h3-w7-w4": {
+    "actual_native_log": "verbatim-native-4.txt",
+    "actual_verified_terminal_sha256": "b9104060dc5fcc8e7bcb0c38f0fc09511208d7cb4e24e44d63ecad6e0628b13b",
+    "exact_rooms": 44,
+    "physical_rooms": 140,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 3,
+    "script": "4b931d258f699683b0874777fc72f47b391d46d7c2b5a35b3ac84be5dec3bdac",
+    "start_line_1based": 2
+  },
+  "h3-w7-w5": {
+    "actual_native_log": "verbatim-native-4.txt",
+    "actual_verified_terminal_sha256": "83e68aa54067336cdd28026ffe27590bcb5a34688919305535894d85be18587e",
+    "exact_rooms": 11,
+    "physical_rooms": 11,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 5,
+    "script": "fb28d7c66ad5473bffa9406ebb71a715afdd7debc209cc235f3ef9b52b93448a",
+    "start_line_1based": 4
+  },
+  "h4-w15": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "9d026475cb682a3b88d57ee564f2aa203f7ed6b773aca4561479799c0c14f6a9",
+    "exact_rooms": 128,
+    "physical_rooms": 185,
+    "prerequisites": [
+      "geometry",
+      "h6-w63"
+    ],
+    "role_line_1based": 12,
+    "script": "d227205793cd780133d8e8075c1692a9180ef27a7c7e3c29d973031b405c6e65",
+    "start_line_1based": 11
+  },
+  "h4-w23": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "969bebb0acf2083518e91f1872ab70c08b419a65ea7a404838644f8eb2db5073",
+    "exact_rooms": 147,
+    "physical_rooms": 314,
+    "prerequisites": [
+      "geometry",
+      "h6-w63",
+      "h5-w55"
+    ],
+    "role_line_1based": 10,
+    "script": "f6d41425cbb5c4701c9283bdb498639659e7bc77e86fefdc1c9fb9a06843388b",
+    "start_line_1based": 9
+  },
+  "h4-w27": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "39951ab96ca62e310ff34c62536035527243948b97a1cb1c3109cef48d582b7d",
+    "exact_rooms": 203,
+    "physical_rooms": 290,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 14,
+    "script": "638416e8ca3dd4872fb6eb8c52771750649d4281979bb9d87de5b442599323b2",
+    "start_line_1based": 13
+  },
+  "h5-w31": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "65e8586cfb8ef6d576d499b1353a92ebee938c911cb18a5ab5cb951eec9cc4fd",
+    "exact_rooms": 174,
+    "physical_rooms": 236,
+    "prerequisites": [
+      "geometry",
+      "h6-w63"
+    ],
+    "role_line_1based": 8,
+    "script": "3ed057128310348eab8d61ed2c49b46801a908b7e18993db04989b499f0773f2",
+    "start_line_1based": 7
+  },
+  "h5-w55": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "4ebbb744fb4747cfc188c9f64d42271a49a685b64787650ad014e724ffd35e5b",
+    "exact_rooms": 57,
+    "physical_rooms": 76,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 6,
+    "script": "f81866a00af87a0d4129603476dcf92b850a24c9016884f7d8d425233aecd102",
+    "start_line_1based": 5
+  },
+  "h6-w63": {
+    "actual_native_log": "verbatim-native-0.txt",
+    "actual_verified_terminal_sha256": "31eee52c59882dcc5df8a386102eeac43ee1ec884cb4f3f31c9b421d67ab3393",
+    "exact_rooms": 71,
+    "physical_rooms": 101,
+    "prerequisites": [
+      "geometry"
+    ],
+    "role_line_1based": 4,
+    "script": "cce3eb736365eb7f709e075433dbf474c4a734821ef59ddb668c83df2af3e759",
+    "start_line_1based": 3
+  }
+}

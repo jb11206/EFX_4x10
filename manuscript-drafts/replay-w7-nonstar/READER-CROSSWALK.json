@@ -1,0 +1,402 @@
+{
+  "driver": {
+    "file": "replay-w7-nonstar.py",
+    "original_sha256": "5f77bef9bc3afac5decf9432a075236194f3f4769f05e20f3e19ed1de619d9b6",
+    "reader_sha256": "5eb00f76b67a6cfef6991297b74952da87559e2b88e7e8f846c34a743c3eb8ad"
+  },
+  "nonstar": {
+    "changes": [
+      {
+        "change": "W2 and W3 citation destinations",
+        "original_sha256": "fbeb7eb0e60db21fec2c4dd25ec46f6631dc9d49d879200799b514577105e58d",
+        "path": "cycle4/exact-four-cycle-complete/README.md",
+        "reader_sha256": "e0a4a416afa47a2f45a2e496f3cf6b3bba0686a1bea0a3d47b62425a00afe13f"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "764693605fc486f988cedd4b885d1b82918aedde246772fefb3623f2d7408e2d",
+        "path": "cycle4/exact-four-cycle-complete/SHA256SUMS",
+        "reader_sha256": "31cd96d05ae3b8944dad79aa4eb9136cf98f9547b4854ec2527ef40979d14e11"
+      },
+      {
+        "change": "W2 and W3 citation destinations",
+        "original_sha256": "2243111cb13b28c39930137eb952b4ad312842a4affe7a9e1e2fb0ba12337277",
+        "path": "exact-four-one-sided-complete/exact-four-one-sided-complete/README.md",
+        "reader_sha256": "e1b49af5c71c4a67f00301412beab7e4bb9b3ec763e6bec3b0a91e00750ce166"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "978a9068f6d9e4e02fa127fec32e4f910c96e8cda9835c4d712f39067a88e194",
+        "path": "exact-four-one-sided-complete/exact-four-one-sided-complete/SHA256SUMS",
+        "reader_sha256": "814a1590892de2ca8a071a92a3668e225e9871693edfa02471b6e3712dcce8e3"
+      },
+      {
+        "change": "W2 and W3 citation destinations",
+        "original_sha256": "3a300ab43e428136a81cc15316c17ed5ce12a7d1ffbdffd25f9ea21ca8fa0999",
+        "path": "exact-four-two-sided-complete/exact-four-two-sided-complete/README.md",
+        "reader_sha256": "aa736f4ee71f53decf8f266fbed8867d417f8b2f8e3857d7a5a4c8b862540b09"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "f50a73f0ef9a5e498c58a1e702c60855428b2c0663cb0b676cd233eca3a6818a",
+        "path": "exact-four-two-sided-complete/exact-four-two-sided-complete/SHA256SUMS",
+        "reader_sha256": "d1ccb54490c2f52a416af09c2cf2e4dd71fae15d2081fdd251b3b2af194654c8"
+      },
+      {
+        "change": "W2 and W3 citation destinations",
+        "original_sha256": "71a4d32401ed4f30490fdc847d6f752086becfda094bc7a827a288cc575e72c4",
+        "path": "path5/exact-four-path5-complete/README.md",
+        "reader_sha256": "59f3d450232a06a789fe3d682777e28c07b0d5f21d9057aa81c2ba12bad6b400"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "cfc08b977d790ef330e8ee85d2fac962092db6d2749a16bc9e7c3cfa43ffd13a",
+        "path": "path5/exact-four-path5-complete/SHA256SUMS",
+        "reader_sha256": "980dbba5115523c303e7cd32d1b6391edc102d2b3367b8180fc6b826cc36e9f3"
+      },
+      {
+        "change": "W2 and W3 citation destinations",
+        "original_sha256": "3712b5e84323bd339f17f2cffd5a72b8c3828c67caee89b453f6849689b8134e",
+        "path": "star-edge/exact-four-star-edge-complete/README.md",
+        "reader_sha256": "3bd498ecdd5b662c8c45e6500f7c10c9ff614116fddc1650e08c7dd5db152cd6"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "0e147a9eef2271554ac00af7cd23e29028a17ca73597e82580c8b6dd4b986f48",
+        "path": "star-edge/exact-four-star-edge-complete/SHA256SUMS",
+        "reader_sha256": "c50722b5e893ca0a984bdd6f75567609f762cf221afd210b1244d3ad07841f4c"
+      },
+      {
+        "change": "W2 and W3 citation destinations",
+        "original_sha256": "0fc2bf0950b629418d458c1a589d9352123722eab6be256d7174d411cddc0c79",
+        "path": "tree-fork/exact-four-tree-fork-complete/README.md",
+        "reader_sha256": "18e3447f528f3686997128299b344c267347ca0ff37357b3badf63a05b67a0f7"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "26a0b3554a0d306a48ff6c2d6e788743f3173d998d79f0ce9a65a1d6b7670158",
+        "path": "tree-fork/exact-four-tree-fork-complete/SHA256SUMS",
+        "reader_sha256": "4030f6990e60613dff2fceffb6447bd3fb974c8cdf0dc0e8488d77a603557a27"
+      },
+      {
+        "change": "W2 and W3 citation destinations",
+        "original_sha256": "a86cc2d6670bea2687e2bdaafef32f6cec76a95ccad4b03fb034495630ee9c53",
+        "path": "tree-fork/exact-four-tree-fork-complete/cofunded-arms.md",
+        "reader_sha256": "0ed2f0168b48c454c006dc71e572e40025f9eeac8dd25f20a3c318c4a6f5346d"
+      },
+      {
+        "change": "W2 and W3 citation destinations",
+        "original_sha256": "78412190e25be832c8402d47ac83a46741a9db12ed2eb0a13f8591628e292857",
+        "path": "triangle-edge/exact-four-triangle-edge-complete/README.md",
+        "reader_sha256": "1e9e58ddcfd33c611f34bc7c495f03eb1d8a4bb2c5e4e00979fb27eec58a8c7b"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "5efc4eedfd81a2888488db68309b87e0050fc6e26d58e1f1fffd8364525e7b8d",
+        "path": "triangle-edge/exact-four-triangle-edge-complete/SHA256SUMS",
+        "reader_sha256": "a8377c1e1096915817654ee7ced3dc7051f02a2e83f70c0e965268b3a450b086"
+      },
+      {
+        "change": "W2 and W3 citation destinations",
+        "original_sha256": "983907921ba0ffcf3b92737e0b2a1ca5b9deaf75759cd407d21e9496d8277ca5",
+        "path": "triangle-edge/exact-four-triangle-edge-complete/independent-cover-empty-boards.md",
+        "reader_sha256": "a81634826a3d03b01a352bb159a6235b3d4d68c0caf02c433b72d45a72a2dfcd"
+      }
+    ],
+    "distinct_bodies": 36143,
+    "original_bytes": 32232120,
+    "original_sha256": "0dff5643d6d0c09a7c1344e2326d5fe58a2a612ae77e62fc8a59642d5ac32cac",
+    "parts": 101,
+    "physical_files": 70949,
+    "reader_bytes": 32235412,
+    "reader_sha256": "a3d1b0645eed84e13d87a65cee2fbf6736e8ab2fe4c872f214a4bb2d591f2a9f",
+    "unchanged_physical_files": 70933
+  },
+  "paw": {
+    "changes": [
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "bd65da46376fa6ab6065cc2d1ba4e8b4fa26d78b3729df1958447a288e06f8b0",
+        "path": "hand/HAND.md",
+        "reader_sha256": "0a1324173aaca90836553408b49c309440475d879c3c489830db90f2909e75a4"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "dbe14dcc83dc440d150331e954becc83a4f145190cbb94e1b076a1d3bcde8a3f",
+        "path": "older/paw-sole-ad-crossing-complete/HAND.md",
+        "reader_sha256": "f68fb15e97e51020ab3a5d68abe3b1a42db41d61a686aa3ed9ea0671f7623689"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "2ae0178a033fa9c8f300d798b067eda63a5eec4728a6910ad5357433f9b85ebf",
+        "path": "older/paw-sole-ad-crossing-complete/NORMALISED-INLET.md",
+        "reader_sha256": "de985ac462fa8655bbec6421054309806091b16d1790ff6ec5f3a510e5fe0783"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "d8e29e6857d356beb468e5b8f3ddc6b90e2f2e7944499ecf145ce6be1013e345",
+        "path": "older/paw-sole-ad-crossing-complete/SHA256SUMS",
+        "reader_sha256": "3cd47bc4fa5672dd408f71653d5159b3db23371f646f5b8c280cdec7536fa317"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "0d836a5cdb5d275a444483f6b2fa82449dfe22d646e713a8502a3715d2b4792f",
+        "path": "older/paw-sole-ad-crossing-complete/eta-room-exchange.md",
+        "reader_sha256": "9a746dc96b4e7b4f68cfd426c8562b2df3d8b52710c10d9ab8aefc7f2bda071c"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "df50f9db4ecfb42fbc5c0fb57f71ad93852ff0c4025bd2b3ad454b0cf3c3bc8c",
+        "path": "older/paw-sole-ad-crossing-complete/gamma-pair-inlet.md",
+        "reader_sha256": "e481766954c5e755dd680cffe09aca793356f07cb6ad2ade3b7ceae1a4cf5fbe"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "e1f1beda230585cfd45120c0949cd697b3e60b9b01e374c691e37049da53093e",
+        "path": "older/paw-sole-ad-crossing-complete/six-repeat-inlet.md",
+        "reader_sha256": "0af14f36df949ee00397f12f71f994d9069ddb11b2425dd5ac5b6488e3ac6dcc"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "dbe14dcc83dc440d150331e954becc83a4f145190cbb94e1b076a1d3bcde8a3f",
+        "path": "older/paw-sole-ad-final-q-veto/HAND.md",
+        "reader_sha256": "f68fb15e97e51020ab3a5d68abe3b1a42db41d61a686aa3ed9ea0671f7623689"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "2ae0178a033fa9c8f300d798b067eda63a5eec4728a6910ad5357433f9b85ebf",
+        "path": "older/paw-sole-ad-final-q-veto/NORMALISED-INLET.md",
+        "reader_sha256": "de985ac462fa8655bbec6421054309806091b16d1790ff6ec5f3a510e5fe0783"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "994c9fbd4ca7828280404f1da900193b4752709f0cf23dfca7cd7298bff66ed9",
+        "path": "older/paw-sole-ad-final-q-veto/SHA256SUMS",
+        "reader_sha256": "4afffd91a11b7fc58b188c9d51f403f52cf4bf7dc866517eff9e9edbb1842ad1"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "0d836a5cdb5d275a444483f6b2fa82449dfe22d646e713a8502a3715d2b4792f",
+        "path": "older/paw-sole-ad-final-q-veto/eta-room-exchange.md",
+        "reader_sha256": "9a746dc96b4e7b4f68cfd426c8562b2df3d8b52710c10d9ab8aefc7f2bda071c"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "df50f9db4ecfb42fbc5c0fb57f71ad93852ff0c4025bd2b3ad454b0cf3c3bc8c",
+        "path": "older/paw-sole-ad-final-q-veto/gamma-pair-inlet.md",
+        "reader_sha256": "e481766954c5e755dd680cffe09aca793356f07cb6ad2ade3b7ceae1a4cf5fbe"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "e1f1beda230585cfd45120c0949cd697b3e60b9b01e374c691e37049da53093e",
+        "path": "older/paw-sole-ad-final-q-veto/six-repeat-inlet.md",
+        "reader_sha256": "0af14f36df949ee00397f12f71f994d9069ddb11b2425dd5ac5b6488e3ac6dcc"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "dbe14dcc83dc440d150331e954becc83a4f145190cbb94e1b076a1d3bcde8a3f",
+        "path": "older/paw-sole-ad-q-veto-delta/HAND.md",
+        "reader_sha256": "f68fb15e97e51020ab3a5d68abe3b1a42db41d61a686aa3ed9ea0671f7623689"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "2ae0178a033fa9c8f300d798b067eda63a5eec4728a6910ad5357433f9b85ebf",
+        "path": "older/paw-sole-ad-q-veto-delta/NORMALISED-INLET.md",
+        "reader_sha256": "de985ac462fa8655bbec6421054309806091b16d1790ff6ec5f3a510e5fe0783"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "308065d531f5ad128064a4627e2a87a77c7785fb542a373457666a6aa3ba7224",
+        "path": "older/paw-sole-ad-q-veto-delta/SHA256SUMS",
+        "reader_sha256": "ade5f2d60e3e73529eb6ba34ccafd1271c3a271ac98ba79ee61c3d68a9744720"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "df50f9db4ecfb42fbc5c0fb57f71ad93852ff0c4025bd2b3ad454b0cf3c3bc8c",
+        "path": "older/paw-sole-ad-q-veto-delta/gamma-pair-inlet.md",
+        "reader_sha256": "e481766954c5e755dd680cffe09aca793356f07cb6ad2ade3b7ceae1a4cf5fbe"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "e1f1beda230585cfd45120c0949cd697b3e60b9b01e374c691e37049da53093e",
+        "path": "older/paw-sole-ad-q-veto-delta/six-repeat-inlet.md",
+        "reader_sha256": "0af14f36df949ee00397f12f71f994d9069ddb11b2425dd5ac5b6488e3ac6dcc"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "dbe14dcc83dc440d150331e954becc83a4f145190cbb94e1b076a1d3bcde8a3f",
+        "path": "older/paw-sole-bc-crossing-complete/HAND.md",
+        "reader_sha256": "f68fb15e97e51020ab3a5d68abe3b1a42db41d61a686aa3ed9ea0671f7623689"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "2ae0178a033fa9c8f300d798b067eda63a5eec4728a6910ad5357433f9b85ebf",
+        "path": "older/paw-sole-bc-crossing-complete/NORMALISED-INLET.md",
+        "reader_sha256": "de985ac462fa8655bbec6421054309806091b16d1790ff6ec5f3a510e5fe0783"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "86ca4a242f7407931bcda0c0e8775ec5ac636506cbfea2763e231bf8020b6a87",
+        "path": "older/paw-sole-bc-crossing-complete/SHA256SUMS",
+        "reader_sha256": "d83dcf0f311119fd0054e99030aaebe342682f70226a6ad29d74e355fa503011"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "0d836a5cdb5d275a444483f6b2fa82449dfe22d646e713a8502a3715d2b4792f",
+        "path": "older/paw-sole-bc-crossing-complete/eta-room-exchange.md",
+        "reader_sha256": "9a746dc96b4e7b4f68cfd426c8562b2df3d8b52710c10d9ab8aefc7f2bda071c"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "df50f9db4ecfb42fbc5c0fb57f71ad93852ff0c4025bd2b3ad454b0cf3c3bc8c",
+        "path": "older/paw-sole-bc-crossing-complete/gamma-pair-inlet.md",
+        "reader_sha256": "e481766954c5e755dd680cffe09aca793356f07cb6ad2ade3b7ceae1a4cf5fbe"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "e1f1beda230585cfd45120c0949cd697b3e60b9b01e374c691e37049da53093e",
+        "path": "older/paw-sole-bc-crossing-complete/six-repeat-inlet.md",
+        "reader_sha256": "0af14f36df949ee00397f12f71f994d9069ddb11b2425dd5ac5b6488e3ac6dcc"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "dbe14dcc83dc440d150331e954becc83a4f145190cbb94e1b076a1d3bcde8a3f",
+        "path": "older/paw-sole-bc-marked-complete/HAND.md",
+        "reader_sha256": "f68fb15e97e51020ab3a5d68abe3b1a42db41d61a686aa3ed9ea0671f7623689"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "2ae0178a033fa9c8f300d798b067eda63a5eec4728a6910ad5357433f9b85ebf",
+        "path": "older/paw-sole-bc-marked-complete/NORMALISED-INLET.md",
+        "reader_sha256": "de985ac462fa8655bbec6421054309806091b16d1790ff6ec5f3a510e5fe0783"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "19c6c614aaef724ab4cecb821c37c305d84a481796b8fcdf6f13edde63f325a6",
+        "path": "older/paw-sole-bc-marked-complete/SHA256SUMS",
+        "reader_sha256": "41f08d794da4a86fcefe8215a2133ac8b521754d5ae000210957ad081a67d02b"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "0d836a5cdb5d275a444483f6b2fa82449dfe22d646e713a8502a3715d2b4792f",
+        "path": "older/paw-sole-bc-marked-complete/eta-room-exchange.md",
+        "reader_sha256": "9a746dc96b4e7b4f68cfd426c8562b2df3d8b52710c10d9ab8aefc7f2bda071c"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "df50f9db4ecfb42fbc5c0fb57f71ad93852ff0c4025bd2b3ad454b0cf3c3bc8c",
+        "path": "older/paw-sole-bc-marked-complete/gamma-pair-inlet.md",
+        "reader_sha256": "e481766954c5e755dd680cffe09aca793356f07cb6ad2ade3b7ceae1a4cf5fbe"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "e1f1beda230585cfd45120c0949cd697b3e60b9b01e374c691e37049da53093e",
+        "path": "older/paw-sole-bc-marked-complete/six-repeat-inlet.md",
+        "reader_sha256": "0af14f36df949ee00397f12f71f994d9069ddb11b2425dd5ac5b6488e3ac6dcc"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "31fb2f3e6308c248aa42b8bc3978fb46fd33573c79866052a867aac5a73f565d",
+        "path": "older/paw-sole-normalised-stage6/HAND.md",
+        "reader_sha256": "c389d63d46fa6ab93d2cb13dddd705f860254af916ea1953f0e9c1201d1192ef"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "2ae0178a033fa9c8f300d798b067eda63a5eec4728a6910ad5357433f9b85ebf",
+        "path": "older/paw-sole-normalised-stage6/NORMALISED-INLET.md",
+        "reader_sha256": "de985ac462fa8655bbec6421054309806091b16d1790ff6ec5f3a510e5fe0783"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "a21ef7ece559fbc6fc3c2779dac128a1dccfae681f2719fcc8eab2dab00e5b0a",
+        "path": "older/paw-sole-normalised-stage6/SHA256SUMS",
+        "reader_sha256": "e60244aac4b046958d73a06bd8c3da68e97053aeb25dc1818b725b5dc88d3577"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "0d836a5cdb5d275a444483f6b2fa82449dfe22d646e713a8502a3715d2b4792f",
+        "path": "older/paw-sole-normalised-stage6/eta-room-exchange.md",
+        "reader_sha256": "9a746dc96b4e7b4f68cfd426c8562b2df3d8b52710c10d9ab8aefc7f2bda071c"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "df50f9db4ecfb42fbc5c0fb57f71ad93852ff0c4025bd2b3ad454b0cf3c3bc8c",
+        "path": "older/paw-sole-normalised-stage6/gamma-pair-inlet.md",
+        "reader_sha256": "e481766954c5e755dd680cffe09aca793356f07cb6ad2ade3b7ceae1a4cf5fbe"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "e1f1beda230585cfd45120c0949cd697b3e60b9b01e374c691e37049da53093e",
+        "path": "older/paw-sole-normalised-stage6/six-repeat-inlet.md",
+        "reader_sha256": "0af14f36df949ee00397f12f71f994d9069ddb11b2425dd5ac5b6488e3ac6dcc"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "31fb2f3e6308c248aa42b8bc3978fb46fd33573c79866052a867aac5a73f565d",
+        "path": "older/paw-symbolic-flex/HAND.md",
+        "reader_sha256": "c389d63d46fa6ab93d2cb13dddd705f860254af916ea1953f0e9c1201d1192ef"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "139d239182a9e4884a35b35b5ad88c304b120d787baf7bcc02d61cb35b707e40",
+        "path": "older/paw-symbolic-flex/SHA256SUMS",
+        "reader_sha256": "6152f7cd97ead6691effc2e555c97abf1f8ebafee7bea6339c17499b69572a99"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "0d836a5cdb5d275a444483f6b2fa82449dfe22d646e713a8502a3715d2b4792f",
+        "path": "older/paw-symbolic-flex/eta-room-exchange.md",
+        "reader_sha256": "9a746dc96b4e7b4f68cfd426c8562b2df3d8b52710c10d9ab8aefc7f2bda071c"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "9c3f280e76fcfa1c55d20f08f0198aae24a80d44f043fe67ddc9899eaba4c928",
+        "path": "older/paw-symbolic-omni/HAND.md",
+        "reader_sha256": "3ee12a14e3b56203fceb9ab5b78f86b8e9e38301402b78ee58730304c06da56b"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "65491916ec6632a2d7491cb4a89b5e34cb23fc620726df768612f43c3f0f6435",
+        "path": "older/paw-symbolic-omni/SHA256SUMS",
+        "reader_sha256": "bb32ed78a4e44ed29ad5dc6246d62b653835de758bd78a2e93f1048b77c4d773"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "000dad477f86d702c4b03a5bcb464047fa4414e248db1de6cb6bec2b7fd9099a",
+        "path": "twoactive/PRO07-004B-ORIGINAL-PAW-WHOLE-HAND.md",
+        "reader_sha256": "a7875813589e92a4409ff68aa12b1880d6792829bbe64e2bf2ebf4c49bb0e1d4"
+      },
+      {
+        "change": "paw citation destinations",
+        "original_sha256": "9375d9c3ff5b2b469e891c93d2fbf3da21c83241840334cdaf6f2a4648cc47b9",
+        "path": "twoactive/PRO07-TWO-ACTIVE-PAW-ACTUAL-ATLAS-SOURCE.md",
+        "reader_sha256": "2edff66383663ea0144cc0a5fb54eb17e603d2fb7322e14759a5eb13dc8656e9"
+      },
+      {
+        "change": "only digest rows for selected citations",
+        "original_sha256": "228d1ce846f71fcceafe70bbbc29a3f9f8103febf6facf3a9bdecd78d5dc4eb9",
+        "path": "twoactive/SHA256SUMS-WHOLE-SIX",
+        "reader_sha256": "7f1bafb1b0a5e5cbc4005b5ccebf0b6f3e881b261afdc4bb95332dde76926e3c"
+      }
+    ],
+    "citations": {
+      "PW1": 9,
+      "PW2": 15,
+      "PW3": 6,
+      "PW4": 6,
+      "PW5": 6,
+      "PW6": 2,
+      "PW7": 1,
+      "PW8": 1
+    },
+    "distinct_bodies": 900,
+    "original_bytes": 11051088,
+    "original_sha256": "c67f2d87acbb500b153e00a627a82364cb87d236d485d0a827a10efb4b5855c3",
+    "parts": 35,
+    "physical_files": 1632,
+    "reader_bytes": 11055148,
+    "reader_sha256": "2b3dab58e5f7edc7f4a7b7238c929080cc99bdb3485f147f0ba29fea33c9c3ac",
+    "unchanged_physical_files": 1588
+  },
+  "scope": "Documentary reissue. The launch script changes only the two transport hashes. The changes list names every modified path after reconstruction; each is either a citation or its checksum record. Numerical inputs, checkers and reference transcripts inside both transports are unchanged."
+}

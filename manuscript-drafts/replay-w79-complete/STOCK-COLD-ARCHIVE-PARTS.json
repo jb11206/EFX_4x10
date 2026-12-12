@@ -1,0 +1,68 @@
+{
+  "archive": "PRO79-STOCK-COLD-TRANSFER.tgz",
+  "size": 2107641,
+  "sha256": "ea9b928db512eb060428c5d57573b8e5849d5588e8a81b0d2dbba8e589f08800",
+  "members": 17,
+  "parts": [
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-00",
+      "size": 216000,
+      "sha256": "fabb0de3ac2403cf1bc542e321fa692776eb94a57e7169b4e1c5f086416567b7",
+      "git_blob_sha": "feaca881229c30c7a7f11db77dbdab3de9b8866b"
+    },
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-01",
+      "size": 216000,
+      "sha256": "d914b91d0da45dbf63601011b6be989b6dd842b3be7e4ed8eeaa1e77c75316a1",
+      "git_blob_sha": "ade3910a7550f97c0921f3c21ba8ee49c34f0790"
+    },
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-02",
+      "size": 216000,
+      "sha256": "b46db3e44b57d918cf92204b99ee0dc67fba907083a7ef48707d197e50a35f31",
+      "git_blob_sha": "2042c6108d10385b915bcf76d7e3bf6c00be3311"
+    },
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-03",
+      "size": 216000,
+      "sha256": "a5e3a7f165dcec7ba8b67bf8172cda26a2f6f68285342f618e921b73383abd89",
+      "git_blob_sha": "1e28d589bbd946c3cae095b43986f5cb3536de95"
+    },
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-04",
+      "size": 216000,
+      "sha256": "8ddcae25b2c345548a2e5bf108e79a2a234bbe212357d2c4b7dec4c7a3e39f44",
+      "git_blob_sha": "8b5a0364b98e48444537ae960414bd6f9b2ac4d8"
+    },
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-05",
+      "size": 216000,
+      "sha256": "240ae4e5e7f1f5985a06e3af09b643f01bcbc6aaa0c32c2fd7691e2c1d18666f",
+      "git_blob_sha": "d12221266dfb1b86d5e53deeabe9e8c45165237a"
+    },
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-06",
+      "size": 216000,
+      "sha256": "6209495ad7dcaa90cc3f22c6e130c49abc5bfc1e59dc130c3d10a16c626cda9b",
+      "git_blob_sha": "24bfa617bf7b0ca5786e9cb117ff14d06e09965a"
+    },
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-07",
+      "size": 216000,
+      "sha256": "9b9d2413ec67f8ffe4f6b5ccc68c6f4d16e11e0d340b94d961a25fb70285e7ef",
+      "git_blob_sha": "566079e4618da983ff6ece0fe8dfdc755c9e17fc"
+    },
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-08",
+      "size": 216000,
+      "sha256": "30c1baa9de2a170d79d6dd64598782ee944c0394527fd0e854808409d15f556e",
+      "git_blob_sha": "967fe1ff8d5cd4f26d26bd0be8473eab20933062"
+    },
+    {
+      "name": "PRO79-STOCK-COLD-TRANSFER.tgz.part-09",
+      "size": 163641,
+      "sha256": "23950416005bf048aefa2ae1af0f0cceadc971548670b2134c12d7a23301b922",
+      "git_blob_sha": "4f307eb16bfe024f75f7e1e11542f0662126a23f"
+    }
+  ]
+}

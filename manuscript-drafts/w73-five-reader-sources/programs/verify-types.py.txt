@@ -1,0 +1,82 @@
+import hashlib, itertools, json, sys
+from pathlib import Path
+from collections import Counter
+
+root=Path(sys.argv[1])
+def read(path):
+    return json.loads(path.read_bytes())
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+baseline=read(root/'baseline.json')
+records=read(root/'authorities.json')
+vertices=set(range(9))
+def real_shape(edge_set,p,q):
+    both=privp=privq=isolated=0
+    for v in vertices-{p,q}:
+        a=tuple(sorted((p,v))) in edge_set
+        b=tuple(sorted((q,v))) in edge_set
+        both+=a and b
+        privp+=a and not b
+        privq+=b and not a
+        isolated+=not(a or b)
+    return both,max(privp,privq),min(privp,privq),isolated
+graphs={}
+for p,q in itertools.combinations(range(9),2):
+    possible=[tuple(sorted((h,v))) for h in (p,q) for v in sorted(vertices-{p,q})]
+    for spokes in itertools.combinations(possible,8):
+        if len(set(v for e in spokes for v in e)-{p,q})==8:
+            continue
+        key=frozenset(((p,q),)+spokes)
+        s=real_shape(key,p,q)
+        if not s[0]:
+            continue
+        if key in graphs:
+            old,count=graphs[key]
+            assert old==s
+            graphs[key]=(old,count+1)
+        else:
+            graphs[key]=(s,1)
+census=Counter(s for s,_ in graphs.values())
+assert len(graphs)==107856
+assert sum(n for _,n in graphs.values())==108108
+assert sum(n==2 for _,n in graphs.values())==252
+assert max(n for _,n in graphs.values())==2
+assert len(census)==10
+by={row['type']:row for row in baseline['physical_graph_types']}
+assert set(by)==set(range(1,11))
+assert {tuple(x['physical_shape']):x['physical_graph_labellings'] for x in by.values()}==dict(census)
+assert sum(sum(x['canonical_by_active']) for x in by.values())==4175386
+assert sum(x['canonical_remaining_before_W73_team'] for x in by.values())==3941233
+assert sum(sum(x['canonical_preexisting_allkey']) for x in by.values())==234127
+assert sum(sum(x['canonical_preexisting_exclusive7']) for x in by.values())==26
+assert {r['type'] for r in records}==set(by) and len(records)==10
+out=[]
+for r in records:
+    i=r['type']; assert set(r)=={'type','receipt','whole_flag','native_sha256'} and r['receipt']==f'T{i}.json'; raw=(root/r['receipt']).read_bytes(); v=json.loads(raw); b=by[i]
+    assert sha(raw)==r['native_sha256']
+    assert v[r['whole_flag']] is True
+    assert not v.get('whole_worksheet',v.get('complete_worksheet',False))
+    total=sum(b['canonical_by_active'])
+    if i in (1,2,3,8,9):
+        assert v['graph']==f'T{i}' and v.get('worksheet')==73
+        assert v['source_orbits']==v['complete_source_orbits']==len(set(v['completed_actual_source_ids']))
+        edges=frozenset(tuple(j for j in range(9) if x>>j&1) for x in v['aggregate_physical_edges'])
+        assert len(edges)==9 and all(len(e)==2 for e in edges)
+        assert graphs[edges][0]==tuple(b['physical_shape'])
+    elif i==4:
+        assert v['canonical_originals']==total and v['physical_graphs']==b['physical_graph_labellings']
+        assert [v['three_active'],v['four_active']]==b['canonical_by_active']
+    elif i in (5,6):
+        assert v['original_graph_type']==i and v['worksheet']==73
+        assert v['canonical_paid']==b['canonical_remaining_before_W73_team'] and v['canonical_residual']==[0,0]
+        assert len(v['native_receipts'])=={5:20,6:9}[i]
+        assert v['canonical_paid']+sum(b['canonical_preexisting_allkey'])==total
+    elif i==7:
+        assert v['true_graph']==i and v['total_canonical_originals']==total
+        assert v['prechecked_canonical_originals']+v['newly_closed_canonical_originals']==total
+    else:
+        assert v['proved_original_graph_type']==i and v['all_original_type_supports']==total
+        assert v['prior_all_nine_row']+v['residual_original_supports']==total
+    out.append(dict(type=i,physical_shape=b['physical_shape'],labelled_graphs=b['physical_graph_labellings'],canonical_books=total,native=r))
+receipt=dict(verdict='PASS',worksheet=73,true_prices=True,literal_physical_deletions=True,proof_level='written original-scope join (not end-to-end Lean)',compiled_lean=False,whole_types=10,labelled_graphs=len(graphs),cover_presentations=108108,two_distinct_covers=252,canonical_books=4175386,prior_all_key=234127,prior_exclusive_seven=26,original_residual_replayed=3941233,uncovered_types=[],types=out)
+print(json.dumps({'format':'w73-native-result/v2','mathematical_result':receipt},sort_keys=True,indent=2))

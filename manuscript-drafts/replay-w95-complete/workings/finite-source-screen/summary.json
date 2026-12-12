@@ -1,0 +1,54 @@
+{
+  "task": 95,
+  "status": "exact necessary-source residual, not whole-leaf closure",
+  "personal_edge_cap": 12,
+  "individual_K4_excluded_by": "../../SCOPE-AUDIT-CONTINUATION.md",
+  "individual_cap_ten_used": false,
+  "catalogue_size": 4563,
+  "personal_threshold_types": 32,
+  "joint_survivors": 503,
+  "whole_supports_excluded": 4060,
+  "empty_A_source": 2012,
+  "empty_B_source": 3762,
+  "both_source_lists_empty": 1714,
+  "source_count_digest": "0e59b50b008dc44e6857e5f5e45ffd039f179cca21a7f3393a17038b8e02f071",
+  "source_slots_on_joint_survivors": {
+    "sourceA": {
+      "233": 2490,
+      "323_cofunded": 1761,
+      "323_noncofunded": 3820
+    },
+    "sourceB": {
+      "233": 248,
+      "323_cofunded": 1761,
+      "323_noncofunded": 986
+    }
+  },
+  "large_generated_ledger_bytes": 28757563,
+  "large_generated_ledger_sha256": "ef925bb9952e64e851dd8e460c620ca0d19cb0fcdefb6476f895b28e2ed493cd",
+  "large_generated_ledger_note": "Regenerate with source_check.py; raw 28.8MB ledger is not duplicated here.",
+  "audited_cofunded_refinement": {
+    "status": "proved hand exclusion, exact physical-set and independent integer-mask filters agree",
+    "proof": "../../WIDTH-323-CONTINUATION.md",
+    "joint_survivors": 230,
+    "all_personal_book_counts_at_most_ten": true,
+    "additional_whole_supports_excluded": 273,
+    "source_slots": {
+      "sourceA": {
+        "233": 1166,
+        "323_noncofunded": 1852
+      },
+      "sourceB": {
+        "233": 193,
+        "323_noncofunded": 841
+      }
+    },
+    "compact_json_sha256": "515527ff64c41f849aeb11c204562829b83745bfb408794d382db719f264353a"
+  },
+  "later_diagnostic_refinement": {
+    "status": "hand licenses audited, independent implementation audit pending",
+    "cold_bank_joint_survivors": 217,
+    "marked_joint_survivors": 141,
+    "read": "../../REFINED-SOURCE-FRONTIER.md"
+  }
+}

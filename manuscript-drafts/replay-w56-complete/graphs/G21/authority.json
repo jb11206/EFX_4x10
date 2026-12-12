@@ -1,0 +1,39 @@
+{
+  "command_stages": [
+    [
+      "python3",
+      "-I",
+      "-B",
+      "replay.py"
+    ]
+  ],
+  "graph_name": "Triangle joined to a star by a bridge",
+  "id": "G21",
+  "mathematical_archive_sha256": "cec688f1c50d063d55b900e16cb945a02f0c1ea8d187a743e4d9683714753d15",
+  "members_scanned_recursively": 2324,
+  "original_upstream_archive_sha256": "2867312d041cd73d491de48d9db32cbf9ca5ab1472faf713f9d1f94e29330373",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "7757fc6a4c1b2da8aadb3987d98839fdcd0984af60c4b4944537e436b63f7e1e"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-001",
+      "sha256": "f75f538678df2c9a3b2cf1999f1e8d7d202ba05098d9bfaa712df4d28539742b"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-002",
+      "sha256": "e69682865bd2d54dacbe7ad1069bfc35ae35042ac4557975afda3fd3fc42cdad"
+    },
+    {
+      "bytes": 916425,
+      "file": "part-003",
+      "sha256": "0437222db7cdc68ed4e6291a6b225734f9a92eedfa930434e2518b6974206040"
+    }
+  ],
+  "physical_key": "06 16 26 34 35 45 56",
+  "stdout_sha256": "60a1221b9a84d97eeb88ce4848aaca4cc19ef9fd4d4b1f28456d0f6965ec3226"
+}

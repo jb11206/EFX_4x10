@@ -1,0 +1,82 @@
+{
+  "comparison": "Two pre-existing independently produced original wrapper transcripts agreed byte for byte. After changing only the archive-status label from original to reading-edition, the fresh complete wrapper transcript matched byte for byte. The preceding structural and priority transcripts also matched.",
+  "dense_seven_roster_22_head_join_and_terminal_status": [
+    "Base clauses: 158 Farkas clauses: 212 RUP clauses: 269",
+    "Backward dependency nodes: 542",
+    "Used physical base clauses: 61",
+    "Used one-based roster indices: [1, 2, 3, 4, 7, 11, 12]",
+    "1: asy | bx | rwz",
+    "2: asy | rx | bwz",
+    "3: asy | xz | brw",
+    "4: ayw | sbr | xz",
+    "7: ay | sxz | brw",
+    "11: brw | sxz | ay",
+    "12: bry | xz | asw",
+    "PASS: all triple heads of all used rosters belong to the 22 licensed safe heads.",
+    "PASS: W2 eight exact replays and dense safe-head join. Remaining mathematical licences and unrestricted theorem acceptance are separate."
+  ],
+  "edition": "W2 neutral conditional foundation, independent fresh package acceptance",
+  "eight_original_numerical_outputs": [
+    {
+      "name": "dense/funded-active-004",
+      "native_output": "PASS: [0, 0, 4] relative density, 12 physical words, 285 price atoms, 212 exact integer bills, 269 RUP steps"
+    },
+    {
+      "name": "pair/sparse-safe22-active-proof",
+      "native_output": "PASS: [0, 0, 3, 0] relative density, 1023 physical words, 9825 price atoms, 2700 exact integer bills, 3695 RUP steps"
+    },
+    {
+      "name": "pair/source-first-proof",
+      "native_output": "PASS: [0, 0, 0, 0] relative density, 768 physical words, 8150 price atoms, 717 exact integer bills, 867 RUP steps"
+    },
+    {
+      "name": "genuine/genuine-source-first-proof",
+      "native_output": "PASS: [0, 0, 0, 0] relative density, 358 physical words, 6363 price atoms, 109 exact integer bills, 139 RUP steps"
+    },
+    {
+      "name": "genuine/second-high-proof",
+      "native_output": "PASS: [0, 0, 0, 0] relative density, 176 physical words, 3755 price atoms, 546 exact integer bills, 620 RUP steps"
+    },
+    {
+      "name": "genuine/second-low-proof",
+      "native_output": "PASS: [0, 0, 0, 0] relative density, 202 physical words, 4435 price atoms, 651 exact integer bills, 750 RUP steps"
+    },
+    {
+      "name": "genuine/p-second-high-proof",
+      "native_output": "PASS: [1, 0, 0, 0] relative density, 381 physical words, 8284 price atoms, 532 exact integer bills, 591 RUP steps"
+    },
+    {
+      "name": "genuine/p-second-low-proof",
+      "native_output": "PASS: [0, 1, 0, 0] relative density, 381 physical words, 8284 price atoms, 589 exact integer bills, 734 RUP steps"
+    }
+  ],
+  "fresh_all_stdout_sha256": "14b7d524bf8e4b31fa5f15fd9957fab165339c9cc92063dbd9ef165ba25cba89",
+  "isolated_run": {
+    "as_cap_mib_per_process": 256,
+    "historical_checkout_visible": false,
+    "network_socket_creation_denied": true,
+    "nice": 19,
+    "one_attempt": true,
+    "os_peak_resident_kib": 46508,
+    "success": true,
+    "timeout_seconds": 60,
+    "wall_seconds": 2.05
+  },
+  "original_and_fresh_wrapper_stdout_sha256": [
+    "24a1869252b3373beaab1d6d30b1a8105aaff031eca95756d30dde8fb28c1d8e",
+    "8d5a87f03874c663a0f9c7221960956cd3e83b0c8f447f458817a2506be72ce9"
+  ],
+  "precursor_archive_sha256": "6cab51fe5e1a7b281e18fa9c946a0bf95de1e3028fe04d09056238cbcd1256a0",
+  "preflight_tree": "973cef23c5e786f3bfa9a25bf0947939f6dc47f3",
+  "reader_output_location": "After extracting W2-NEUTRAL-READING.tar.xz, follow its README.md. bash replay-w2.sh NEW_OUTPUT_DIRECTORY writes the eight genuine rows and dense head join to NEW_OUTPUT_DIRECTORY/replay.stdout.log. They are also reproduced, in order, below.",
+  "release_archive_sha256": "cfef5e703d4eb5af3cd93b04203126231b3876cb69cf1ef3363da57e6b141a9e",
+  "scope": "The numerical tapes verify their original finite implications at licensed inputs. They do not replace the written seed/priority argument or establish other worksheets. No Lean run.",
+  "structural_and_priority_outputs": [
+    "Generic simple genuine words with D by length: 1, 3, 7; historical 10/11, missing HHDK; corrected 11/11.",
+    "With S fixed and other actual labels distinct: 63 anchored word placements.",
+    "HHDK physical recut: 288 labelled role/part choices, 7776 rival physical deletions, 3 mutation controls rejected.",
+    "Atom-only source-anchored mixed cycle spellings: 11/11; sole terminal word HDH.",
+    "pair orders: {'active first, S before E': 6, 'E before S': 12, 'S-first exact': 6} genuine orders: {'P first': 6, 'Q or S first': 12, 'E/P second': 2, 'E/Q or S second': 4}",
+    "PASS: 24+24 fixed orders; 22 actual safe heads; 59 displayed original-price physical trials. Duplicate rejected."
+  ]
+}

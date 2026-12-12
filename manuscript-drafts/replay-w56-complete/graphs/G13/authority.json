@@ -1,0 +1,37 @@
+{
+  "command_stages": [
+    [
+      "bash",
+      "replay.sh"
+    ]
+  ],
+  "graph_name": "Low-corner pendant diamond",
+  "id": "G13",
+  "mathematical_archive_sha256": "5cdb14b286f0a4cba47694eeeb40320b80968547f10c7f0228bc7693fceca213",
+  "members_scanned_recursively": 291,
+  "original_upstream_archive_sha256": "7d00801ac36ca1caee0021b478ccbf532f1c04fef7f298c9d23ef2082f67c54f",
+  "parts": [
+    {
+      "bytes": 1250000,
+      "file": "part-000",
+      "sha256": "8b70d2532c34b18b5eb9f7d4712fc4d86b031dd27d4174844c766278ca08ad46"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-001",
+      "sha256": "1a2c0522811bc0782dd9240f27a6d010bb509662d6e0018a21817da4206bd6cc"
+    },
+    {
+      "bytes": 1250000,
+      "file": "part-002",
+      "sha256": "00ce5d32caa52442e9121c2ab0ae1c49a7ce6dee5de77868366c8e1fe2228af8"
+    },
+    {
+      "bytes": 499372,
+      "file": "part-003",
+      "sha256": "919778778821085342215acd053dfbe9e72a49631a12284402adfec32d45fbcb"
+    }
+  ],
+  "physical_key": "05 15 23 24 34 35 45",
+  "stdout_sha256": "d150d53e685fcf98d7db364f43dfa053a45ad59483fc6e409c3cadc0df0ace07"
+}
